@@ -78,7 +78,7 @@ def main() -> int:
             members.append(r["collection"])
         dest.parent.mkdir(parents=True, exist_ok=True)
         if inc:
-            rows = stream_incremental(dest, inc, frames)
+            rows = stream_incremental(dest, inc, frames, expect)
         else:
             g = merge(frames)
             if len(g) != expect:
@@ -135,8 +135,12 @@ def _target_type(a, b):
     return pa.large_string()
 
 
-def stream_incremental(dest: Path, inc: set[str], frames: list) -> int:
+def stream_incremental(dest: Path, inc: set[str], frames: list, expect_new: int | None = None) -> int:
     """Rewrite DEST without the rows of INC, then append FRAMES; returns rows.
+
+    Guard: before DEST is replaced, the rows written must equal the rows of
+    DEST outside INC (counted by DuckDB) plus EXPECT_NEW (the rows read from
+    the per-activation files; the rows of FRAMES when not given).
 
     Streams DEST one row group at a time. Columns whose types differ between
     the current file and the new rows take a common type (float64 for mixed
@@ -149,8 +153,14 @@ def stream_incremental(dest: Path, inc: set[str], frames: list) -> int:
     import pyarrow.compute as pc
     import pyarrow.parquet as pq
 
+    import duckdb
     old = pq.ParquetFile(dest)
     old_schema = old.schema_arrow
+    codes = ",".join("'" + c.replace("'", "") + "'" for c in sorted(inc)) or "''"
+    kept = duckdb.connect().execute(
+        f"SELECT count(*) FROM read_parquet('{dest}') WHERE activation IS NULL "
+        f"OR activation NOT IN ({codes})").fetchone()[0]
+    expected = kept + (expect_new if expect_new is not None else sum(len(f) for f in frames))
     new_path = None
     with tempfile.TemporaryDirectory(dir=dest.parent) as tmpdir:
         sources = [old]
@@ -199,6 +209,10 @@ def stream_incremental(dest: Path, inc: set[str], frames: list) -> int:
                     t = pa.Table.from_arrays(cols, schema=schema)
                     rows += len(t)
                     w.write_table(t, row_group_size=100_000)
+        if rows != expected:
+            tmp.unlink()
+            raise SystemExit(f"{dest.name}: {rows} rows written, expected {expected}; "
+                             f"the current file is kept")
         os.replace(tmp, dest)
     return rows
 

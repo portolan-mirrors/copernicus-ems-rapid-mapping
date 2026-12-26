@@ -27,8 +27,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import layout  # noqa: E402
 
-# Combined collections: zoom 0 to 10 only, no extension past it.
-COMBINED_ARGS = ["-Z0", "-z10", "--drop-densest-as-needed", "--no-progress-indicator", "--quiet",
+# Combined collections: zoom 0 to 10 only, no extension past it, and no
+# drop rate (-r1): the points layer must show every activation's features on
+# a world map; only tiles that are too big drop their densest features.
+COMBINED_ARGS = ["-Z0", "-z10", "-r1", "--drop-densest-as-needed", "--no-progress-indicator", "--quiet",
                  "--force"]
 # Products cover one AOI at 1:5,000 to 1:50,000 scale, so the full detail is
 # kept from z14. Below it tippecanoe drops the densest features of a tile
@@ -54,30 +56,54 @@ def targets(out: Path, only: set[str]) -> list[tuple[str, Path]]:
     return found
 
 
-def tile(cid: str, src: Path) -> str | None:
+def chunks(src: Path, batch_rows: int = 200_000):
+    """The drawable rows of SRC as GeoDataFrames of at most BATCH_ROWS rows.
+
+    Streams the GeoParquet one batch at a time, so a file of several GB
+    (the combined observed events) never sits in memory whole. Drops the
+    DROP columns and the rows with a null or empty geometry (they cannot be
+    drawn, and FlatGeobuf refuses them; the GeoParquet keeps them), and
+    writes datetimes as text.
+    """
     import geopandas as gpd
-    try:
-        g = gpd.read_parquet(src)
-        g = g.drop(columns=[c for c in DROP if c in g.columns])
-        # Rows with no geometry cannot be drawn (and FlatGeobuf refuses
-        # them); the GeoParquet keeps them.
+    import pyarrow.parquet as pq
+    import shapely
+
+    f = pq.ParquetFile(src)
+    cols = [n for n in f.schema_arrow.names if n not in DROP and n != "bbox"]
+    for batch in f.iter_batches(batch_size=batch_rows, columns=cols):
+        df = batch.to_pandas()
+        geom = shapely.from_wkb(df.pop("geometry"))
+        g = gpd.GeoDataFrame(df, geometry=geom, crs="EPSG:4326")
         g = g[~g.geometry.isna() & ~g.geometry.is_empty]
         for c in g.columns:
             if c != "geometry" and str(g[c].dtype).startswith(("datetime", "date")):
                 g[c] = g[c].astype("string")
-        with tempfile.TemporaryDirectory() as tmp:
-            fgb = Path(tmp) / f"{cid}.fgb"
-            g.to_file(fgb, driver="FlatGeobuf", engine="pyogrio")
-            inputs = ["-L", f"{cid}:{fgb}"]
-            if src.parent.parent.name == "combined":
-                pts = g[[c for c in POINT_COLUMNS if c in g.columns]].copy()
-                pts = gpd.GeoDataFrame(pts, geometry=g.geometry.representative_point(), crs=g.crs)
-                pfgb = Path(tmp) / f"{cid}-points.fgb"
-                pts.to_file(pfgb, driver="FlatGeobuf", engine="pyogrio")
-                inputs += ["-L", f"{cid}-points:{pfgb}"]
+        if len(g):
+            yield g
+
+
+def tile(cid: str, src: Path) -> str | None:
+    import geopandas as gpd
+    combined = src.parent.parent.name == "combined"
+    try:
+        with tempfile.TemporaryDirectory(dir=src.parent) as tmp:
+            inputs = []
+            for i, g in enumerate(chunks(src)):
+                fgb = Path(tmp) / f"{cid}-{i:04d}.fgb"
+                g.to_file(fgb, driver="FlatGeobuf", engine="pyogrio")
+                inputs += ["-L", f"{cid}:{fgb}"]  # one layer from every chunk
+                if combined:
+                    pts = g[[c for c in POINT_COLUMNS if c in g.columns]].copy()
+                    pts = gpd.GeoDataFrame(pts, geometry=g.geometry.representative_point(), crs=g.crs)
+                    pfgb = Path(tmp) / f"{cid}-points-{i:04d}.fgb"
+                    pts.to_file(pfgb, driver="FlatGeobuf", engine="pyogrio")
+                    inputs += ["-L", f"{cid}-points:{pfgb}"]
+            if not inputs:
+                return f"{cid}: no feature with a geometry"
             dest = src.with_suffix(".pmtiles")
             part = dest.with_suffix(".pmtiles.part.pmtiles")
-            args = ARGS if src.parent.parent.name != "combined" else COMBINED_ARGS
+            args = COMBINED_ARGS if combined else ARGS
             subprocess.run(["tippecanoe", "-o", str(part), *args, *inputs],
                            check=True, capture_output=True, text=True)
             os.replace(part, dest)

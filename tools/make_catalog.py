@@ -827,8 +827,9 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None) -> tuple[dict
         "title": f"{ctitle}, GeoParquet",
         "description": "The rows of every activation's collection of this family, plus the "
                        "activation columns (`category`, `countries`, `activation_name`, "
-                       "`event_time`, `activation_time`, `activation_year`). Hilbert-ordered, with "
-                       "a bbox covering column.",
+                       "`event_time`, `activation_time`, `activation_year`). Hilbert-ordered at "
+                       "the last full build; the rows of activations updated since then follow, "
+                       "Hilbert-ordered among themselves. With a bbox covering column.",
         "roles": ["data"], **file_fields(old, "data", ddir / f"{cid}.parquet" if ddir else None),
         "table:primary_geometry": "geometry", "table:row_count": crec["rows"]}
     assets["pmtiles"] = {
