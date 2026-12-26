@@ -63,7 +63,7 @@ def chunks(src: Path, batch_rows: int = 20_000):
     (the combined observed events) never sits in memory whole. Drops the
     DROP columns and the rows with a null or empty geometry (they cannot be
     drawn, and FlatGeobuf refuses them; the GeoParquet keeps them), and
-    writes datetimes as text.
+    writes datetimes as text. Coordinates are reduced to 2D.
     """
     import geopandas as gpd
     import pyarrow.parquet as pq
@@ -76,7 +76,9 @@ def chunks(src: Path, batch_rows: int = 20_000):
     for batch in f.iter_batches(batch_size=batch_rows, columns=cols, use_threads=False):
         pa.default_memory_pool().release_unused()
         df = batch.to_pandas()
-        geom = shapely.from_wkb(df.pop("geometry"))
+        # Tiles are 2D; some layers mix 2D and 3D coordinates, which
+        # FlatGeobuf refuses (EMSR842 transportationL). The GeoParquet keeps Z.
+        geom = shapely.force_2d(shapely.from_wkb(df.pop("geometry")))
         g = gpd.GeoDataFrame(df, geometry=geom, crs="EPSG:4326")
         g = g[~g.geometry.isna() & ~g.geometry.is_empty]
         for c in g.columns:

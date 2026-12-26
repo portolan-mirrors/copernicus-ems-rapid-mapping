@@ -48,7 +48,10 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    # GitHub-hosted jobs stop at 6 h. A rebuild that touches a large wildfire
+    # activation re-tiles it and the combined observed events (each about an
+    # hour on this repo's build machine).
+    timeout-minutes: 355
     permissions:
       contents: read
       id-token: write
