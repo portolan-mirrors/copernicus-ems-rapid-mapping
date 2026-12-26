@@ -4,7 +4,7 @@ Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.cope
 
 EMS: "The Slovenian Environment Agency (ARSO) has issue a red weather alert on 4 August at  02:00 due to severe weather characterized by heavy rain has been affecting western, northern, eastern and central parts of the country, causing severe flooding and landslides. Some areas are inaccessible, necessary evacuations of residents are taking place along Drava, Sava and Sora rivers. The situation is foreseen to improve as of tomorrow afternoon. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent, monitoring of the event and damage assessment for the emergency mapping."
 
-The vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR680.
+The vector layers of every delivered product, one collection per layer family. The backend answered an error for these packages, so their layers are not mirrored: `EMSR680_AOI08_DEL_PRODUCT_v1.zip`. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR680.
 
 ## License
 
@@ -43,7 +43,7 @@ As the EMS API lists them; only finished products have a package.
 | 05 Solcava | first product | Grading | finished | 1 | 2023-08-12T18:30 | `EMSR680_AOI05_GRA_PRODUCT_v1.zip` |
 | 06 Luce | first product | Grading | finished | 1 | 2023-08-10T21:12 | `EMSR680_AOI06_GRA_PRODUCT_v1.zip` |
 | 07 Ljubno | first product | Grading | finished | 1 | 2023-08-11T04:22 | `EMSR680_AOI07_GRA_PRODUCT_v1.zip` |
-| 08 Recica ob Savinji | first product | Delineation | finished | 1 | 2023-08-12T14:00 | `EMSR680_AOI08_DEL_PRODUCT_v1.zip` |
+| 08 Recica ob Savinji | first product | Delineation | finished (not mirrored: download error) | 1 | 2023-08-12T14:00 | `EMSR680_AOI08_DEL_PRODUCT_v1.zip` |
 | 09 Gornji Grad | first product | Grading | finished | 2 | 2023-08-09T11:33 | `EMSR680_AOI09_GRA_PRODUCT_v2.zip` |
 | 10 Vucja | first product | Delineation | not produced: Product cancelled and replaced with a Grading product | 1 |  |  |
 | 10 Vucja | first product | Grading | finished | 1 | 2023-08-11T23:30 | `EMSR680_AOI10_GRA_PRODUCT_v1.zip` |

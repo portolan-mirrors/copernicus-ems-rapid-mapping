@@ -62,7 +62,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:51Z",
+ "updated": "2026-12-26T05:04:06Z",
  "ems:source_updated": "2025-01-31T09:49:45Z",
  "ems:activation": "EMSR773",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR773`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR773_AOI01_DEL_MONIT01_v1.zip`, `EMSR773_AOI01_DEL_MONIT02_v1.zip`, `EMSR773_AOI01_DEL_MONIT03_v1.zip`, `EMSR773_AOI01_DEL_MONIT04_v1.zip`, `EMSR773_AOI01_DEL_PRODUCT_v1.zip`, `EMSR773_AOI02_DEL_PRODUCT_v2.zip`, `EMSR773_AOI03_DEL_PRODUCT_v1.zip`, `EMSR773_AOI03_GRA_PRODUCT_v2.zip`, `EMSR773_AOI04_DEL_PRODUCT_v1.zip`, `EMSR773_AOI05_GRA_PRODUCT_v1.zip`, `EMSR773_AOI06_DEL_MONIT01_v1.zip`, `EMSR773_AOI07_GRA_PRODUCT_v1.zip`, `EMSR773_AOI08_GRA_PRODUCT_v1.zip`, `EMSR773_AOI09_GRA_PRODUCT_v1.zip`, `EMSR773_AOI10_GRA_PRODUCT_v1.zip`, `EMSR773_AOI11_DEL_PRODUCT_v1.zip`, `EMSR773_AOI12_GRA_PRODUCT_v1.zip`, `EMSR773_AOI13_GRA_PRODUCT_v1.zip`, `EMSR773_AOI14_GRA_MONIT01_v1.zip`, `EMSR773_AOI14_GRA_PRODUCT_v1.zip`, `EMSR773_AOI15_GRA_PRODUCT_v1.zip`, `EMSR773_AOI16_GRA_PRODUCT_v1.zip`, `EMSR773_AOI17_GRA_PRODUCT_v2.zip`, `EMSR773_AOI18_GRA_PRODUCT_v1.zip`, `EMSR773_AOI19_GRA_PRODUCT_v1.zip`, `EMSR773_AOI20_GRA_PRODUCT_v1.zip`, `EMSR773_AOI21_GRA_PRODUCT_v1.zip`, `EMSR773_AOI22_GRA_PRODUCT_v1.zip`, `EMSR773_AOI26_GRA_PRODUCT_v1.zip`, `EMSR773_AOI27_GRA_PRODUCT_v1.zip`, `EMSR773_AOI28_GRA_PRODUCT_v1.zip`, `EMSR773_AOI29_GRA_PRODUCT_v1.zip`, `EMSR773_AOI30_GRA_PRODUCT_v1.zip`, `EMSR773_AOI31_GRA_PRODUCT_v1.zip`, `EMSR773_AOI33_GRA_PRODUCT_v1.zip`, `EMSR773_AOI34_GRA_PRODUCT_v1.zip`, `EMSR773_AOI35_GRA_PRODUCT_v1.zip`, `EMSR773_AOI36_GRA_PRODUCT_v2.zip`.",
@@ -209,8 +209,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 5144172,
-   "file:checksum": "12202e1e567b386d687f16bc5c6f4f3059b5e7f9e46e2ffd3f2b292cfb73e1efe864",
+   "file:size": 5159451,
+   "file:checksum": "122005b70b3b6574128471e866d8547cfa9abbede522696c57f033dff83efef3e13d",
    "table:primary_geometry": "geometry",
    "table:row_count": 861
   },

@@ -7,7 +7,7 @@
  "id": "emsr728",
  "title": "EMSR728 Flood in Germany",
  "description": "Copernicus EMS Rapid Mapping activation [EMSR728](https://mapping.emergency.copernicus.eu/activations/EMSR728/): Flood in Germany. Category Flood (Coastal flood), Germany. Event 2024-05-31 12:00 UTC, activated 2024-05-30 20:09 UTC by Germany|Gemeinsames Melde- und Lagezentrum von Bund und Landern (GMLZ).\n\nEMS: \"Starting in the early morning of 31st May 2024, continuous rain (about 50 to 150 l/m2 in 48 hours) is expected in wide areas of Southern and Eastern Germany (potentially affected states: Bavaria, Baden-Wuerttemberg, Hesse, Saxony, Saxony-Anhalt, Thuringia). Although uncertainties of the forecast still have to be considered, competent authorities expect flooding of different severities in wide areas. Following formal flash flood EFAS notifications, Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent and damage assessment emergency mapping for some potentially affected regions.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR728.",
- "updated": "2026-12-26T01:04:45Z",
+ "updated": "2026-12-26T05:04:03Z",
  "links": [
   {
    "rel": "root",

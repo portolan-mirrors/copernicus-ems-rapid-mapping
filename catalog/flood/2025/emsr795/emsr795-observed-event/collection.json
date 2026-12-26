@@ -62,7 +62,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:51Z",
+ "updated": "2026-12-26T05:04:05Z",
  "ems:source_updated": "2025-03-21T14:10:22Z",
  "ems:activation": "EMSR795",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR795`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR795_AOI02_DEL_PRODUCT_v2.zip`, `EMSR795_AOI02_GRA_PRODUCT_v1.zip`, `EMSR795_AOI06_DEL_PRODUCT_v2.zip`.",
@@ -209,8 +209,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 2357498,
-   "file:checksum": "12206c1a7c89e8f5b58849a5b013d6f7045bf78906f5fcf37cc57e2ef85b7c1dd4fb",
+   "file:size": 2361761,
+   "file:checksum": "12202d127da94dd539005da94447a2e1169f8a52178dd94dc0db76ca18e547debdc4",
    "table:primary_geometry": "geometry",
    "table:row_count": 1671
   },
@@ -231,14 +231,14 @@
   "style-default": {
    "href": "./styles/default.json",
    "type": "application/vnd.mapbox.style+json",
-   "title": "What each observed-event feature shows (`notation`)",
-   "description": "Polygons, lines and points coloured by `notation`; grey: no value. Classes: Flooded area (#00c5ff); Flood trace (#00dca9).",
+   "title": "What each observed-event feature shows (`notation`), or its depth or displacement class (`value`)",
+   "description": "Polygons, lines and points coloured by `notation`, or by `value` where `notation` has no class; grey: neither. `notation` classes: Flooded area (#00c5ff); Flood trace (#00dca9). `value` classes: Below 0.50 (#66ccaa); 0.50 - 1.00 (#50bab0); 1.00 - 2.00 (#3c98ab); 2.00 - 4.00 (#296999); 4.00 - 6.00 (#1a3b87).",
    "roles": [
     "style",
     "default"
    ],
-   "file:size": 2789,
-   "file:checksum": "12208f0c187fc7cf84fe55b01f49ce1293ee476763935aaf0ceac2762b0699ad9641"
+   "file:size": 3941,
+   "file:checksum": "12205f5871b77ac693ba27c768a5099f8828650d7309b4350ffba7b8cc5512488d13"
   },
   "thumbnail": {
    "href": "./thumbnail.png",
@@ -248,8 +248,8 @@
    "roles": [
     "thumbnail"
    ],
-   "file:size": 229094,
-   "file:checksum": "1220454b1975f72d7afda948ded10bbafe3dac201997e1d63cd74baa64229822d5db"
+   "file:size": 228374,
+   "file:checksum": "1220d95d4e85bcf6ba16ec7c4232ca1969803801f5ffaf3af8e8905a3a8aeb3b1c25"
   }
  },
  "links": [

@@ -4,7 +4,7 @@ Copernicus EMS Rapid Mapping activation [EMSR683](https://mapping.emergency.cope
 
 EMS: "On the 07 August 2023, the extreme weather Hans hit eastern/central part of Norway and is forecast to bring heavy rainfall. It is expected That heavy rainfall will produce floods in many places in Norway. Copernicus EMS Rapid Mapping is requested to provide flood extent emergency mapping."
 
-The vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR683.
+The vector layers of every delivered product, one collection per layer family. The backend answered an error for these packages, so their layers are not mirrored: `EMSR683_AOI09_DEL_MONIT01_v2.zip`. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR683.
 
 ## License
 
@@ -46,7 +46,7 @@ As the EMS API lists them; only finished products have a package.
 | 08 Dokka | first product | Delineation | finished | 2 | 2023-08-14T14:15 | `EMSR683_AOI08_DEL_PRODUCT_v2.zip` |
 | 08 Dokka | monitoring 1 | Delineation | finished | 3 | 2023-08-14T19:50 | `EMSR683_AOI08_DEL_MONIT01_v3.zip` |
 | 09 Honefoss | first product | Delineation | finished | 2 | 2023-08-14T23:10 | `EMSR683_AOI09_DEL_PRODUCT_v2.zip` |
-| 09 Honefoss | monitoring 1 | Delineation | finished | 2 | 2023-08-14T23:10 | `EMSR683_AOI09_DEL_MONIT01_v2.zip` |
+| 09 Honefoss | monitoring 1 | Delineation | finished (not mirrored: download error) | 2 | 2023-08-14T23:10 | `EMSR683_AOI09_DEL_MONIT01_v2.zip` |
 | 10 Drammen | first product | Delineation | not produced: Not produced because of remote sensing limitations | 1 | 2023-08-12T16:00 |  |
 | 11 Bismo | first product | Delineation | finished | 2 | 2023-08-23T20:07 | `EMSR683_AOI11_DEL_PRODUCT_v2.zip` |
 | 12 Fossbergom | first product | Delineation | finished | 1 | 2023-08-17T22:32 | `EMSR683_AOI12_DEL_PRODUCT_v1.zip` |

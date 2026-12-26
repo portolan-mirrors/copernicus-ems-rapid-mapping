@@ -63,7 +63,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:47Z",
+ "updated": "2026-12-26T05:04:03Z",
  "ems:source_updated": "2024-10-28T10:31:02Z",
  "ems:activation": "EMSR756",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR756`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR756_AOI01_DEL_MONIT01_v1.zip`, `EMSR756_AOI01_DEL_MONIT02_v1.zip`, `EMSR756_AOI01_DEL_PRODUCT_v1.zip`, `EMSR756_AOI02_DEL_MONIT01_v1.zip`, `EMSR756_AOI02_DEL_MONIT02_v1.zip`, `EMSR756_AOI02_DEL_PRODUCT_v2.zip`, `EMSR756_AOI03_DEL_MONIT01_v1.zip`, `EMSR756_AOI03_DEL_MONIT02_v1.zip`, `EMSR756_AOI03_DEL_PRODUCT_v1.zip`, `EMSR756_AOI04_DEL_MONIT01_v1.zip`, `EMSR756_AOI04_DEL_MONIT02_v1.zip`, `EMSR756_AOI04_DEL_PRODUCT_v1.zip`, `EMSR756_AOI05_DEL_MONIT01_v1.zip`, `EMSR756_AOI05_DEL_MONIT02_v1.zip`, `EMSR756_AOI05_DEL_PRODUCT_v1.zip`, `EMSR756_AOI06_DEL_MONIT01_v1.zip`, `EMSR756_AOI06_DEL_PRODUCT_v1.zip`, `EMSR756_AOI07_DEL_MONIT01_v1.zip`, `EMSR756_AOI07_DEL_PRODUCT_v1.zip`, `EMSR756_AOI08_DEL_MONIT01_v1.zip`, `EMSR756_AOI08_DEL_PRODUCT_v3.zip`, `EMSR756_AOI09_DEL_PRODUCT_v1.zip`, `EMSR756_AOI10_DEL_PRODUCT_v1.zip`, `EMSR756_AOI11_DEL_PRODUCT_v1.zip`, `EMSR756_AOI13_GRA_PRODUCT_v1.zip`, `EMSR756_AOI14_GRA_PRODUCT_v1.zip`, `EMSR756_AOI15_GRA_MONIT01_v1.zip`, `EMSR756_AOI15_GRA_PRODUCT_v1.zip`, `EMSR756_AOI16_GRA_PRODUCT_v1.zip`, `EMSR756_AOI17_GRA_PRODUCT_v1.zip`, `EMSR756_AOI18_GRA_PRODUCT_v1.zip`, `EMSR756_AOI19_GRA_MONIT01_v1.zip`, `EMSR756_AOI19_GRA_PRODUCT_v1.zip`, `EMSR756_AOI20_GRA_PRODUCT_v1.zip`.",
@@ -210,8 +210,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 20867394,
-   "file:checksum": "12200e46be57007d59d012bd1ee36c9b3c333afd0c97ca5888598adc83d5b0f62d61",
+   "file:size": 20929969,
+   "file:checksum": "12207e018081471e1a2c86c5f5d76531af60c125d809a7e88f839d779283007a9bda",
    "table:primary_geometry": "geometry",
    "table:row_count": 53252
   },
@@ -232,14 +232,14 @@
   "style-default": {
    "href": "./styles/default.json",
    "type": "application/vnd.mapbox.style+json",
-   "title": "What each observed-event feature shows (`notation`)",
-   "description": "Polygons, lines and points coloured by `notation`; grey: no value. Classes: Maximum flood extent (#bee8ff); Flooded area (#00c5ff); Flood trace (#00dca9); 500 (#9467bd); Not Applicable (#8c564b).",
+   "title": "What each observed-event feature shows (`notation`), or its depth or displacement class (`value`)",
+   "description": "Polygons, lines and points coloured by `notation`, or by `value` where `notation` has no class; grey: neither. `notation` classes: Maximum flood extent (#bee8ff); Flooded area (#00c5ff); Flood trace (#00dca9); 500 (#9467bd); Not Applicable (#8c564b). `value` classes: Below 0.50 (#66ccaa); 2.00 - 4.00 (#296999); 0.50 - 1.00 (#50bab0); 1.00 - 2.00 (#3c98ab); 4.00 - 6.00 (#1a3b87).",
    "roles": [
     "style",
     "default"
    ],
-   "file:size": 3237,
-   "file:checksum": "12201cfa87ade6183a123a4006ce59e3e3c0f855149e28290c4b273ecb049a9da835"
+   "file:size": 4389,
+   "file:checksum": "122054b884ed08d40e87f7cdae9bf4c51536feec7b51a75efcb5f1eb3023422e702d"
   },
   "thumbnail": {
    "href": "./thumbnail.png",
@@ -249,8 +249,8 @@
    "roles": [
     "thumbnail"
    ],
-   "file:size": 254360,
-   "file:checksum": "122067ae77597104018a610e2e3c9a2ddb5195dc83becf3a0a70185260777427b9c2"
+   "file:size": 253790,
+   "file:checksum": "1220b9d5bc2c78cc9345ed700fe36d1cc24c3470c447f22446c5260adb400d26131f"
   }
  },
  "links": [

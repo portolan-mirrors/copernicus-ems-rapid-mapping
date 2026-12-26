@@ -9,7 +9,7 @@
  ],
  "id": "areas-of-interest",
  "title": "Copernicus EMS Rapid Mapping: all areas of interest (the extent of each map set)",
- "description": "All areas of interest (the extent of each map set) of the public Copernicus EMS Rapid Mapping activations ([EMS portal](https://mapping.emergency.copernicus.eu/activations/)) in one GeoParquet file: the rows of every activation collection of the analysis extent (AOI, image footprints, not analysed) family, with the activation's category, countries, name and times on each row. Use it to query across activations, for example every flood delineation in one country and year. The `activation` column links each row to its activation subcatalog. Credit: Copernicus Emergency Management Service (© European Union, 2012-2026). Read [AGENTS.md](AGENTS.md).",
+ "description": "All areas of interest (the extent of each map set) of the public Copernicus EMS Rapid Mapping activations ([EMS portal](https://mapping.emergency.copernicus.eu/activations/)) in one GeoParquet file: only the `areaOfInterestA` rows of every activation collection of the analysis extent (AOI, image footprints, not analysed) family (the other layers of the family, such as image footprints and not-analysed areas, are in the per-activation collections), with the activation's category, countries, name and times on each row. Use it to query across activations, for example the areas mapped in one country and year. The `activation` column links each row to its activation subcatalog. Credit: Copernicus Emergency Management Service (© European Union, 2012-2026). Read [AGENTS.md](AGENTS.md).",
  "license": "other",
  "keywords": [
   "Copernicus",
@@ -55,15 +55,15 @@
   "temporal": {
    "interval": [
     [
-     "2023-03-24T12:39:00Z",
-     "2026-12-25T20:10:17Z"
+     "2023-03-12T00:00:00Z",
+     "2026-12-21T09:42:24Z"
     ]
    ]
   }
  },
- "updated": "2026-12-26T02:10:31Z",
- "ems:source_updated": "2026-12-25T20:10:17Z",
- "processing_notes": "Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. PMTiles by tippecanoe.",
+ "updated": "2026-12-26T05:06:37Z",
+ "ems:source_updated": "2026-12-21T09:42:24Z",
+ "processing_notes": "Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. Column names that differ only by case between packages (`Shape_Area` and `SHAPE_Area`) are one column. PMTiles by tippecanoe. The backend answered an error for these packages, so their rows are missing (see `manifest/skipped.json`): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`, `EMSR683_AOI09_DEL_MONIT01_v2.zip`, `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. The API gives an event time more than a year before the activation for EMSR661 (2003-05-14); the temporal extent uses the activation time for them, and their `event_time` values are kept as delivered.",
  "pmtiles:min_zoom": 0,
  "pmtiles:max_zoom": 10,
  "pmtiles:tile_type": "mvt",
@@ -161,7 +161,7 @@
   {
    "name": "activation_year",
    "type": "int64",
-   "description": "Year of `activation_time`; the year directory of the activation in this catalog."
+   "description": "Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog."
   },
   {
    "name": "emsr_id",
@@ -228,10 +228,6 @@
    "type": "large_string"
   },
   {
-   "name": "Area_km2",
-   "type": "large_string"
-  },
-  {
    "name": "area",
    "type": "double",
    "description": "\"Area Affected by the Event\", \"area expressed in hectare\" (manual 4.3.1). A few packages store it as text with a decimal comma; the mirror reads those as numbers."
@@ -257,12 +253,12 @@
    "href": "./areas-of-interest.parquet",
    "type": "application/vnd.apache.parquet",
    "title": "All areas of interest (the extent of each map set), GeoParquet",
-   "description": "The rows of every activation's collection of this family, plus the activation columns (`category`, `countries`, `activation_name`, `event_time`, `activation_time`, `activation_year`). Hilbert-ordered at the last full build; the rows of activations updated since then follow, Hilbert-ordered among themselves. With a bbox covering column.",
+   "description": "Only the `areaOfInterestA` rows of every activation collection of the analysis extent (AOI, image footprints, not analysed) family (the other layers of the family, such as image footprints and not-analysed areas, are in the per-activation collections), plus the activation columns (`category`, `countries`, `activation_name`, `event_time`, `activation_time`, `activation_year`). Hilbert-ordered at the last full build; the rows of activations updated since then follow, Hilbert-ordered among themselves. With a bbox covering column.",
    "roles": [
     "data"
    ],
-   "file:size": 2554525,
-   "file:checksum": "12200f26bc0396d545e70f5d168dbd75343db95297940f10ffd9342e4b58ef7c3352",
+   "file:size": 2554304,
+   "file:checksum": "122053b96ac856728e45688c1a7e469b61ed08807c2e0267d7e1df81a624e607ad11",
    "table:primary_geometry": "geometry",
    "table:row_count": 2061
   },
@@ -274,8 +270,8 @@
    "roles": [
     "visual"
    ],
-   "file:size": 3721622,
-   "file:checksum": "1220b9994b1e3f6a3ab8322d1a66ba8e8ed33ca5abd1491b6c2e0bb7f949894cb1b8",
+   "file:size": 3721615,
+   "file:checksum": "12208e5628584122c5770de6dd194528635bdcbecb78f1dfca7239d94098bba50fc1",
    "pmtiles:layers": [
     "areas-of-interest",
     "areas-of-interest-points"

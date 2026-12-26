@@ -25,7 +25,7 @@ All built-up areas and their damage grading, every public activation in one GeoP
 | `activation_name` | large_string | Name of the activation, from the API (`name`). |
 | `event_time` | timestamp[ns, tz=UTC] | Time of the event, UTC, from the API (`eventTime`). |
 | `activation_time` | timestamp[ns, tz=UTC] | Time of the activation, UTC, from the API (`activationTime`). |
-| `activation_year` | int64 | Year of `activation_time`; the year directory of the activation in this catalog. |
+| `activation_year` | int64 | Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog. |
 | `obj_type` | large_string | Element type (manual section 4): the type of built-up, facility, transport, land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in image footprint layers `Image Footprint` or a not-analysed reason. |
 | `name` | large_string | "name of the element, if any is available or exists" (manual 4.4.1). |
 | `info` | large_string | "Ancillary attribute", the subtype of the element, coded as `<n>-<name>` from the manual's Annex 6 (manual 4.4.1). |

@@ -62,7 +62,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:51Z",
+ "updated": "2026-12-26T05:04:06Z",
  "ems:source_updated": "2025-01-31T09:49:45Z",
  "ems:activation": "EMSR773",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR773`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR773_AOI01_DEL_MONIT01_v1.zip`, `EMSR773_AOI01_DEL_MONIT02_v1.zip`, `EMSR773_AOI01_DEL_MONIT03_v1.zip`, `EMSR773_AOI01_DEL_MONIT04_v1.zip`, `EMSR773_AOI01_DEL_PRODUCT_v1.zip`, `EMSR773_AOI02_DEL_PRODUCT_v2.zip`, `EMSR773_AOI03_DEL_PRODUCT_v1.zip`, `EMSR773_AOI03_GRA_PRODUCT_v2.zip`, `EMSR773_AOI04_DEL_PRODUCT_v1.zip`, `EMSR773_AOI05_GRA_PRODUCT_v1.zip`, `EMSR773_AOI06_DEL_MONIT01_v1.zip`, `EMSR773_AOI07_GRA_PRODUCT_v1.zip`, `EMSR773_AOI08_GRA_PRODUCT_v1.zip`, `EMSR773_AOI09_GRA_PRODUCT_v1.zip`, `EMSR773_AOI10_GRA_PRODUCT_v1.zip`, `EMSR773_AOI11_DEL_PRODUCT_v1.zip`, `EMSR773_AOI12_GRA_PRODUCT_v1.zip`, `EMSR773_AOI13_GRA_PRODUCT_v1.zip`, `EMSR773_AOI14_GRA_MONIT01_v1.zip`, `EMSR773_AOI14_GRA_PRODUCT_v1.zip`, `EMSR773_AOI15_GRA_PRODUCT_v1.zip`, `EMSR773_AOI16_GRA_PRODUCT_v1.zip`, `EMSR773_AOI17_GRA_PRODUCT_v2.zip`, `EMSR773_AOI18_GRA_PRODUCT_v1.zip`, `EMSR773_AOI19_GRA_PRODUCT_v1.zip`, `EMSR773_AOI20_GRA_PRODUCT_v1.zip`, `EMSR773_AOI21_GRA_PRODUCT_v1.zip`, `EMSR773_AOI22_GRA_PRODUCT_v1.zip`, `EMSR773_AOI26_GRA_PRODUCT_v1.zip`, `EMSR773_AOI27_GRA_PRODUCT_v1.zip`, `EMSR773_AOI28_GRA_PRODUCT_v1.zip`, `EMSR773_AOI29_GRA_PRODUCT_v1.zip`, `EMSR773_AOI30_GRA_PRODUCT_v1.zip`, `EMSR773_AOI31_GRA_PRODUCT_v1.zip`, `EMSR773_AOI33_GRA_PRODUCT_v1.zip`, `EMSR773_AOI34_GRA_PRODUCT_v1.zip`, `EMSR773_AOI35_GRA_PRODUCT_v1.zip`, `EMSR773_AOI36_GRA_PRODUCT_v2.zip`.",
@@ -214,8 +214,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 31348032,
-   "file:checksum": "1220474bd0d29a9305e7d83bd2f7e735cbe2c6b977e253f7707ca4857c373aa22979",
+   "file:size": 31008795,
+   "file:checksum": "12206731d8f03dff127b766acaff9ee4254a5b8ec679adfa4d3b221616058604d239",
    "table:primary_geometry": "geometry",
    "table:row_count": 26218
   },
@@ -236,14 +236,14 @@
   "style-default": {
    "href": "./styles/default.json",
    "type": "application/vnd.mapbox.style+json",
-   "title": "What each observed-event feature shows (`notation`)",
-   "description": "Polygons, lines and points coloured by `notation`; grey: no value. Classes: Flooded area (#00c5ff); Maximum flood extent (#bee8ff); Flood trace (#00dca9); Not Applicable (#9467bd); Erosion (#8c564b); Dike breach (#e377c2).",
+   "title": "What each observed-event feature shows (`notation`), or its depth or displacement class (`value`)",
+   "description": "Polygons, lines and points coloured by `notation`, or by `value` where `notation` has no class; grey: neither. `notation` classes: Flooded area (#00c5ff); Maximum flood extent (#bee8ff); Flood trace (#00dca9); Not Applicable (#9467bd); Erosion (#8c564b); Dike breach (#e377c2). `value` classes: Below 0.50 (#66ccaa); 0.50 - 1.00 (#50bab0); 1.00 - 2.00 (#3c98ab); 2.00 - 4.00 (#296999); 4.00 - 6.00 (#1a3b87).",
    "roles": [
     "style",
     "default"
    ],
-   "file:size": 3397,
-   "file:checksum": "1220df45af276f07b69d3f1cf3a324d5bc72368e34a582a83af7f4671bbb7e5b8e08"
+   "file:size": 4549,
+   "file:checksum": "1220730f4e7831a5e54a67e6cb0683ce33184dda320dca6ef0969b611172c60eb3cb"
   },
   "thumbnail": {
    "href": "./thumbnail.png",
@@ -253,8 +253,8 @@
    "roles": [
     "thumbnail"
    ],
-   "file:size": 142020,
-   "file:checksum": "1220b819bbbd7df74eaa8238f39e80fa878389ea05bc02729591a3e8a62ed82f9685"
+   "file:size": 141904,
+   "file:checksum": "12209c5dea806da22389ac320791e97cc10c4ff203b45d41d37519cf8af6a5a5fcbd"
   }
  },
  "links": [

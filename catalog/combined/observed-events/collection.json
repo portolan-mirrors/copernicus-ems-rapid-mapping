@@ -55,15 +55,15 @@
   "temporal": {
    "interval": [
     [
-     "2023-03-24T12:39:00Z",
-     "2026-12-25T20:10:17Z"
+     "2023-03-12T00:00:00Z",
+     "2026-12-21T09:42:24Z"
     ]
    ]
   }
  },
- "updated": "2026-12-26T02:10:31Z",
- "ems:source_updated": "2026-12-25T20:10:17Z",
- "processing_notes": "Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. PMTiles by tippecanoe.",
+ "updated": "2026-12-26T05:06:14Z",
+ "ems:source_updated": "2026-12-21T09:42:24Z",
+ "processing_notes": "Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. Column names that differ only by case between packages (`Shape_Area` and `SHAPE_Area`) are one column. PMTiles by tippecanoe. The backend answered an error for these packages, so their rows are missing (see `manifest/skipped.json`): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`, `EMSR683_AOI09_DEL_MONIT01_v2.zip`, `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. The API gives an event time more than a year before the activation for EMSR661 (2003-05-14); the temporal extent uses the activation time for them, and their `event_time` values are kept as delivered.",
  "pmtiles:min_zoom": 0,
  "pmtiles:max_zoom": 10,
  "pmtiles:tile_type": "mvt",
@@ -164,7 +164,7 @@
   {
    "name": "activation_year",
    "type": "int64",
-   "description": "Year of `activation_time`; the year directory of the activation in this catalog."
+   "description": "Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog."
   },
   {
    "name": "event_type",
@@ -247,14 +247,6 @@
    "type": "large_string"
   },
   {
-   "name": "SHAPE_Leng",
-   "type": "double"
-  },
-  {
-   "name": "SHAPE_Area",
-   "type": "double"
-  },
-  {
    "name": "dmg_src_charter_id",
    "type": "large_string",
    "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the damage information."
@@ -275,12 +267,12 @@
    "href": "./observed-events.parquet",
    "type": "application/vnd.apache.parquet",
    "title": "All observed events (flood, fire, landslide and other hazard extents), GeoParquet",
-   "description": "The rows of every activation's collection of this family, plus the activation columns (`category`, `countries`, `activation_name`, `event_time`, `activation_time`, `activation_year`). Hilbert-ordered at the last full build; the rows of activations updated since then follow, Hilbert-ordered among themselves. With a bbox covering column.",
+   "description": "The rows of every activation collection of the observed event (hazard extent) family, plus the activation columns (`category`, `countries`, `activation_name`, `event_time`, `activation_time`, `activation_year`). Hilbert-ordered at the last full build; the rows of activations updated since then follow, Hilbert-ordered among themselves. With a bbox covering column.",
    "roles": [
     "data"
    ],
-   "file:size": 5771170609,
-   "file:checksum": "12206afe49a55bc87452149d4c882ecc9748f68bd7b083dd186339030e7e16b66387",
+   "file:size": 5771377553,
+   "file:checksum": "12202deddddebb71bbb3bdedf75bf950bef1a6737f8b0b860d014a306e123dd0bf84",
    "table:primary_geometry": "geometry",
    "table:row_count": 4289101
   },

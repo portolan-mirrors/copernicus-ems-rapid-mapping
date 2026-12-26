@@ -4,7 +4,7 @@ Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.cope
 
 EMS: "On the 02 August 2026 at 10:00, several wildfires were reported to have affected some areas in Serbia. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping."
 
-The vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR914.
+The vector layers of every delivered product, one collection per layer family. The backend answered an error for these packages, so their layers are not mirrored: `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR914.
 
 ## License
 
@@ -49,7 +49,7 @@ As the EMS API lists them; only finished products have a package.
 | 01 Kraljevo-Maglic-Stolovi Mountain | monitoring 13 | Delineation | finished | 1 | 2026-08-23T17:15 | `EMSR914_AOI01_DEL_MONIT13_v1.zip` |
 | 01 Kraljevo-Maglic-Stolovi Mountain | monitoring 14 | Delineation | finished | 1 | 2026-08-24T15:58 | `EMSR914_AOI01_DEL_MONIT14_v1.zip` |
 | 01 Kraljevo-Maglic-Stolovi Mountain | monitoring 15 | Delineation | finished | 1 | 2026-08-25T13:39 | `EMSR914_AOI01_DEL_MONIT15_v1.zip` |
-| 01 Kraljevo-Maglic-Stolovi Mountain | first product | Grading | finished | 2 | 2026-08-28T18:30 | `EMSR914_AOI01_GRA_PRODUCT_v2.zip` |
+| 01 Kraljevo-Maglic-Stolovi Mountain | first product | Grading | finished (not mirrored: download error) | 2 | 2026-08-28T18:30 | `EMSR914_AOI01_GRA_PRODUCT_v2.zip` |
 | 01 Kraljevo-Maglic-Stolovi Mountain | monitoring 16 | Delineation | finished | 1 | 2026-08-31T22:04 | `EMSR914_AOI01_DEL_MONIT16_v1.zip` |
 | 01 Kraljevo-Maglic-Stolovi Mountain | monitoring 17 | Delineation | not produced: Product cancelled at the request of the Authorised User | 1 | 2026-09-07T10:41 |  |
 | 02 Kovin-Deliblato Sands | first product | First Estimate | finished | 2 | 2026-08-10T11:20 | `EMSR914_AOI02_FEP_PRODUCT_v2.zip` |

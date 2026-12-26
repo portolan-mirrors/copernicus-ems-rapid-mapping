@@ -62,7 +62,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:42Z",
+ "updated": "2026-12-26T05:04:01Z",
  "ems:source_updated": "2024-08-30T09:07:02Z",
  "ems:activation": "EMSR722",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR722`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR722_AOI01_DEL_MONIT01_v1.zip`, `EMSR722_AOI01_DEL_MONIT02_v1.zip`, `EMSR722_AOI01_DEL_MONIT03_v1.zip`, `EMSR722_AOI01_DEL_MONIT04_v1.zip`, `EMSR722_AOI01_DEL_PRODUCT_v1.zip`, `EMSR722_AOI02_DEL_MONIT01_v2.zip`, `EMSR722_AOI02_DEL_PRODUCT_v2.zip`.",
@@ -209,8 +209,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 148374,
-   "file:checksum": "12207b0c9feec53b6f0680bbeaaf2961c696d28485daffa71a6098b2f9136539d332",
+   "file:size": 152973,
+   "file:checksum": "122054375a4d05908f9e3c9fc97a8bb6a5d563b0fcb8de093614bb81e986e79e3661",
    "table:primary_geometry": "geometry",
    "table:row_count": 27
   },

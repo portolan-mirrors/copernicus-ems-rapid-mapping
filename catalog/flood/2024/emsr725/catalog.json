@@ -7,7 +7,7 @@
  "id": "emsr725",
  "title": "EMSR725 Flood in Sweden",
  "description": "Copernicus EMS Rapid Mapping activation [EMSR725](https://mapping.emergency.copernicus.eu/activations/EMSR725/): Flood in Sweden. Category Flood (Coastal flood), Sweden. Event 2024-05-20 18:00 UTC, activated 2024-05-20 15:08 UTC by Sweden|Swedish Civil Contingencies Agency (MSB).\n\nEMS: \"High water levels on 20 May 2024 at 18:00 have been registered in the north of Sweden. Water levels are rising in two rivers, Torneaalven and Kalixalven, and the flood maximum is foreseen on 21 and 22 May 2024. The flood could affect critical infrastructure in the urban areas of Haparanda, Pajala, Overtornea and Overkalix. Copernicus EMS Rapid Mapping has been requested to provide initial rough estimate, flood extent, and damage assessment.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR725.",
- "updated": "2026-12-26T01:04:42Z",
+ "updated": "2026-12-26T05:04:01Z",
  "links": [
   {
    "rel": "root",

@@ -27,7 +27,7 @@ Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.coper
 | `activation_name` | large_string | Name of the activation, from the API (`name`). |
 | `event_time` | timestamp[ns, tz=UTC] | Time of the event, UTC, from the API (`eventTime`). |
 | `activation_time` | timestamp[ns, tz=UTC] | Time of the activation, UTC, from the API (`activationTime`). |
-| `activation_year` | int64 | Year of `activation_time`; the year directory of the activation in this catalog. |
+| `activation_year` | int64 | Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog. |
 | `event_type` | large_string | "type of crisis or disaster event" (manual 4.3.1), coded as `<n>-<name>`, for example `5-Flood`; the list is the manual's adjusted EM-DAT classification (Annex 6). |
 | `obj_desc` | large_string | "subtype of crisis or disaster event" (manual 4.3.1), for example `Riverine flood`. |
 | `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
@@ -45,14 +45,12 @@ Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.coper
 | `Shape_Leng` | double | No meaning published by EMS; see the manual. |
 | `Shape_Area` | double | No meaning published by EMS; see the manual. |
 | `aream2` | large_string | No meaning published by EMS; see the manual. |
-| `SHAPE_Leng` | double | No meaning published by EMS; see the manual. |
-| `SHAPE_Area` | double | No meaning published by EMS; see the manual. |
 | `dmg_src_charter_id` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the damage information. |
 | `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
 | `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |
 
 ## Provenance
 
-Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. PMTiles by tippecanoe.
+Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. Column names that differ only by case between packages (`Shape_Area` and `SHAPE_Area`) are one column. PMTiles by tippecanoe. The backend answered an error for these packages, so their rows are missing (see `manifest/skipped.json`): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`, `EMSR683_AOI09_DEL_MONIT01_v2.zip`, `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. The API gives an event time more than a year before the activation for EMSR661 (2003-05-14); the temporal extent uses the activation time for them, and their `event_time` values are kept as delivered.
 
 Query recipes: [AGENTS.md](AGENTS.md).

@@ -1,6 +1,6 @@
 # Copernicus EMS Rapid Mapping: all built-up areas and their damage grading
 
-All built-up areas and their damage grading of the public Copernicus EMS Rapid Mapping activations ([EMS portal](https://mapping.emergency.copernicus.eu/activations/)) in one GeoParquet file: the rows of every activation collection of the built-up areas and damage family, with the activation's category, countries, name and times on each row. Use it to query across activations, for example every flood delineation in one country and year. The `activation` column links each row to its activation subcatalog. Credit: Copernicus Emergency Management Service (© European Union, 2012-2026). Read [AGENTS.md](AGENTS.md).
+All built-up areas and their damage grading of the public Copernicus EMS Rapid Mapping activations ([EMS portal](https://mapping.emergency.copernicus.eu/activations/)) in one GeoParquet file: the rows of every activation collection of the built-up areas and damage family, with the activation's category, countries, name and times on each row. Use it to query across activations, for example the buildings graded destroyed in one country and year. The `activation` column links each row to its activation subcatalog. Credit: Copernicus Emergency Management Service (© European Union, 2012-2026). Read [AGENTS.md](AGENTS.md).
 
 ## License
 
@@ -27,7 +27,7 @@ Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.coper
 | `activation_name` | large_string | Name of the activation, from the API (`name`). |
 | `event_time` | timestamp[ns, tz=UTC] | Time of the event, UTC, from the API (`eventTime`). |
 | `activation_time` | timestamp[ns, tz=UTC] | Time of the activation, UTC, from the API (`activationTime`). |
-| `activation_year` | int64 | Year of `activation_time`; the year directory of the activation in this catalog. |
+| `activation_year` | int64 | Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog. |
 | `obj_type` | large_string | Element type (manual section 4): the type of built-up, facility, transport, land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in image footprint layers `Image Footprint` or a not-analysed reason. |
 | `name` | large_string | "name of the element, if any is available or exists" (manual 4.4.1). |
 | `info` | large_string | "Ancillary attribute", the subtype of the element, coded as `<n>-<name>` from the manual's Annex 6 (manual 4.4.1). |
@@ -57,6 +57,6 @@ Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.coper
 
 ## Provenance
 
-Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. PMTiles by tippecanoe.
+Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. Column names that differ only by case between packages (`Shape_Area` and `SHAPE_Area`) are one column. PMTiles by tippecanoe. The backend answered an error for these packages, so their rows are missing (see `manifest/skipped.json`): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`, `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. The API gives an event time more than a year before the activation for EMSR661 (2003-05-14); the temporal extent uses the activation time for them, and their `event_time` values are kept as delivered.
 
 Query recipes: [AGENTS.md](AGENTS.md).

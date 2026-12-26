@@ -25,7 +25,7 @@ All observed events (flood, fire, landslide and other hazard extents), every pub
 | `activation_name` | large_string | Name of the activation, from the API (`name`). |
 | `event_time` | timestamp[ns, tz=UTC] | Time of the event, UTC, from the API (`eventTime`). |
 | `activation_time` | timestamp[ns, tz=UTC] | Time of the activation, UTC, from the API (`activationTime`). |
-| `activation_year` | int64 | Year of `activation_time`; the year directory of the activation in this catalog. |
+| `activation_year` | int64 | Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog. |
 | `event_type` | large_string | "type of crisis or disaster event" (manual 4.3.1), coded as `<n>-<name>`, for example `5-Flood`; the list is the manual's adjusted EM-DAT classification (Annex 6). |
 | `obj_desc` | large_string | "subtype of crisis or disaster event" (manual 4.3.1), for example `Riverine flood`. |
 | `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
@@ -43,8 +43,6 @@ All observed events (flood, fire, landslide and other hazard extents), every pub
 | `Shape_Leng` | double | No meaning published by EMS; see the manual. |
 | `Shape_Area` | double | No meaning published by EMS; see the manual. |
 | `aream2` | large_string | No meaning published by EMS; see the manual. |
-| `SHAPE_Leng` | double | No meaning published by EMS; see the manual. |
-| `SHAPE_Area` | double | No meaning published by EMS; see the manual. |
 | `dmg_src_charter_id` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the damage information. |
 | `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
 | `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |

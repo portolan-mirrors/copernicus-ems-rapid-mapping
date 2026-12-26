@@ -62,7 +62,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:48Z",
+ "updated": "2026-12-26T05:04:03Z",
  "ems:source_updated": "2024-11-13T10:49:19Z",
  "ems:activation": "EMSR771",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR771`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR771_AOI01_DEL_MONIT01_v1.zip`, `EMSR771_AOI01_DEL_MONIT02_v1.zip`, `EMSR771_AOI01_DEL_MONIT03_v2.zip`, `EMSR771_AOI01_DEL_PRODUCT_v2.zip`, `EMSR771_AOI04_DEL_PRODUCT_v1.zip`, `EMSR771_AOI05_DEL_PRODUCT_v2.zip`, `EMSR771_AOI06_DEL_MONIT01_v1.zip`, `EMSR771_AOI06_DEL_MONIT02_v1.zip`, `EMSR771_AOI06_DEL_MONIT03_v1.zip`, `EMSR771_AOI06_DEL_PRODUCT_v1.zip`, `EMSR771_AOI07_DEL_PRODUCT_v1.zip`, `EMSR771_AOI08_DEL_MONIT01_v1.zip`, `EMSR771_AOI08_DEL_MONIT02_v2.zip`, `EMSR771_AOI08_DEL_MONIT03_v1.zip`, `EMSR771_AOI08_DEL_PRODUCT_v1.zip`.",
@@ -213,8 +213,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 19079890,
-   "file:checksum": "12200ab86f487357e0f015a0913edee6a587ece80d4a9fb784f7cccf80ae8e8aa0a1",
+   "file:size": 19255170,
+   "file:checksum": "1220baf1fa7a201ff2041d34dfc383b01d597e2a0f872057a5c1009e0f642995014c",
    "table:primary_geometry": "geometry",
    "table:row_count": 21400
   },
@@ -235,14 +235,14 @@
   "style-default": {
    "href": "./styles/default.json",
    "type": "application/vnd.mapbox.style+json",
-   "title": "What each observed-event feature shows (`notation`)",
-   "description": "Polygons, lines and points coloured by `notation`; grey: no value. Classes: Maximum flood extent (#bee8ff); Flooded area (#00c5ff).",
+   "title": "What each observed-event feature shows (`notation`), or its depth or displacement class (`value`)",
+   "description": "Polygons, lines and points coloured by `notation`, or by `value` where `notation` has no class; grey: neither. `notation` classes: Maximum flood extent (#bee8ff); Flooded area (#00c5ff). `value` classes: Below 0.50 (#66ccaa); 0.50 - 1.00 (#50bab0); 1.00 - 2.00 (#3c98ab); 2.00 - 4.00 (#296999); 4.00 - 6.00 (#1a3b87).",
    "roles": [
     "style",
     "default"
    ],
-   "file:size": 2825,
-   "file:checksum": "1220cd090d9851833e27b75866f601f728921127d3c5766086b59e37be534ed05d89"
+   "file:size": 3977,
+   "file:checksum": "12203b0af6ec92609ac81cfaf6753ea39b0c65c7bc83b71aa471a91ec8ded428936d"
   },
   "thumbnail": {
    "href": "./thumbnail.png",
@@ -252,8 +252,8 @@
    "roles": [
     "thumbnail"
    ],
-   "file:size": 214703,
-   "file:checksum": "12205ec2e9cd58314b08110f665abf88f45660f1b4fae0454e0ec80cc273e5a62651"
+   "file:size": 212939,
+   "file:checksum": "12205ff5e89bd4516c9f4113a268e4370beb82ff3245b961e1d53d587659f86ee50b"
   }
  },
  "links": [

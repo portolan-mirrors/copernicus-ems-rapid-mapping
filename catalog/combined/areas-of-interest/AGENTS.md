@@ -25,7 +25,7 @@ All areas of interest (the extent of each map set), every public activation in o
 | `activation_name` | large_string | Name of the activation, from the API (`name`). |
 | `event_time` | timestamp[ns, tz=UTC] | Time of the event, UTC, from the API (`eventTime`). |
 | `activation_time` | timestamp[ns, tz=UTC] | Time of the activation, UTC, from the API (`activationTime`). |
-| `activation_year` | int64 | Year of `activation_time`; the year directory of the activation in this catalog. |
+| `activation_year` | int64 | Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog. |
 | `emsr_id` | large_string | "unique activation code assigned by Copernicus EMS Rapid Mapping" (manual 4.2.2). |
 | `glide_no` | large_string | "a globally common Unique ID code for disasters" (GLIDE number), or `Not Applicable` (manual 4.2.2). |
 | `area_id` | large_string | "ID assigned to the map set" (area of interest ID, manual 4.2.2). |
@@ -39,7 +39,6 @@ All areas of interest (the extent of each map set), every public activation in o
 | `or_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the pixel size (`sensor_res`) of the data source used to extract the reference (pre-event) spatial information. |
 | `or_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the reference (pre-event) spatial information. |
 | `AREA_KM2` | large_string | No meaning published by EMS; see the manual. |
-| `Area_km2` | large_string | No meaning published by EMS; see the manual. |
 | `area` | double | "Area Affected by the Event", "area expressed in hectare" (manual 4.3.1). A few packages store it as text with a decimal comma; the mirror reads those as numbers. |
 | `or_src_charter_id` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the reference (pre-event) spatial information. |
 | `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |

@@ -62,7 +62,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:46Z",
+ "updated": "2026-12-26T05:04:02Z",
  "ems:source_updated": "2024-10-14T16:09:49Z",
  "ems:activation": "EMSR763",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR763`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR763_AOI01_DEL_MONIT01_v1.zip`, `EMSR763_AOI01_DEL_MONIT02_v1.zip`, `EMSR763_AOI01_DEL_MONIT03_v1.zip`, `EMSR763_AOI01_DEL_MONIT04_v1.zip`, `EMSR763_AOI01_DEL_MONIT06_v1.zip`, `EMSR763_AOI01_DEL_MONIT07_v1.zip`, `EMSR763_AOI01_DEL_MONIT08_v1.zip`, `EMSR763_AOI01_DEL_PRODUCT_v1.zip`.",
@@ -209,8 +209,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 7488495,
-   "file:checksum": "122063a164cdac4144ec9eb892400b6436d6b3fd1425741601c9f56b4641b54b29d9",
+   "file:size": 7493498,
+   "file:checksum": "1220ce217f753d10994a7d65676c98a2ff45a5a20dd4189c90f47ecc9c650f7945b0",
    "table:primary_geometry": "geometry",
    "table:row_count": 25329
   },
@@ -231,14 +231,14 @@
   "style-default": {
    "href": "./styles/default.json",
    "type": "application/vnd.mapbox.style+json",
-   "title": "What each observed-event feature shows (`notation`)",
-   "description": "Polygons, lines and points coloured by `notation`; grey: no value. Classes: Flooded area (#00c5ff); Maximum flood extent (#bee8ff).",
+   "title": "What each observed-event feature shows (`notation`), or its depth or displacement class (`value`)",
+   "description": "Polygons, lines and points coloured by `notation`, or by `value` where `notation` has no class; grey: neither. `notation` classes: Flooded area (#00c5ff); Maximum flood extent (#bee8ff). `value` classes: 2.00 - 4.00 (#296999); 0.50 - 1.00 (#50bab0); Below 0.50 (#66ccaa); 1.00 - 2.00 (#3c98ab); 4.00 - 6.00 (#1a3b87).",
    "roles": [
     "style",
     "default"
    ],
-   "file:size": 2825,
-   "file:checksum": "1220b7f59dbd0017d69fe7b4753dac9742561621a45cf24859fe1614bc96ef7f6eed"
+   "file:size": 3977,
+   "file:checksum": "122073aa383c9fac8dadf057d14dafed69462bff3c657f7efe5d848f348919279dcf"
   },
   "thumbnail": {
    "href": "./thumbnail.png",
@@ -248,8 +248,8 @@
    "roles": [
     "thumbnail"
    ],
-   "file:size": 147636,
-   "file:checksum": "1220ca6ac87a2ae94c2b7a40dfcd63dd1c4fb62ed880c57b9d30db68f105e896c8d5"
+   "file:size": 147244,
+   "file:checksum": "12208399ad9975a959ce58b709302975f25db49a22623f768eb2dfbe984de900885b"
   }
  },
  "links": [

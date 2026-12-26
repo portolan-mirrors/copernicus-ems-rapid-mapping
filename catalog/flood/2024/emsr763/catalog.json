@@ -7,7 +7,7 @@
  "id": "emsr763",
  "title": "EMSR763 Flood in Germany",
  "description": "Copernicus EMS Rapid Mapping activation [EMSR763](https://mapping.emergency.copernicus.eu/activations/EMSR763/): Flood in Germany. Category Flood (Coastal flood), Germany. Event 2024-09-22 12:00 UTC, activated 2024-09-20 13:01 UTC by Germany|Bundesamt fur Bevolkerungsschutz und Katastrophenhilfe (BBK) - Gemeinsames Melde - und Lagezentrum von Bund und Landern (GMLZ).\n\nEMS: \"On the 22 September a flood event is forecast to hit Brandenburg's rivers between the confluence of Oder and Neisse at the state border between Germany and Poland. The raising surface in the affected areas is due to the heavy rainfalls occurred in Middle and Eastern Europe.Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR763.",
- "updated": "2026-12-26T01:04:46Z",
+ "updated": "2026-12-26T05:04:02Z",
  "links": [
   {
    "rel": "root",

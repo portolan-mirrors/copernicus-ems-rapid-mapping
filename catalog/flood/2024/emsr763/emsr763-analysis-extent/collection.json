@@ -62,7 +62,7 @@
    ]
   }
  },
- "updated": "2026-12-26T01:04:46Z",
+ "updated": "2026-12-26T05:04:02Z",
  "ems:source_updated": "2024-10-14T16:09:49Z",
  "ems:activation": "EMSR763",
  "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR763`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR763_AOI01_DEL_MONIT01_v1.zip`, `EMSR763_AOI01_DEL_MONIT02_v1.zip`, `EMSR763_AOI01_DEL_MONIT03_v1.zip`, `EMSR763_AOI01_DEL_MONIT04_v1.zip`, `EMSR763_AOI01_DEL_MONIT06_v1.zip`, `EMSR763_AOI01_DEL_MONIT07_v1.zip`, `EMSR763_AOI01_DEL_MONIT08_v1.zip`, `EMSR763_AOI01_DEL_PRODUCT_v1.zip`.",
@@ -208,8 +208,8 @@
    "roles": [
     "data"
    ],
-   "file:size": 1558806,
-   "file:checksum": "1220dc15e14c75614be8597ca1d640ba784ae0d6267e316118c95b5d27b0a8139dd4",
+   "file:size": 1559900,
+   "file:checksum": "1220dd94746e01ef6a4cfb307acc7690753d738f9a3b3c5b95b18767cba6ac7b4e1a",
    "table:primary_geometry": "geometry",
    "table:row_count": 27
   },

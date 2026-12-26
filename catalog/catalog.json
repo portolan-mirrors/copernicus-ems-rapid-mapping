@@ -7,7 +7,7 @@
  "id": "copernicus-ems-rapid-mapping",
  "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)",
  "description": "Mirror of the vector products of the public [Copernicus Emergency Management Service Rapid Mapping](https://mapping.emergency.copernicus.eu/activations/) activations: delineations of floods, burnt areas, landslides and other hazard extents, and damage gradings of buildings, roads and facilities, mapped from satellite and aerial imagery within days of a disaster. One subcatalog per activation that has a vector package, grouped by hazard category, with one GeoParquet and PMTiles collection per layer family, plus combined collections that hold every activation in one file. Free, full and open under the Copernicus data policy; credit \"Copernicus Emergency Management Service (© European Union, 2012-present_year)\". Synced daily from the EMS API. The activations with no vector package are listed in [without-vector-products.md](without-vector-products.md). Start with the [agent guide](AGENTS.md).",
- "updated": "2026-12-26T02:10:31Z",
+ "updated": "2026-12-26T05:06:37Z",
  "links": [
   {
    "rel": "root",

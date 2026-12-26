@@ -6,7 +6,7 @@
  ],
  "id": "emsr914",
  "title": "EMSR914 Wildfire in Serbia",
- "description": "Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/): Wildfire in Serbia. Category Wildfire (Forest fire), Serbia. Event 2026-08-02 10:00 UTC, activated 2026-08-08 20:22 UTC by Serbia|Ministry of Interior, Sector for Emergency Management.\n\nEMS: \"On the 02 August 2026 at 10:00, several wildfires were reported to have affected some areas in Serbia. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR914.",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/): Wildfire in Serbia. Category Wildfire (Forest fire), Serbia. Event 2026-08-02 10:00 UTC, activated 2026-08-08 20:22 UTC by Serbia|Ministry of Interior, Sector for Emergency Management.\n\nEMS: \"On the 02 August 2026 at 10:00, several wildfires were reported to have affected some areas in Serbia. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. The backend answered an error for these packages, so their layers are not mirrored: `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR914.",
  "updated": "2026-12-26T02:07:59Z",
  "links": [
   {
