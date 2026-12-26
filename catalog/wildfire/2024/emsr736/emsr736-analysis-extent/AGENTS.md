@@ -74,6 +74,6 @@ GROUP BY ALL ORDER BY n DESC;
 ## Related
 
 - The other layer families of EMSR736: the [activation README](../README.md).
-- Every activation's rows of this family: [combined/areas-of-interest](../../../../combined/areas-of-interest/README.md), where `activation` = 'EMSR736' selects these rows.
+- Every activation's `areaOfInterestA` rows: [combined/areas-of-interest](../../../../combined/areas-of-interest/README.md), where `activation` = 'EMSR736' selects this activation's. The other layers of this file (`imageFootprintA`) are not in it.
 
 Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR736.

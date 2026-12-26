@@ -67,6 +67,6 @@ GROUP BY ALL ORDER BY n DESC;
 ## Related
 
 - The other layer families of EMSR883: the [activation README](../README.md).
-- Every activation's rows of this family: [combined/areas-of-interest](../../../../combined/areas-of-interest/README.md), where `activation` = 'EMSR883' selects these rows.
+- Every activation's `areaOfInterestA` rows: [combined/areas-of-interest](../../../../combined/areas-of-interest/README.md), where `activation` = 'EMSR883' selects this activation's. The other layers of this file (`imageFootprintA`) are not in it.
 
 Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR883.

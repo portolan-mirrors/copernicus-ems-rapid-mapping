@@ -69,6 +69,6 @@ GROUP BY ALL ORDER BY n DESC;
 ## Related
 
 - The other layer families of EMSR828: the [activation README](../README.md).
-- Every activation's rows of this family: [combined/areas-of-interest](../../../../combined/areas-of-interest/README.md), where `activation` = 'EMSR828' selects these rows.
+- Every activation's `areaOfInterestA` rows: [combined/areas-of-interest](../../../../combined/areas-of-interest/README.md), where `activation` = 'EMSR828' selects this activation's. The other layers of this file (`imageFootprintA`) are not in it.
 
 Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR828.
