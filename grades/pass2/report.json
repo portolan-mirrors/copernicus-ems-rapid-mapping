@@ -21,7 +21,7 @@
   },
   "documentation": {
    "grade": "B",
-   "summary": "Every level has docs. A collection README gives the data, creator, dates, counts and top values, and links to the shared licence, columns and method. Its AGENTS.md gives the AOIs, products, every value, a query and related files. The README has no query or caveats; they are one and two links away (F3)."
+   "summary": "Every level has docs. A collection README gives the data, creator, dates, counts and top values, and links the licence, columns and method. Its AGENTS.md gives AOIs, products, values, a query and related files. The README has no query or caveats of its own (F3)."
   },
   "access": {
    "grade": "A",
