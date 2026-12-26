@@ -1,6 +1,6 @@
 # EMSR853 Flood in  Bolivia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR853](https://mapping.emergency.copernicus.eu/activations/EMSR853/), Flood in  Bolivia (Flood, Bolivia): 5,111 features from 10 product package(s), AOI 01 Portachuelo, 02 Santa Rosa del Sara, 04 El Torno, 06 Montero, 07 Warnes, 08 La Caranda. Rows by `notation`: null on 2,059; Flooded area (1,850), Flood trace (802), Maximum flood extent (352), and 1 more values (48 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR853](https://mapping.emergency.copernicus.eu/activations/EMSR853/), Flood in  Bolivia (Flood, Bolivia): 5,111 features from 10 product package(s), AOI 01 Portachuelo, 02 Santa Rosa del Sara, 04 El Torno, 06 Montero, 07 Warnes, 08 La Caranda. Rows by `notation`: null on 2,059; Flooded area (1,850), Flood trace (802), Maximum flood extent (352), and 1 more value (48 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

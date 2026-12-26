@@ -1,6 +1,6 @@
 # EMSR860 Storm in Leinster Province, Ireland: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR860](https://mapping.emergency.copernicus.eu/activations/EMSR860/), Storm in Leinster Province, Ireland (Storm, Ireland): 33,089 features from 3 product package(s), AOI 02 County Kilkenny. Rows by `source_layer`: floodDepthA (19,393), modelledEventA (7,080), maximumFloodExtentA (4,569), and 1 more values (2,047 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR860](https://mapping.emergency.copernicus.eu/activations/EMSR860/), Storm in Leinster Province, Ireland (Storm, Ireland): 33,089 features from 3 product package(s), AOI 02 County Kilkenny. Rows by `source_layer`: floodDepthA (19,393), modelledEventA (7,080), maximumFloodExtentA (4,569), and 1 more value (2,047 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

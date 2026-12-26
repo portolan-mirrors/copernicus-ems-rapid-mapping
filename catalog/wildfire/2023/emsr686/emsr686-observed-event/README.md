@@ -1,6 +1,6 @@
 # EMSR686 Wildfire in East Macedonia, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventP`, `observedEventA`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR686](https://mapping.emergency.copernicus.eu/activations/EMSR686/), Wildfire in East Macedonia, Greece (Wildfire, Greece): 1,131 features from 11 product package(s), AOI 01 Aristino. Rows by `notation`: Active Flames (519), Burnt area (509), Fire Fronts (88), and 1 more values (15 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventP`, `observedEventA`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR686](https://mapping.emergency.copernicus.eu/activations/EMSR686/), Wildfire in East Macedonia, Greece (Wildfire, Greece): 1,131 features from 11 product package(s), AOI 01 Aristino. Rows by `notation`: Active Flames (519), Burnt area (509), Fire Fronts (88), and 1 more value (15 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

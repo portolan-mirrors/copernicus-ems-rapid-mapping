@@ -1,6 +1,6 @@
 # EMSR750 Flood in Sudan: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan): 154 features from 5 product package(s), AOI 01 Arbaat Dam, 02 Khor Maluqirm, 03 Eshnik District, 05 Port Sudan. Rows by `notation`: Flooded area (84), Flood trace (68), Withdrawn water (1), and 1 more values (1 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan): 154 features from 5 product package(s), AOI 01 Arbaat Dam, 02 Khor Maluqirm, 03 Eshnik District, 05 Port Sudan. Rows by `notation`: Flooded area (84), Flood trace (68), Withdrawn water (1), and 1 more value (1 row). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

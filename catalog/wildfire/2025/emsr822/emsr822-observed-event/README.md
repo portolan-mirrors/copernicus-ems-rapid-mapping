@@ -1,6 +1,6 @@
 # EMSR822 Wildfire in Bulgaria and Republic of Serbia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR822](https://mapping.emergency.copernicus.eu/activations/EMSR822/), Wildfire in Bulgaria and Republic of Serbia (Wildfire, Bulgaria): 3,019 features from 10 product package(s), AOI 01 Rani lug, 02 Strumiany, 03 Lesovo. Rows by `notation`: Burnt area (2,889), Active Flames (91), Fire Fronts (21), and 1 more values (18 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR822](https://mapping.emergency.copernicus.eu/activations/EMSR822/), Wildfire in Bulgaria and Republic of Serbia (Wildfire, Bulgaria): 3,019 features from 10 product package(s), AOI 01 Rani lug, 02 Strumiany, 03 Lesovo. Rows by `notation`: Burnt area (2,889), Active Flames (91), Fire Fronts (21), and 1 more value (18 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

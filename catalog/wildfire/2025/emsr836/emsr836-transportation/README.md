@@ -1,6 +1,6 @@
 # EMSR836 Wildfires in Montenegro: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR836](https://mapping.emergency.copernicus.eu/activations/EMSR836/), Wildfires in Montenegro (Wildfire, Montenegro): 4,407 features from 6 product package(s), AOI 01 Podgorica Region, 02 Korita, 03 Dresaj, 04 Danilovgrad North, 05 Rastovac, 06 Canj Kufin. Rows by `damage_gra`: No visible damage (4,353), Possibly damaged (26), Not Analysed (24), and 1 more values (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR836](https://mapping.emergency.copernicus.eu/activations/EMSR836/), Wildfires in Montenegro (Wildfire, Montenegro): 4,407 features from 6 product package(s), AOI 01 Podgorica Region, 02 Korita, 03 Dresaj, 04 Danilovgrad North, 05 Rastovac, 06 Canj Kufin. Rows by `damage_gra`: No visible damage (4,353), Possibly damaged (26), Not Analysed (24), and 1 more value (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

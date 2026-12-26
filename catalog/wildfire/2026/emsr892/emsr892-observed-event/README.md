@@ -1,6 +1,6 @@
 # EMSR892 Wildfire in Andalusia, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR892](https://mapping.emergency.copernicus.eu/activations/EMSR892/), Wildfire in Andalusia, Spain (Wildfire, Spain): 3,218 features from 3 product package(s), AOI 01 Los Gallardos. Rows by `notation`: Burnt area (3,150), Active Flames (34), Fire Fronts (19), and 1 more values (15 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR892](https://mapping.emergency.copernicus.eu/activations/EMSR892/), Wildfire in Andalusia, Spain (Wildfire, Spain): 3,218 features from 3 product package(s), AOI 01 Los Gallardos. Rows by `notation`: Burnt area (3,150), Active Flames (34), Fire Fronts (19), and 1 more value (15 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

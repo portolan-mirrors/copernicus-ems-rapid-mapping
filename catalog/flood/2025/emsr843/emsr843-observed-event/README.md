@@ -1,6 +1,6 @@
 # EMSR843 Flood in Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy): 2,159 features from 3 product package(s), AOI 01 Seveso, 02 Blevio. Rows by `notation`: null on 1,072; Flooded area (611), Maximum flood extent (395), Flood trace (77), and 1 more values (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy): 2,159 features from 3 product package(s), AOI 01 Seveso, 02 Blevio. Rows by `notation`: null on 1,072; Flooded area (611), Maximum flood extent (395), Flood trace (77), and 1 more value (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

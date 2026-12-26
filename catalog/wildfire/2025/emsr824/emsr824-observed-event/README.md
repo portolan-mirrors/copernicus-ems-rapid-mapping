@@ -1,6 +1,6 @@
 # EMSR824 Wildfire in Portugal: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR824](https://mapping.emergency.copernicus.eu/activations/EMSR824/), Wildfire in Portugal (Wildfire, Portugal): 3,531 features from 14 product package(s), AOI 01 Arouca, 02 Ponte da Barca, 03 Vila Real. Rows by `notation`: Burnt area (3,329), Active Flames (82), Fire Fronts (68), and 1 more values (52 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR824](https://mapping.emergency.copernicus.eu/activations/EMSR824/), Wildfire in Portugal (Wildfire, Portugal): 3,531 features from 14 product package(s), AOI 01 Arouca, 02 Ponte da Barca, 03 Vila Real. Rows by `notation`: Burnt area (3,329), Active Flames (82), Fire Fronts (68), and 1 more value (52 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

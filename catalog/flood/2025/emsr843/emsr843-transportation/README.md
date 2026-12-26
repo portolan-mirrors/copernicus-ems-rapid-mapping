@@ -1,6 +1,6 @@
 # EMSR843 Flood in Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy): 834 features from 1 product package(s), AOI 02 Blevio. Rows by `damage_gra`: No visible damage (818), Damaged (7), Destroyed (6), and 1 more values (3 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy): 834 features from 1 product package(s), AOI 02 Blevio. Rows by `damage_gra`: No visible damage (818), Damaged (7), Destroyed (6), and 1 more value (3 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

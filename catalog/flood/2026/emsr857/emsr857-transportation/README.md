@@ -1,6 +1,6 @@
 # EMSR857 Flood in  Mozambique and South Africa: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR857](https://mapping.emergency.copernicus.eu/activations/EMSR857/), Flood in  Mozambique and South Africa (Flood, Mozambique, South Africa): 4,530 features from 6 product package(s), AOI 11 Barragem de Macarretane, 12 Massingir Dam, 13 Pequenos Libombos Dam, 14 Corumana Dam, 17 Senteeko Dam. Rows by `damage_gra`: Not Analysed (2,235), No visible damage (2,208), Damaged (52), and 1 more values (35 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR857](https://mapping.emergency.copernicus.eu/activations/EMSR857/), Flood in  Mozambique and South Africa (Flood, Mozambique, South Africa): 4,530 features from 6 product package(s), AOI 11 Barragem de Macarretane, 12 Massingir Dam, 13 Pequenos Libombos Dam, 14 Corumana Dam, 17 Senteeko Dam. Rows by `damage_gra`: Not Analysed (2,235), No visible damage (2,208), Damaged (52), and 1 more value (35 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

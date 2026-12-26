@@ -284,8 +284,8 @@
    "roles": [
     "visual"
    ],
-   "file:size": 13825861,
-   "file:checksum": "1220fdd5882030c1bdc1bd7a7f3dd047df0c1e083d3b4a954c2d40e93eaac71227b5",
+   "file:size": 13824305,
+   "file:checksum": "1220b2e3f932fc88a43aa5c630ae1962823a0fbbb0683d30339d85fd54e79af695fe",
    "pmtiles:layers": [
     "observed-events",
     "observed-events-points"
