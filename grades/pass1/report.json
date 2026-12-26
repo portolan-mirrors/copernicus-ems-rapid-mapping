@@ -1,10 +1,13 @@
 {
  "schema": "catalog-grader-report/1",
- "catalog": "gradetree (local copy of ~/copernicus-ems-rapid-mapping/catalog with the built data linked in)",
+ "catalog": "gradetree (local copy of ~/copernicus-ems-rapid-mapping/catalog with the built data linked in) (docs/ paths and fact pointers refer to grader working files, not committed)",
  "repo": "/home/ubuntu/copernicus-ems-rapid-mapping",
  "grade": "D",
- "complete": true,
- "incomplete_reasons": [],
+ "complete": false,
+ "incomplete_reasons": [
+  "Node limit 400: 308 of 993 collections crawled; the wildfire, storm, volcanic-activity, mass-movement, industrial-accident and other categories and many 2026 flood activations were not reached.",
+  "Block limit 80: 80 of 318 code blocks ran (the repo gate tests/test_queries.py runs every hand-written block and a sample of the generated ones)."
+ ],
  "ceiling": {
   "grade": "none",
   "reason": "rashid 0.5.2 ran on 1272 files: 0 errors, 0 warnings, 993 info (PTL-PRO-002, no upstream STAC exists)."
@@ -21,7 +24,7 @@
   },
   "documentation": {
    "grade": "B",
-   "summary": "Every level has README and AGENTS; collection docs are template-heavy and one combined example misleads (F7)."
+   "summary": "Every level has README and AGENTS; collection docs are template-heavy and repeat the catalog caveats (see F2)."
   },
   "access": {
    "grade": "A",
@@ -29,7 +32,7 @@
   },
   "visuals": {
    "grade": "B",
-   "summary": "993 thumbnails, none blank on viewing; sparse collections show few small features (F6). Styles data-driven with legends checked."
+   "summary": "The thumbnails of the 308 crawled collections exist; the 20 flagged likely-blank were viewed and are sparse, not blank (F6). Styles data-driven with legends checked."
   },
   "organization": {
    "grade": "A",
@@ -185,21 +188,6 @@
    "fact": "/summary/thumbnails_likely_blank",
    "evidence": "Viewed all 20 likely-blank thumbnails: none is blank; each draws the one to six features of a sparse collection, small on a street-level basemap.",
    "fix": "None needed beyond keeping the largest-feature framing; the features are what EMS delivered."
-  },
-  {
-   "id": "F7",
-   "area": "documentation",
-   "severity": "minor",
-   "kind": "weak",
-   "where": {
-    "node": "combined/observed-events",
-    "file": "docs/combined__observed-events/README.md",
-    "line": 3
-   },
-   "quote": "Use it to query across activations, for example every flood delineation in one country and year.",
-   "fact": null,
-   "evidence": "The same example sentence is generated for built-up-damage and areas-of-interest, which hold no flood delineations.",
-   "fix": "Choose the example per family."
   }
  ],
  "checked": {
