@@ -17,7 +17,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
+import struct
 import subprocess
 import sys
 import tempfile
@@ -88,6 +90,35 @@ def chunks(src: Path, batch_rows: int = 20_000):
             yield g
 
 
+def full_extent_zoom(w: float, s: float, e: float, n: float, minz: int, maxz: int) -> int:
+    """The highest zoom at which the bounds fit a 1024 x 768 pixel view."""
+    def my(lat: float) -> float:
+        lat = max(min(lat, 85.0511), -85.0511)
+        return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
+    dx = max(e - w, 1e-9) / 360.0
+    dy = max(my(n) - my(s), 1e-9) / (2 * math.pi)
+    z = math.floor(min(math.log2(1024 / 256 / dx), math.log2(768 / 256 / dy)))
+    return max(minz, min(maxz, z))
+
+
+def set_center(path: Path) -> tuple[float, float, int]:
+    """Point the header's centre at the middle of the bounds, at the zoom
+    that shows them whole. tippecanoe puts it on the busiest tile at the
+    maximum zoom, a street-level first view. Only the fixed v3 header
+    changes (center_zoom at byte 118, centre lon/lat as int32 1e-7 at 119
+    and 123); directories and tiles do not move."""
+    with path.open("r+b") as f:
+        h = f.read(127)
+        if h[:7] != b"PMTiles" or h[7] != 3:
+            raise SystemExit(f"{path} is not a PMTiles v3 archive")
+        w, s, e, n = (struct.unpack("<i", h[i:i + 4])[0] / 1e7 for i in (102, 106, 110, 114))
+        z = full_extent_zoom(w, s, e, n, h[100], h[101])
+        lon, lat = (w + e) / 2, (s + n) / 2
+        f.seek(118)
+        f.write(bytes([z]) + struct.pack("<ii", round(lon * 1e7), round(lat * 1e7)))
+    return lon, lat, z
+
+
 def tile(cid: str, src: Path) -> str | None:
     import geopandas as gpd
     combined = src.parent.parent.name == "combined"
@@ -111,6 +142,7 @@ def tile(cid: str, src: Path) -> str | None:
             args = COMBINED_ARGS if combined else ARGS
             subprocess.run(["tippecanoe", "-o", str(part), *args, *inputs],
                            check=True, capture_output=True, text=True)
+            set_center(part)
             os.replace(part, dest)
         return None
     except subprocess.CalledProcessError as exc:
@@ -124,9 +156,16 @@ def main() -> int:
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--only", default="")
     ap.add_argument("--jobs", type=int, default=8)
+    ap.add_argument("--recenter", action="store_true",
+                    help="only set the header centre of the existing archives; no tiling")
     args = ap.parse_args()
     only = {c for c in args.only.split(",") if c}
     todo = targets(args.out, only)
+    if args.recenter:
+        for _cid, src in todo:
+            set_center(src.with_suffix(".pmtiles"))
+        print(f"{len(todo)} recentred")
+        return 0
     with ProcessPoolExecutor(args.jobs) as pool:
         errs = [e for e in pool.map(tile, [t[0] for t in todo], [t[1] for t in todo]) if e]
     for e in errs:

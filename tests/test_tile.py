@@ -59,6 +59,26 @@ with tempfile.TemporaryDirectory() as tmp:
     back = gpd.read_parquet(src)
     check(bool(back.geometry.has_z.iloc[1]), "the GeoParquet keeps its Z values")
 
+# The header centre opens on the whole extent, not on the busiest z14 tile.
+import struct  # noqa: E402
+
+from tile import full_extent_zoom, set_center  # noqa: E402
+
+with tempfile.TemporaryDirectory() as tmp:
+    pm = Path(tmp) / "a.pmtiles"
+    head = bytearray(b"PMTiles\x03" + bytes(119))
+    head[100], head[101] = 0, 14
+    head[102:118] = struct.pack("<iiii", int(-1.0e7), int(39.0e7), int(-0.2e7), int(39.6e7))
+    head[118:127] = bytes([14]) + struct.pack("<ii", int(-0.5e7), int(39.4e7))
+    pm.write_bytes(bytes(head) + b"tiles")
+    lon, lat, z = set_center(pm)
+    h = pm.read_bytes()
+    check(h[118] == z == full_extent_zoom(-1.0, 39.0, -0.2, 39.6, 0, 14) and 8 <= z <= 10,
+          f"centre zoom shows the bounds ({z})")
+    check(abs(struct.unpack("<i", h[119:123])[0] / 1e7 + 0.6) < 1e-6, "centre longitude is the middle")
+    check(h[127:] == b"tiles" and h[:118] == bytes(head[:118]), "only the centre bytes change")
+check(full_extent_zoom(-180, -60, 180, 80, 0, 10) <= 2, "a world extent opens at a world zoom")
+
 if failures:
     print(f"{len(failures)} failure(s)")
     raise SystemExit(1)
