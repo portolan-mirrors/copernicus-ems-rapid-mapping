@@ -40,7 +40,8 @@ can run. Counts are given as queries, because the daily sync changes them.
 
 - **Monitoring products repeat a place.** An AOI can have a first product
   (`monitoring_number` 0) and monitoring products (1, 2, ...) that map the
-  same area at later dates. Do not add up areas across them. Notations such
+  same area at later dates. Do not add up areas across them. For the latest
+  state of an AOI keep the highest `monitoring_number` of that AOI. Notations such
   as `Previous flooded area` also repeat an earlier extent.
 - **Product types.** `product_type` is the API's type: "FEP = First Estimate,
   DEL = Delineation, GRA = Grading, REF = Reference" (OpenAPI document). A

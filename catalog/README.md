@@ -26,8 +26,9 @@ Each activation is a subcatalog with one collection per layer family
 (observed event, built-up, transportation, facilities, natural land use,
 crisis information, analysis extent). A family merges the layers of one
 kind over every area of interest (AOI) and every product of the activation.
-The meaning of every column, quoted from the EMS product manual, is in the
-[column reference](columns.md); each collection README links it.
+The meaning of each described column is in the [column reference](columns.md),
+quoted from the EMS product manual where the manual defines it and otherwise
+written by this mirror (the columns it adds); each collection README links it.
 
 ## Coverage
 
@@ -81,7 +82,12 @@ European Commission's Copernicus Emergency Management Service, operated by
 the Joint Research Centre. The source is the EMS Rapid Mapping API
 (`public-activations-info` and `public-activations`, described by its
 [OpenAPI document](https://mapping.emergency.copernicus.eu/static/cems_rapidmapping_openapi_specs.yaml))
-and the product packages it links. Values and geometry are copied unchanged, except that `area` and `elev` delivered as text are read as numbers.
+and the product packages it links. `tools/fetch.py` reads the API at most
+one request a second. `tools/stage.py` reads each package, keeps values and
+geometry unchanged, except that `area` and `elev` delivered as text are read
+as numbers, writes Hilbert-ordered GeoParquet 1.1, and stops when the rows
+written differ from the rows of the source layers. Each collection's
+`processing_notes` gives the details.
 A scheduled job checks the API every day and rebuilds only the activations
 that changed; each collection's `updated` field gives the time of its last
 build. Column meanings are quoted from the
