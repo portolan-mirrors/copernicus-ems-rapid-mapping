@@ -76,10 +76,39 @@ def package_layers(zpath: Path):
         layer = PREFIX_RE.sub("", stem.rsplit("/", 1)[-1])
         if ext.lower() == "dbf" and not SOURCE_RE.match(layer):
             continue  # the attribute table of a shapefile
+        if ext.lower() == "shp" and f"{stem}.shx" not in names and f"{stem}.SHX" not in names:
+            out.append((layer, restore_shx(zpath, stem, names), None))
+            continue
         out.append((layer, f"/vsizip/{zpath}/{n}", None))
     if not out:
         raise RuntimeError(f"{zpath.name}: no GeoPackage and no shapefile")
     return out
+
+
+def restore_shx(zpath: Path, stem: str, names: list[str]) -> str:
+    """A local copy of a shapefile whose package has no .shx index.
+
+    Some packages (for example EMSR702 AOI03 GRA MONIT01 v3) lack the .shx.
+    The index holds only record offsets, so GDAL rebuilds it from the .shp
+    (SHAPE_RESTORE_SHX); that needs a writable directory, so the parts are
+    copied next to the zips first. Geometry and attributes are unchanged.
+    """
+    import pyogrio
+    dest = zpath.parent.parent.parent / "shx-restored" / zpath.stem
+    dest.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(zpath) as z:
+        for n in names:
+            if n.rpartition(".")[0] == stem and n.rpartition(".")[2].lower() in ("shp", "dbf", "prj", "cpg"):
+                (dest / n.rsplit("/", 1)[-1]).write_bytes(z.read(n))
+    shp = dest / (stem.rsplit("/", 1)[-1] + ".shp")
+    if not shp.with_suffix(".shx").exists():
+        pyogrio.set_gdal_config_options({"SHAPE_RESTORE_SHX": "YES"})
+        try:
+            pyogrio.read_info(str(shp))  # opening it writes the .shx
+        finally:
+            pyogrio.set_gdal_config_options({"SHAPE_RESTORE_SHX": None})
+    print(f"{zpath.name}: {shp.stem} has no .shx; rebuilt from the .shp", flush=True)
+    return str(shp)
 
 
 def to_wgs84(g, where: str):
