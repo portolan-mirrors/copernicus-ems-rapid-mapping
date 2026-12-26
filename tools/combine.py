@@ -27,7 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import layout  # noqa: E402
-from stage import merge, profile  # noqa: E402
+from stage import hilbert_sort, merge, profile  # noqa: E402
 
 RECORDS = layout.ems.ROOT / "manifest" / "combined"
 # id: (family, source layers kept or None for all, title)
@@ -93,7 +93,7 @@ def main() -> int:
         g = merge(frames)
         if len(g) != expect:
             raise SystemExit(f"{cid}: {len(g)} rows, expected {expect}")
-        g = g.iloc[g.hilbert_distance().argsort(kind="stable")].reset_index(drop=True)
+        g = hilbert_sort(g)  # rows with no geometry are kept, last
         dest.parent.mkdir(parents=True, exist_ok=True)
         tmp = dest.with_suffix(".parquet.tmp")
         g.to_parquet(tmp, index=False, compression="zstd", schema_version="1.1.0",

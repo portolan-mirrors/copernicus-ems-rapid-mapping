@@ -52,6 +52,9 @@ def tile(cid: str, src: Path) -> str | None:
     try:
         g = gpd.read_parquet(src)
         g = g.drop(columns=[c for c in DROP if c in g.columns])
+        # Rows with no geometry cannot be drawn (and FlatGeobuf refuses
+        # them); the GeoParquet keeps them.
+        g = g[~g.geometry.isna() & ~g.geometry.is_empty]
         for c in g.columns:
             if c != "geometry" and str(g[c].dtype).startswith(("datetime", "date")):
                 g[c] = g[c].astype("string")
