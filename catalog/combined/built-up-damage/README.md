@@ -57,6 +57,6 @@ Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.coper
 
 ## Provenance
 
-Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. Column names that differ only by case between packages (`Shape_Area` and `SHAPE_Area`) are one column. PMTiles by tippecanoe. The backend answered an error for these packages, so their rows are missing (see `manifest/skipped.json`): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`, `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. The API gives an event time more than a year before the activation for EMSR661 (2003-05-14); the temporal extent uses the activation time for them, and their `event_time` values are kept as delivered.
+Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. PMTiles by tippecanoe. The backend answered an error for these packages, so their rows are missing (see `manifest/skipped.json`): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`, `EMSR914_AOI01_GRA_PRODUCT_v2.zip`. The API gives an event time more than a year before the activation for EMSR661 (2003-05-14); the temporal extent uses the activation time for them, and their `event_time` values are kept as delivered.
 
 Query recipes: [AGENTS.md](AGENTS.md).

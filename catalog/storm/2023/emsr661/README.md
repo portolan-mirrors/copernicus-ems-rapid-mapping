@@ -1,6 +1,6 @@
 # EMSR661 Storm in Myanmar
 
-Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/): Storm in Myanmar. Category Storm (Extra-tropical storm), Myanmar. Event 2003-05-14 06:00 UTC, activated 2023-05-12 12:54 UTC by EC Services|DG ECHO. The API gives the event time 2003-05-14 06:00 UTC, more than a year before the activation; the temporal extent starts at the activation time instead. The `event_time` value is kept as delivered.
+Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/): Storm in Myanmar. Category Storm (Extra-tropical storm), Myanmar. Event 2003-05-14 06:00 UTC, activated 2023-05-12 12:54 UTC by EC Services|DG ECHO. The API gives the event time 2003-05-14 06:00 UTC, more than a year before the activation; the temporal extent starts at the activation time instead. The `event_time` column of the combined collections keeps the delivered value.
 
 EMS: "Tropical cyclone MOCHA-23 formed over the southern Bay of Bengal on 11th of May 2023 with predicted category 3 and winds up to 204km/h. It is expected to landfall on Sunday 14th of May in Sittwe city with maximum sustained winds up to 165km/h. Exposed population can be up to 2.6 million people."
 
