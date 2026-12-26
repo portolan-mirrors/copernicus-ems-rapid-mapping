@@ -26,6 +26,8 @@ Each activation is a subcatalog with one collection per layer family
 (observed event, built-up, transportation, facilities, natural land use,
 crisis information, analysis extent). A family merges the layers of one
 kind over every area of interest (AOI) and every product of the activation.
+The meaning of every column, quoted from the EMS product manual, is in the
+[column reference](columns.md); each collection README links it.
 
 ## Coverage
 
