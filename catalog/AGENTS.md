@@ -51,9 +51,18 @@ can run. Counts are given as queries, because the daily sync changes them.
   `11-Residential Buildings`, as EMS writes them. Some packages deliver the
   bare code (`5`) or another spelling or case of the same class
   (`Flooded Area`, `Flooded area`), and the values are kept as delivered.
-  List the distinct values before you filter (query below). `event_type` is
-  null in the flood depth and water extent layers: filter hazards on
-  `category` or `source_layer`.
+  List the distinct values before you filter (query below).
+- **The hazard of a row.** `category` is the hazard of the activation, not of
+  the row: a Flood activation can map landslides (`6-Mass Movement` rows in
+  EMSR680) and a Storm activation floods (`5-Flood` rows in EMSR849). Select
+  a hazard on `event_type`, with its spellings (`5-Flood`, `5`), in the
+  layers that fill it. `event_type` is null in `floodDepthA`, `waterDepthA`,
+  `waterExtentA` and `maximumWaterExtentA`: there `source_layer` says what
+  the row is.
+- **Observed and modelled extents.** Since 2025 some flood delineations also
+  have `modelledEventA` rows with the notation `Flooded area`, beside the
+  observed `observedEventA` rows. Filter or group on `source_layer` so that
+  a total does not add the two.
 - **Damage is an estimate.** The manual: "damage information provided by the
   Copernicus EMS service should be intended as a proxy and near-real time
   estimation for damage, and not as ground truth data".
@@ -91,16 +100,18 @@ INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
 SELECT 1;
 ```
 
-Flood delineations for one country and year, one row per AOI and
-observation (a first product, `monitoring_number` 0, or a monitoring
-product), so that no total adds up two observations of one place. Different
-AOIs can overlap:
+Observed flooded areas of the activations that involve one country, in
+one year, one row per AOI and observation (a first product,
+`monitoring_number` 0, or a monitoring product), so that no total adds up
+two observations of one place. `countries` belongs to the activation, so an
+activation over two countries also gives the AOIs in the other one (check
+`aoi_name`). Different AOIs can overlap:
 
 ```sql
 SELECT activation, activation_name, aoi_number, aoi_name, monitoring_number,
        count(*) AS features, round(sum(area)) AS hectares
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
-WHERE category = 'Flood'
+WHERE source_layer = 'observedEventA'
   AND list_contains(countries, 'Spain')
   AND activation_year = 2024
   AND product_type = 'DEL'

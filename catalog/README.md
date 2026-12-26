@@ -92,16 +92,18 @@ Report a problem in its [issue tracker](https://github.com/portolan-mirrors/cope
 
 ## Access
 
-The flood delineations of one country and year, one row per AOI and
-observation (monitoring products map the same place again, so do not add
-them up), without a download (DuckDB):
+The observed flooded areas of the activations that involve one country, in
+one year, one row per AOI and observation (monitoring products map the same
+place again, so do not add them up), without a download (DuckDB).
+`countries` belongs to the activation, so an activation over two countries
+also gives the AOIs in the other one:
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
 SELECT activation, activation_name, aoi_number, aoi_name, monitoring_number,
        count(*) AS features, round(sum(area)) AS hectares
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
-WHERE category = 'Flood'
+WHERE source_layer = 'observedEventA'
   AND list_contains(countries, 'Spain')
   AND activation_year = 2024
   AND product_type = 'DEL'
