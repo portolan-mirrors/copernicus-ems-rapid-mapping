@@ -1,0 +1,197 @@
+{
+ "schema": "catalog-grader-report/1",
+ "catalog": "gradetree: a local copy of ~/copernicus-ems-rapid-mapping/catalog at 73a4616 with the built data linked in. The docs/ paths and JSON pointers refer to grader working files, which are not committed.",
+ "repo": "/home/ubuntu/copernicus-ems-rapid-mapping",
+ "grade": "A",
+ "complete": true,
+ "incomplete_reasons": [],
+ "ceiling": {
+  "grade": "none",
+  "reason": "rashid 0.5.2 checked all 993 collections and 279 catalogs: 0 errors, 0 warnings, 993 info (PTL-PRO-002: no upstream STAC exists)."
+ },
+ "invented_claims": 0,
+ "areas": {
+  "machine-contract": {
+   "grade": "A",
+   "summary": "rashid reports no errors and no warnings. Each table:columns entry has a description, from the EMS manual or, where the manual defines none, from this mirror. Coded values are in AGENTS.md and the per-collection value tables."
+  },
+  "honesty": {
+   "grade": "A",
+   "summary": "Every count in the docs is generated or comes with a query. 4 claim checks and 400 blocks all hold. The hand-written docs give no counts and state their gaps: auth-only activations, 404 packages, no published accuracy."
+  },
+  "documentation": {
+   "grade": "B",
+   "summary": "Every level has a README and an AGENTS.md. Collection docs give the data, creator, dates, counts, columns, products, values, a query and a Related section. A collection README links to its quickstart and limitations instead of holding them (F3)."
+  },
+  "access": {
+   "grade": "A",
+   "summary": "400 of 400 run blocks pass against published URLs. The blocks include combined cross-activation recipes, a QUALIFY per-AOI pattern and claim checks."
+  },
+  "visuals": {
+   "grade": "B",
+   "summary": "993 of 993 thumbnails exist and are 3:2. The 79 flagged ones were viewed: sparse, not blank (F2). Legends match the data. No tileset starts above its full extent. Only 1 of 993 collections has more than one style (F1)."
+  },
+  "organization": {
+   "grade": "A",
+   "summary": "Category, then year (Flood, Wildfire and Storm), then activation, then one collection per layer family, plus 3 combined collections. Ids are short and lowercase."
+  },
+  "maintenance": {
+   "grade": "A",
+   "summary": "The docs and metadata are generated. Each object has a current updated value and via links to its EMS activation page. There is a contact email, an icon, a daily sync and navigation links."
+  },
+  "concision": {
+   "grade": "B",
+   "summary": "Collection docs keep their licence, credit and provenance sections short and link out. The template still repeats across small collections: the top pairs are AGENTS 0.964 and README 0.969 (F4)."
+  }
+ },
+ "a_requirements": {
+  "met": true,
+  "requirements": {
+   "git": {
+    "met": true,
+    "evidence": "facts.repo.vcs_link_matches_remote is true; tools/make_catalog.py builds catalog/"
+   },
+   "ci": {
+    "met": true,
+    "evidence": "facts.repo.ci_validates_on_pull_request and ci_checks_docs_on_schedule are both true; ci.yml runs rashid and the link and query gates"
+   },
+   "logo": {
+    "met": true,
+    "evidence": "facts.icon: a 256 px PNG that decodes and is not blank. Viewed: a map pin over waves, clear at small size."
+   },
+   "registry": {
+    "met": true,
+    "evidence": "registry submission: waived (facts.registry.submission)"
+   }
+  }
+ },
+ "a_plus": {
+  "awarded": false,
+  "requirements": {
+   "rashid-clean": {
+    "met": true,
+    "evidence": "0 errors, 0 warnings"
+   },
+   "candid": {
+    "met": false,
+    "evidence": "Damage grading is called an estimate, but EMS publishes no quantified accuracy and the docs give none"
+   },
+   "narrative": {
+    "met": true,
+    "evidence": "The activation READMEs quote the EMS reason and event text"
+   },
+   "experience": {
+    "met": null,
+    "evidence": "Not assessed: needs a reader test"
+   }
+  }
+ },
+ "computation": [
+  "1. ceiling: none (rashid 0 errors)",
+  "2. areas: machine A, honesty A, documentation B, access A, visuals B, organization A, maintenance A, concision B",
+  "3. lowest area B; 5 of the other 7 are A -> raise one step -> A",
+  "4. honesty cap: 0 invented claims -> A",
+  "5. ceiling none -> A",
+  "6. A requirements git, ci, logo met, registry waived -> A",
+  "7. A+ requirements not all met (candid, experience) -> A"
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "area": "visuals",
+   "severity": "minor",
+   "kind": "missing",
+   "where": {
+    "node": "flood/2024/emsr773/emsr773-observed-event",
+    "file": "docs/flood__2024__emsr773__emsr773-observed-event/README.md",
+    "line": null
+   },
+   "quote": null,
+   "fact": "/nodes/256/styles",
+   "evidence": "992 of 993 collections have a single default style; only combined/areas-of-interest has a second (category). Damage grade, detection method and imagery source are columns a reader would map.",
+   "fix": "Add a second data-driven style per family, for example det_method for observed events and or_src_name for reference layers."
+  },
+  {
+   "id": "F2",
+   "area": "visuals",
+   "severity": "minor",
+   "kind": "weak",
+   "where": {
+    "node": "wildfire/2023/emsr656/emsr656-facilities",
+    "file": "thumbnails/wildfire__2023__emsr656__emsr656-facilities.png",
+    "line": null
+   },
+   "quote": null,
+   "fact": "/summary/thumbnails_likely_blank",
+   "evidence": "The collector flagged 79 thumbnails as likely blank. I viewed all 79 on contact sheets. Each shows its few features (a few points or lines on the basemap), so they are not blank, but at card size the features are small.",
+   "fix": "Draw larger markers and wider lines in the thumbnail render when a collection holds fewer than about 20 features."
+  },
+  {
+   "id": "F3",
+   "area": "documentation",
+   "severity": "minor",
+   "kind": "missing",
+   "where": {
+    "node": "flood/2024/emsr773/emsr773-observed-event",
+    "file": "docs/flood__2024__emsr773__emsr773-observed-event/README.md",
+    "line": 3
+   },
+   "quote": "Read [AGENTS.md](AGENTS.md) for the values and a query.",
+   "fact": null,
+   "evidence": "The collection README has no query and no limitations of its own. The query is in AGENTS.md, and the caveats (monitoring overlap, spellings, estimate) are in the catalog AGENTS.md.",
+   "fix": "Put the one-line DuckDB query and the three main caveats in each collection README."
+  },
+  {
+   "id": "F4",
+   "area": "concision",
+   "severity": "minor",
+   "kind": "duplicated",
+   "where": {
+    "node": "earthquake/emsr782/emsr782-crisis-information",
+    "file": "docs/earthquake__emsr782__emsr782-crisis-information/README.md",
+    "line": null
+   },
+   "quote": null,
+   "fact": "/readme_similarity/0",
+   "evidence": "The 40 most similar README pairs, and the 40 most similar AGENTS.md pairs, are all at 0.9 or more (top 0.969 and 0.964). They are small collections in which the template sections (licence, credit, provenance, Read this first) are most of the text. That is 40 of about 490,000 pairs, not most docs.",
+   "fix": "Fold the licence, credit and provenance lines of a collection README into one short line that links the activation README."
+  }
+ ],
+ "checked": {
+  "collections_read": [
+   ".",
+   "combined",
+   "combined/observed-events",
+   "combined/built-up-damage",
+   "combined/areas-of-interest",
+   "flood/2024/emsr773/emsr773-observed-event",
+   "flood/2023/emsr680/emsr680-observed-event",
+   "earthquake/emsr798/emsr798-hydrography",
+   "earthquake/emsr798/emsr798-physiography",
+   "earthquake/emsr782/emsr782-crisis-information",
+   "earthquake/emsr814/emsr814-crisis-information",
+   "earthquake/emsr695/emsr695-analysis-extent"
+  ],
+  "claims_checked": 21,
+  "unverified": [
+   {
+    "quote": "(1594 generated code blocks)",
+    "where": {
+     "node": ".",
+     "file": "facts.json",
+     "line": null
+    },
+    "reason": "Over the 400-block limit: these are the per-collection queries of the same two forms; tests/test_queries.py in the repo runs the hand-written blocks and a sample of these."
+   },
+   {
+    "quote": "(8077 links)",
+    "where": {
+     "node": ".",
+     "file": "facts.json",
+     "line": null
+    },
+    "reason": "Over the 1500-link limit: 1500 of 9577 were checked, all ok; the repo gate tests/test_links.py resolves all 11327 hrefs."
+   }
+  ]
+ }
+}
