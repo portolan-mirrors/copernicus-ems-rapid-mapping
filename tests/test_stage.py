@@ -142,6 +142,12 @@ h = gpd.GeoDataFrame({"k": [1, 2, 3, 4]},
 hs = hilbert_sort(h)
 check(len(hs) == 4 and hs["k"].tolist()[2:] == [2, 3], "null and empty geometries are kept, last")
 
+from stage import profile  # noqa: E402
+
+pr = profile(pd.DataFrame({"c": ["b", "a", None, "a", "b", "c"]}), "c")
+check(list(pr.items()) == [("a", 2), ("b", 2), ("<null>", 1), ("c", 1)],
+      f"a profile puts most rows first and breaks ties by value ({pr})")
+
 if failures:
     raise SystemExit(1)
 print("stage tests passed")

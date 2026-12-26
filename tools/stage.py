@@ -307,7 +307,9 @@ def merge(frames):
 
 def profile(g, col: str, limit: int = 40) -> dict:
     vc = g[col].astype("string").fillna("<null>").value_counts()
-    return {str(k): int(v) for k, v in vc.head(limit).items()}
+    # Most rows first, ties by value, so that staging again gives the same record.
+    items = sorted(((str(k), int(v)) for k, v in vc.items()), key=lambda kv: (-kv[1], kv[0]))
+    return dict(items[:limit])
 
 
 def stage_activation(code: str, work: Path, out: Path) -> list[dict]:

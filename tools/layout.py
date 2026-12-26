@@ -62,6 +62,8 @@ ADDED = ["activation", "aoi_number", "aoi_name", "product_type", "product",
 # Columns whose value counts stage.py records, for styles and docs.
 PROFILED = ["source_layer", "product_type", "event_type", "obj_desc", "notation", "det_method",
             "damage_gra", "obj_type", "info", "dmg_src_name", "or_src_name", "value"]
+# A combined record also profiles the activation's category (its default style).
+COMBINED_PROFILED = [*PROFILED, "category"]
 
 
 def family_of(stem: str) -> str:

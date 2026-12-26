@@ -72,7 +72,8 @@ for r in records:
     # profiled column it lists has a profile, and no two column names differ
     # only by case (DuckDB could not tell them apart).
     names = [c["name"] for c in r["columns"]]
-    missing = [c for c in layout.PROFILED if c in names and c not in r.get("profiles", {})]
+    profiled = layout.COMBINED_PROFILED if r["path"].startswith("combined/") else layout.PROFILED
+    missing = [c for c in profiled if c in names and c not in r.get("profiles", {})]
     if missing:
         fail(f"{r['collection']}: no profile of {missing}; stage it again")
     folded = [n.lower() for n in names]

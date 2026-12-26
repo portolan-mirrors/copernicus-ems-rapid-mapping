@@ -294,7 +294,7 @@ def stats(dest: Path) -> dict:
         "geometry_types": sorted(names.get(t.upper(), t) for t in gtypes),
         "columns": [{"name": f.name, "type": str(f.type)} for f in pq.read_schema(dest)],
         "source_layers": prof("source_layer"),
-        "profiles": {c: prof(c) for c in [*layout.PROFILED, "category"] if c in cols},
+        "profiles": {c: prof(c) for c in layout.COMBINED_PROFILED if c in cols},
         "first_activation": str(first),
         "last_activation": str(last),
     }
