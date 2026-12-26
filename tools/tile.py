@@ -7,7 +7,10 @@ Reads OUT/<path>/<id>.parquet for each record in manifest/collections/ (and
 the combined collections in manifest/combined/) and writes <id>.pmtiles next to
 it, one tile layer named after the collection (a combined collection also
 gets `<id>-points`, one point per feature). Rows with a null or empty
-geometry are left out of the tiles; the GeoParquet keeps them. Tiles are in
+geometry are left out of the tiles; the GeoParquet keeps them. Combined
+collections stop at zoom 10 (millions of polygons; the per-activation
+collections have the full detail to zoom 14), which keeps the daily rebuild
+of their tiles short. Tiles are in
 Web Mercator; the GeoParquet keeps the source CRS.
 """
 from __future__ import annotations
@@ -24,6 +27,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import layout  # noqa: E402
 
+# Combined collections: zoom 0 to 10 only, no extension past it.
+COMBINED_ARGS = ["-Z0", "-z10", "--drop-densest-as-needed", "--no-progress-indicator", "--quiet",
+                 "--force"]
 # Products cover one AOI at 1:5,000 to 1:50,000 scale, so the full detail is
 # kept from z14. Below it tippecanoe drops the densest features of a tile
 # that is too big, and adds zooms while it still drops any.
@@ -71,7 +77,8 @@ def tile(cid: str, src: Path) -> str | None:
                 inputs += ["-L", f"{cid}-points:{pfgb}"]
             dest = src.with_suffix(".pmtiles")
             part = dest.with_suffix(".pmtiles.part.pmtiles")
-            subprocess.run(["tippecanoe", "-o", str(part), *ARGS, *inputs],
+            args = ARGS if src.parent.parent.name != "combined" else COMBINED_ARGS
+            subprocess.run(["tippecanoe", "-o", str(part), *args, *inputs],
                            check=True, capture_output=True, text=True)
             os.replace(part, dest)
         return None

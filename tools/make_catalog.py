@@ -834,9 +834,10 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None) -> tuple[dict
     assets["pmtiles"] = {
         "href": f"./{cid}.pmtiles", "type": "application/vnd.pmtiles",
         "title": f"{ctitle}, PMTiles (layer: {cid})",
-        "description": "Vector tiles for the styles, every feature that has a geometry from zoom 14; lower zooms drop "
-                       "the densest features. All columns except `source_file` and "
-                       "`product_version`.",
+        "description": "Vector tiles for the styles, zoom 0 to 10; where tiles are dense, "
+                       "features are dropped to keep them small. The per-activation collections "
+                       "have every feature that has a geometry to zoom 14. All columns except "
+                       "`source_file` and `product_version`.",
         "roles": ["visual"], **file_fields(old, "pmtiles", pm), "pmtiles:layers": [cid, f"{cid}-points"]}
     for i, (sid, (col, reading)) in enumerate(styles.items()):
         prof = crec["profiles"].get(col, {})
