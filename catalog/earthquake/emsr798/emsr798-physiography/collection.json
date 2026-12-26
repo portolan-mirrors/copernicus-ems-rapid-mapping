@@ -70,9 +70,9 @@
  "pmtiles:max_zoom": 14,
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
-  96.427002,
-  22.907803,
-  14
+  96.186249,
+  21.346597,
+  7
  ],
  "pmtiles:layers": [
   "emsr798-physiography"
@@ -213,7 +213,7 @@
     "visual"
    ],
    "file:size": 1001640,
-   "file:checksum": "1220d3064afbc30c3c7ac5cd6a678e3328f659cc30c92a6b008c8d49d683e1ff58fa",
+   "file:checksum": "12201e68b871defc43c137671534e1f8762862e580599205fdab04410ab8c9c337c2",
    "pmtiles:layers": [
     "emsr798-physiography"
    ]

@@ -70,9 +70,9 @@
  "pmtiles:max_zoom": 14,
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
-  26.905518,
-  42.041133,
-  14
+  26.451136,
+  41.955055,
+  9
  ],
  "pmtiles:layers": [
   "emsr738-analysis-extent"
@@ -223,7 +223,7 @@
     "visual"
    ],
    "file:size": 508201,
-   "file:checksum": "122084b809f19f8de69c1536a5f943adc61f45b76f16f4e6b0955262cdccf217a1c4",
+   "file:checksum": "1220752565aafebd6b5f4865eac3e9485d3be12b820515660d5d51cccd53b69c9612",
    "pmtiles:layers": [
     "emsr738-analysis-extent"
    ]

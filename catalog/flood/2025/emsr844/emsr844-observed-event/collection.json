@@ -70,9 +70,9 @@
  "pmtiles:max_zoom": 14,
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
-  106.051025,
-  21.2177,
-  14
+  106.142103,
+  21.193602,
+  11
  ],
  "pmtiles:layers": [
   "emsr844-observed-event"
@@ -223,7 +223,7 @@
     "visual"
    ],
    "file:size": 1384478,
-   "file:checksum": "12203673a3177697750f49ec938cf67eb924ba5f47cd078036f8597ceb18addcd7d4",
+   "file:checksum": "122069a39a91020bc3e41f54f90f62341581ba3ee0dcfe2576a42e1aabe6f176fa22",
    "pmtiles:layers": [
     "emsr844-observed-event"
    ]

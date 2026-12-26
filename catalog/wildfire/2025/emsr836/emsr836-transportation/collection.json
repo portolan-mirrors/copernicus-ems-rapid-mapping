@@ -70,9 +70,9 @@
  "pmtiles:max_zoom": 14,
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
-  19.302979,
-  42.463992,
-  14
+  19.206724,
+  42.532763,
+  10
  ],
  "pmtiles:layers": [
   "emsr836-transportation"
@@ -263,7 +263,7 @@
     "visual"
    ],
    "file:size": 1068176,
-   "file:checksum": "12200187be7e7ddb3fe89c83fe126bb20baee9ae00bdfa0f42b457088a338a8be7a3",
+   "file:checksum": "122073b2868a958aa963efe26cb6fa58ac870cf60da8eb95ed63ad1dc851e184ba75",
    "pmtiles:layers": [
     "emsr836-transportation"
    ]

@@ -70,8 +70,8 @@
  "pmtiles:max_zoom": 14,
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
-  2.514949,
-  48.377722,
+  2.51485,
+  48.377701,
   14
  ],
  "pmtiles:layers": [
@@ -272,7 +272,7 @@
     "visual"
    ],
    "file:size": 10228,
-   "file:checksum": "1220dfa9460d65f1137d58db1ea02424b8b6226a6bf91312faf8f30bcf20decc79f5",
+   "file:checksum": "1220b43798d3fe9b4018b7f54a4fd57c7b0bee50b7d4d2c9ec05b10e6d7d637732b6",
    "pmtiles:layers": [
     "emsr894-built-up"
    ]

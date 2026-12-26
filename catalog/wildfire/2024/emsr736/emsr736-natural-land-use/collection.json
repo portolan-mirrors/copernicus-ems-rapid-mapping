@@ -70,9 +70,9 @@
  "pmtiles:max_zoom": 14,
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
-  20.203857,
-  39.951858,
-  14
+  20.156699,
+  39.999205,
+  12
  ],
  "pmtiles:layers": [
   "emsr736-natural-land-use"
@@ -257,7 +257,7 @@
     "visual"
    ],
    "file:size": 361500,
-   "file:checksum": "122052fe0187bf2642f46e26f4218d1270953920036d2e3a3a96b0ce6186d9d0d4b1",
+   "file:checksum": "12207d211e1f586a77a8a5c35ad171eae095ad9ea5623a27b2fd685112092aa0d86b",
    "pmtiles:layers": [
     "emsr736-natural-land-use"
    ]

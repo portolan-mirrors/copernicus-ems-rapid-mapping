@@ -70,9 +70,9 @@
  "pmtiles:max_zoom": 14,
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
-  70.279541,
-  34.515609,
-  14
+  70.719026,
+  34.727213,
+  10
  ],
  "pmtiles:layers": [
   "emsr839-hydrography"
@@ -220,7 +220,7 @@
     "visual"
    ],
    "file:size": 534305,
-   "file:checksum": "12209a29a400b909f26c8ec1060b055f54b052b3b9a78a49a7483639c0b042b10688",
+   "file:checksum": "122082bf47d809c199c6f20c70f18b39d35622ce72de85a6d9ae91b6b1da5abbecc5",
    "pmtiles:layers": [
     "emsr839-hydrography"
    ]
