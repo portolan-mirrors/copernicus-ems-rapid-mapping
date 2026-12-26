@@ -380,13 +380,18 @@ def collection_title(rec: dict, family: str) -> str:
     return f"{rec['code']} {rec['name']}: {layout.FAMILY_TITLES[family]}"
 
 
-def collection_description(rec: dict, crec: dict) -> str:
-    fam = crec["family"]
-    layers = ", ".join(f"`{k}`" for k in crec["source_layers"])
+def aoi_list(rec: dict, crec: dict) -> str:
+    """The AOIs of the collection's packages: number and name."""
     nums = sorted({int(m.group(1)) for f in crec["source_files"]
                    for m in [re.search(r"_AOI(\d+)_", f)] if m})
     names = {a["number"]: a["name"] for a in rec.get("aois", [])}
-    aois = ", ".join(f"{n:02d} {names[n]}" if n in names else f"{n:02d}" for n in nums)
+    return ", ".join(f"{n:02d} {names[n]}" if n in names else f"{n:02d}" for n in nums)
+
+
+def collection_description(rec: dict, crec: dict) -> str:
+    fam = crec["family"]
+    layers = ", ".join(f"`{k}`" for k in crec["source_layers"])
+    aois = aoi_list(rec, crec)
     col = STYLE_COLUMN.get(fam, ("source_layer",))[0]
     prof = crec.get("profiles", {})
     nulls = prof.get(col, {}).get("<null>", 0)
@@ -492,35 +497,11 @@ def columns_doc(names: list[str]) -> str:
            f"({schema.MANUAL}) where the manual defines it, and otherwise written by this mirror "
            "(the columns it adds, and a few EMS columns that the manual does not define). Each "
            "collection's "
-           "README lists its own columns and links here; `table:columns` in its collection.json "
+           "README links here; `table:columns` in its collection.json lists its columns and "
            "repeats the meanings for machines.", ""]
     for n in names:
         out += [f"## {n}", "", schema.describe(n), ""]
     return "\n".join(out)
-
-
-def values_md(crec: dict) -> str:
-    """One table per profiled column: the values of this file and their rows."""
-    out = []
-    for col, prof in crec.get("profiles", {}).items():
-        if not prof:
-            continue
-        more = " (the 40 most common)" if len(prof) >= 40 else ""
-        out += [f"`{col}`{more}:", "", "| Value | Rows |", "|---|---|"]
-        out += [f"| {md_value(v)} | {n:,} |" for v, n in prof.items()]
-        out.append("")
-    return "\n".join(out).rstrip()
-
-
-def products_md(crec: dict) -> str:
-    """The product packages of the collection, by AOI."""
-    rows = []
-    for f in crec["source_files"]:
-        m = re.search(r"_AOI(\d+)_([A-Z]+)_([A-Z]+\d*)_v(\d+)", f)
-        rows.append(f"- `{f}`" + (f": AOI {m.group(1)}, {ems.PRODUCT_TYPES.get(m.group(2), m.group(2))}, "
-                                  f"{'first product' if m.group(3) == 'PRODUCT' else 'monitoring ' + m.group(3)[5:].lstrip('0')}, "
-                                  f"version {m.group(4)}" if m else ""))
-    return "\n".join(rows)
 
 
 def readme(title: str, description: str, extra: list[str], root: str | None = None) -> str:
@@ -704,79 +685,76 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
         "assets": assets,
         "links": links,
     }
-    extra = [
-        "## Credit", "", f"Use: {credit_activation(rec)}. For one map or dataset EMS asks for the "
-        f"form \"{ems.CREDIT_PRODUCT.format(year=year(rec), code=rec['code'], aoi='<AOI name>', aoi_number=1, product='<Product type>').replace('AOI01', 'AOI<nn>')}\".", "",
-        f"Files: `{cid}.parquet` (GeoParquet), `{cid}.pmtiles` (tiles, layer `{cid}`), "
-        "`styles/default.json`.", "",
-        "## Columns", "", columns_md(crec), "",
-        "## Provenance", "",
-        f"From the EMS Rapid Mapping API record of {rec['code']} and its product packages; "
-        f"the method (one request a second, values unchanged except text `area` and `elev` read "
-        f"as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README]"
-        f"({up(len(crec['path'].split('/')))}README.md#provenance) and in `processing_notes`."
-        + event_note(rec), "",
-        "The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file)."
-        + ("" if not family_missing(crec["family"], crec.get("missing_packages", [])) else
-           " Not mirrored (the backend answered an error): "
-           + ", ".join(f"`{f}`" for f in family_missing(crec["family"],
-                                                       crec["missing_packages"])) + "."), "",
-        f"Open it in the [data browser]({BROWSER}/{crec['path']}/collection.json).",
-    ]
-    return coll, readme(title, coll["description"], extra, up(len(crec["path"].split("/"))))
+    return coll, collection_readme(rec, crec, title, coll["description"])
+
+
+def collection_readme(rec: dict, crec: dict, title: str, description: str) -> str:
+    """A short collection README: what this file holds, then one line of
+    links to what every collection shares (licence, column meanings, method)."""
+    root = up(len(crec["path"].split("/")))
+    bare = [c["name"] for c in crec["columns"] if not schema.describe(c["name"])]
+    missing = family_missing(crec["family"], crec.get("missing_packages", []))
+    rows = ["| Column | Most rows here |", "|---|---|"]
+    for col, vals in crec.get("profiles", {}).items():
+        top = ", ".join(f"{md_value(v)} ({n:,})" for v, n in list(vals.items())[:4])
+        if top:
+            rows.append(f"| `{col}` | {top} |")
+    notes = ("" if not bare else " EMS publishes no meaning for "
+             + ", ".join(f"`{n}`" for n in bare) + ".")
+    notes += ("" if not missing else " Not mirrored (the backend answered an error): "
+              + ", ".join(f"`{f}`" for f in missing) + ".")
+    notes += event_note(rec)
+    return "\n".join([
+        f"# {title}", "", description, "", *rows, "",
+        f"Credit: {credit_activation(rec)}. [Licence]({root}README.md#license), "
+        f"[column meanings]({root}{COLUMNS_DOC.name}), [method]({root}README.md#provenance)."
+        + notes, ""])
 
 
 def collection_agents(rec: dict, crec: dict) -> str:
+    """The collection's own facts: products, values, a query, related files.
+    The caveats every collection shares live once in the catalog guide."""
     cid = crec["collection"]
     url = f"{ems.PUBLIC_BASE}/{crec['path']}/{cid}.parquet"
     layers = ", ".join(f"`{k}`" for k in crec["source_layers"])
+    values = []
+    for col, prof in crec.get("profiles", {}).items():
+        if prof:
+            more = " (40 most common)" if len(prof) >= 40 else ""
+            values.append(f"- `{col}`{more}: " + "; ".join(f"{md_value(v)} {n:,}" for v, n in prof.items()))
     return "\n".join([
         f"# {cid}: agent guide", "",
-        f"The {layout.FAMILY_TITLES[crec['family']]} layers of Copernicus EMS activation "
-        f"{rec['code']} ({rec['name']}), one GeoParquet file. Generated by "
-        f"`tools/make_catalog.py`.", "",
-        "## Read this first", "",
-        f"- Layers merged here: {layers}. Filter on `source_layer` before you count or sum.",
-        f"- The [catalog agent guide]({up(len(crec['path'].split('/')))}AGENTS.md) applies: "
-        "monitoring products map the same place again (do not add their areas), geometry is "
-        "EPSG:4326 as delivered, coded values vary in spelling, and damage is an estimate.",
-        "- Row count: `table:row_count` in [collection.json](collection.json). Column meanings: "
-        "the [README](README.md) and `table:columns`.", "",
-        "## Products in this file", "", products_md(crec), "",
-        "## Values in this file", "",
-        "Counted when the file was built. To count a column again, run the second query "
-        "below with its name.", "",
-        values_md(crec), "",
-        "## Query", "", *collection_query(crec, url), "",
-        "## Related", "", related_md(rec, crec), "",
-        f"Credit: {credit_activation(rec)}.", ""])
+        f"{rec['code']}, {rec['name']} ({countries_text(rec)}), activated "
+        f"{rec['activationTime'][:10]}. AOIs: {aoi_list(rec, crec)}.", "",
+        f"Layers {layers} (filter on `source_layer`); "
+        f"[shared caveats]({up(len(crec['path'].split('/')))}AGENTS.md).", "",
+        "Products: " + ", ".join(f"`{f}`" for f in crec["source_files"]) + ".", "",
+        "Rows by value:", "", *values, "",
+        *collection_query(crec, url), "",
+        related_md(rec, crec), ""])
 
 
 def related_md(rec: dict, crec: dict) -> str:
     """Sibling families, the areas of interest to join on, the combined collection."""
     code = rec["code"].lower()
     depth = len(crec["path"].split("/"))
-    out = [f"- The other layer families of {rec['code']}: the [activation README](../README.md)."]
+    out = [f"- Other families: [{rec['code']}](../README.md)."]
     aoi = f"{code}-analysis-extent"
     if crec["family"] != "analysis-extent" and (layout.COLLECTIONS / f"{aoi}.json").exists():
-        out.append(f"- `aoi_number` joins this file to the area of interest outlines in "
-                   f"[{aoi}](../{aoi}/README.md) (`source_layer` = 'areaOfInterestA'). Each "
-                   f"product package delivers its own outline, so keep one row per "
-                   f"`aoi_number` there before you join.")
+        out.append(f"- AOI outlines: `aoi_number` joins [{aoi}](../{aoi}/README.md) "
+                   f"`areaOfInterestA` rows (one per package: keep one per `aoi_number`).")
     for cid, (fam, keep, _title) in COMBINED.items():
         if fam != crec["family"]:
             continue
         link = f"[combined/{cid}]({up(depth)}combined/{cid}/README.md)"
         if keep is None:
-            out.append(f"- Every activation's rows of this family: {link}, where "
-                       f"`activation` = '{rec['code']}' selects these rows.")
+            out.append(f"- All activations: {link}; `activation` = '{rec['code']}' selects these rows.")
         else:
             names = ", ".join(f"`{k}`" for k in keep)
             others = [k for k in crec["source_layers"] if k not in keep]
-            out.append(f"- Every activation's {names} rows: {link}, where `activation` = "
-                       f"'{rec['code']}' selects this activation's."
-                       + (" The other layers of this file (" + ", ".join(f"`{k}`" for k in others)
-                          + ") are not in it." if others else ""))
+            out.append(f"- All activations' {names} rows: {link}; `activation` = '{rec['code']}' "
+                       "selects this activation's."
+                       + (" Not in it: " + ", ".join(f"`{k}`" for k in others) + "." if others else ""))
     return "\n".join(out)
 
 
@@ -787,22 +765,16 @@ def collection_query(crec: dict, url: str) -> list[str]:
     if not any(v != "<null>" for v in prof.get(col, {})):
         col = None
     if col is None:
-        return ["Rows by layer and product (DuckDB):", "", "```sql",
+        return ["Rows by layer and product:", "", "```sql",
                 "SELECT source_layer, product, count(*) AS n",
-                f"FROM read_parquet('{url}')", "GROUP BY ALL ORDER BY ALL;", "```", "",
-                "The current values of `source_layer` (replace the name to count another "
-                "column):", "", "```sql", "SELECT \"source_layer\", count(*) AS n",
-                f"FROM read_parquet('{url}')", "GROUP BY ALL ORDER BY n DESC;", "```"]
+                f"FROM read_parquet('{url}')", "GROUP BY ALL ORDER BY ALL;", "```"]
     value = next(v for v in prof[col] if v != "<null>")
     lit = value.replace("'", "''")
-    return [f"Rows with `{col}` = `{value}`, by layer, AOI and observation (DuckDB):", "",
+    return [f"`{col}` = `{value}` by AOI and product:", "",
             "```sql",
             "SELECT source_layer, aoi_number, aoi_name, product, count(*) AS n",
             f"FROM read_parquet('{url}')", f"WHERE \"{col}\" = '{lit}'",
-            "GROUP BY ALL ORDER BY ALL;", "```", "",
-            f"The current values of `{col}` (replace the name to count another column):", "",
-            "```sql", f"SELECT \"{col}\", count(*) AS n", f"FROM read_parquet('{url}')",
-            "GROUP BY ALL ORDER BY n DESC;", "```"]
+            "GROUP BY ALL ORDER BY ALL;", "```"]
 
 
 def catalog_doc(cid: str, title: str, description: str, depth: int, path: str,
