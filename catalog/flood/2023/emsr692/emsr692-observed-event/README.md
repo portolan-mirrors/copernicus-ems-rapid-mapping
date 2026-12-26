@@ -2,20 +2,6 @@
 
 The observed event (hazard extent) layers (`waterDepthA`, `observedEventA`, `maximumWaterExtentA`, `waterExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR692](https://mapping.emergency.copernicus.eu/activations/EMSR692/), Flood in Greece (Flood, Greece; event 2023-09-05, activated 2023-09-05): 158,449 features from 28 product package(s), AOI 01 Magnesia, 02 Palamas, 03 Larissa, 04 Stefanovikio, 05 Karditsa, 06 Keramidi, 07 Kalamaki. Rows by `source_layer`: waterDepthA (90,599), observedEventA (32,030), maximumWaterExtentA (20,537), and 2 more values (15,283 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2023 European Union), EMSR692. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2023 European Union), [EMSR692] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr692-observed-event.parquet` (GeoParquet), `emsr692-observed-event.pmtiles` (tiles, layer `emsr692-observed-event`), `styles/default.json`.
-
-## Columns
-
-24 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_desc`, `det_method`, `notation`, `dmg_src_id`, `area`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `event_type`, `value`, `AREA_M2`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`. EMS publishes no meaning for `AREA_M2`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `waterDepthA` (90,599), `observedEventA` (32,030), `maximumWaterExtentA` (20,537), `waterExtentA` (15,263) |
@@ -27,10 +13,4 @@ Files: `emsr692-observed-event.parquet` (GeoParquet), `emsr692-observed-event.pm
 | `dmg_src_name` | `Not Applicable` (126,399), `GeoEye-1` (12,656), `SPOT-6-7` (6,336), `Sentinel-1` (6,276) |
 | `value` | `<null>` (67,850), `0.15 - 0.50` (35,566), `0.50 - 1.00` (29,884), `1.00 - 2.00` (17,067) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR692 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr692/emsr692-observed-event/collection.json).
+Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR692. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance). EMS publishes no meaning for `AREA_M2`.

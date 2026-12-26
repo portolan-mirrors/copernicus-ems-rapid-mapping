@@ -2,20 +2,6 @@
 
 The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR754](https://mapping.emergency.copernicus.eu/activations/EMSR754/), Flood in Viet Nam (Flood, Viet Nam; event 2024-09-09, activated 2024-09-11): 11,091 features from 11 product package(s), AOI 01 Co Tiet, 02 Nong Trang, 03 Hanoi, 04 Ha Long, 05 Hai Phong, 06 Thai Binh, 07 Nam Dinh, 08 Thanh Hoa, 09 Ninh Binh, 10 Hai Duong, 11 Chi Linh. Rows by `source_layer`: floodDepthA (8,945), observedEventA (2,146). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2024 European Union), EMSR754. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2024 European Union), [EMSR754] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr754-observed-event.parquet` (GeoParquet), `emsr754-observed-event.pmtiles` (tiles, layer `emsr754-observed-event`), `styles/default.json`.
-
-## Columns
-
-24 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_desc`, `value`, `det_method`, `dmg_src_id`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `event_type`, `notation`, `area`, `AREA_M2`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`. EMS publishes no meaning for `AREA_M2`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `floodDepthA` (8,945), `observedEventA` (2,146) |
@@ -27,10 +13,4 @@ Files: `emsr754-observed-event.parquet` (GeoParquet), `emsr754-observed-event.pm
 | `dmg_src_name` | `Not Applicable` (8,257), `WorldView-2` (1,091), `Pleiades-1A-1B` (961), `WorldView-3` (742) |
 | `value` | `Below 0.50` (3,296), `<null>` (2,146), `2.00 - 4.00` (1,922), `1.00 - 2.00` (1,410) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR754 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr754/emsr754-observed-event/collection.json).
+Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR754. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance). EMS publishes no meaning for `AREA_M2`.

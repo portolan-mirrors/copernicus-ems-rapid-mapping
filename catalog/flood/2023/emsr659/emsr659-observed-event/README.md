@@ -2,20 +2,6 @@
 
 The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR659](https://mapping.emergency.copernicus.eu/activations/EMSR659/), Flood in Emilia-Romagna, Italy (Flood, Italy; event 2023-05-02, activated 2023-05-03): 1,209 features from 12 product package(s), AOI 01 Spazzate-Sassatelli, 02 Lamone-Faenza, 03 Bagnacavallo, 04 Idice-Molinella, 05 Modigliana, 06 Fontanelice, 07 Pianoro. Rows by `notation`: null on 15; Flooded area (898), Flood trace (282), Not Applicable (12), and 1 more value (2 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2023 European Union), EMSR659. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2023 European Union), [EMSR659] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr659-observed-event.parquet` (GeoParquet), `emsr659-observed-event.pmtiles` (tiles, layer `emsr659-observed-event`), `styles/default.json`.
-
-## Columns
-
-22 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `event_type`, `obj_desc`, `det_method`, `notation`, `dmg_src_id`, `area`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `observedEventA` (1,207), `observedEventP` (2) |
@@ -26,10 +12,4 @@ Files: `emsr659-observed-event.parquet` (GeoParquet), `emsr659-observed-event.pm
 | `det_method` | `Semi-automatic extraction` (960), `Photo-interpretation` (234), `<null>` (15) |
 | `dmg_src_name` | `Aerial Imagery` (568), `Pleiades-1A-1B` (401), `PAZ-1` (224), `<null>` (15) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR659 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr659/emsr659-observed-event/collection.json).
+Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR659. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance).

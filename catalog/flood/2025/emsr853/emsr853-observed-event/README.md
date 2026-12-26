@@ -2,20 +2,6 @@
 
 The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR853](https://mapping.emergency.copernicus.eu/activations/EMSR853/), Flood in  Bolivia (Flood, Bolivia; event 2025-12-13, activated 2025-12-16): 5,111 features from 10 product package(s), AOI 01 Portachuelo, 02 Santa Rosa del Sara, 04 El Torno, 06 Montero, 07 Warnes, 08 La Caranda. Rows by `notation`: null on 2,059; Flooded area (1,850), Flood trace (802), Maximum flood extent (352), and 1 more value (48 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2025 European Union), EMSR853. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2025 European Union), [EMSR853] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr853-observed-event.parquet` (GeoParquet), `emsr853-observed-event.pmtiles` (tiles, layer `emsr853-observed-event`), `styles/default.json`.
-
-## Columns
-
-23 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_desc`, `value`, `det_method`, `dmg_src_id`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `event_type`, `notation`, `area`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `floodDepthA` (2,059), `observedEventA` (1,547), `modelledEventA` (1,153), `maximumFloodExtentA` (352) |
@@ -27,10 +13,4 @@ Files: `emsr853-observed-event.parquet` (GeoParquet), `emsr853-observed-event.pm
 | `dmg_src_name` | `Not Applicable` (3,564), `WorldView-3` (537), `COSMO-SkyMed` (315), `Legion` (310) |
 | `value` | `<null>` (3,052), `Below 0.50` (1,440), `0.50 to 1.00` (444), `1.00 to 2.00` (139) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR853 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr853/emsr853-observed-event/collection.json).
+Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR853. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance).

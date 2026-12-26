@@ -2,20 +2,6 @@
 
 The observed event (hazard extent) layers (`waterDepthA`, `maximumWaterExtentA`, `waterExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR712](https://mapping.emergency.copernicus.eu/activations/EMSR712/), Flood in Lower Saxony region, Germany (Flood, Germany; event 2023-12-24, activated 2023-12-22): 658,912 features from 71 product package(s), AOI 01 Hase River, 02 Hunte River, 03 Weser River North, 04 Weser River South, 05 Aller River, 06 Leine-Rhume Rivers, 07 Innerste River, 08 Fuhse River, 09 Oker-Schunter Rivers, 10 Berga. Rows by `source_layer`: waterDepthA (516,025), maximumWaterExtentA (61,293), waterExtentA (51,591), and 1 more value (30,003 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2023 European Union), EMSR712. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2023 European Union), [EMSR712] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr712-observed-event.parquet` (GeoParquet), `emsr712-observed-event.pmtiles` (tiles, layer `emsr712-observed-event`), `styles/default.json`.
-
-## Columns
-
-23 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `event_type`, `obj_desc`, `det_method`, `notation`, `dmg_src_id`, `area`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `value`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `waterDepthA` (516,025), `maximumWaterExtentA` (61,293), `waterExtentA` (51,591), `observedEventA` (30,003) |
@@ -27,10 +13,4 @@ Files: `emsr712-observed-event.parquet` (GeoParquet), `emsr712-observed-event.pm
 | `dmg_src_name` | `Not Applicable` (628,909), `Sentinel-1` (14,910), `PAZ-1` (7,071), `COSMO-SkyMed` (6,634) |
 | `value` | `0.15 - 0.50` (268,028), `<null>` (142,887), `0.50 - 1.00` (134,607), `1.00 - 2.00` (94,025) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR712 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr712/emsr712-observed-event/collection.json).
+Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR712. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance).

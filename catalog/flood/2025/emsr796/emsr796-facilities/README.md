@@ -2,20 +2,6 @@
 
 The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR796](https://mapping.emergency.copernicus.eu/activations/EMSR796/), Flood In Ecuador (Flood, Ecuador; event 2025-02-26, activated 2025-03-18): 34 features from 10 product package(s), AOI 01 Celica, 02 Portovelo, 04 Chaguarpamba, 05 Balsas, 07 Olmedo. Rows by `damage_gra`: Possibly damaged (30), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2025 European Union), EMSR796. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2025 European Union), [EMSR796] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr796-facilities.parquet` (GeoParquet), `emsr796-facilities.pmtiles` (tiles, layer `emsr796-facilities`), `styles/default.json`.
-
-## Columns
-
-31 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_type`, `name`, `info`, `simplified`, `damage_gra`, `det_method`, `notation`, `or_src_id`, `dmg_src_id`, `cd_value`, `or_src_name`, `or_src_date`, `or_src_time`, `or_src_resolution`, `or_src_phase`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `facilitiesA` (22), `facilitiesL` (12) |
@@ -28,10 +14,4 @@ Files: `emsr796-facilities.parquet` (GeoParquet), `emsr796-facilities.pmtiles` (
 | `dmg_src_name` | `Pleiades Neo` (22), `WorldView-3` (9), `Pleiades-1A-1B` (3) |
 | `or_src_name` | `Open Street Map` (31), `Pleiades Neo` (3) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR796 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr796/emsr796-facilities/collection.json).
+Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR796. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance).

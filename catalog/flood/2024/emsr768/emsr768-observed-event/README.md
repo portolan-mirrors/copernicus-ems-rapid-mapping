@@ -2,20 +2,6 @@
 
 The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR768](https://mapping.emergency.copernicus.eu/activations/EMSR768/), Flood in Croatia and Slovenia (Flood, Slovenia, Croatia; event 2024-10-04, activated 2024-10-04): 5,366 features from 7 product package(s), AOI 01 Petrinja, 02 Karlovac. Rows by `source_layer`: floodDepthA (2,754), maximumFloodExtentA (1,615), observedEventA (997). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2024 European Union), EMSR768. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2024 European Union), [EMSR768] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr768-observed-event.parquet` (GeoParquet), `emsr768-observed-event.pmtiles` (tiles, layer `emsr768-observed-event`), `styles/default.json`.
-
-## Columns
-
-23 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_desc`, `value`, `det_method`, `dmg_src_id`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `event_type`, `notation`, `area`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `floodDepthA` (2,754), `maximumFloodExtentA` (1,615), `observedEventA` (997) |
@@ -27,10 +13,4 @@ Files: `emsr768-observed-event.parquet` (GeoParquet), `emsr768-observed-event.pm
 | `dmg_src_name` | `Not Applicable` (4,369), `COSMO-SkyMed` (534), `COSMO-SkyMed Second Generation` (391), `Sentinel-1` (72) |
 | `value` | `<null>` (2,612), `Below 0.50` (1,440), `0.50 - 1.00` (510), `1.00 - 2.00` (505) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR768 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr768/emsr768-observed-event/collection.json).
+Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR768. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance).

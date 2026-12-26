@@ -2,20 +2,6 @@
 
 The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR705](https://mapping.emergency.copernicus.eu/activations/EMSR705/), Flood in Tuscany region, Italy (Flood, Italy; event 2023-11-02, activated 2023-11-03): 7,060 features from 10 product package(s), AOI 01 Prato, 02 Fucecchio, 03 Pontedera, 04 Quarrata, 06 Montemurlo, 08 Orentano. Rows by `notation`: null on 3,471; Not Applicable (2,213), Flooded area (1,223), Flood trace (147), and 1 more value (6 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
-## License
-
-Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
-
-## Credit
-
-Use: Copernicus Emergency Management Service (© 2023 European Union), EMSR705. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2023 European Union), [EMSR705] <AOI name> (AOI<nn>): <Product type>".
-
-Files: `emsr705-observed-event.parquet` (GeoParquet), `emsr705-observed-event.pmtiles` (tiles, layer `emsr705-observed-event`), `styles/default.json`.
-
-## Columns
-
-23 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `event_type`, `obj_desc`, `det_method`, `notation`, `dmg_src_id`, `area`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `value`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
-
 | Column | Most rows here |
 |---|---|
 | `source_layer` | `waterDepthA` (3,471), `waterExtentA` (1,521), `observedEventA` (1,455), `maximumWaterExtentA` (607) |
@@ -27,10 +13,4 @@ Files: `emsr705-observed-event.parquet` (GeoParquet), `emsr705-observed-event.pm
 | `dmg_src_name` | `Not Applicable` (5,599), `COSMO-SkyMed` (999), `Pleiades-1A-1B` (298), `Sentinel-1` (164) |
 | `value` | `<null>` (3,589), `0.15 - 0.50` (2,097), `0.50 - 1.00` (745), `1.00 - 2.00` (432) |
 
-## Provenance
-
-From the EMS Rapid Mapping API record of EMSR705 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
-
-The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
-
-Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr705/emsr705-observed-event/collection.json).
+Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR705. [Licence](../../../../README.md#license), [column meanings](../../../../columns.md), [method](../../../../README.md#provenance).
