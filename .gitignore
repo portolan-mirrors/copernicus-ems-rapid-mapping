@@ -39,3 +39,8 @@ __pycache__/
 catalog/**/thumbnail.png
 # roborev snapshots
 /.roborev/
+
+# Grader working files; only report.json and report.md are kept
+grades/*/*
+!grades/*/report.json
+!grades/*/report.md

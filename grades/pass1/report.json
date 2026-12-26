@@ -1,0 +1,218 @@
+{
+ "schema": "catalog-grader-report/1",
+ "catalog": "gradetree (local copy of ~/copernicus-ems-rapid-mapping/catalog with the built data linked in)",
+ "repo": "/home/ubuntu/copernicus-ems-rapid-mapping",
+ "grade": "D",
+ "complete": true,
+ "incomplete_reasons": [],
+ "ceiling": {
+  "grade": "none",
+  "reason": "rashid 0.5.2 ran on 1272 files: 0 errors, 0 warnings, 993 info (PTL-PRO-002, no upstream STAC exists)."
+ },
+ "invented_claims": 1,
+ "areas": {
+  "machine-contract": {
+   "grade": "A",
+   "summary": "rashid clean of errors and warnings; every table:columns entry with a known meaning is described; coded values explained in AGENTS.md."
+  },
+  "honesty": {
+   "grade": "B",
+   "summary": "One generated note contradicts the inputs (F1); hazard and monitoring guidance incomplete (F4, F5). All 80 run blocks and claim checks pass."
+  },
+  "documentation": {
+   "grade": "B",
+   "summary": "Every level has README and AGENTS; collection docs are template-heavy and one combined example misleads (F7)."
+  },
+  "access": {
+   "grade": "A",
+   "summary": "80 blocks ran with 0 failures against published URLs, with cross-activation recipes and claim checks."
+  },
+  "visuals": {
+   "grade": "B",
+   "summary": "993 thumbnails, none blank on viewing; sparse collections show few small features (F6). Styles data-driven with legends checked."
+  },
+  "organization": {
+   "grade": "A",
+   "summary": "Category, year and activation levels; one family per collection; short lowercase ids."
+  },
+  "maintenance": {
+   "grade": "B",
+   "summary": "Generated docs, updated set, via links per activation, contact email; no icon (F3)."
+  },
+  "concision": {
+   "grade": "D",
+   "summary": "Collection AGENTS.md and README.md are near copies (0.999, F2)."
+  }
+ },
+ "a_requirements": {
+  "met": false,
+  "requirements": {
+   "git": {
+    "met": true,
+    "evidence": "repo builds the catalog; vcs and issues links match portolan-mirrors/copernicus-ems-rapid-mapping"
+   },
+   "ci": {
+    "met": true,
+    "evidence": "facts.repo.ci_validates_on_pull_request and ci_checks_docs_on_schedule are true"
+   },
+   "logo": {
+    "met": false,
+    "evidence": "facts.icon is null"
+   },
+   "registry": {
+    "met": true,
+    "evidence": "registry submission: waived"
+   }
+  }
+ },
+ "a_plus": {
+  "awarded": false,
+  "requirements": {
+   "rashid-clean": {
+    "met": true,
+    "evidence": "0 errors, 0 warnings"
+   },
+   "candid": {
+    "met": false,
+    "evidence": "damage is called an estimate, but no quantified accuracy is published"
+   },
+   "narrative": {
+    "met": true,
+    "evidence": "activation READMEs quote the EMS reason text and the event"
+   },
+   "experience": {
+    "met": false,
+    "evidence": "grade is not A"
+   }
+  }
+ },
+ "computation": [
+  "1. ceiling: none (rashid 0 errors)",
+  "2. areas: machine A, honesty B, documentation B, access A, visuals B, organization A, maintenance B, concision D",
+  "3. lowest area D; 3 of the other 7 are A (needs 5) -> D",
+  "4. honesty cap: 1 invented claim caps at C -> D (already below)",
+  "5. ceiling none -> D",
+  "6. not A; A requirements not applied -> D",
+  "7. A+ not applicable -> D"
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "area": "honesty",
+   "severity": "invented",
+   "kind": "contradicted",
+   "where": {
+    "node": "combined/built-up-damage",
+    "file": "docs/combined__built-up-damage/README.md",
+    "line": 60
+   },
+   "quote": "Column names that differ only by case between packages (`Shape_Area` and `SHAPE_Area`) are one column.",
+   "fact": "/nodes/3/table_columns",
+   "evidence": "The built-up inputs have no Shape_Area or SHAPE_Area column (the only mixed-case name is Area_m2); the sentence is generated for every combined collection whatever its inputs.",
+   "fix": "Derive the note from the contributing records and write it only when two spellings were folded, naming them."
+  },
+  {
+   "id": "F2",
+   "area": "concision",
+   "severity": "major",
+   "kind": "duplicated",
+   "where": {
+    "node": "earthquake/emsr782/emsr782-built-up",
+    "file": "docs/earthquake__emsr782__emsr782-built-up/AGENTS.md",
+    "line": null
+   },
+   "quote": null,
+   "fact": "/agents_similarity/0",
+   "evidence": "agents_similarity lists 40 pairs, the top at 0.999 (emsr782-built-up vs emsr798-built-up); readme_similarity tops at 0.998. The collection guides are the template, the shared caveats and the same 30-row column table.",
+   "fix": "Move column meanings to one reference page and give each collection doc its own products, value counts and query."
+  },
+  {
+   "id": "F3",
+   "area": "maintenance",
+   "severity": "minor",
+   "kind": "missing",
+   "where": {
+    "node": ".",
+    "file": "docs/root/README.md",
+    "line": null
+   },
+   "quote": null,
+   "fact": "/icon",
+   "evidence": "facts.icon is null: the root has no icon link.",
+   "fix": "Add an icon link to a logo drawn for the mirror."
+  },
+  {
+   "id": "F4",
+   "area": "honesty",
+   "severity": "minor",
+   "kind": "weak",
+   "where": {
+    "node": ".",
+    "file": "docs/root/AGENTS.md",
+    "line": 62
+   },
+   "quote": "- **Observed and modelled extents.** Since 2025 some flood delineations also",
+   "fact": null,
+   "evidence": "The bullet names modelledEventA only; maximumFloodExtentA (from EMSR720 on) also carries the flood event_type and the notation Flooded area in EMSR866, and the claims have no claim checks.",
+   "fix": "Name maximumFloodExtentA with its spellings and add claim checks for the hazard notes."
+  },
+  {
+   "id": "F5",
+   "area": "honesty",
+   "severity": "minor",
+   "kind": "weak",
+   "where": {
+    "node": "earthquake/emsr782/emsr782-built-up",
+    "file": "docs/earthquake__emsr782__emsr782-built-up/AGENTS.md",
+    "line": 8
+   },
+   "quote": "For the latest state of an AOI keep the highest `monitoring_number` of that AOI.",
+   "fact": null,
+   "evidence": "monitoring_number counts within one product type: in EMSR675 AOI01 the GRA product (number 0, imagery 2023-07-29) is later than DEL_MONIT08 (2023-07-28).",
+   "fix": "Say monitoring_number orders one product type only and give a query that keeps the latest of each type with its imagery date."
+  },
+  {
+   "id": "F6",
+   "area": "visuals",
+   "severity": "minor",
+   "kind": "weak",
+   "where": {
+    "node": "flood/2024/emsr762/emsr762-built-up",
+    "file": "thumbnails",
+    "line": null
+   },
+   "quote": null,
+   "fact": "/summary/thumbnails_likely_blank",
+   "evidence": "Viewed all 20 likely-blank thumbnails: none is blank; each draws the one to six features of a sparse collection, small on a street-level basemap.",
+   "fix": "None needed beyond keeping the largest-feature framing; the features are what EMS delivered."
+  },
+  {
+   "id": "F7",
+   "area": "documentation",
+   "severity": "minor",
+   "kind": "weak",
+   "where": {
+    "node": "combined/observed-events",
+    "file": "docs/combined__observed-events/README.md",
+    "line": 3
+   },
+   "quote": "Use it to query across activations, for example every flood delineation in one country and year.",
+   "fact": null,
+   "evidence": "The same example sentence is generated for built-up-damage and areas-of-interest, which hold no flood delineations.",
+   "fix": "Choose the example per family."
+  }
+ ],
+ "checked": {
+  "collections_read": [
+   "combined/observed-events",
+   "combined/built-up-damage",
+   "combined/areas-of-interest",
+   "earthquake/emsr782/emsr782-built-up",
+   "earthquake/emsr798/emsr798-built-up",
+   "flood/2024/emsr773/emsr773-observed-event",
+   "flood/2024/emsr762/emsr762-built-up"
+  ],
+  "claims_checked": 24,
+  "unverified": []
+ }
+}
