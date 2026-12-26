@@ -21,7 +21,7 @@
   },
   "documentation": {
    "grade": "B",
-   "summary": "Every level has docs. A collection README gives the data, creator, dates, counts and top values, and links to the shared licence, columns and method. Its AGENTS.md gives the AOIs, products, every value, a query and related files. The README has no query or caveats of its own (F3)."
+   "summary": "Every level has docs. A collection README gives the data, creator, dates, counts and top values, and links to the shared licence, columns and method. Its AGENTS.md gives the AOIs, products, every value, a query and related files. The README has no query or caveats; they are one and two links away (F3)."
   },
   "access": {
    "grade": "A",
@@ -138,7 +138,7 @@
    },
    "quote": null,
    "fact": null,
-   "evidence": "The collection README has no query and no limitations of its own. The query is in AGENTS.md, and the caveats (monitoring overlap, spellings, estimate) are in the catalog AGENTS.md, which the README links.",
+   "evidence": "The collection README has no query and no limitations of its own. The query is in AGENTS.md, and the caveats (monitoring overlap, spellings, estimate) are in the catalog AGENTS.md, which the collection AGENTS.md links (the README does not).",
    "fix": "Put the one-line DuckDB query and the three main caveats in each collection README."
   },
   {
@@ -153,7 +153,7 @@
    },
    "quote": null,
    "fact": "/readme_similarity/0",
-   "evidence": "The collector compares only the first 60 collections (all earthquake) and lists at most 40 pairs. Its top pairs are now 0.935 (AGENTS) and 0.929 (README); 6 and 8 of its listed pairs are at 0.9 or more. I measured the same ratio (difflib, names replaced) on every 5th of the 993 collections (199, all categories): 79 (40%) have an AGENTS.md near copy and 89 (45%) a README near copy. These are mostly small collections of one or two products whose data are near identical. Sections repeat, but not most docs.",
+   "evidence": "The collector compares only the first 60 collections in crawl order (3 combined, 51 earthquake, 6 flood) and lists at most 40 pairs. Its top pairs are now 0.935 (AGENTS) and 0.929 (README); 6 and 8 of its listed pairs are at 0.9 or more. I measured the same ratio (difflib, names replaced) on every 5th of the 993 collections (199, all categories): 79 (40%) have an AGENTS.md near copy and 89 (45%) a README near copy. These are mostly small collections of one or two products whose data are near identical. Sections repeat, but not most docs.",
    "fix": "Give small collections more of their own content, for example the imagery dates and sensors of their products."
   }
  ],

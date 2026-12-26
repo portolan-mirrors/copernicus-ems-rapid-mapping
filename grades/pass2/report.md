@@ -8,7 +8,7 @@ The grade is for the local tree at 8cc48e0 (plus the EMSR780 credit-year note of
 |---|---|---|
 | Machine contract | A | rashid is clean. Every column is described and the coded values are explained |
 | Honesty | A | Counts are generated or come with a query. 4 claim checks and 400 blocks hold |
-| Documentation | B | Docs at every level. A collection README links to its query and caveats instead of holding them (F3) |
+| Documentation | B | Docs at every level. A collection README links to its AGENTS.md (query), which links to the caveats (F3) |
 | Access | A | 400 of 400 run blocks pass against published URLs, including cross-activation recipes |
 | Visuals | B | One style per collection (F1). The sparse thumbnails were viewed and are not blank (F2) |
 | Organization | A | Category, year, activation, then family. 3 combined collections |
@@ -28,7 +28,7 @@ The grade is for the local tree at 8cc48e0 (plus the EMSR780 credit-year note of
 1. F1 (minor, visuals): 992 of 993 collections have only a default style. Only combined/observed-events has a second style. Fix: add a second data-driven style per family.
 2. F2 (minor, visuals): the collector flagged 79 thumbnails as likely blank. I viewed all of them: they are sparse, not blank. Fix: draw larger markers when a collection has few features.
 3. F3 (minor, documentation): a collection README has no query or caveats of its own. Fix: add a one-line query and the main caveats.
-4. F4 (minor, concision): the collector compares only the first 60 collections. On every 5th collection (199, all categories), 40% have an AGENTS.md pair at 0.9 or more, and 45% a README.md pair. These are mostly small collections with near-identical data. Fix: give small collections more of their own content, such as the imagery dates and sensors of their products.
+4. F4 (minor, concision): the collector compares only the first 60 collections in crawl order (3 combined, 51 earthquake, 6 flood). On every 5th collection (199, all categories), 40% have an AGENTS.md pair at 0.9 or more, and 45% a README.md pair. These are mostly small collections with near-identical data. Fix: give small collections more of their own content, such as the imagery dates and sensors of their products.
 
 ## Not checked
 
