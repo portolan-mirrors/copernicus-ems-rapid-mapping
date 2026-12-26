@@ -67,6 +67,9 @@ COLUMNS = {
     "area_id": "\"ID assigned to the map set\" (area of interest ID, manual 4.2.2).",
     "locality": "\"name given to the map set, usually the name of the largest populated area inside the area of interest\" (manual 4.2.2).",
     "map_type": "\"type of product requested\" (reference, first estimate, delineation, grading, and their monitoring products; manual 4.2.2).",
+    "value": ("In flood depth layers (`floodDepthA`, and `waterDepthA` in 2023), the water depth "
+              "class in metres, for example `0.50 - 1.00`. The 2020 manual does not describe these "
+              "layers; this meaning comes from the layer name and its values. Null in other layers."),
     "elev": "\"elevation in meters\" (manual 4.5.2).",
     "simplified": ("Not in the 2020 manual. The EMS map styles (the SLD files in each package) "
                    "class features on it for the map legend, with values such as `Local roads` "

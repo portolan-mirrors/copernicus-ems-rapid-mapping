@@ -29,6 +29,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import shutil
 import os
 import re
 import sys
@@ -360,7 +361,13 @@ def main() -> int:
                 print(f"FAIL {code}\n{err}", flush=True)
                 failed.append(code)
                 continue
+            new = {r["path"] for r in records}
             for old in layout.COLLECTIONS.glob(f"{code.lower()}-*.json"):
+                gone = json.loads(old.read_text())["path"]
+                if gone not in new and (args.out / gone).is_dir():
+                    # A family no longer produced: drop its local files so a
+                    # full upload does not send them (the bucket keeps its copy).
+                    shutil.rmtree(args.out / gone)
                 old.unlink()
             for r in records:
                 (layout.COLLECTIONS / f"{r['collection']}.json").write_text(

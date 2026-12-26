@@ -68,6 +68,7 @@ STYLE_COLUMN = {
     "crisis-information": ("obj_desc", "Crisis information type (`obj_desc`)"),
     "analysis-extent": ("source_layer", "Analysis extent layer (`source_layer`)"),
     "hydrography": ("source_layer", "Layer (`source_layer`)"),
+    "physiography": ("source_layer", "Layer (`source_layer`)"),
     "other": ("source_layer", "Layer (`source_layer`)"),
 }
 LAYER_TITLES = {

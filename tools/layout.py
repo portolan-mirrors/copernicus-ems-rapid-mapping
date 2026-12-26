@@ -26,14 +26,19 @@ COLLECTIONS = ems.ROOT / "manifest" / "collections"
 # family. The stems are the EMS layer names; a stem not listed here goes to
 # `other`, and the build report names it.
 FAMILIES = {
+    # Flood delineations of 2023 name the depth and extent layers waterDepth,
+    # waterExtent and maximumWaterExtent; later ones floodDepth,
+    # observedEvent and maximumFloodExtent.
     "observed-event": ("observedEvent", "previousObservedEvent", "maximumFloodExtent",
-                       "floodDepth", "modelledEvent"),
+                       "floodDepth", "modelledEvent", "waterDepth", "waterExtent",
+                       "maximumWaterExtent"),
     "built-up": ("builtUp",),
     "transportation": ("transportation",),
     "facilities": ("facilities",),
     "natural-land-use": ("naturalLandUse",),
     "crisis-information": ("ancillaryCrisisInfo",),
     "hydrography": ("hydrography",),
+    "physiography": ("physiography",),
     "analysis-extent": ("areaOfInterest", "imageFootprint", "notAnalysed"),
 }
 FAMILY_TITLES = {
@@ -44,6 +49,7 @@ FAMILY_TITLES = {
     "natural-land-use": "natural land use",
     "crisis-information": "ancillary crisis information",
     "hydrography": "hydrography",
+    "physiography": "physiography",
     "analysis-extent": "analysis extent (AOI, image footprints, not analysed)",
     "other": "other layers",
 }
@@ -54,7 +60,7 @@ ADDED = ["activation", "aoi_number", "aoi_name", "product_type", "product",
          "monitoring_number", "product_version", "source_layer", "source_file"]
 # Columns whose value counts stage.py records, for styles and docs.
 PROFILED = ["source_layer", "product_type", "event_type", "obj_desc", "notation", "det_method",
-            "damage_gra", "obj_type", "info", "dmg_src_name", "or_src_name"]
+            "damage_gra", "obj_type", "info", "dmg_src_name", "or_src_name", "value"]
 
 
 def family_of(stem: str) -> str:
