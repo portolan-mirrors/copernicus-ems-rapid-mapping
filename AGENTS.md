@@ -77,6 +77,9 @@ provided." and are out of scope: this mirror does not log in.
   maintainer's machine: `tools/upload_data.py --confirm` then
   `tools/publish.py --confirm` (Source Cooperative login, AWS profile
   `source-coop-proxy`).
+- The upload skips an object whose size matches when its ETag is multipart.
+  After `tools/tile.py --recenter` (header bytes only, same size), upload with
+  `tools/upload_data.py --confirm --force --suffix .pmtiles`.
 - `tools/publish.py` is the only metadata uploader. Do not use `portolan push`.
 - `sync.yml` and `publish.yml` share the `publish` concurrency group.
 

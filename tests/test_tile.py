@@ -60,6 +60,7 @@ with tempfile.TemporaryDirectory() as tmp:
     check(bool(back.geometry.has_z.iloc[1]), "the GeoParquet keeps its Z values")
 
 # The header centre opens on the whole extent, not on the busiest z14 tile.
+import math  # noqa: E402
 import struct  # noqa: E402
 
 from tile import full_extent_zoom, set_center  # noqa: E402
@@ -73,11 +74,17 @@ with tempfile.TemporaryDirectory() as tmp:
     pm.write_bytes(bytes(head) + b"tiles")
     lon, lat, z = set_center(pm)
     h = pm.read_bytes()
-    check(h[118] == z == full_extent_zoom(-1.0, 39.0, -0.2, 39.6, 0, 14) and 8 <= z <= 10,
-          f"centre zoom shows the bounds ({z})")
+    check(h[118] == z, "the header holds the new zoom")
+    # independent check: the bounds fit 1024 x 768 MapLibre pixels at z, not at z + 1
+    def px(z, lo, hi, lat=False):
+        f = (lambda v: math.log(math.tan(math.pi / 4 + math.radians(v) / 2))) if lat else (lambda v: math.radians(v))
+        return 512 * 2 ** z * (f(hi) - f(lo)) / (2 * math.pi)
+    fits = lambda z: px(z, -1.0, -0.2) <= 1024 and px(z, 39.0, 39.6, True) <= 768
+    check(fits(z) and not fits(z + 1), f"centre zoom shows the bounds whole ({z})")
     check(abs(struct.unpack("<i", h[119:123])[0] / 1e7 + 0.6) < 1e-6, "centre longitude is the middle")
     check(h[127:] == b"tiles" and h[:118] == bytes(head[:118]), "only the centre bytes change")
-check(full_extent_zoom(-180, -60, 180, 80, 0, 10) <= 2, "a world extent opens at a world zoom")
+check(full_extent_zoom(-180, -60, 180, 80, 0, 10) == 1, "a world extent opens at zoom 1 (1024 px wide)")
+check(full_extent_zoom(-100.1, -40, 168.8, 60, 0, 10) == 1, "a 269-degree extent opens at zoom 1 (765 px wide)")
 
 if failures:
     print(f"{len(failures)} failure(s)")

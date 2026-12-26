@@ -138,6 +138,13 @@ def main() -> int:
         help="re-upload everything; skip the remote listing",
     )
     parser.add_argument(
+        "--suffix",
+        action="append",
+        default=[],
+        help="upload only files with this suffix (repeatable), e.g. .pmtiles "
+             "after `tools/tile.py --recenter`, which keeps the sizes",
+    )
+    parser.add_argument(
         "--data-dir",
         help="walk this directory instead of data_dir (the sync job stages "
              "only what it rebuilt)",
@@ -159,6 +166,8 @@ def main() -> int:
 
     bucket, prefix = split_s3_uri(config["write_prefix"])
     uploads = collect_data_uploads(config)
+    if args.suffix:
+        uploads = [u for u in uploads if u.local.suffix in args.suffix]
     if not uploads:
         print(f"nothing under {base}/ to upload", file=sys.stderr)
         return 1

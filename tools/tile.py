@@ -91,13 +91,14 @@ def chunks(src: Path, batch_rows: int = 20_000):
 
 
 def full_extent_zoom(w: float, s: float, e: float, n: float, minz: int, maxz: int) -> int:
-    """The highest zoom at which the bounds fit a 1024 x 768 pixel view."""
+    """The highest zoom at which the bounds fit a 1024 x 768 pixel MapLibre
+    view (a world 512 px wide at zoom 0)."""
     def my(lat: float) -> float:
         lat = max(min(lat, 85.0511), -85.0511)
         return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
     dx = max(e - w, 1e-9) / 360.0
     dy = max(my(n) - my(s), 1e-9) / (2 * math.pi)
-    z = math.floor(min(math.log2(1024 / 256 / dx), math.log2(768 / 256 / dy)))
+    z = math.floor(min(math.log2(1024 / 512 / dx), math.log2(768 / 512 / dy)))
     return max(minz, min(maxz, z))
 
 
@@ -113,7 +114,11 @@ def set_center(path: Path) -> tuple[float, float, int]:
             raise SystemExit(f"{path} is not a PMTiles v3 archive")
         w, s, e, n = (struct.unpack("<i", h[i:i + 4])[0] / 1e7 for i in (102, 106, 110, 114))
         z = full_extent_zoom(w, s, e, n, h[100], h[101])
-        lon, lat = (w + e) / 2, (s + n) / 2
+        lon = (w + e) / 2
+        # the middle of the Mercator y range, not the mean of the latitudes
+        ys = [math.log(math.tan(math.pi / 4 + math.radians(max(min(v, 85.0511), -85.0511)) / 2))
+              for v in (s, n)]
+        lat = math.degrees(2 * math.atan(math.exp(sum(ys) / 2)) - math.pi / 2)
         f.seek(118)
         f.write(bytes([z]) + struct.pack("<ii", round(lon * 1e7), round(lat * 1e7)))
     return lon, lat, z
@@ -157,14 +162,17 @@ def main() -> int:
     ap.add_argument("--only", default="")
     ap.add_argument("--jobs", type=int, default=8)
     ap.add_argument("--recenter", action="store_true",
-                    help="only set the header centre of the existing archives; no tiling")
+                    help="only set the header centre of the existing archives; no tiling. "
+                         "The size does not change, so upload them with "
+                         "`tools/upload_data.py --confirm --force --suffix .pmtiles`")
     args = ap.parse_args()
     only = {c for c in args.only.split(",") if c}
     todo = targets(args.out, only)
     if args.recenter:
         for _cid, src in todo:
             set_center(src.with_suffix(".pmtiles"))
-        print(f"{len(todo)} recentred")
+        print(f"{len(todo)} recentred; the sizes are unchanged, so upload with "
+              "tools/upload_data.py --confirm --force --suffix .pmtiles")
         return 0
     with ProcessPoolExecutor(args.jobs) as pool:
         errs = [e for e in pool.map(tile, [t[0] for t in todo], [t[1] for t in todo]) if e]
