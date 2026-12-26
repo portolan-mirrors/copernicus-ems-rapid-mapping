@@ -1,6 +1,6 @@
 {
  "schema": "catalog-grader-report/1",
- "catalog": "gradetree: a local copy of ~/copernicus-ems-rapid-mapping/catalog at 73a4616 with the built data linked in. The docs/ paths and JSON pointers refer to grader working files, which are not committed.",
+ "catalog": "gradetree: a local copy of ~/copernicus-ems-rapid-mapping/catalog at 8cc48e0, plus the EMSR780 credit-year note of 9725446, with the built data linked in. The docs/ paths and JSON pointers refer to grader working files, which are not committed.",
  "repo": "/home/ubuntu/copernicus-ems-rapid-mapping",
  "grade": "A",
  "complete": true,
@@ -17,19 +17,19 @@
   },
   "honesty": {
    "grade": "A",
-   "summary": "Every count in the docs is generated or comes with a query. 4 claim checks and 400 blocks all hold. The hand-written docs give no counts and state their gaps: auth-only activations, 404 packages, no published accuracy."
+   "summary": "Every count in the docs is generated or comes with a query. 4 claim checks and 400 run blocks hold. The hand-written docs give no counts and state their gaps: auth-only activations, 404 packages, no published accuracy."
   },
   "documentation": {
    "grade": "B",
-   "summary": "Every level has a README and an AGENTS.md. Collection docs give the data, creator, dates, counts, columns, products, values, a query and a Related section. A collection README links to its quickstart and limitations instead of holding them (F3)."
+   "summary": "Every level has docs. A collection README gives the data, creator, dates, counts and top values, and links to the shared licence, columns and method. Its AGENTS.md gives the AOIs, products, every value, a query and related files. The README has no query or caveats of its own (F3)."
   },
   "access": {
    "grade": "A",
-   "summary": "400 of 400 run blocks pass against published URLs. The blocks include combined cross-activation recipes, a QUALIFY per-AOI pattern and claim checks."
+   "summary": "400 of 400 run blocks pass against published URLs. They include cross-activation recipes, a QUALIFY per-AOI pattern and claim checks."
   },
   "visuals": {
    "grade": "B",
-   "summary": "993 of 993 thumbnails exist and are 3:2. The 79 flagged ones were viewed: sparse, not blank (F2). Legends match the data. No tileset starts above its full extent. Only 1 of 993 collections has more than one style (F1)."
+   "summary": "993 of 993 thumbnails exist and are 3:2. The 79 flagged ones were viewed: sparse, not blank (F2). Legends match the data. No tileset starts above its full extent. Only combined/observed-events has a second style (F1)."
   },
   "organization": {
    "grade": "A",
@@ -41,7 +41,7 @@
   },
   "concision": {
    "grade": "B",
-   "summary": "Collection docs keep their licence, credit and provenance sections short and link out. The template still repeats across small collections: the top pairs are AGENTS 0.964 and README 0.969 (F4)."
+   "summary": "Shared licence, method and caveats are one link each. In my 199-collection sample across all categories, 40% (AGENTS) and 45% (README) have a near copy at 0.9 or more: small collections with near-identical data (F4)."
   }
  },
  "a_requirements": {
@@ -53,7 +53,7 @@
    },
    "ci": {
     "met": true,
-    "evidence": "facts.repo.ci_validates_on_pull_request and ci_checks_docs_on_schedule are both true; ci.yml runs rashid and the link and query gates"
+    "evidence": "ci.yml runs rashid, the conformance and link gates on pull requests; the queries skip there (no duckdb). The weekly docs-check.yml installs duckdb and runs tests/test_queries.py against the published data: run 51923697690 passed 30 queries and claim checks."
    },
    "logo": {
     "met": true,
@@ -107,8 +107,8 @@
     "line": null
    },
    "quote": null,
-   "fact": "/nodes/256/styles",
-   "evidence": "992 of 993 collections have a single default style; only combined/areas-of-interest has a second (category). Damage grade, detection method and imagery source are columns a reader would map.",
+   "fact": "/nodes/2/styles",
+   "evidence": "992 of 993 collections have only a default style. Only combined/observed-events has a second style (notation; category is the default). Damage grade, detection method and imagery source are columns a reader would map.",
    "fix": "Add a second data-driven style per family, for example det_method for observed events and or_src_name for reference layers."
   },
   {
@@ -134,11 +134,11 @@
    "where": {
     "node": "flood/2024/emsr773/emsr773-observed-event",
     "file": "docs/flood__2024__emsr773__emsr773-observed-event/README.md",
-    "line": 3
+    "line": null
    },
-   "quote": "Read [AGENTS.md](AGENTS.md) for the values and a query.",
+   "quote": null,
    "fact": null,
-   "evidence": "The collection README has no query and no limitations of its own. The query is in AGENTS.md, and the caveats (monitoring overlap, spellings, estimate) are in the catalog AGENTS.md.",
+   "evidence": "The collection README has no query and no limitations of its own. The query is in AGENTS.md, and the caveats (monitoring overlap, spellings, estimate) are in the catalog AGENTS.md, which the README links.",
    "fix": "Put the one-line DuckDB query and the three main caveats in each collection README."
   },
   {
@@ -153,8 +153,8 @@
    },
    "quote": null,
    "fact": "/readme_similarity/0",
-   "evidence": "The 40 most similar README pairs, and the 40 most similar AGENTS.md pairs, are all at 0.9 or more (top 0.969 and 0.964). They are small collections in which the template sections (licence, credit, provenance, Read this first) are most of the text. That is 40 of about 490,000 pairs, not most docs.",
-   "fix": "Fold the licence, credit and provenance lines of a collection README into one short line that links the activation README."
+   "evidence": "The collector compares only the first 60 collections (all earthquake) and lists at most 40 pairs. Its top pairs are now 0.935 (AGENTS) and 0.929 (README); 6 and 8 of its listed pairs are at 0.9 or more. I measured the same ratio (difflib, names replaced) on every 5th of the 993 collections (199, all categories): 79 (40%) have an AGENTS.md near copy and 89 (45%) a README near copy. These are mostly small collections of one or two products whose data are near identical. Sections repeat, but not most docs.",
+   "fix": "Give small collections more of their own content, for example the imagery dates and sensors of their products."
   }
  ],
  "checked": {
@@ -169,28 +169,38 @@
    "earthquake/emsr798/emsr798-hydrography",
    "earthquake/emsr798/emsr798-physiography",
    "earthquake/emsr782/emsr782-crisis-information",
-   "earthquake/emsr814/emsr814-crisis-information",
-   "earthquake/emsr695/emsr695-analysis-extent"
+   "wildfire/2025/emsr820/emsr820-analysis-extent",
+   "wildfire/2023/emsr681/emsr681-analysis-extent",
+   "wildfire/2025/emsr826/emsr826-built-up"
   ],
   "claims_checked": 21,
   "unverified": [
    {
-    "quote": "(1594 generated code blocks)",
+    "quote": "(604 generated code blocks)",
     "where": {
      "node": ".",
      "file": "facts.json",
      "line": null
     },
-    "reason": "Over the 400-block limit: these are the per-collection queries of the same two forms; tests/test_queries.py in the repo runs the hand-written blocks and a sample of these."
+    "reason": "Over the 400-block limit. They are the one query of each collection guide; the repo gate and the weekly docs-check run the hand-written blocks and a fixed sample of 12 guides."
    },
    {
-    "quote": "(8077 links)",
+    "quote": "(7087 links)",
     "where": {
      "node": ".",
      "file": "facts.json",
      "line": null
     },
-    "reason": "Over the 1500-link limit: 1500 of 9577 were checked, all ok; the repo gate tests/test_links.py resolves all 11327 hrefs."
+    "reason": "Over the 1500-link limit. The 1500 checked links are all ok; the repo gate tests/test_links.py resolves every href."
+   },
+   {
+    "quote": "(agents_similarity, readme_similarity)",
+    "where": {
+     "node": ".",
+     "file": "facts.json",
+     "line": null
+    },
+    "reason": "The collector compares the first 60 collections only. I measured a spread sample of 199 myself (F4); the other 794 were not compared."
    }
   ]
  }
