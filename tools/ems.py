@@ -89,14 +89,13 @@ CREDIT_RULE_QUOTE = (
 )
 
 # Product types, quoted from the OpenAPI description ("FEP = First Estimate,
-# DEL = Delineation, GRA = Grading, REF = Reference"). GRM appears in the API
-# with no definition and no delivered product.
+# DEL = Delineation, GRA = Grading, REF = Reference"). GRM is not in that
+# list; its name here comes from its packages, which hold groundMovementA.
 PRODUCT_TYPES = {
     "FEP": "First Estimate",
     "DEL": "Delineation",
     "GRA": "Grading",
     "REF": "Reference",
-    # Not in the OpenAPI document's list; its packages hold groundMovementA.
     "GRM": "Ground movement",
 }
 

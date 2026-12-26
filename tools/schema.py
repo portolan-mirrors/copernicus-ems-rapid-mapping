@@ -25,7 +25,9 @@ COLUMNS = {
     "aoi_number": "Number of the area of interest (AOI) inside the activation. Added by this mirror from the API.",
     "aoi_name": "Name of the AOI, as the API gives it. Added by this mirror.",
     "product_type": ("Product type, from the API: FEP = First Estimate, DEL = Delineation, "
-                     "GRA = Grading, REF = Reference (quoted from the API description). Added by this mirror."),
+                     "GRA = Grading, REF = Reference (quoted from the API description). A few activations "
+                     "also have GRM, ground movement, which the API description does not list; that "
+                     "meaning comes from its packages (`groundMovementA` layers). Added by this mirror."),
     "product": ("Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, "
                 "`FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for "
                 "monitoring products. Added by this mirror."),

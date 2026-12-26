@@ -6,8 +6,9 @@
 Reads OUT/<path>/<id>.parquet for each record in manifest/collections/ (and
 the combined collections in manifest/combined/) and writes <id>.pmtiles next to
 it, one tile layer named after the collection (a combined collection also
-gets `<id>-points`, one point per feature). Tiles are in Web Mercator;
-the GeoParquet keeps the source CRS.
+gets `<id>-points`, one point per feature). Rows with a null or empty
+geometry are left out of the tiles; the GeoParquet keeps them. Tiles are in
+Web Mercator; the GeoParquet keeps the source CRS.
 """
 from __future__ import annotations
 

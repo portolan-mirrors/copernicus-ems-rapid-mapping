@@ -214,14 +214,23 @@ def style_classes(family: str, column: str, prof: dict) -> list[tuple[str, str, 
     return out
 
 
-def style_json(cid: str, family: str, column: str, title: str, classes, depth: int = 1) -> dict:
-    """A MapLibre style; depth 1 is a style in <collection>/styles/."""
-    colour = ["match", ["get", column]]
+def match_expr(column: str, classes, fallback):
+    expr = ["match", ["get", column]]
     for value, c, _n in classes:
-        colour += [value, c]
-    colour.append(NO_DATA)
-    if len(colour) == 3:  # no populated value: one colour
-        colour = NO_DATA
+        expr += [value, c]
+    return expr + [fallback] if len(expr) > 2 else fallback
+
+
+def style_json(cid: str, family: str, column: str, title: str, classes, depth: int = 1,
+               second: tuple[str, list] | None = None) -> dict:
+    """A MapLibre style; depth 1 is a style in <collection>/styles/.
+
+    `second` (column, classes) colours the features that the first column
+    leaves unmatched, for example the depth class (`value`) of flood depth
+    rows, which have no `notation`.
+    """
+    fallback = match_expr(second[0], second[1], NO_DATA) if second else NO_DATA
+    colour = match_expr(column, classes, fallback)
     src = {"type": "vector", "url": f"pmtiles://{'../' * depth}{cid}.pmtiles",
            "attribution": "Copernicus Emergency Management Service (© European Union)"}
     poly = ["==", ["geometry-type"], "Polygon"]
@@ -404,6 +413,31 @@ def version_assets(old: dict | None, cid: str) -> dict:
             "file:checksum": file_multihash(p)}
     return out
 
+# A second style key for families whose rows do not all carry the first:
+# depth (`floodDepthA`, `waterDepthA`) and displacement (`groundMovementA`)
+# rows hold a class in `value` and no `notation`.
+SECOND_COLUMN = {"observed-event": ("value", "depth or displacement class (`value`)")}
+
+
+def style_plan(fam: str, profiles: dict, source_layers: dict):
+    """(column, title, classes, second) of a collection's default style."""
+    col, reading = STYLE_COLUMN[fam]
+    first = {k: v for k, v in (profiles.get(col) or {}).items() if k != "<null>"}
+    second = None
+    if fam in SECOND_COLUMN:
+        col2, reading2 = SECOND_COLUMN[fam]
+        prof2 = {k: v for k, v in (profiles.get(col2) or {}).items() if k != "<null>"}
+        if prof2:
+            if first:
+                second = (col2, style_classes(fam, col2, prof2))
+                reading = f"{reading}, or its {reading2}"
+            else:
+                return col2, reading2[0].upper() + reading2[1:], style_classes(fam, col2, prof2), None
+    if not first:
+        return "source_layer", "Layer (`source_layer`)", style_classes(fam, "source_layer", source_layers), None
+    return col, reading, style_classes(fam, col, profiles[col]), second
+
+
 def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -> tuple[dict, str]:
     cid = crec["collection"]
     fam = crec["family"]
@@ -412,17 +446,12 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
     old = json.loads(old_path.read_text()) if old_path.exists() else None
     ddir = data_dir / crec["path"] if data_dir else None
     title = collection_title(rec, fam)
-    col, reading = STYLE_COLUMN[fam]
-    prof = crec["profiles"].get(col) or crec["source_layers"]
-    if col not in crec["profiles"]:
-        col = "source_layer"
-        prof = crec["source_layers"]
-    classes = style_classes(fam, col, prof)
-    sj = style_json(cid, fam, col, reading, classes)
+    col, reading, classes, second = style_plan(fam, crec["profiles"], crec["source_layers"])
+    sj = style_json(cid, fam, col, reading, classes, second=second)
     spath = cdir / "styles" / "default.json"
     dump(spath, sj)
     sdata = spath.read_bytes()
-    legend = "; ".join(f"{v} ({c})" for v, c, _n in classes)
+    legend = "; ".join(f"{v} ({c})" for v, c, _n in [*classes, *(second[1] if second else [])])
     pm = ddir / f"{cid}.pmtiles" if ddir else None
     header = pmtiles_header(pm) if pm and pm.exists() else {
         k: v for k, v in (old or {}).items() if k.startswith("pmtiles:") and k != "pmtiles:layers"}
@@ -441,7 +470,7 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
         "pmtiles": {
             "href": f"./{cid}.pmtiles", "type": "application/vnd.pmtiles",
             "title": f"{rec['code']} {layout.FAMILY_TITLES[fam]}, PMTiles (layer: {cid})",
-            "description": "Vector tiles for the default style, every feature from zoom 14 "
+            "description": "Vector tiles for the default style, every feature that has a geometry from zoom 14 "
                            "(lower zooms may drop the densest features). All columns except "
                            "`source_file` and `product_version`.",
             "roles": ["visual"],
@@ -797,7 +826,7 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None) -> tuple[dict
     assets["pmtiles"] = {
         "href": f"./{cid}.pmtiles", "type": "application/vnd.pmtiles",
         "title": f"{ctitle}, PMTiles (layer: {cid})",
-        "description": "Vector tiles for the styles, every feature from zoom 14; lower zooms drop "
+        "description": "Vector tiles for the styles, every feature that has a geometry from zoom 14; lower zooms drop "
                        "the densest features. All columns except `source_file` and "
                        "`product_version`.",
         "roles": ["visual"], **file_fields(old, "pmtiles", pm), "pmtiles:layers": [cid, f"{cid}-points"]}

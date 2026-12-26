@@ -123,12 +123,14 @@ for path in sorted(p for p in reached if p.name == "collection.json" and p.exist
         style = json.loads((path.parent / a["href"]).read_text())
         fill = next(lyr for lyr in style["layers"] if lyr["type"] == "fill")
         expr = fill["paint"]["fill-color"]
-        if isinstance(expr, list) and expr[0] == "match":
+        # A match may fall back to a second match on another column.
+        while isinstance(expr, list) and expr[0] == "match":
             col = expr[1][1]
             present = set(rec["profiles"].get(col) or (rec["source_layers"] if col == "source_layer" else {}))
             for value in expr[2:-1:2]:
                 if value not in present:
                     fail(f"{cid}/{key}: legend lists {value!r}, which `{col}` does not hold")
+            expr = expr[-1]
     n += 1
 
 # 5. Year grouping.
