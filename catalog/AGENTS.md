@@ -40,8 +40,14 @@ can run. Counts are given as queries, because the daily sync changes them.
 
 - **Monitoring products repeat a place.** An AOI can have a first product
   (`monitoring_number` 0) and monitoring products (1, 2, ...) that map the
-  same area at later dates. Do not add up areas across them. For the latest
-  state of an AOI keep the highest `monitoring_number` of that AOI. Notations such
+  same area at later dates. Do not add up areas across them, or across
+  product types (FEP, DEL and GRA products of one AOI map the same place).
+  `monitoring_number` orders the products of one `product_type` of an AOI
+  only: a GRA product with number 0 can be later than the last DEL
+  monitoring product (EMSR675 AOI01). Choose a product type, then keep its
+  highest `monitoring_number` per `activation` and `aoi_number`; to compare
+  across types, compare the imagery dates (`dmg_src_date`, query below).
+  Notations such
   as `Previous flooded area` also repeat an earlier extent.
 - **Product types.** `product_type` is the API's type: "FEP = First Estimate,
   DEL = Delineation, GRA = Grading, REF = Reference" (OpenAPI document). A
@@ -155,6 +161,21 @@ WHERE source_layer = 'observedEventA'
   AND notation = 'Flooded area'
 GROUP BY ALL
 ORDER BY activation, aoi_number, monitoring_number;
+```
+
+The latest product of each type for each AOI of one activation, with its
+imagery date:
+
+```sql
+SELECT activation, aoi_number, product_type, product, monitoring_number,
+       count(*) AS features,
+       max(try_strptime(dmg_src_date, '%d/%m/%Y')) AS imagery
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+WHERE activation = 'EMSR675'
+GROUP BY activation, aoi_number, product_type, product, monitoring_number
+QUALIFY monitoring_number = max(monitoring_number)
+        OVER (PARTITION BY activation, aoi_number, product_type)
+ORDER BY aoi_number, product_type;
 ```
 
 The spellings of a coded column, before you filter on it:

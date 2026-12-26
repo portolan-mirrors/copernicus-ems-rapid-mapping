@@ -28,7 +28,8 @@ crisis information, analysis extent). A family merges the layers of one
 kind over every area of interest (AOI) and every product of the activation.
 The meaning of each described column is in the [column reference](columns.md),
 quoted from the EMS product manual where the manual defines it and otherwise
-written by this mirror (the columns it adds); each collection README links it.
+written by this mirror (the columns it adds, and a few EMS columns that the
+manual does not define); each collection README links it.
 
 ## Coverage
 
@@ -90,7 +91,7 @@ written differ from the rows of the source layers. Each collection's
 `processing_notes` gives the details.
 A scheduled job checks the API every day and rebuilds only the activations
 that changed; each collection's `updated` field gives the time of its last
-build. Column meanings are quoted from the
+build. Column meanings are quoted, where the manual defines them, from the
 [Manual for CEMS-Rapid Mapping Products](https://doi.org/10.2760/29876)
 (JRC, EUR 30370 EN, 2020).
 
