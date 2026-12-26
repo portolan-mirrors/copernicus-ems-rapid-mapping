@@ -1,0 +1,156 @@
+{
+ "code": "EMSR730",
+ "name": "Wildfire in Latas, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the afternoon of the 21 June 2024, two wildfires a few kilometres apart started in Achaia and Ilia Regional Units. The first fire started close to the village of Mastradonis, 30 Km southwest of Patras. The other started a few hours later near the village of Apidoula, 10 Km Southeast of the first fire. Both fires expanded rapidly due to strong winds and threatened many settlements which were evacuated. Many 112 cell-broadcasting alert messages were sent for this purpose. 63 vehicles with 112 firefighters, 42 ground forces 5 helicopters and 14 airplanes were used for fire suppression, assisted by municipality vehicles/machinery and volunteer organisations. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, fire extent and damage assessment emergency mapping.",
+ "activator": "Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response",
+ "eventTime": "2024-06-21T10:46:00",
+ "activationTime": "2024-06-22T08:59:00",
+ "lastUpdate": "2024-06-25T13:33:43.036460",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (21.6025 37.902)",
+ "extent": "POLYGON ((21.450606 37.774042, 21.450606 38.022648, 21.760804 38.022648, 21.760804 37.774042, 21.450606 37.774042))",
+ "reportLink": "https://storymaps.arcgis.com/stories/3fea35a84a6a4f4e84e1a3579feb2294",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 0,
+  "max_extent": 3866.3,
+  "Built-up [No.]": 123,
+  "Population [No.]": 300
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Latas",
+   "extent": "POLYGON ((21.706481 37.984686, 21.706481678481968 37.984677177033994, 21.760804 37.951941, 21.572854 37.774042, 21.450606 37.848576, 21.495025972314576 37.88866722048221, 21.495002 37.888682, 21.643473 38.022648, 21.706481 37.984686))",
+   "products": [
+    {
+     "id": 885,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "f1aa1493-54db-4cdf-9f90-0923763ae0e4",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-06-23T09:23:00"
+      }
+     ]
+    },
+    {
+     "id": 888,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-06-24T03:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR730/AOI01/GRA_PRODUCT/EMSR730_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "c2f47d61-e2b5-4a3c-823d-bdda1ab64bb7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-06-24T03:19:32.001358",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 0,
+        "affected": 123
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 382.2,
+        "affected": 4.6
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 6558.3,
+        "affected": 323.6
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 236.3,
+        "affected": 3.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 9559.7,
+        "affected": 1846.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6989.5,
+        "affected": 1687.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 3866.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 37.4,
+        "affected": 2.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 3900,
+        "affected": 300
+       }
+      }
+     },
+     "layers": [
+      "EMSR730_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR730_AOI01_GRA_PRODUCT_facilitiesL_v1_VT",
+      "EMSR730_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR730_AOI01_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-06-23T09:23:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

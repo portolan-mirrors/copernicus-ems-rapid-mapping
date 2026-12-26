@@ -1,0 +1,191 @@
+{
+ "collection": "emsr703-facilities",
+ "activation": "EMSR703",
+ "family": "facilities",
+ "path": "storm/2023/emsr703/emsr703-facilities",
+ "rows": 64,
+ "bbox": [
+  -99.843881,
+  16.826437,
+  -99.773058,
+  16.92664
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "facilitiesA": 64
+ },
+ "source_files": [
+  "EMSR703_AOI02_GRA_MONIT01_v2.zip",
+  "EMSR703_AOI02_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "facilitiesA": 64
+  },
+  "product_type": {
+   "GRA": 64
+  },
+  "notation": {
+   "Not Applicable": 64
+  },
+  "det_method": {
+   "Photo-interpretation": 40,
+   "Not Applicable": 24
+  },
+  "damage_gra": {
+   "Possibly damaged": 41,
+   "Damaged": 12,
+   "Destroyed": 11
+  },
+  "obj_type": {
+   "24-Other Civil Engineering Works": 60,
+   "23-Complex Constructions on Industrial Sites": 2,
+   "215-Harbours, waterways, dams and other waterworks": 2
+  },
+  "info": {
+   "2412-Other sport and recreation constructions": 31,
+   "2411-Sports grounds": 28,
+   "2302-Power plant constructions": 2,
+   "21512-Settling Basin": 2,
+   "241-Sport and recreation constructions": 1
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 39,
+   "<null>": 25
+  },
+  "or_src_name": {
+   "Open Street Map": 62,
+   "ESRI World Imagery": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:41Z"
+}

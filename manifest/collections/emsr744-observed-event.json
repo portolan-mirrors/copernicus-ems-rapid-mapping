@@ -1,0 +1,141 @@
+{
+ "collection": "emsr744-observed-event",
+ "activation": "EMSR744",
+ "family": "observed-event",
+ "path": "wildfire/2024/emsr744/emsr744-observed-event",
+ "rows": 15,
+ "bbox": [
+  23.709501,
+  38.431858,
+  23.736475,
+  38.528104
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 14,
+  "previousObservedEventA": 1
+ },
+ "source_files": [
+  "EMSR744_AOI01_DEL_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 14,
+   "previousObservedEventA": 1
+  },
+  "product_type": {
+   "DEL": 15
+  },
+  "event_type": {
+   "8-Wildfire": 15
+  },
+  "obj_desc": {
+   "Forest Fire": 15
+  },
+  "notation": {
+   "Burnt area": 14,
+   "Previous burnt area": 1
+  },
+  "det_method": {
+   "Photo-interpretation": 15
+  },
+  "dmg_src_name": {
+   "GeoEye-1": 14,
+   "Sentinel-2": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:44Z"
+}

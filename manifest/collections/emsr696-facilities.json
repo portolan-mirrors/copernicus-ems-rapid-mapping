@@ -1,0 +1,205 @@
+{
+ "collection": "emsr696-facilities",
+ "activation": "EMSR696",
+ "family": "facilities",
+ "path": "flood/2023/emsr696/emsr696-facilities",
+ "rows": 41,
+ "bbox": [
+  20.050894,
+  32.05143,
+  22.651736,
+  32.899429
+ ],
+ "geometry_types": [
+  "LineString",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "facilitiesA": 33,
+  "facilitiesL": 8
+ },
+ "source_files": [
+  "EMSR696_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR696_AOI02_GRA_PRODUCT_v2.zip",
+  "EMSR696_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR696_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR696_AOI07_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "facilitiesA": 33,
+   "facilitiesL": 8
+  },
+  "product_type": {
+   "GRA": 41
+  },
+  "notation": {
+   "Not Applicable": 40,
+   "Storage Depot": 1
+  },
+  "det_method": {
+   "Photo-interpretation": 41
+  },
+  "damage_gra": {
+   "Possibly damaged": 31,
+   "Destroyed": 7,
+   "Damaged": 3
+  },
+  "obj_type": {
+   "24-Other Civil Engineering Works": 28,
+   "22-Pipelines, Communication and Electricity Lines": 7,
+   "215-Harbours, waterways, dams and other waterworks": 4,
+   "23-Complex Constructions on Industrial Sites": 2
+  },
+  "info": {
+   "2411-Sports grounds": 14,
+   "2412-Other sport and recreation constructions": 13,
+   "2214-Long-distance electricity lines": 7,
+   "2152-Dams": 3,
+   "2301-Constructions for mining or extraction": 1,
+   "23027-Power Substation": 1,
+   "21512-Settling Basin": 1,
+   "2420-Dump site": 1
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 28,
+   "GeoEye-1": 10,
+   "WorldView-2": 3
+  },
+  "or_src_name": {
+   "Open Street Map": 30,
+   "Pleiades-1A-1B": 5,
+   "WorldView-2": 3,
+   "ESRI World Imagery": 2,
+   "GeoEye-1": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:41Z"
+}

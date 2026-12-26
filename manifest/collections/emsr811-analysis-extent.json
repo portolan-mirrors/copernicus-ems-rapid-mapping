@@ -1,0 +1,157 @@
+{
+ "collection": "emsr811-analysis-extent",
+ "activation": "EMSR811",
+ "family": "analysis-extent",
+ "path": "wildfire/2025/emsr811/emsr811-analysis-extent",
+ "rows": 9836,
+ "bbox": [
+  35.667593,
+  35.110165,
+  36.912109,
+  36.126243
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 9803,
+  "imageFootprintA": 24,
+  "areaOfInterestA": 9
+ },
+ "source_files": [
+  "EMSR811_AOI01_DEL_MONIT01_v2.zip",
+  "EMSR811_AOI01_DEL_MONIT02_v2.zip",
+  "EMSR811_AOI01_DEL_MONIT03_v2.zip",
+  "EMSR811_AOI01_DEL_MONIT04_v2.zip",
+  "EMSR811_AOI01_DEL_MONIT05_v2.zip",
+  "EMSR811_AOI01_DEL_MONIT06_v1.zip",
+  "EMSR811_AOI01_DEL_MONIT07_v1.zip",
+  "EMSR811_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR811_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 9803,
+   "imageFootprintA": 24,
+   "areaOfInterestA": 9
+  },
+  "product_type": {
+   "DEL": 9830,
+   "GRA": 6
+  },
+  "obj_type": {
+   "Not Analysed": 9803,
+   "Image Footprint": 21,
+   "<null>": 9,
+   "Not Analysed - No data": 3
+  },
+  "or_src_name": {
+   "SPOT-6-7": 5324,
+   "GeoEye-1": 4320,
+   "Pleiades-1A-1B": 170,
+   "<null>": 9,
+   "Sentinel-2": 9,
+   "ESRI World Imagery": 1,
+   "WorldView-3": 1,
+   "WorldView-2": 1,
+   "Pleiades Neo": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:05:22Z"
+}

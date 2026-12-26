@@ -1,0 +1,391 @@
+{
+ "code": "EMSR827",
+ "name": "Public Event in Bavaria, Germany",
+ "category": "Other",
+ "subCategory": "Other",
+ "reason": "On the 12 August 2025 at 00:00, the Summer Breeze Festival 2025 will take place in Dinkelsbühl, Middle Franconia District, Bavaria, Germany, attracting tens of thousands of attendees. Copernicus EMS Rapid Mapping is requested to provide emergency mapping of infrastructure for the use of possible evacuation routes and monitoring during the event.",
+ "activator": "Germany|Bundesamt fur Bevolkerungsschutz und Katastrophenhilfe (BBK) - Gemeinsames Melde - und Lagezentrum von Bund und Landern (GMLZ)",
+ "eventTime": "2025-08-11T12:00:00",
+ "activationTime": "2025-08-08T13:17:00",
+ "lastUpdate": "2025-09-01T14:07:13.131830",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Germany"
+ ],
+ "centroid": "POINT (10.412389 49.066077)",
+ "extent": "POLYGON ((10.371086 49.04572, 10.371086 49.081148, 10.461797 49.081148, 10.461797 49.04572, 10.371086 49.04572))",
+ "reportLink": "https://storymaps.arcgis.com/stories/2dd7caa9a62b4704bc6f8807f8615b41",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": "-",
+  "Built-up [No.]": "-",
+  "Population [No.]": "-",
+  "Temporary camp/Tents [ha.]": 72.7
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Sinbronn",
+   "extent": "POLYGON ((10.461797 49.04572, 10.371466 49.046675, 10.371086 49.080193, 10.457136 49.081148, 10.461797 49.04572))",
+   "products": [
+    {
+     "id": 1751,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-08-13T12:28:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR827/AOI01/GRA_PRODUCT/EMSR827_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "ef364634-bedb-4133-9ec6-902310bbc1f4",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-11T22:47:17.033896",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 1158
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 5
+       },
+       "Temporary camp/Tents": {
+        "unit": "ha",
+        "total": 1.0
+       }
+      }
+     },
+     "layers": [
+      "EMSR827_AOI01_GRA_PRODUCT_ancillaryCrisisInfoA_v1_VT",
+      "EMSR827_AOI01_GRA_PRODUCT_ancillaryCrisisInfoP_v1_VT",
+      "EMSR827_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2025-08-11T10:32:00"
+      }
+     ]
+    },
+    {
+     "id": 1763,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-08-14T11:05:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR827/AOI01/GRA_MONIT01/EMSR827_AOI01_GRA_MONIT01_v1.zip",
+     "version": {
+      "uuid": "b452bd4e-c97d-43e1-83d4-8eeaf57eb8f0",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-12T19:45:01.715829",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 1362
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 5
+       },
+       "Temporary camp/Tents": {
+        "unit": "ha",
+        "total": 255
+       }
+      }
+     },
+     "layers": [
+      "EMSR827_AOI01_GRA_MONIT01_ancillaryCrisisInfoA_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT01_ancillaryCrisisInfoP_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT01_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2025-08-12T10:03:00"
+      }
+     ]
+    },
+    {
+     "id": 1764,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-08-15T11:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR827/AOI01/GRA_MONIT02/EMSR827_AOI01_GRA_MONIT02_v1.zip",
+     "version": {
+      "uuid": "461f3fed-c066-4e50-bf72-966fee560736",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-13T19:02:20.282634",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 1648
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 5
+       },
+       "Temporary camp/Tents": {
+        "unit": "ha",
+        "total": 57.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR827_AOI01_GRA_MONIT02_ancillaryCrisisInfoA_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT02_ancillaryCrisisInfoP_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT02_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2025-08-13T10:21:00"
+      }
+     ]
+    },
+    {
+     "id": 1776,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-08-16T12:48:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR827/AOI01/GRA_MONIT03/EMSR827_AOI01_GRA_MONIT03_v1.zip",
+     "version": {
+      "uuid": "b52f6ddb-e8f0-4b66-8556-77b49f5aa907",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-14T19:17:43.528897",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 1669
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 5
+       },
+       "Temporary camp/Tents": {
+        "unit": "ha",
+        "total": 71.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR827_AOI01_GRA_MONIT03_ancillaryCrisisInfoA_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT03_ancillaryCrisisInfoP_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT03_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Legion",
+       "acquisitionTime": "2025-08-14T10:19:00"
+      }
+     ]
+    },
+    {
+     "id": 1793,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-08-17T13:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR827/AOI01/GRA_MONIT04/EMSR827_AOI01_GRA_MONIT04_v1.zip",
+     "version": {
+      "uuid": "6d7a0efd-4eb4-4ce4-8578-388ebe6253ab",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-15T22:25:49.536010",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 1574
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 5
+       },
+       "Temporary camp/Tents": {
+        "unit": "ha",
+        "total": 72.7
+       }
+      }
+     },
+     "layers": [
+      "EMSR827_AOI01_GRA_MONIT04_ancillaryCrisisInfoA_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT04_ancillaryCrisisInfoP_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT04_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2025-08-15T10:08:00"
+      }
+     ]
+    },
+    {
+     "id": 1802,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-08-18T11:29:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR827/AOI01/GRA_MONIT05/EMSR827_AOI01_GRA_MONIT05_v1.zip",
+     "version": {
+      "uuid": "fffb55cf-af3a-4e0c-ac2b-8b6f5c73b635",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-17T09:20:47.720426",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 1575
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 5
+       },
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": "NA"
+       }
+      }
+     },
+     "layers": [
+      "EMSR827_AOI01_GRA_MONIT05_ancillaryCrisisInfoA_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT05_ancillaryCrisisInfoP_v1_VT",
+      "EMSR827_AOI01_GRA_MONIT05_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2025-08-16T10:26:00"
+      }
+     ]
+    },
+    {
+     "id": 1817,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "db13f4ea-6648-4120-809c-d53089a6edb0",
+      "number": 1,
+      "reason": "Product cancelled because of persistent cloud coverage",
+      "deliveryTime": "2025-08-17T13:25:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Legion",
+       "acquisitionTime": "2025-08-17T10:20:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "collection": "emsr927-facilities",
+ "activation": "EMSR927",
+ "family": "facilities",
+ "path": "flood/2026/emsr927/emsr927-facilities",
+ "rows": 31,
+ "bbox": [
+  85.130309,
+  27.885658,
+  85.377407,
+  28.274505
+ ],
+ "geometry_types": [
+  "MultiLineString",
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "facilitiesA": 23,
+  "facilitiesL": 8
+ },
+ "source_files": [
+  "EMSR927_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR927_AOI02_GRA_PRODUCT_v2.zip",
+  "EMSR927_AOI03_GRA_MONIT01_v1.zip",
+  "EMSR927_AOI03_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "facilitiesA": 23,
+   "facilitiesL": 8
+  },
+  "product_type": {
+   "GRA": 31
+  },
+  "notation": {
+   "Not Applicable": 31
+  },
+  "det_method": {
+   "Photo-interpretation": 31
+  },
+  "damage_gra": {
+   "Destroyed": 27,
+   "Possibly damaged": 4
+  },
+  "obj_type": {
+   "23-Complex Constructions on Industrial Sites": 20,
+   "215-Harbours, waterways, dams and other waterworks": 7,
+   "24-Other Civil Engineering Works": 2,
+   "22-Pipelines, Communication and Electricity Lines": 2
+  },
+  "info": {
+   "23022-Power plant constructions Solar": 10,
+   "2152-Dams": 7,
+   "23020-Power plant constructions  Hydro-electric": 6,
+   "23027-Power Substation": 2,
+   "2304-Heavy industrial plants, not elsewhere classified": 2,
+   "2421-Aquaculture": 2,
+   "223-Aqueducts, irrigation and cultivation waterworks": 2
+  },
+  "dmg_src_name": {
+   "ALOS": 14,
+   "PERUSAT": 8,
+   "RESURSP": 7,
+   "Legion": 1,
+   "WorldView-3": 1
+  },
+  "or_src_name": {
+   "ESRI World Imagery": 23,
+   "Open Street Map": 6,
+   "Pleiades Neo": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:51Z"
+}

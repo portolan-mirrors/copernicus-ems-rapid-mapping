@@ -1,0 +1,137 @@
+{
+ "collection": "emsr819-observed-event",
+ "activation": "EMSR819",
+ "family": "observed-event",
+ "path": "wildfire/2025/emsr819/emsr819-observed-event",
+ "rows": 7,
+ "bbox": [
+  23.667851,
+  38.478353,
+  23.717247,
+  38.554931
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 7
+ },
+ "source_files": [
+  "EMSR819_AOI01_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 7
+  },
+  "product_type": {
+   "DEL": 7
+  },
+  "event_type": {
+   "8-Wildfire": 7
+  },
+  "obj_desc": {
+   "Forest Fire": 7
+  },
+  "notation": {
+   "Burnt area": 7
+  },
+  "det_method": {
+   "Semi-automatic extraction": 7
+  },
+  "dmg_src_name": {
+   "WorldView-2": 7
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:14Z"
+}

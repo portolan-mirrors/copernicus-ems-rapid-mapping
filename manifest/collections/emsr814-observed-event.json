@@ -1,0 +1,145 @@
+{
+ "collection": "emsr814-observed-event",
+ "activation": "EMSR814",
+ "family": "observed-event",
+ "path": "earthquake/emsr814/emsr814-observed-event",
+ "rows": 796,
+ "bbox": [
+  -90.783333,
+  14.382454,
+  -90.614415,
+  14.514089
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 796
+ },
+ "source_files": [
+  "EMSR814_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR814_AOI11_GRA_MONIT02_v1.zip",
+  "EMSR814_AOI12_GRA_MONIT01_v1.zip",
+  "EMSR814_AOI12_GRA_MONIT02_v1.zip",
+  "EMSR814_AOI12_GRA_PRODUCT_v2.zip",
+  "EMSR814_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR814_AOI15_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 796
+  },
+  "product_type": {
+   "GRA": 796
+  },
+  "event_type": {
+   "6-Mass Movement": 796
+  },
+  "obj_desc": {
+   "Landslide": 796
+  },
+  "notation": {
+   "Not Applicable": 796
+  },
+  "det_method": {
+   "Photo-interpretation": 796
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 573,
+   "WorldView-2": 187,
+   "Pleiades-1A-1B": 36
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:14Z"
+}

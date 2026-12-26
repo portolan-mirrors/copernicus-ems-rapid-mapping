@@ -1,0 +1,460 @@
+{
+ "code": "EMSR793",
+ "name": "Tropical Cyclone JUDE in Mozambique",
+ "category": "Storm",
+ "subCategory": "Extra-tropical storm",
+ "reason": "On the 10 March 2025 at 01:00 UTC the Tropical Cyclone Jude made landfall in Mozambique. The event is bringing hurricane-force winds and torrential flooding in several districts of Nampula Province. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, Storm extent and damage assessment emergency mapping.",
+ "activator": "Autorised User",
+ "eventTime": "2025-03-10T01:00:00",
+ "activationTime": "2025-03-10T10:13:00",
+ "lastUpdate": "2025-03-24T14:37:07.038186",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "TC1001154",
+ "continent": "Africa",
+ "countries": [
+  "Mozambique"
+ ],
+ "centroid": "POINT (40.371439 -15.10315)",
+ "extent": "POLYGON ((39.869807 -15.738416, 39.869807 -14.369332, 40.854494 -14.369332, 40.854494 -15.738416, 39.869807 -15.738416))",
+ "reportLink": "https://storymaps.arcgis.com/stories/04e837e13b3a43579d2855fc12cd8082/",
+ "charterNumber": "950",
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 2.3,
+  "max_extent": 15212,
+  "Built-up [ha.]": 16.9,
+  "Population [No.]": 460,
+  "Event Extent [ha]": 7410.2
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Monapo",
+   "extent": "POLYGON ((40.22261 -14.564163, 40.370049 -14.374598, 40.622803 -14.369332, 40.807103 -14.406192, 40.843963 -14.532569, 40.843963 -14.65368, 40.854494 -14.816917, 40.743914 -14.895903, 40.775509 -14.980154, 40.728117 -15.069671, 40.633335 -15.148657, 40.659663 -15.169719, 40.680726 -15.259236, 40.607006 -15.443536, 40.533286 -15.538319, 40.364784 -15.738416, 40.07517 -15.606773, 39.996184 -15.464599, 39.875073 -15.311893, 39.869807 -15.127594, 39.901402 -14.906434, 40.017247 -14.722134, 40.22261 -14.564163))",
+   "products": [
+    {
+     "id": 1449,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2025-03-12T01:34:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR793/AOI01/DEL_PRODUCT/EMSR793_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "daae0a4a-39d3-4067-a069-f9c9bce2e988",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-03-12T10:11:35.785021",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 707.5,
+        "affected": 0.2
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 5717.6,
+        "affected": 15.9
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 76635.3,
+        "affected": 676.1
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 821928.8,
+        "affected": 4867.0
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 18355.3,
+        "affected": 1826.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 53359.4,
+        "affected": 439.2
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 448.0,
+        "affected": 28.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 112165.7,
+        "affected": 4082.7
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 169.4,
+        "affected": 0.8
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 11920.1
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 23.8,
+        "affected": 0.1
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1475.8,
+        "affected": 6.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1165.6,
+        "affected": 2.0
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 164.8,
+        "affected": 0.4
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 151.2,
+        "affected": 0.1
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 285.9,
+        "affected": 1.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1.1,
+        "affected": 1400
+       }
+      }
+     },
+     "layers": [
+      "EMSR793_AOI01_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR793_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed Second Generation",
+       "acquisitionTime": "2025-03-11T14:34:00"
+      }
+     ]
+    },
+    {
+     "id": 1455,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-03-15T01:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR793/AOI01/DEL_MONIT01/EMSR793_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "e579b790-4708-4865-8bf8-41854e6f37b3",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-03-15T02:58:19.703525",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1909.2,
+        "affected": 16.8
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 19271.3,
+        "affected": 477.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 146179.1,
+        "affected": 1701.1
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 5476.4,
+        "affected": 1368.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 18478.0,
+        "affected": 201.0
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 63.3,
+        "affected": 28.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 41246.5,
+        "affected": 1365.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 46.8,
+        "affected": 0.2
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 5141.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 352.0,
+        "affected": 0.5
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 296.5,
+        "affected": 1.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 125.3,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 350000,
+        "affected": 450
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 12803.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR793_AOI01_DEL_MONIT01_floodDepthA_v1_VT",
+      "EMSR793_AOI01_DEL_MONIT01_maximumFloodExtentA_v1_VT",
+      "EMSR793_AOI01_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed Second Generation",
+       "acquisitionTime": "2025-03-14T14:40:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Mogincual",
+   "extent": "POLYGON ((40.555747 -15.506931, 40.529334 -15.541481, 40.518733 -15.55255, 40.509031 -15.559689, 40.4964 -15.567744, 40.489627 -15.574883, 40.479742 -15.582389, 40.473884 -15.586233, 40.467477 -15.590077, 40.463084 -15.592091, 40.43892 -15.614607, 40.427753 -15.621563, 40.425191 -15.627238, 40.42574 -15.633462, 40.421895 -15.639686, 40.415671 -15.646276, 40.409814 -15.650852, 40.392789 -15.690576, 40.372287 -15.723526, 40.365697 -15.732679, 40.361753 -15.737038, 40.359515 -15.736021, 40.136857 -15.634812, 40.07517 -15.606773, 40.054635 -15.56981, 39.996184 -15.464599, 39.875073 -15.311893, 39.874098 -15.27777, 39.873258 -15.248351, 39.872813 -15.232809, 39.871194 -15.176115, 39.92145 -15.183191, 40.014519 -15.266858, 40.171201 -15.354488, 40.456953 -15.419919, 40.531453383936444 -15.429486754232773, 40.531454 -15.429486, 40.532678 -15.429644, 40.579435 -15.435648, 40.588391 -15.436799, 40.577447 -15.478806, 40.568411 -15.491589, 40.56574 -15.495367, 40.555747 -15.506931))",
+   "products": [
+    {
+     "id": 1456,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-03-14T01:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR793/AOI02/DEL_PRODUCT/EMSR793_AOI02_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "42b86fc7-29ef-4e9d-8129-437306a1cb7f",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2025-03-14T20:01:39.564878",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 3843.1,
+        "affected": 294.6
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 184459.0,
+        "affected": 244.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 5277.9,
+        "affected": 275.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1667.9,
+        "affected": 50.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 157.7,
+        "affected": 23.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7676.2,
+        "affected": 651.7
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 1540.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 48000
+       }
+      }
+     },
+     "layers": [
+      "EMSR793_AOI02_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR793_AOI02_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed Second Generation",
+       "acquisitionTime": "2025-03-13T14:22:00"
+      }
+     ]
+    },
+    {
+     "id": 1464,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-03-15T01:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR793/AOI02/DEL_MONIT01/EMSR793_AOI02_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "54c11204-8ba3-40be-b48e-d39bb4f74f81",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-03-15T02:36:49.591596",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 3843.1,
+        "affected": 319.8
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 184459.0,
+        "affected": 539.1
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 5277.9,
+        "affected": 367.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1667.9,
+        "affected": 67.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 157.7,
+        "affected": 24.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7676.2,
+        "affected": 949.5
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 2268.3
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 74.9,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 48000,
+        "affected": 10
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 2408.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR793_AOI02_DEL_MONIT01_floodDepthA_v1_VT",
+      "EMSR793_AOI02_DEL_MONIT01_maximumFloodExtentA_v1_VT",
+      "EMSR793_AOI02_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed Second Generation",
+       "acquisitionTime": "2025-03-14T14:40:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

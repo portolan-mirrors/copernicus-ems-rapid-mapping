@@ -1,0 +1,188 @@
+{
+ "collection": "emsr838-built-up",
+ "activation": "EMSR838",
+ "family": "built-up",
+ "path": "flood/2025/emsr838/emsr838-built-up",
+ "rows": 2699,
+ "bbox": [
+  72.437103,
+  34.453818,
+  72.65441,
+  34.629379
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 2699
+ },
+ "source_files": [
+  "EMSR838_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR838_AOI11_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 2699
+  },
+  "product_type": {
+   "GRA": 2699
+  },
+  "notation": {
+   "Building point": 2699
+  },
+  "det_method": {
+   "Photo-interpretation": 2635,
+   "Not Applicable": 64
+  },
+  "damage_gra": {
+   "Possibly damaged": 2658,
+   "Damaged": 28,
+   "Destroyed": 13
+  },
+  "obj_type": {
+   "11-Residential Buildings": 2620,
+   "12-Non-residential Buildings": 79
+  },
+  "info": {
+   "997-Not Applicable": 2620,
+   "127-Other non-residential buildings": 68,
+   "1274-Other buildings not elsewhere classified": 10,
+   "1272-Buildings used as places of worship and for religious activities": 1
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 2699
+  },
+  "or_src_name": {
+   "Pleiades Neo": 2094,
+   "ESRI World Imagery": 605
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:08:14Z"
+}

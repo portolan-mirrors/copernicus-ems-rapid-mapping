@@ -1,0 +1,216 @@
+{
+ "collection": "emsr922-analysis-extent",
+ "activation": "EMSR922",
+ "family": "analysis-extent",
+ "path": "wildfire/2026/emsr922/emsr922-analysis-extent",
+ "rows": 21401,
+ "bbox": [
+  17.427295,
+  41.438836,
+  19.919973,
+  43.347444
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 21198,
+  "imageFootprintA": 140,
+  "areaOfInterestA": 63
+ },
+ "source_files": [
+  "EMSR922_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT02_v2.zip",
+  "EMSR922_AOI01_DEL_MONIT03_v2.zip",
+  "EMSR922_AOI01_DEL_MONIT04_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT05_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT06_v2.zip",
+  "EMSR922_AOI01_DEL_MONIT07_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT08_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT09_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT10_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT11_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT12_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT13_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT14_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT15_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT16_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT17_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT18_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT19_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT20_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT21_v1.zip",
+  "EMSR922_AOI01_DEL_MONIT22_v1.zip",
+  "EMSR922_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR922_AOI02_DEL_MONIT01_v1.zip",
+  "EMSR922_AOI02_DEL_MONIT02_v1.zip",
+  "EMSR922_AOI02_DEL_PRODUCT_v1.zip",
+  "EMSR922_AOI02_FEP_PRODUCT_v1.zip",
+  "EMSR922_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT01_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT02_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT03_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT04_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT05_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT06_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT07_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT08_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT09_v1.zip",
+  "EMSR922_AOI03_DEL_MONIT10_v1.zip",
+  "EMSR922_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR922_AOI03_FEP_PRODUCT_v1.zip",
+  "EMSR922_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR922_AOI04_DEL_MONIT02_v1.zip",
+  "EMSR922_AOI04_DEL_MONIT03_v1.zip",
+  "EMSR922_AOI04_DEL_MONIT04_v1.zip",
+  "EMSR922_AOI04_DEL_MONIT05_v1.zip",
+  "EMSR922_AOI04_DEL_MONIT06_v1.zip",
+  "EMSR922_AOI04_DEL_MONIT07_v1.zip",
+  "EMSR922_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR922_AOI04_FEP_PRODUCT_v1.zip",
+  "EMSR922_AOI04_GRA_MONIT01_v1.zip",
+  "EMSR922_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT01_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT02_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT03_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT04_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT05_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT06_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT07_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT08_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT09_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT10_v1.zip",
+  "EMSR922_AOI05_DEL_MONIT11_v1.zip",
+  "EMSR922_AOI05_DEL_PRODUCT_v2.zip",
+  "EMSR922_AOI05_FEP_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 21198,
+   "imageFootprintA": 140,
+   "areaOfInterestA": 63
+  },
+  "product_type": {
+   "DEL": 21221,
+   "FEP": 171,
+   "GRA": 9
+  },
+  "obj_type": {
+   "Not Analysed": 21198,
+   "Image Footprint": 129,
+   "<null>": 63,
+   "Not Analysed - No data": 11
+  },
+  "or_src_name": {
+   "Legion": 14517,
+   "WorldView-3": 4526,
+   "<null>": 1317,
+   "Sentinel-2": 587,
+   "Not Applicable": 426,
+   "WorldView-2": 19,
+   "SPOT-6-7": 6,
+   "ESRI World Imagery": 2,
+   "GeoSat-2": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:08:20Z"
+}

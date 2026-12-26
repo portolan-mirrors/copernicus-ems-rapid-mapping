@@ -1,0 +1,589 @@
+{
+ "code": "EMSR725",
+ "name": "Flood in Sweden",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "reason": "High water levels on 20 May 2024 at 18:00 have been registered in the north of Sweden. Water levels are rising in two rivers, Torneaalven and Kalixalven, and the flood maximum is foreseen on 21 and 22 May 2024. The flood could affect critical infrastructure in the urban areas of Haparanda, Pajala, Overtornea and Overkalix. Copernicus EMS Rapid Mapping has been requested to provide initial rough estimate, flood extent, and damage assessment.",
+ "activator": "Sweden|Swedish Civil Contingencies Agency (MSB)",
+ "eventTime": "2024-05-20T18:00:00",
+ "activationTime": "2024-05-20T15:08:00",
+ "lastUpdate": "2024-09-03T14:50:01.528842",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Sweden"
+ ],
+ "centroid": "POINT (24.123043 65.844548)",
+ "extent": "POLYGON ((22.797217 65.811402, 22.797217 67.241015, 24.204017 67.241015, 24.204017 65.811402, 22.797217 65.811402))",
+ "reportLink": "https://storymaps.arcgis.com/stories/a536375da28a42959ccf03a26a5f7298",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 2.8,
+  "max_extent": 176.4,
+  "Built-up [No.]": 5,
+  "Population [No.]": 40
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Haparanda",
+   "extent": "POLYGON ((24.078134 65.896177, 24.113065 65.901009, 24.113042947232838 65.90060973990124, 24.140443 65.904089, 24.167472 65.885422, 24.185768 65.867395, 24.198346 65.854157, 24.198327 65.843005, 24.200475 65.832725, 24.202043 65.823405, 24.204017 65.818079, 24.196439 65.8121, 24.18829 65.811402, 24.178878 65.812473, 24.172864 65.812358, 24.166792 65.812042, 24.163511 65.811896, 24.160893 65.812329, 24.158246 65.812662, 24.153208 65.813716, 24.087469 65.813773, 24.078134 65.896177))",
+   "products": [
+    {
+     "id": 771,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "02d4a093-dd70-4954-a2e7-1c44940ff3ef",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-05-22T20:10:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-05-22T16:13:00"
+      }
+     ]
+    },
+    {
+     "id": 772,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "3b0c1e19-4e4d-44eb-8b74-68cc7ecc551f",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-05-20T21:04:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-05-20T15:58:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Pajala",
+   "extent": "POLYGON ((23.337193 67.241015, 23.424301 67.211902, 23.419269 67.195815, 23.347097 67.199009, 23.30373 67.229951, 23.337193 67.241015))",
+   "products": [
+    {
+     "id": 777,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "137c930b-14e5-4afc-b750-f0c9c1657448",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-05-22T09:27:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-05-22T05:21:00"
+      }
+     ]
+    },
+    {
+     "id": 778,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "be4c241d-aed2-4a2d-afba-cc72bd6c9252",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-05-20T21:20:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-05-20T15:59:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Overtornea",
+   "extent": "POLYGON ((23.571815 66.442509, 23.744357 66.439571, 23.734141 66.346157, 23.56224 66.349082, 23.571815 66.442509))",
+   "products": [
+    {
+     "id": 775,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-05-23T02:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR725/AOI03/DEL_PRODUCT/EMSR725_AOI03_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "53f4997e-4b63-438e-80f4-3d7e65a2a58d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-05-22T23:38:27.183010",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 840,
+        "affected": 4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 424.4,
+        "affected": 8.1
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 264.6,
+        "affected": 2.5
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 156.2,
+        "affected": 55.6
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 121.7,
+        "affected": 37.6
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 42.8,
+        "affected": 2.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 31.5,
+        "affected": 7.2
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 4.3,
+        "affected": 1.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 113.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 8.4,
+        "affected": 0.5
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 37.3,
+        "affected": 0.4
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 7.3,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1600,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR725_AOI03_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR725_AOI03_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-05-22T16:13:00"
+      },
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-05-22T16:13:00"
+      }
+     ]
+    },
+    {
+     "id": 776,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-05-20T21:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR725/AOI03/FEP_PRODUCT/EMSR725_AOI03_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "1f73940c-8fbc-49ca-814a-12e27a706dd7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-05-21T00:06:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR725_AOI03_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-05-20T15:58:00"
+      }
+     ]
+    },
+    {
+     "id": 788,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "8da53de8-1735-43cb-b85c-9a733f541c48",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "TerraSAR-X",
+       "acquisitionTime": "2025-05-24T16:04:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Overkalix",
+   "extent": "POLYGON ((22.807567 66.303575, 22.797217 66.33382, 22.845146 66.342398, 22.883061 66.312383, 22.807567 66.303575))",
+   "products": [
+    {
+     "id": 773,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-05-22T14:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR725/AOI04/DEL_PRODUCT/EMSR725_AOI04_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "e1e00d02-c470-47f5-af25-11bc03dd2194",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-05-22T13:57:33.370221",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 472.1,
+        "affected": 27.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 328.1,
+        "affected": 3.7
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 95.1,
+        "affected": 23.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 62.4,
+        "affected": 10.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 76.1,
+        "affected": 3.9
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 69.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 9.3,
+        "affected": 0.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 31.1,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1100,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR725_AOI04_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR725_AOI04_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-05-22T05:21:00"
+      },
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-05-22T05:21:00"
+      }
+     ]
+    },
+    {
+     "id": 774,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-05-20T22:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR725/AOI04/FEP_PRODUCT/EMSR725_AOI04_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "77ea34ce-b1ce-460c-b36d-38fbbc738f5a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-05-20T23:48:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR725_AOI04_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-05-20T15:58:00"
+      }
+     ]
+    },
+    {
+     "id": 787,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-05-24T00:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR725/AOI04/DEL_MONIT01/EMSR725_AOI04_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "ce564907-0084-4b26-bdaa-a419cebd478a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-05-23T23:04:27.485731",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 472.1,
+        "affected": 27.1
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 328.1,
+        "affected": 3.1
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 95.1,
+        "affected": 17.6
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 62.4,
+        "affected": 6.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 76.1,
+        "affected": 5.4
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 59.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1100
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 77.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR725_AOI04_DEL_MONIT01_floodDepthA_v1_VT",
+      "EMSR725_AOI04_DEL_MONIT01_maximumFloodExtentA_v1_VT",
+      "EMSR725_AOI04_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "TerraSAR-X",
+       "acquisitionTime": "2024-05-23T16:23:00"
+      },
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "TerraSAR-X",
+       "acquisitionTime": "2024-05-23T16:23:00"
+      }
+     ]
+    },
+    {
+     "id": 789,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "055e239c-d178-40f9-ab65-0ec8632002b4",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-05-24T15:38:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "collection": "emsr726-built-up",
+ "activation": "EMSR726",
+ "family": "built-up",
+ "path": "wildfire/2024/emsr726/emsr726-built-up",
+ "rows": 97,
+ "bbox": [
+  -89.241365,
+  15.83963,
+  -88.89981,
+  16.314029
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "real",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpA": 97
+ },
+ "source_files": [
+  "EMSR726_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR726_AOI04_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpA": 97
+  },
+  "product_type": {
+   "GRA": 97
+  },
+  "notation": {
+   "Building block": 55,
+   "Not Applicable": 38,
+   "Built up area": 3,
+   "Building footprint": 1
+  },
+  "det_method": {
+   "Not Applicable": 54,
+   "Photo-interpretation": 43
+  },
+  "damage_gra": {
+   "Possibly damaged": 92,
+   "Damaged": 4,
+   "Destroyed": 1
+  },
+  "obj_type": {
+   "11-Residential Buildings": 88,
+   "12-Non-residential Buildings": 9
+  },
+  "info": {
+   "997-Not Applicable": 96,
+   "1252-Reservoirs, silos and warehouses": 1
+  },
+  "dmg_src_name": {
+   "WorldView-3": 54,
+   "SPOT-6-7": 43
+  },
+  "or_src_name": {
+   "Open Street Map": 90,
+   "Sentinel-2": 7
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:43Z"
+}

@@ -1,0 +1,191 @@
+{
+ "collection": "emsr773-analysis-extent",
+ "activation": "EMSR773",
+ "family": "analysis-extent",
+ "path": "flood/2024/emsr773/emsr773-analysis-extent",
+ "rows": 861,
+ "bbox": [
+  -4.646134,
+  36.629259,
+  1.748879,
+  41.459676
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "imageFootprintA": 823,
+  "areaOfInterestA": 38
+ },
+ "source_files": [
+  "EMSR773_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR773_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR773_AOI01_DEL_MONIT03_v1.zip",
+  "EMSR773_AOI01_DEL_MONIT04_v1.zip",
+  "EMSR773_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR773_AOI02_DEL_PRODUCT_v2.zip",
+  "EMSR773_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR773_AOI03_GRA_PRODUCT_v2.zip",
+  "EMSR773_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR773_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI06_DEL_MONIT01_v1.zip",
+  "EMSR773_AOI07_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI09_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI11_DEL_PRODUCT_v1.zip",
+  "EMSR773_AOI12_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI14_GRA_MONIT01_v1.zip",
+  "EMSR773_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI15_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI16_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI17_GRA_PRODUCT_v2.zip",
+  "EMSR773_AOI18_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI19_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI20_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI21_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI22_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI26_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI27_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI28_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI29_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI30_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI31_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI33_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI34_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI35_GRA_PRODUCT_v1.zip",
+  "EMSR773_AOI36_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "imageFootprintA": 823,
+   "areaOfInterestA": 38
+  },
+  "product_type": {
+   "DEL": 728,
+   "GRA": 133
+  },
+  "obj_type": {
+   "Not Analysed": 731,
+   "Image Footprint": 85,
+   "<null>": 38,
+   "Not Analysed - No data": 7
+  },
+  "or_src_name": {
+   "Sentinel-2": 539,
+   "GeoEye-1": 184,
+   "<null>": 38,
+   "Worldview-2": 24,
+   "Plane Imagery": 19,
+   "Pleiades-1A-1B": 17,
+   "ESRI World Imagery": 11,
+   "WorldView-2": 10,
+   "WorldView-3": 6,
+   "SPOT-6-7": 5,
+   "Sentinel-1": 2,
+   "ICEYE": 2,
+   "Pleiades Neo": 1,
+   "COSMO-SkyMed": 1,
+   "Drone Imagery": 1,
+   "Landsat-8": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:51Z"
+}

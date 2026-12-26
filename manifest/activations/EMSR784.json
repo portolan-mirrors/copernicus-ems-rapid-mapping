@@ -1,0 +1,277 @@
+{
+ "code": "EMSR784",
+ "name": "Wildfire in New Caledonia, France",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 8 January 2025 a wildfire is reported to have affected New Caledonia, France. The event is on-going and spreading. Copernicus EMS Rapid Mapping is requested to provide wildfire extent emergency\r\nmapping.",
+ "activator": "France|Centre Operationnel de Gestion Interministeriel de Crises (C.O.G.I.C)",
+ "eventTime": "2025-01-08T12:00:00",
+ "activationTime": "2025-01-08T12:48:00",
+ "lastUpdate": "2025-01-13T16:12:05.666779",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "France"
+ ],
+ "centroid": "POINT (166.78 -22.29)",
+ "extent": "POLYGON ((166.700144 -22.38427, 166.700144 -22.210833, 166.878672 -22.210833, 166.878672 -22.38427, 166.700144 -22.38427))",
+ "reportLink": "https://storymaps.arcgis.com/stories/6b0252d71fbe495da148df0667adb568",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 20,
+  "max_extent": 955.3,
+  "Built-up [ha]": "-",
+  "Population [No.]": "-",
+  " Event extent [ha]": 955.3
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Prony",
+   "extent": "POLYGON ((166.700144 -22.210833, 166.878672 -22.210833, 166.878672 -22.38427, 166.700144 -22.38427, 166.700144 -22.210833))",
+   "products": [
+    {
+     "id": 1367,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-01-10T19:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR784/AOI01/DEL_PRODUCT/EMSR784_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "ff49cdc1-c106-4cf0-8a02-a3cd9a9e8562",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2025-01-13T11:15:55.449078",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 15237.6,
+        "affected": 341.0
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 822.5,
+        "affected": 7.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 12726.8,
+        "affected": 232.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 581.8
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 40.9,
+        "affected": 2.0
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 337.2,
+        "affected": 9.7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 150
+       }
+      }
+     },
+     "layers": [
+      "EMSR784_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR784_AOI01_DEL_PRODUCT_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2025-01-09T22:39:00"
+      }
+     ]
+    },
+    {
+     "id": 1368,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-01-11T22:58:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR784/AOI01/DEL_MONIT01/EMSR784_AOI01_DEL_MONIT01_v2.zip",
+     "version": {
+      "uuid": "94b1c9c4-a076-43f9-a67f-752100d748bf",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2025-01-13T16:10:26.709905",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 15237.6,
+        "affected": 504.6
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 822.5,
+        "affected": 11.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 12726.8,
+        "affected": 367.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 883.2
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 40.9,
+        "affected": 2.7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 337.2,
+        "affected": 18.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 39.6,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 150
+       }
+      }
+     },
+     "layers": [
+      "EMSR784_AOI01_DEL_MONIT01_observedEventA_v2_VT",
+      "EMSR784_AOI01_DEL_MONIT01_previousObservedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2025-01-10T23:21:00"
+      }
+     ]
+    },
+    {
+     "id": 1369,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-01-12T11:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR784/AOI01/DEL_MONIT02/EMSR784_AOI01_DEL_MONIT02_v2.zip",
+     "version": {
+      "uuid": "62189615-d0c1-4d31-b8ec-2b30786983f1",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2025-01-13T16:12:02.174629",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 15237.6,
+        "affected": 553.0
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 822.5,
+        "affected": 11.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 12726.8,
+        "affected": 391.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 955.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 40.9,
+        "affected": 2.8
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 337.2,
+        "affected": 19.9
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 39.6,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 150
+       }
+      }
+     },
+     "layers": [
+      "EMSR784_AOI01_DEL_MONIT02_observedEventA_v2_VT",
+      "EMSR784_AOI01_DEL_MONIT02_previousObservedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2025-01-11T22:50:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

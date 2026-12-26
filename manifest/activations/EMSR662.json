@@ -1,0 +1,123 @@
+{
+ "code": "EMSR662",
+ "name": "Flood in Uganda",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "reason": "River Katonga in Western Uganda flooded on the morning of Thursday 11th May 2023 after heavy rain and submerged the major trans-national road connecting the central and northern part of the country to the western and south-western parts of the country as well as to Rwanda, Burundi and DR Congo. By close of the day, the bridge had been washed away.  Local media reports said the Katonga Bridge over the River Katonga on the Kampala-Masaka highway in Mpigi District was destroyed and motorists were forced to take a detour of 50 km or more.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2023-05-11T01:00:00",
+ "activationTime": "2023-05-15T17:39:00",
+ "lastUpdate": "2023-11-28T09:59:10.203737",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "FL1101996",
+ "continent": "Africa",
+ "countries": [
+  "Uganda"
+ ],
+ "centroid": "POINT (31.762505 0.069695)",
+ "extent": "POLYGON ((31.657052 -0.036891, 31.657052 0.111495, 31.880109 0.111495, 31.880109 -0.036891, 31.657052 -0.036891))",
+ "reportLink": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": null,
+ "aois": [
+  {
+   "number": 1,
+   "name": "Nkozi",
+   "extent": "POLYGON ((31.779143 0.111495, 31.880109 0.075557, 31.836331 -0.036891, 31.751713 0.010316, 31.657052 0.020778, 31.659487 0.110634, 31.779143 0.111495))",
+   "products": [
+    {
+     "id": 95,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-05-16T04:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR662/AOI01/DEL_PRODUCT/EMSR662_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "b7ec38b6-7c8f-4dda-91c7-c882ed24b210",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the thematic accuracy of the crisis information.",
+      "deliveryTime": "2023-05-16T18:04:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 6756.3,
+        "affected": 10.9
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 6460.5,
+        "affected": 209.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7796.4,
+        "affected": 4.8
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 11.7,
+        "affected": 0.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 225.4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 116.0,
+        "affected": 0.4
+       }
+      }
+     },
+     "layers": [
+      "EMSR662_AOI01_DEL_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2023-05-14T07:56:00"
+      }
+     ]
+    },
+    {
+     "id": 96,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "351e1ade-0a8d-4d9d-8053-993b565fec12",
+      "number": 1,
+      "reason": "The product was cancelled by the AU due to the difficulties to acquire a cloud free optical imagery.",
+      "deliveryTime": "2023-11-04T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "collection": "emsr914-natural-land-use",
+ "activation": "EMSR914",
+ "family": "natural-land-use",
+ "path": "wildfire/2026/emsr914/emsr914-natural-land-use",
+ "rows": 4115,
+ "bbox": [
+  21.043886,
+  42.488813,
+  22.452516,
+  44.950108
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "naturalLandUseA": 4115
+ },
+ "source_files": [
+  "EMSR914_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR914_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR914_AOI04_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "naturalLandUseA": 4115
+  },
+  "product_type": {
+   "GRA": 4115
+  },
+  "notation": {
+   "Not Applicable": 4115
+  },
+  "det_method": {
+   "Automatic extraction": 4115
+  },
+  "damage_gra": {
+   "Affected": 4115
+  },
+  "obj_type": {
+   "3-Forests and Semi-natural Areas": 4042,
+   "2-Agricultural Areas": 69,
+   "998-Other": 4
+  },
+  "info": {
+   "311-Broad-leaved forest": 2296,
+   "313-Mixed forest": 645,
+   "324-Transitional woodland shrub": 547,
+   "312-Coniferous forest": 239,
+   "321-Natural grassland": 170,
+   "31-Forests": 139,
+   "211-Non-irrigated arable land": 30,
+   "243-Land principally occupied by agriculture, with significant areas of natural vegetation": 15,
+   "231-Pastures": 14,
+   "242-Complex cultivation patterns": 10,
+   "32-Shrub and/or herbaceous vegetation association": 6,
+   "998-Other": 4
+  },
+  "dmg_src_name": {
+   "Legion": 3154,
+   "GeoSat-2": 961
+  },
+  "or_src_name": {
+   "CLC": 3154,
+   "Copernicus Global Land Cover": 961
+  }
+ },
+ "missing_packages": [
+  "EMSR914_AOI01_GRA_PRODUCT_v2.zip"
+ ],
+ "built": "2026-12-26T02:07:59Z"
+}

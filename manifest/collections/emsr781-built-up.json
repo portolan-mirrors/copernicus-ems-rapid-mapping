@@ -1,0 +1,206 @@
+{
+ "collection": "emsr781-built-up",
+ "activation": "EMSR781",
+ "family": "built-up",
+ "path": "storm/2024/emsr781/emsr781-built-up",
+ "rows": 31054,
+ "bbox": [
+  39.757404,
+  -13.735608,
+  40.56139,
+  -12.93879
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 31054
+ },
+ "source_files": [
+  "EMSR781_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR781_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR781_AOI05_GRA_PRODUCT_v2.zip",
+  "EMSR781_AOI06_GRA_PRODUCT_v1.zip",
+  "EMSR781_AOI07_GRA_PRODUCT_v1.zip",
+  "EMSR781_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR781_AOI09_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 31054
+  },
+  "product_type": {
+   "GRA": 31054
+  },
+  "notation": {
+   "Building point": 31054
+  },
+  "det_method": {
+   "Photo-interpretation": 31054
+  },
+  "damage_gra": {
+   "Destroyed": 20940,
+   "Possibly damaged": 6278,
+   "Damaged": 3836
+  },
+  "obj_type": {
+   "11-Residential Buildings": 26641,
+   "995-Unclassified": 4128,
+   "12-Non-residential Buildings": 285
+  },
+  "info": {
+   "997-Not Applicable": 30769,
+   "127-Other non-residential buildings": 178,
+   "1263-School, university and research buildings": 63,
+   "1280-Cemetery": 17,
+   "1264-Hospital or institutional care buildings": 13,
+   "1220-Administrative": 10,
+   "1271-Non-residential farm buildings": 2,
+   "1221-Institutional": 1,
+   "1241-Communication buildings, stations, terminals and associated buildings": 1
+  },
+  "dmg_src_name": {
+   "GeoEye-1": 12698,
+   "Pleiades Neo": 8766,
+   "WorldView-2": 7983,
+   "Pleiades-1A-1B": 1188,
+   "WorldView-3": 419
+  },
+  "or_src_name": {
+   "WorldView-3": 9209,
+   "GeoEye-1": 8864,
+   "ESRI World Imagery": 8808,
+   "Open Street Map": 3766,
+   "Overture Maps": 400,
+   "Pleiades-1A-1B": 7
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:49Z"
+}

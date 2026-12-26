@@ -1,0 +1,195 @@
+{
+ "code": "EMSR807",
+ "name": "Wildfire in Greece",
+ "category": "Wildfire",
+ "subCategory": "Urban fires",
+ "reason": "On the 26 June 2025 at 09:35, a wildfire started very close to the urban area of Thymari town, 35 km south-southeast from Athens, Greece. The fire expanded rapidly due to the strong winds and threatened the settlements of Thymari and Triandafilia. Residents of these settlements had to be evacuated and a 112 cell-broadcasting message was sent for this purpose. 130 firefighters with 41 vehicles and 5 ground forces groups, along with 12 airplanes and 12 helicopters were used for fire suppression. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation, fire extent monitoring and damage assessment emergency mapping.",
+ "activator": "Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection",
+ "eventTime": "2025-06-26T09:35:00",
+ "activationTime": "2025-06-26T18:18:00",
+ "lastUpdate": "2025-07-03T08:25:25.447095",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (23.96 37.69)",
+ "extent": "POLYGON ((23.93293 37.653744, 23.93293 37.721859, 24.020568 37.721859, 24.020568 37.653744, 23.93293 37.653744))",
+ "reportLink": "https://storymaps.arcgis.com/stories/5f04d88c47a344ec99ca25f18a023e0e",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "max_extent": 250.3,
+  "Event Extent [ha]": 250.3
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Thymari",
+   "extent": "POLYGON ((23.997254 37.656775, 23.990343 37.657216, 23.985185 37.655554, 23.978446 37.655638, 23.974252 37.658369, 23.967389 37.662898, 23.94847 37.666069, 23.93412 37.67017, 23.93293 37.705398, 23.935471 37.711555, 23.94348 37.721859, 24.020516 37.720067, 24.020568 37.656378, 24.013437 37.653744, 24.007763 37.653901, 23.997254 37.656775))",
+   "products": [
+    {
+     "id": 1640,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-06-27T21:05:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR807/AOI01/GRA_PRODUCT/EMSR807_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "4a76dae0-d5d4-4614-bf36-4be7ed413738",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-06-27T15:23:22.530989",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": "NA",
+        "affected": 1
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": "NA",
+        "affected": 272
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1134.8,
+        "affected": 18.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 905.2,
+        "affected": 60.0
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 278.9,
+        "affected": 67.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1825.0,
+        "affected": 99.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 245.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 3500,
+        "affected": 150
+       }
+      }
+     },
+     "layers": [
+      "EMSR807_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR807_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR807_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR807_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2025-06-27T08:22:00"
+      }
+     ]
+    },
+    {
+     "id": 1643,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-06-28T22:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR807/AOI01/GRA_MONIT01/EMSR807_AOI01_GRA_MONIT01_v2.zip",
+     "version": {
+      "uuid": "1d1e7d1c-ad73-4469-a3dd-175c71fdb51f",
+      "number": 2,
+      "reason": "Correction of the Summary Table",
+      "deliveryTime": "2025-06-30T15:14:37.194479",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": "NA",
+        "affected": 33
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 21.9,
+        "affected": 21.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 59.5,
+        "affected": 59.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 68.1,
+        "affected": 68.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 100.8,
+        "affected": 100.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 250.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1400,
+        "affected": 150
+       }
+      }
+     },
+     "layers": [
+      "EMSR807_AOI01_GRA_MONIT01_builtUpP_v2_VT",
+      "EMSR807_AOI01_GRA_MONIT01_naturalLandUseA_v2_VT",
+      "EMSR807_AOI01_GRA_MONIT01_observedEventA_v2_VT",
+      "EMSR807_AOI01_GRA_MONIT01_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2025-06-28T09:41:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "code": "EMSR678",
+ "name": "Wildfire in Euboea Prefecture, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "A wildfire that started at Sunday, on July 23 noon (12.30 local time) in a forest area near Platanistos village in Evia island is ongoing.\r\nResidents of the villages Platis Gialos, Livadi, Kastri, Potami, Pernaraki and Platanistos were ordered to evacuate.\r\nAccording to the Hellenic Fire Service, 3 aircrafts and 2 helicopters are currently operating in the area\r\nCopernicus EMS Rapid Mapping is requested to provide initial rough estimation, wildfire extent and damage assessment emergency mapping.",
+ "activator": "Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response",
+ "eventTime": "2023-07-23T10:30:00",
+ "activationTime": "2023-07-24T10:07:00",
+ "lastUpdate": "2023-11-28T09:47:36.887224",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (24.525467 37.985881)",
+ "extent": "POLYGON ((24.451895 37.942692, 24.451895 38.094346, 24.612584 38.094346, 24.612584 37.942692, 24.451895 37.942692))",
+ "reportLink": "https://storymaps.arcgis.com/stories/83e70a84f1d54ec0920dbac1f9b165b4",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": null,
+ "aois": [
+  {
+   "number": 1,
+   "name": "Karistos",
+   "extent": "POLYGON ((24.612584 38.07001, 24.568950514536894 37.99286123733208, 24.568950514520587 37.992861237303245, 24.557284 37.972233, 24.55728370317113 37.972233042000084, 24.540576 37.942692, 24.515390326939347 37.94543830933905, 24.51539 37.945438, 24.486221 37.948619, 24.486220981859645 37.948619008326666, 24.451895 37.952362, 24.463759194512775 37.980736783864806, 24.463759 37.980737, 24.511262 38.094346, 24.612584 38.07001))",
+   "products": [
+    {
+     "id": 164,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-07-25T19:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR678/AOI01/DEL_PRODUCT/EMSR678_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "b57f9d05-8bcc-4c46-93ad-30d24fd7758e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-07-25T22:20:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1.0,
+        "affected": 0.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2957.4,
+        "affected": 17.2
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 111.0,
+        "affected": 23.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1457.7,
+        "affected": 398.2
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 183.2,
+        "affected": 46.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8328.7,
+        "affected": 1218.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1704.2
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 6.5,
+        "affected": 4.0
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 27.1,
+        "affected": 3.1
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 240.9,
+        "affected": 40.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 116.2,
+        "affected": 10.8
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 38.0,
+        "affected": 4.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 450,
+        "affected": 60
+       }
+      }
+     },
+     "layers": [
+      "EMSR678_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR678_AOI01_DEL_PRODUCT_observedEventL_v1_VT",
+      "EMSR678_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-07-25T08:40:00"
+      }
+     ]
+    },
+    {
+     "id": 166,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-07-24T15:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR678/AOI01/FEP_PRODUCT/EMSR678_AOI01_FEP_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "52018830-bf36-445c-8882-2b26efbf56e8",
+      "number": 2,
+      "reason": "correction of the background image (in the map)",
+      "deliveryTime": "2023-07-25T15:10:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR678_AOI01_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-3",
+       "acquisitionTime": "2023-07-24T08:27:00"
+      }
+     ]
+    },
+    {
+     "id": 169,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "94775a88-8793-4fa2-9ab0-1a9b49bd87eb",
+      "number": 1,
+      "reason": "Product cancelled (because the fire was no longer active) and replaced with a Grading product to provide damage assessment",
+      "deliveryTime": "2023-07-26T11:31:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    },
+    {
+     "id": 173,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-07-26T20:55:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR678/AOI01/GRA_PRODUCT/EMSR678_AOI01_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "a9838f7f-fa20-4438-b5c6-a313519a7083",
+      "number": 2,
+      "reason": "correction of the analysis of the Facility layer (in the vector file and the map)",
+      "deliveryTime": "2023-07-28T10:02:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 9.1,
+        "affected": 0.5
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2957.4,
+        "affected": 17.2
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 111.0,
+        "affected": 23.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1457.7,
+        "affected": 398.3
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 183.2,
+        "affected": 52.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8328.7,
+        "affected": 1217.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1708.7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 450,
+        "affected": 60
+       }
+      }
+     },
+     "layers": [
+      "EMSR678_AOI01_GRA_PRODUCT_builtUpA_v2_VT",
+      "EMSR678_AOI01_GRA_PRODUCT_naturalLandUseA_v2_VT",
+      "EMSR678_AOI01_GRA_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2023-07-26T09:38:00"
+      }
+     ]
+    },
+    {
+     "id": 178,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-07-28T23:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR678/AOI01/GRA_MONIT01/EMSR678_AOI01_GRA_MONIT01_v1.zip",
+     "version": {
+      "uuid": "45d733a9-4459-4dae-a4d4-d775b4b6e646",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-07-28T16:36:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 9.1,
+        "affected": 0.5
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2957.4,
+        "affected": 20.0
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 111.0,
+        "affected": 23.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1457.7,
+        "affected": 432.7
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 183.2,
+        "affected": 73.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8328.7,
+        "affected": 1418.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1968.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 450,
+        "affected": 70
+       }
+      }
+     },
+     "layers": [
+      "EMSR678_AOI01_GRA_MONIT01_builtUpA_v1_VT",
+      "EMSR678_AOI01_GRA_MONIT01_naturalLandUseA_v1_VT",
+      "EMSR678_AOI01_GRA_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-07-28T09:24:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

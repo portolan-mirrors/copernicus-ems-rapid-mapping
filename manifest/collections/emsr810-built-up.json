@@ -1,0 +1,183 @@
+{
+ "collection": "emsr810-built-up",
+ "activation": "EMSR810",
+ "family": "built-up",
+ "path": "wildfire/2025/emsr810/emsr810-built-up",
+ "rows": 5,
+ "bbox": [
+  13.291923,
+  51.393248,
+  13.361751,
+  51.412931
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 5
+ },
+ "source_files": [
+  "EMSR810_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 5
+  },
+  "product_type": {
+   "GRA": 5
+  },
+  "notation": {
+   "Building point": 5
+  },
+  "det_method": {
+   "Photo-interpretation": 5
+  },
+  "damage_gra": {
+   "Possibly damaged": 5
+  },
+  "obj_type": {
+   "12-Non-residential Buildings": 4,
+   "995-Unclassified": 1
+  },
+  "info": {
+   "127-Other non-residential buildings": 2,
+   "1279-Military": 2,
+   "997-Not Applicable": 1
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 5
+  },
+  "or_src_name": {
+   "Pleiades-1A-1B": 4,
+   "Open Street Map": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:14Z"
+}

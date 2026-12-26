@@ -1,0 +1,221 @@
+{
+ "collection": "emsr839-transportation",
+ "activation": "EMSR839",
+ "family": "transportation",
+ "path": "earthquake/emsr839/emsr839-transportation",
+ "rows": 2950,
+ "bbox": [
+  70.258176,
+  34.43875,
+  71.181584,
+  35.018431
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "transportationL": 2887,
+  "transportationP": 63
+ },
+ "source_files": [
+  "EMSR839_AOI01_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI02_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI05_GRA_PRODUCT_v2.zip",
+  "EMSR839_AOI05_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI06_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI07_GRA_MONIT01_v2.zip",
+  "EMSR839_AOI07_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI08_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI09_GRA_PRODUCT_v1.zip",
+  "EMSR839_AOI09_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI10_GRA_MONIT01_v1.zip",
+  "EMSR839_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR839_AOI10_REF_PRODUCT_v2.zip",
+  "EMSR839_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR839_AOI11_REF_PRODUCT_v2.zip",
+  "EMSR839_AOI12_GRA_PRODUCT_v2.zip",
+  "EMSR839_AOI12_REF_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "transportationL": 2887,
+   "transportationP": 63
+  },
+  "product_type": {
+   "REF": 2067,
+   "GRA": 883
+  },
+  "notation": {
+   "Not Applicable": 2950
+  },
+  "det_method": {
+   "Not Applicable": 1991,
+   "Photo-interpretation": 959
+  },
+  "damage_gra": {
+   "<null>": 2067,
+   "No visible damage": 440,
+   "Not Analysed": 432,
+   "Damaged": 7,
+   "Destroyed": 2,
+   "Possibly damaged": 2
+  },
+  "obj_type": {
+   "211-Highways, Streets and Roads": 2887,
+   "214-Bridges, Elevated Highways, Tunnels and Subways": 63
+  },
+  "info": {
+   "21122-Local Road": 2198,
+   "21124-Cart Track": 520,
+   "21121-Secondary Road": 98,
+   "2141-Bridges and elevated highways": 63,
+   "21120-Primary Road": 57,
+   "2111-Highways": 11,
+   "997-Not Applicable": 3
+  },
+  "dmg_src_name": {
+   "Not Applicable": 2277,
+   "Legion": 500,
+   "WorldView-2": 81,
+   "WorldView-3": 58,
+   "Pleiades Neo": 34
+  },
+  "or_src_name": {
+   "Open Street Map": 1364,
+   "ESRI World Imagery": 629,
+   "WorldView-2": 418,
+   "Legion": 287,
+   "WorldView-3": 252
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:37Z"
+}

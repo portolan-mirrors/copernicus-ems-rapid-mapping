@@ -1,0 +1,147 @@
+{
+ "code": "EMSR895",
+ "name": "Wildfire in Glenmore, United Kingdom",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On 15 July 2026 at 11:00, a large-scale wildfire was reported to have affected the Glenmore area, Cairngorms National Park, Highland, Scotland, United Kingdom. The event was ongoing and spreading, with damage reported and expected to affect forestry, natural vegetation, and local infrastructure. Copernicus EMS Rapid Mapping was requested to provide wildfire extent and damage assessment emergency mapping.",
+ "activator": "United Kingdom|COBR Unit, Cabinet Office",
+ "eventTime": "2026-07-15T11:00:00",
+ "activationTime": "2026-07-15T11:00:00",
+ "lastUpdate": "2026-07-21T14:16:53.385231",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "United Kingdom"
+ ],
+ "centroid": "POINT (-3.675288 57.142632)",
+ "extent": "POLYGON ((-3.814316 57.12506, -3.814316 57.259923, -3.574677 57.259923, -3.574677 57.12506, -3.814316 57.12506))",
+ "reportLink": "https://storymaps.arcgis.com/stories/1d011204843447cebaedbefe68cc1d58",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": 340,
+  "Population [No.]": "-",
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Glenmore",
+   "extent": "POLYGON ((-3.587723 57.248966, -3.574677 57.213288, -3.596649 57.163057, -3.617249 57.133817, -3.642654 57.12506, -3.771057 57.12655, -3.79921 57.147229, -3.814316 57.192088, -3.740158 57.259923, -3.587723 57.248966))",
+   "products": [
+    {
+     "id": 2650,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-07-17T19:19:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR895/AOI01/DEL_PRODUCT/EMSR895_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "f8573594-58de-4bf2-ba05-4802f79ab680",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-07-17T16:50:36.373226",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 7587.7,
+        "affected": 8.0
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 876.5,
+        "affected": 32.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6321.5,
+        "affected": 298.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 339.4
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 3.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 400
+       }
+      }
+     },
+     "layers": [
+      "EMSR895_AOI01_DEL_PRODUCT_notAnalysedA_v1_VT",
+      "EMSR895_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR895_AOI01_DEL_PRODUCT_observedEventL_v1_VT",
+      "EMSR895_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2026-07-17T11:23:00"
+      }
+     ]
+    },
+    {
+     "id": 2654,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "732ad956-5bf4-4664-98e3-9b50566b7d28",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": "2026-07-21T15:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-07-22T11:33:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

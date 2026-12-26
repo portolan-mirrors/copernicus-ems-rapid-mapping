@@ -1,0 +1,171 @@
+{
+ "code": "EMSR747",
+ "name": "Wildfire in Central Macedonia region, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 9 August 2024 at 15:30, a wildfire is reported to have affected Central Macedonia, in Greece. The event started due to lightnings north of Chionochori village and it is still on-going. Due to the difficult terrain and high-altitude, 6 helicopters and 2 aircrafts were mobilized to suppress the fire. Also 23 vehicles with 56 firefighters and 36 ground forces have been used for fire suppression, assisted by municipality vehicles/machinery and volunteer organizations. Copernicus EMS Rapid Mapping is requested to provide fire extent emergency mapping.",
+ "activator": "Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response",
+ "eventTime": "2024-08-09T15:30:00",
+ "activationTime": "2024-08-14T08:35:00",
+ "lastUpdate": "2024-08-18T11:48:58",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (23.704681 41.18474799999999)",
+ "extent": "POLYGON ((23.610138 41.146275, 23.610138 41.237514, 23.763838 41.237514, 23.763838 41.146275, 23.610138 41.146275))",
+ "reportLink": "https://storymaps.arcgis.com/stories/5df1c5a0b28241e689248cf27fc6b486",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 0.3,
+  "max_extent": 1170.8,
+  "Built-up [ha.]": "-",
+  "Population [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Serres",
+   "extent": "POLYGON ((23.610138 41.232975, 23.763838 41.237514, 23.762134 41.153218, 23.613371 41.146275, 23.610138 41.232975))",
+   "products": [
+    {
+     "id": 980,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-08-15T19:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR747/AOI01/DEL_PRODUCT/EMSR747_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "10106105-3e3c-4262-b02e-2a6ff83a4a13",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-08-15T18:43:03.700881",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 3726.6,
+        "affected": 84.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8313.0,
+        "affected": 1077.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1161.6
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 96.9,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 60
+       }
+      }
+     },
+     "layers": [
+      "EMSR747_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR747_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-08-15T09:19:00"
+      }
+     ]
+    },
+    {
+     "id": 982,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-08-17T18:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR747/AOI01/DEL_MONIT01/EMSR747_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "67585e06-4089-40da-a31a-70a0c9b2e57b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-08-17T16:25:42.938833",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 3726.6,
+        "affected": 89.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8313.0,
+        "affected": 1081.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1170.8
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 96.9,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 60
+       }
+      }
+     },
+     "layers": [
+      "EMSR747_AOI01_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-08-17T09:51:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "collection": "emsr827-analysis-extent",
+ "activation": "EMSR827",
+ "family": "analysis-extent",
+ "path": "other/emsr827/emsr827-analysis-extent",
+ "rows": 34,
+ "bbox": [
+  10.369714,
+  49.044821,
+  10.463159,
+  49.082037
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 16,
+  "imageFootprintA": 12,
+  "areaOfInterestA": 6
+ },
+ "source_files": [
+  "EMSR827_AOI01_GRA_MONIT01_v1.zip",
+  "EMSR827_AOI01_GRA_MONIT02_v1.zip",
+  "EMSR827_AOI01_GRA_MONIT03_v1.zip",
+  "EMSR827_AOI01_GRA_MONIT04_v1.zip",
+  "EMSR827_AOI01_GRA_MONIT05_v1.zip",
+  "EMSR827_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 16,
+   "imageFootprintA": 12,
+   "areaOfInterestA": 6
+  },
+  "product_type": {
+   "GRA": 34
+  },
+  "obj_type": {
+   "Not Analysed": 16,
+   "Image Footprint": 12,
+   "<null>": 6
+  },
+  "or_src_name": {
+   "WorldView-2": 17,
+   "WorldView-3": 7,
+   "<null>": 6,
+   "Pleiades Neo": 3,
+   "Legion": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:15Z"
+}

@@ -1,0 +1,240 @@
+{
+ "collection": "emsr712-observed-event",
+ "activation": "EMSR712",
+ "family": "observed-event",
+ "path": "flood/2023/emsr712/emsr712-observed-event",
+ "rows": 658912,
+ "bbox": [
+  7.238491,
+  51.287382,
+  11.440136,
+  53.256954
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "waterDepthA": 516025,
+  "maximumWaterExtentA": 61293,
+  "waterExtentA": 51591,
+  "observedEventA": 30003
+ },
+ "source_files": [
+  "EMSR712_AOI01_DEL_MONIT01_v2.zip",
+  "EMSR712_AOI01_DEL_MONIT02_v2.zip",
+  "EMSR712_AOI01_DEL_MONIT03_v2.zip",
+  "EMSR712_AOI01_DEL_MONIT04_v2.zip",
+  "EMSR712_AOI01_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI01_DEL_MONIT06_v2.zip",
+  "EMSR712_AOI01_DEL_MONIT07_v3.zip",
+  "EMSR712_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR712_AOI02_DEL_MONIT01_v3.zip",
+  "EMSR712_AOI02_DEL_MONIT02_v3.zip",
+  "EMSR712_AOI02_DEL_MONIT03_v2.zip",
+  "EMSR712_AOI02_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI02_DEL_MONIT06_v2.zip",
+  "EMSR712_AOI02_DEL_PRODUCT_v2.zip",
+  "EMSR712_AOI03_DEL_MONIT01_v2.zip",
+  "EMSR712_AOI03_DEL_MONIT02_v2.zip",
+  "EMSR712_AOI03_DEL_MONIT03_v2.zip",
+  "EMSR712_AOI03_DEL_MONIT04_v2.zip",
+  "EMSR712_AOI03_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI03_DEL_MONIT06_v3.zip",
+  "EMSR712_AOI03_DEL_MONIT07_v2.zip",
+  "EMSR712_AOI03_DEL_MONIT08_v2.zip",
+  "EMSR712_AOI03_DEL_PRODUCT_v2.zip",
+  "EMSR712_AOI04_DEL_MONIT01_v3.zip",
+  "EMSR712_AOI04_DEL_MONIT02_v3.zip",
+  "EMSR712_AOI04_DEL_MONIT03_v4.zip",
+  "EMSR712_AOI04_DEL_MONIT04_v3.zip",
+  "EMSR712_AOI04_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI04_DEL_MONIT06_v2.zip",
+  "EMSR712_AOI04_DEL_PRODUCT_v2.zip",
+  "EMSR712_AOI05_DEL_MONIT01_v2.zip",
+  "EMSR712_AOI05_DEL_MONIT02_v2.zip",
+  "EMSR712_AOI05_DEL_MONIT03_v3.zip",
+  "EMSR712_AOI05_DEL_MONIT04_v2.zip",
+  "EMSR712_AOI05_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI05_DEL_MONIT06_v2.zip",
+  "EMSR712_AOI05_DEL_MONIT07_v2.zip",
+  "EMSR712_AOI05_DEL_MONIT08_v2.zip",
+  "EMSR712_AOI05_DEL_PRODUCT_v2.zip",
+  "EMSR712_AOI06_DEL_MONIT01_v3.zip",
+  "EMSR712_AOI06_DEL_MONIT02_v3.zip",
+  "EMSR712_AOI06_DEL_MONIT03_v3.zip",
+  "EMSR712_AOI06_DEL_MONIT04_v4.zip",
+  "EMSR712_AOI06_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI06_DEL_MONIT06_v2.zip",
+  "EMSR712_AOI06_DEL_MONIT07_v2.zip",
+  "EMSR712_AOI06_DEL_PRODUCT_v3.zip",
+  "EMSR712_AOI07_DEL_MONIT01_v3.zip",
+  "EMSR712_AOI07_DEL_MONIT02_v3.zip",
+  "EMSR712_AOI07_DEL_MONIT03_v3.zip",
+  "EMSR712_AOI07_DEL_MONIT04_v2.zip",
+  "EMSR712_AOI07_DEL_MONIT05_v3.zip",
+  "EMSR712_AOI07_DEL_MONIT06_v3.zip",
+  "EMSR712_AOI07_DEL_PRODUCT_v3.zip",
+  "EMSR712_AOI08_DEL_MONIT01_v3.zip",
+  "EMSR712_AOI08_DEL_MONIT02_v2.zip",
+  "EMSR712_AOI08_DEL_MONIT03_v3.zip",
+  "EMSR712_AOI08_DEL_MONIT04_v2.zip",
+  "EMSR712_AOI08_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI08_DEL_MONIT06_v2.zip",
+  "EMSR712_AOI08_DEL_MONIT07_v2.zip",
+  "EMSR712_AOI08_DEL_PRODUCT_v3.zip",
+  "EMSR712_AOI09_DEL_MONIT01_v2.zip",
+  "EMSR712_AOI09_DEL_MONIT02_v3.zip",
+  "EMSR712_AOI09_DEL_MONIT03_v3.zip",
+  "EMSR712_AOI09_DEL_MONIT04_v3.zip",
+  "EMSR712_AOI09_DEL_MONIT05_v2.zip",
+  "EMSR712_AOI09_DEL_PRODUCT_v2.zip",
+  "EMSR712_AOI10_DEL_MONIT01_v3.zip",
+  "EMSR712_AOI10_DEL_MONIT03_v2.zip",
+  "EMSR712_AOI10_DEL_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "waterDepthA": 516025,
+   "maximumWaterExtentA": 61293,
+   "waterExtentA": 51591,
+   "observedEventA": 30003
+  },
+  "product_type": {
+   "DEL": 658912
+  },
+  "event_type": {
+   "<null>": 628909,
+   "5-Flood": 30003
+  },
+  "obj_desc": {
+   "Water Depth": 516025,
+   "Maximum Water Extent": 61293,
+   "Water Extent": 51591,
+   "Riverine flood": 29497,
+   "Flash flood": 506
+  },
+  "notation": {
+   "<null>": 516025,
+   "Not Applicable": 112297,
+   "Flooded area": 30003,
+   "Not Analyzed": 586,
+   "997": 1
+  },
+  "det_method": {
+   "Semi-automatic extraction": 657703,
+   "Automatic extraction": 1209
+  },
+  "dmg_src_name": {
+   "Not Applicable": 628909,
+   "Sentinel-1": 14910,
+   "PAZ-1": 7071,
+   "COSMO-SkyMed": 6634,
+   "RADARSAT-2": 1388
+  },
+  "value": {
+   "0.15 - 0.50": 268028,
+   "<null>": 142887,
+   "0.50 - 1.00": 134607,
+   "1.00 - 2.00": 94025,
+   "2.00 - 4.00": 18621,
+   "4.00 - 6.00": 744
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:39:19Z"
+}

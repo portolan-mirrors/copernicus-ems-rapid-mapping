@@ -1,0 +1,54 @@
+{
+ "code": "EMSR670",
+ "name": "Wildfire in eastern Germany",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 27 June 2023 at 11:00 CEST, a fast spreading wildfire affecting an area of about 150 hectares in eastern Germany, has been reported.\r\nThe area is known to be contaminated by ammunitions. Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation, fire\r\nextent monitoring and damage assessment emergency mapping",
+ "activator": "Germany|Gemeinsames Melde- und Lagezentrum von Bund und Landern (GMLZ)",
+ "eventTime": "2023-06-27T11:00:00",
+ "activationTime": "2023-06-28T15:49:00",
+ "lastUpdate": "2023-11-28T09:53:09.841415",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Germany"
+ ],
+ "centroid": "POINT (13.626328 51.176671)",
+ "extent": "POLYGON ((13.265345 51.356518, 13.265345 51.398339, 13.337809 51.398339, 13.337809 51.356518, 13.265345 51.356518))",
+ "reportLink": "https://storymaps.arcgis.com/stories/f11806ad02a44af0bd8cb774120cc825",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": null,
+ "aois": [
+  {
+   "number": 1,
+   "name": "Gorischheide",
+   "extent": "POLYGON ((13.337809 51.356893, 13.265345 51.356518, 13.266535 51.398267, 13.337101 51.398339, 13.337663 51.365459, 13.337662672739661 51.36545893168361, 13.337809 51.356893))",
+   "products": [
+    {
+     "id": 135,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "e2b48496-29f4-4740-a93b-c28a97ab946a",
+      "number": 1,
+      "reason": "The Authorised User required to close the activation, because the wildfire is not active anymore.",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    }
+   ]
+  }
+ ]
+}

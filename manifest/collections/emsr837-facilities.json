@@ -1,0 +1,229 @@
+{
+ "collection": "emsr837-facilities",
+ "activation": "EMSR837",
+ "family": "facilities",
+ "path": "wildfire/2025/emsr837/emsr837-facilities",
+ "rows": 303,
+ "bbox": [
+  -7.659143,
+  38.27831,
+  -4.350055,
+  43.159933
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "facilitiesL": 155,
+  "facilitiesP": 81,
+  "facilitiesA": 67
+ },
+ "source_files": [
+  "EMSR837_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI02_GRA_MONIT01_v2.zip",
+  "EMSR837_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI04_GRA_MONIT01_v1.zip",
+  "EMSR837_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI05_GRA_PRODUCT_v3.zip",
+  "EMSR837_AOI06_GRA_PRODUCT_v3.zip",
+  "EMSR837_AOI07_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI12_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI13_GRA_MONIT01_v1.zip",
+  "EMSR837_AOI13_GRA_PRODUCT_v2.zip",
+  "EMSR837_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI16_GRA_PRODUCT_v2.zip",
+  "EMSR837_AOI17_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "facilitiesL": 155,
+   "facilitiesP": 81,
+   "facilitiesA": 67
+  },
+  "product_type": {
+   "GRA": 303
+  },
+  "notation": {
+   "Not Applicable": 303
+  },
+  "det_method": {
+   "Photo-interpretation": 263,
+   "Not Applicable": 22,
+   "Semi-automatic extraction": 18
+  },
+  "damage_gra": {
+   "Possibly damaged": 300,
+   "Damaged": 3
+  },
+  "obj_type": {
+   "22-Pipelines, Communication and Electricity Lines": 148,
+   "23-Complex Constructions on Industrial Sites": 118,
+   "215-Harbours, waterways, dams and other waterworks": 20,
+   "24-Other Civil Engineering Works": 17
+  },
+  "info": {
+   "2224-Local electricity and telecommunication cables": 78,
+   "2302-Power plant constructions": 66,
+   "2214-Long-distance electricity lines": 58,
+   "2301-Constructions for mining or extraction": 36,
+   "2152-Dams": 19,
+   "23024-Power plant constructionsÂ Wind": 14,
+   "221-Long-distance pipelines, communication and electricity lines": 12,
+   "2411-Sports grounds": 7,
+   "241-Sport and recreation constructions": 3,
+   "2412-Other sport and recreation constructions": 3,
+   "242-Other civil engineering works not elsewhere classified": 3,
+   "23022-Power plant constructionsÂ Solar": 2,
+   "2420-Dump site": 1,
+   "21512-Settling Basin": 1
+  },
+  "dmg_src_name": {
+   "WorldView-2": 105,
+   "GeoEye-1": 96,
+   "SPOT-6-7": 42,
+   "Legion": 29,
+   "WorldView-3": 23,
+   "GeoSat-2": 8
+  },
+  "or_src_name": {
+   "Open Street Map": 220,
+   "WorldView-2": 64,
+   "ESRI World Imagery": 15,
+   "SPOT-6-7": 4
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:09:32Z"
+}

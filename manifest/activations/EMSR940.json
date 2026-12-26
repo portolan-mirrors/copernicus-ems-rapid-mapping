@@ -1,0 +1,424 @@
+{
+ "code": "EMSR940",
+ "name": "Flood in Maldives",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "reason": "On 10 December 2026, a flood was reported to have affected the Maldives due to Cyclone KAANI. The event was ongoing and spreading, with further damage expected and potential impacts on inhabited islands and critical infrastructure. Copernicus EMS Rapid Mapping was requested to provide emergency mapping for flood extent and damage assessment.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2026-12-10T00:00:00",
+ "activationTime": "2026-12-12T12:58:00",
+ "lastUpdate": "2026-12-16T18:12:51.877837",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "TC1001355",
+ "continent": "Asia",
+ "countries": [
+  "Maldives"
+ ],
+ "centroid": "POINT (73.22560241262677 2.283552857445973)",
+ "extent": "POLYGON ((72.899432 1.770963, 72.899432 2.566128, 73.596714 2.566128, 73.596714 1.770963, 72.899432 1.770963))",
+ "reportLink": "https://storymaps.arcgis.com/stories/d9e6cf56fddf418b965ea5cd6f8cdb90",
+ "charterNumber": "1062",
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 0.5,
+  "max_extent": 30,
+  "Population [No.]": 30,
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Maabaidhoo",
+   "extent": "POLYGON ((73.557634 2.133805, 73.58373 2.142923, 73.596714 2.129831, 73.579479 2.105572, 73.564017 2.095228, 73.551543 2.076025, 73.546657 2.052767, 73.544941 2.029902, 73.548169 2.002029, 73.548449 1.987645, 73.543619 1.980503, 73.528668 1.981425, 73.523259 2.001504, 73.518786 2.031844, 73.520702 2.068181, 73.514427 2.113487, 73.527405 2.126327, 73.557634 2.133805))",
+   "products": [
+    {
+     "id": 3025,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "33493de0-5e42-4c56-9ce3-5bb422b4beee",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T13:07:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-12-14T05:33:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Fonadhoo",
+   "extent": "POLYGON ((73.564187 1.946163, 73.555194 1.902326, 73.541405 1.863806, 73.526432 1.837099, 73.507439 1.819026, 73.490713 1.807574, 73.468083 1.805032, 73.451183 1.809106, 73.437942 1.811565, 73.428541 1.830914, 73.454654 1.840907, 73.485379 1.842815, 73.501984 1.858952, 73.514808 1.883863, 73.52453 1.912068, 73.528841 1.94293, 73.548127 1.95308, 73.564187 1.946163))",
+   "products": [
+    {
+     "id": 2992,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-12-13T02:06:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR940/AOI02/DEL_PRODUCT/EMSR940_AOI02_DEL_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "745602a8-7af6-494e-8298-92c9eee8b835",
+      "number": 3,
+      "reason": "Correction of crisis information because it is hardly visible in the ready-to-print map",
+      "deliveryTime": "2026-12-16T09:19:56.745040",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 1281,
+        "affected": 2
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 7838.9,
+        "affected": 27.5
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 10.8,
+        "affected": 0.7
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 22.7
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 4.8
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 6.7,
+        "affected": 0.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 70.3,
+        "affected": 0.2
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 17.5,
+        "affected": 0.1
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 1.4,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 7100
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 27.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR940_AOI02_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR940_AOI02_DEL_PRODUCT_modelledEventA_v1_VT",
+      "EMSR940_AOI02_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-12-11T05:22:00"
+      }
+     ]
+    },
+    {
+     "id": 3023,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "e404ba1c-dce8-400f-bb56-3e148af77de1",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T13:16:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-12-14T05:33:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Maamendhoo",
+   "extent": "POLYGON ((73.232952 1.908336, 73.25567 1.906132, 73.269392 1.866159, 73.2864 1.836937, 73.316353 1.815534, 73.353927 1.805862, 73.38738 1.837556, 73.413873 1.83635, 73.424559 1.816015, 73.416811 1.795351, 73.403836 1.781255, 73.3776 1.770963, 73.34005 1.773862, 73.306056 1.779587, 73.277579 1.800004, 73.246507 1.833282, 73.228987 1.867645, 73.232952 1.908336))",
+   "products": [
+    {
+     "id": 3022,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "d56b5603-07a4-4cf9-b700-e0d5f25ac937",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T12:37:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2026-12-14T05:26:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Hirilandhoo",
+   "extent": "POLYGON ((72.948641 2.250493, 72.920616 2.266787, 72.899432 2.316573, 72.910535 2.343631, 72.928112 2.33066, 72.965551 2.329645, 72.971176 2.319053, 72.970106 2.30072, 72.968962 2.283049, 72.969128 2.272616, 72.948641 2.250493))",
+   "products": [
+    {
+     "id": 3024,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "aef45106-d777-44f3-a0d0-614ff954abda",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T16:27:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2026-12-14T05:26:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Veymandoo",
+   "extent": "POLYGON ((73.042003 2.184999, 73.079039 2.192189, 73.106182 2.208771, 73.127678 2.210466, 73.165662 2.225045, 73.164558 2.20499, 73.151883 2.196064, 73.116013 2.182324, 73.094651 2.169729, 73.064561 2.157848, 73.043067 2.155976, 73.017606 2.156909, 73.007242 2.170859, 73.015817 2.1882, 73.042003 2.184999))",
+   "products": [
+    {
+     "id": 3026,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "442cebff-a6f5-4eb5-842c-b752e7368a11",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T13:35:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-12-14T05:34:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Gaadhiffushi",
+   "extent": "POLYGON ((73.354969 2.372229, 73.37405 2.360236, 73.351487 2.342063, 73.33977 2.331906, 73.325857 2.318488, 73.304446 2.301506, 73.285638 2.28918, 73.267563 2.278852, 73.248527 2.269161, 73.233017 2.259551, 73.224094 2.252235, 73.214444 2.243982, 73.200817 2.251054, 73.209317 2.263189, 73.248209 2.289828, 73.275117 2.307605, 73.302321 2.324281, 73.323247 2.336768, 73.332616 2.351383, 73.354969 2.372229))",
+   "products": [
+    {
+     "id": 2996,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "ba5487fc-4d71-45ec-8888-132e0556b612",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T15:28:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "TerraSAR-X",
+       "acquisitionTime": "2026-12-14T01:04:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Vilufushi",
+   "extent": "POLYGON ((73.304212 2.486404, 73.302849 2.495034, 73.290737 2.50035, 73.273329 2.498446, 73.259985 2.49759, 73.251942 2.495445, 73.242458 2.4959, 73.237873 2.501751, 73.227745 2.507823, 73.22899 2.527734, 73.248948 2.516726, 73.267316 2.514708, 73.28947 2.517781, 73.311716 2.52212, 73.321881 2.509807, 73.324664 2.494172, 73.319366 2.485788, 73.304212 2.486404))",
+   "products": [
+    {
+     "id": 3004,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "6666ab7b-c4e2-4c0d-a1ae-ba9ebbb6e73f",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T15:33:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "TerraSAR-X",
+       "acquisitionTime": "2026-12-14T01:04:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "name": "Buruni",
+   "extent": "POLYGON ((73.133847 2.563567, 73.150249 2.558967, 73.174043 2.549847, 73.187633 2.542954, 73.180154 2.531802, 73.166721 2.532229, 73.150709 2.53489, 73.137924 2.539034, 73.115855 2.551259, 73.104634 2.550542, 73.09198 2.549633, 73.092387 2.565719, 73.107029 2.566128, 73.133847 2.563567))",
+   "products": [
+    {
+     "id": 3008,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "c0ba844e-cb29-486c-aab3-7071c41baede",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-12-14T16:24:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "ICEYE",
+       "acquisitionTime": "2026-12-14T05:24:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

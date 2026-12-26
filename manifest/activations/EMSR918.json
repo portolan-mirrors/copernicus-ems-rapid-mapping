@@ -1,0 +1,161 @@
+{
+ "code": "EMSR918",
+ "name": "Wildfire in Central Macedonia, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On 13 August 2026 at 12:00 CET, a wildfire started in the Chalkidiki Regional Unit of the Central Macedonia Region, Greece, near the village of Siviri. The residents of Siviri and Fourka were evacuated, while more than 170 firefighters and 15 aerial assets were involved in suppression operations, supported by municipal machinery and volunteer organisations. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation, fire extent and damage assessment emergency mapping.",
+ "activator": "Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection",
+ "eventTime": "2026-08-13T09:00:00",
+ "activationTime": "2026-08-13T15:53:00",
+ "lastUpdate": "2026-08-17T10:22:33.836103",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (23.439132100669074 40.01889964976502)",
+ "extent": "POLYGON ((23.331828 39.953501, 23.331828 40.073235, 23.549004 40.073235, 23.549004 39.953501, 23.331828 39.953501))",
+ "reportLink": "https://storymaps.arcgis.com/stories/05671c4b136e475e823f17aff1e2cb28",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 3,
+  "max_extent": 250,
+  "Population [No.]": 50,
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Siviri",
+   "extent": "POLYGON ((23.331828 40.066373, 23.457782 40.073235, 23.549004 40.010535, 23.409975 39.953501, 23.331828 40.066373))",
+   "products": [
+    {
+     "id": 2773,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-08-15T00:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR918/AOI01/DEL_PRODUCT/EMSR918_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "c5844f73-b691-4980-9a19-4be781b47ffe",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-15T02:46:26.680298",
+      "lastUpdateTime": "2026-08-15T02:49:38",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2041.2,
+        "affected": 0.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 3376.7,
+        "affected": 24.4
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2350.3,
+        "affected": 0.4
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 2498.5,
+        "affected": 64.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 2764.9,
+        "affected": 159.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 248.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 339.7,
+        "affected": 2.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 190.2,
+        "affected": 0.7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 6400,
+        "affected": 50
+       }
+      }
+     },
+     "layers": [
+      "EMSR918_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR918_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-08-14T15:56:00"
+      }
+     ]
+    },
+    {
+     "id": 2779,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "da98da67-2075-4619-b73e-7b5d0daba585",
+      "number": 1,
+      "reason": "Because of no change of situation detected",
+      "deliveryTime": "2026-08-15T20:31:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-08-15T04:36:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

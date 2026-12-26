@@ -1,0 +1,233 @@
+{
+ "collection": "emsr798-analysis-extent",
+ "activation": "EMSR798",
+ "family": "analysis-extent",
+ "path": "earthquake/emsr798/emsr798-analysis-extent",
+ "rows": 524,
+ "bbox": [
+  95.167094,
+  -0.026619,
+  97.205636,
+  23.79024
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 259,
+  "imageFootprintA": 183,
+  "areaOfInterestA": 82
+ },
+ "source_files": [
+  "EMSR798_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI03_GRA_PRODUCT_v3.zip",
+  "EMSR798_AOI04_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI05_GRA_PRODUCT_v3.zip",
+  "EMSR798_AOI06_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI07_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI09_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI10_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI12_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI15_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI16_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI17_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI18_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI19_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI25_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI26_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI28_DEL_PRODUCT_v2.zip",
+  "EMSR798_AOI29_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI30_REF_PRODUCT_v2.zip",
+  "EMSR798_AOI31_GRA_MONIT01_v1.zip",
+  "EMSR798_AOI31_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI31_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI32_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI32_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI33_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI33_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI34_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI34_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI35_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI35_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI36_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI36_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI37_GRA_MONIT01_v1.zip",
+  "EMSR798_AOI37_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI37_REF_PRODUCT_v2.zip",
+  "EMSR798_AOI38_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI38_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI39_GRA_MONIT01_v1.zip",
+  "EMSR798_AOI39_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI39_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI40_GRA_MONIT01_v2.zip",
+  "EMSR798_AOI40_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI40_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI41_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI42_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI43_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI43_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI44_GRA_PRODUCT_v3.zip",
+  "EMSR798_AOI44_REF_PRODUCT_v2.zip",
+  "EMSR798_AOI45_GRA_MONIT01_v1.zip",
+  "EMSR798_AOI45_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI45_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI46_GRA_MONIT01_v1.zip",
+  "EMSR798_AOI46_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI46_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI47_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI47_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI48_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI49_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI49_REF_PRODUCT_v2.zip",
+  "EMSR798_AOI50_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI50_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI51_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI51_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI52_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI52_REF_PRODUCT_v2.zip",
+  "EMSR798_AOI53_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI53_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI54_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI54_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI55_GRA_PRODUCT_v2.zip",
+  "EMSR798_AOI55_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI56_GRA_MONIT01_v1.zip",
+  "EMSR798_AOI56_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI56_REF_PRODUCT_v1.zip",
+  "EMSR798_AOI57_GRA_PRODUCT_v1.zip",
+  "EMSR798_AOI57_REF_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 259,
+   "imageFootprintA": 183,
+   "areaOfInterestA": 82
+  },
+  "product_type": {
+   "GRA": 457,
+   "REF": 64,
+   "DEL": 3
+  },
+  "obj_type": {
+   "Not Analysed": 272,
+   "Image Footprint": 159,
+   "<null>": 82,
+   "Not Analysed - No data": 11
+  },
+  "or_src_name": {
+   "Pleiades-1A-1B": 218,
+   "<null>": 82,
+   "Pleiades Neo": 63,
+   "WorldView-3": 59,
+   "WorldView-2": 36,
+   "GeoEye-1": 30,
+   "Not Applicable": 21,
+   "SPOT-6-7": 6,
+   "ESRI World Imagery": 5,
+   "PlanetScope": 3,
+   "Sentinel-2": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:23Z"
+}

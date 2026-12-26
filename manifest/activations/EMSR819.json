@@ -1,0 +1,162 @@
+{
+ "code": "EMSR819",
+ "name": "Wildfire in Evia Island, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 26 July 2025 at 16:41(CET), a wildfire is reported to have affected the area near the village Pisonas, in Evia Island, Greece. The fire expanded rapidly; residents of Afrati and Dokos had to be evacuated, and a 112 cell-broadcasting message was sent for this purpose. Ground forces and aerial means are used for fire suppression, assisted by municipality vehicles and volunteer organizations.\r\nCopernicus EMS Rapid Mapping is requested to provide initial rough estimation and fire extent emergency mapping.",
+ "activator": "Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection",
+ "eventTime": "2025-07-26T14:41:00",
+ "activationTime": "2025-07-26T17:55:00",
+ "lastUpdate": "2025-07-29T09:17:46.229532",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (23.695278 38.50855)",
+ "extent": "POLYGON ((23.637112 38.392272, 23.637112 38.576291, 23.76845 38.576291, 23.76845 38.392272, 23.637112 38.392272))",
+ "reportLink": "https://storymaps.arcgis.com/stories/eba99609ae954eef86e255b671647500",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 43.3,
+  "max_extent": 1281.1,
+  "Built-up [ha]": 22.5,
+  "Population [No.]": 250,
+  "Event Extent [ha]": 1281.1
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Pissonas",
+   "extent": "POLYGON ((23.648984 38.576291, 23.73941 38.5635, 23.75766 38.528963, 23.76845 38.491767, 23.766734 38.445186, 23.765026 38.392272, 23.736391 38.396798, 23.704606 38.408563, 23.669306 38.396829, 23.642885 38.397532, 23.637112 38.407267, 23.641007 38.442914, 23.654569 38.466605, 23.645134 38.490373, 23.642329 38.50761, 23.650516 38.523019, 23.651138 38.534175, 23.646198 38.542683, 23.646081 38.565292, 23.648984 38.576291))",
+   "products": [
+    {
+     "id": 1713,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-07-27T17:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR819/AOI01/DEL_PRODUCT/EMSR819_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "1f10f376-6541-43c2-871d-6ac7b9a5b2d0",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-07-27T20:51:34.764259",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Sports halls": {
+        "unit": "ha",
+        "total": 15.4,
+        "affected": 8.6
+       },
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 156.0,
+        "affected": 13.9
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1335.8,
+        "affected": 54.3
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 1148.6,
+        "affected": 29.6
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2208.8,
+        "affected": 59.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 5669.7,
+        "affected": 74.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 215.1,
+        "affected": 12.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 8236.8,
+        "affected": 1051.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1281.1
+       }
+      },
+      "Facilities": {
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 86.2,
+        "affected": 24.0
+       },
+       "Other civil engineering works not elsewhere classified": {
+        "unit": "ha",
+        "total": 45.6,
+        "affected": 0.2
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 50.7,
+        "affected": 2.6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 586.3,
+        "affected": 32.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 440.4,
+        "affected": 9.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 36.1,
+        "affected": 1.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 19000,
+        "affected": 250
+       }
+      }
+     },
+     "layers": [
+      "EMSR819_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2025-07-27T09:19:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

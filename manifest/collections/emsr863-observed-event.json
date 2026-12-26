@@ -1,0 +1,141 @@
+{
+ "collection": "emsr863-observed-event",
+ "activation": "EMSR863",
+ "family": "observed-event",
+ "path": "storm/2026/emsr863/emsr863-observed-event",
+ "rows": 1759,
+ "bbox": [
+  46.707683,
+  -19.31324,
+  48.962063,
+  -16.451776
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 1759
+ },
+ "source_files": [
+  "EMSR863_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR863_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR863_AOI20_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 1759
+  },
+  "product_type": {
+   "GRA": 1759
+  },
+  "event_type": {
+   "5-Flood": 1759
+  },
+  "obj_desc": {
+   "Riverine flood": 1759
+  },
+  "notation": {
+   "Flooded area": 1615,
+   "Flood trace": 144
+  },
+  "det_method": {
+   "Semi-automatic extraction": 1737,
+   "Photo-interpretation": 22
+  },
+  "dmg_src_name": {
+   "Legion": 1759
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:25Z"
+}

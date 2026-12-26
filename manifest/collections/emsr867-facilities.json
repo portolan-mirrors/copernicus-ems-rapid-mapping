@@ -1,0 +1,180 @@
+{
+ "collection": "emsr867-facilities",
+ "activation": "EMSR867",
+ "family": "facilities",
+ "path": "storm/2026/emsr867/emsr867-facilities",
+ "rows": 4,
+ "bbox": [
+  49.40542,
+  -18.153821,
+  49.407851,
+  -18.150337
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "facilitiesA": 4
+ },
+ "source_files": [
+  "EMSR867_AOI01_GRA_PRODUCT_v3.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "facilitiesA": 4
+  },
+  "product_type": {
+   "GRA": 4
+  },
+  "notation": {
+   "Not Applicable": 4
+  },
+  "det_method": {
+   "Photo-interpretation": 4
+  },
+  "damage_gra": {
+   "Possibly damaged": 4
+  },
+  "obj_type": {
+   "24-Other Civil Engineering Works": 4
+  },
+  "info": {
+   "2411-Sports grounds": 3,
+   "2412-Other sport and recreation constructions": 1
+  },
+  "dmg_src_name": {
+   "Legion": 4
+  },
+  "or_src_name": {
+   "Open Street Map": 4
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:28Z"
+}

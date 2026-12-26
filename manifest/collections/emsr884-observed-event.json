@@ -1,0 +1,138 @@
+{
+ "collection": "emsr884-observed-event",
+ "activation": "EMSR884",
+ "family": "observed-event",
+ "path": "earthquake/emsr884/emsr884-observed-event",
+ "rows": 615,
+ "bbox": [
+  -69.165602,
+  9.790538,
+  -66.255586,
+  10.805895
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "groundMovementA": 615
+ },
+ "source_files": [
+  "EMSR884_AOI00_GRM_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "groundMovementA": 615
+  },
+  "product_type": {
+   "GRM": 615
+  },
+  "obj_desc": {
+   "LOS Displacement": 615
+  },
+  "det_method": {
+   "Automatic extraction": 615
+  },
+  "dmg_src_name": {
+   "Not Applicable": 615
+  },
+  "value": {
+   "0.05 to 0.1": 189,
+   "0.1 to 0.2": 131,
+   "0 to 0.05": 105,
+   "-0.05 to 0": 86,
+   "0.2 to 0.5": 64,
+   "-0.1 to -0.05": 28,
+   "-0.2 to -0.1": 9,
+   "-0.5 to -0.2": 2,
+   "Above 0.5": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:10:31Z"
+}

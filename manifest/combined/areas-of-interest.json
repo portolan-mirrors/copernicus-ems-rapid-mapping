@@ -1,0 +1,189 @@
+{
+ "collection": "areas-of-interest",
+ "family": "analysis-extent",
+ "path": "combined/areas-of-interest",
+ "rows": 2061,
+ "activations": 257,
+ "bbox": [
+  -100.113005,
+  -38.862174,
+  168.848249,
+  69.987249
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "category",
+   "type": "large_string"
+  },
+  {
+   "name": "subcategory",
+   "type": "large_string"
+  },
+  {
+   "name": "countries",
+   "type": "list<element: string>"
+  },
+  {
+   "name": "activation_name",
+   "type": "large_string"
+  },
+  {
+   "name": "event_time",
+   "type": "timestamp[ns, tz=UTC]"
+  },
+  {
+   "name": "activation_time",
+   "type": "timestamp[ns, tz=UTC]"
+  },
+  {
+   "name": "activation_year",
+   "type": "int64"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "AREA_KM2",
+   "type": "large_string"
+  },
+  {
+   "name": "Area_km2",
+   "type": "large_string"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "areaOfInterestA": 2061
+ },
+ "profiles": {
+  "source_layer": {
+   "areaOfInterestA": 2061
+  },
+  "product_type": {
+   "DEL": 1320,
+   "GRA": 602,
+   "FEP": 88,
+   "REF": 50,
+   "GRM": 1
+  },
+  "obj_type": {
+   "<null>": 2061
+  },
+  "or_src_name": {
+   "<null>": 2061
+  },
+  "category": {
+   "Flood": 908,
+   "Wildfire": 787,
+   "Storm": 186,
+   "Earthquake": 142,
+   "Other": 30,
+   "Mass movement": 5,
+   "Volcanic activity": 2,
+   "Industrial accident": 1
+  }
+ },
+ "first_activation": "2023-03-24 12:39:00+00:00",
+ "last_activation": "2026-12-12 12:58:00+00:00",
+ "built": "2026-12-26T02:29:26Z"
+}

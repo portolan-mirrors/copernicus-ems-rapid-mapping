@@ -1,0 +1,2069 @@
+{
+ "code": "EMSR717",
+ "name": "Wildfires in Mexico",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 6 April 2024, 71 wildfires are reported as active in 19 states of the Mexican Republic, out of which 20 fires are within protected natural areas. Some states such as Oaxaca and Chiapas have been seriously affected, with more than 15 000 hectares burnt. The reason for this request is that in Oaxaca the active fire is located in a natural reserve of great biological importance for the country. The event is on-going and spreading with damage expected to affect forests and infrastructures in the areas of \"Benito Juárez\" and \"La Ciruela\" (in the municipalities of San Miguel Chimalapa and Santa María Chimalapa in the state of Oaxaca). Copernicus EMS Rapid Mapping is requested to provide initial rough estimation and wildfire extent emergency mapping.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2024-03-28T09:00:00",
+ "activationTime": "2024-04-06T05:05:00",
+ "lastUpdate": "2024-06-28T07:54:27.614357",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "North America",
+ "countries": [
+  "Mexico"
+ ],
+ "centroid": "POINT (-94.340286 16.637617)",
+ "extent": "POLYGON ((-94.635287 16.38016, -94.635287 16.889805, -93.986521 16.889805, -93.986521 16.38016, -94.635287 16.38016))",
+ "reportLink": "https://storymaps.arcgis.com/stories/3d8fc7aed93242a19fd5601f59380b2a",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 0,
+  "max_extent": 42222.6,
+  "Built-up [No.]": 10,
+  "Population [No.]": 6900
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Benito Juarez",
+   "extent": "POLYGON ((-94.263106 16.653261, -94.263442 16.889805, -94.229393 16.889639, -94.02663 16.888647, -93.988203 16.888459, -93.986521 16.651579, -94.263106 16.653261))",
+   "products": [
+    {
+     "id": 646,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-07T03:40:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_PRODUCT/EMSR717_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "6662fd10-0f65-4869-80df-56ba4c21cd6d",
+      "number": 2,
+      "reason": "Correction of the observed event layer attributes",
+      "deliveryTime": "2024-04-09T06:30:59",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.7,
+        "affected": 15216.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 22.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 15249.6
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 25.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4100
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_PRODUCT_observedEventA_v2_VT",
+      "EMSR717_AOI01_DEL_PRODUCT_observedEventP_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-04-06T16:58:00"
+      }
+     ]
+    },
+    {
+     "id": 649,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-08T06:55:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT01/EMSR717_AOI01_DEL_MONIT01_v2.zip",
+     "version": {
+      "uuid": "f37ea691-8711-4fe1-b79b-74b90724547b",
+      "number": 2,
+      "reason": "Correction of the observed event layer attributes",
+      "deliveryTime": "2024-04-09T06:31:39",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 15369.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 15404.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 25.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4100
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT01_observedEventA_v2_VT",
+      "EMSR717_AOI01_DEL_MONIT01_observedEventP_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-04-07T16:50:00"
+      }
+     ]
+    },
+    {
+     "id": 652,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-09T05:25:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT02/EMSR717_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "b4cfc538-515f-45e5-8ddb-40bb58696e22",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-09T01:55:55.236415",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 15717.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 15752.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 13
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 26.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4200
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT02_observedEventA_v1_VT",
+      "EMSR717_AOI01_DEL_MONIT02_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-04-08T16:42:00"
+      }
+     ]
+    },
+    {
+     "id": 653,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-10T07:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT03/EMSR717_AOI01_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "b4323c8c-cec5-48f9-9ca0-a05945c38a2c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-10T04:48:19.697249",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 15878.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 15913.6
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 16
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 25.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4300
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT03_observedEventA_v1_VT",
+      "EMSR717_AOI01_DEL_MONIT03_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-04-09T16:35:00"
+      }
+     ]
+    },
+    {
+     "id": 655,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-11T01:40:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT04/EMSR717_AOI01_DEL_MONIT04_v1.zip",
+     "version": {
+      "uuid": "734f5c5c-543d-47fd-9882-7a4ac3afad32",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-10T21:32:12.923914",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 16246.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 16281.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 10
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 28.0
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4400
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT04_observedEventA_v1_VT",
+      "EMSR717_AOI01_DEL_MONIT04_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-04-10T16:52:00"
+      }
+     ]
+    },
+    {
+     "id": 656,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-12T03:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT05/EMSR717_AOI01_DEL_MONIT05_v1.zip",
+     "version": {
+      "uuid": "26daf8c1-a313-45ea-aa43-7bc64b8170be",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-11T23:28:18.743325",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 16620.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 16655.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 11
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 28.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4400
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT05_observedEventA_v1_VT",
+      "EMSR717_AOI01_DEL_MONIT05_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2024-04-11T16:40:00"
+      }
+     ]
+    },
+    {
+     "id": 658,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-13T01:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT06/EMSR717_AOI01_DEL_MONIT06_v1.zip",
+     "version": {
+      "uuid": "536c50a3-dc36-4858-8327-9f4f96b80ccc",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-12T23:24:37.109476",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 16654.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 16689.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 28.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4500
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT06_observedEventA_v1_VT",
+      "EMSR717_AOI01_DEL_MONIT06_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-04-12T16:24:00"
+      }
+     ]
+    },
+    {
+     "id": 662,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 7,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-16T02:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT07/EMSR717_AOI01_DEL_MONIT07_v2.zip",
+     "version": {
+      "uuid": "bfedc698-9aef-4530-9fe7-67990957ecb8",
+      "number": 2,
+      "reason": "the delivery folder by deleting the extra files",
+      "deliveryTime": "2024-04-16T20:08:11",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 16656.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 16691.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 28.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4500
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT07_observedEventA_v1_VT",
+      "EMSR717_AOI01_DEL_MONIT07_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-04-15T16:39:00"
+      }
+     ]
+    },
+    {
+     "id": 666,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 8,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-17T02:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT08/EMSR717_AOI01_DEL_MONIT08_v1.zip",
+     "version": {
+      "uuid": "b4c1fa79-2d8e-4a0d-96f0-9d980e678336",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-17T00:05:20.307638",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 16825.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 10.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 16860.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 28.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4500
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT08_observedEventA_v1_VT",
+      "EMSR717_AOI01_DEL_MONIT08_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-04-16T17:08:00"
+      }
+     ]
+    },
+    {
+     "id": 672,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 9,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-18T02:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/DEL_MONIT09/EMSR717_AOI01_DEL_MONIT09_v1.zip",
+     "version": {
+      "uuid": "2d7466fd-1fe6-4d86-a590-fd65b6b7fbf0",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-18T01:53:10.812951",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 16975.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 11.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 17011.6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 106.7,
+        "affected": 32.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4500
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_DEL_MONIT09_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-04-17T17:09:00"
+      }
+     ]
+    },
+    {
+     "id": 673,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-19T03:52:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI01/GRA_PRODUCT/EMSR717_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "9e07c9c1-8bf4-477d-97fb-01c871f35393",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-18T22:15:08.086137",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 6,
+        "affected": 6
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 76537.6,
+        "affected": 17017.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 336.0,
+        "affected": 11.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 145.1,
+        "affected": 24.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 17053.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 21000,
+        "affected": 4600
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR717_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR717_AOI01_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-04-18T16:38:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "La Ciruela",
+   "extent": "POLYGON ((-94.621497 16.792258, -94.3614 16.792258, -94.36137668770849 16.775103473891654, -94.34078 16.775077, -94.339995 16.592663, -94.244058 16.580277, -94.24125329878473 16.542009676440085, -94.211356 16.541941, -94.192494 16.474394, -94.192147 16.393925, -94.31634280040511 16.40170934650479, -94.31275 16.38016, -94.406949 16.384171, -94.46362437603035 16.410940663624203, -94.629956 16.421366, -94.635287 16.77028, -94.62153377826023 16.77069234375249, -94.621497 16.792258))",
+   "products": [
+    {
+     "id": 647,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-04-07T02:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_PRODUCT/EMSR717_AOI02_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "04cd8f79-80b6-478b-bfa4-940acf7afe7b",
+      "number": 2,
+      "reason": "Correction of Estimated population info",
+      "deliveryTime": "2024-04-08T18:26:49.624370",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 49148.1,
+        "affected": 6588.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 6088.3,
+        "affected": 281.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1181.8,
+        "affected": 174.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 7044.6
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 40
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 7800,
+        "affected": 600
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_PRODUCT_observedEventA_v2_VT",
+      "EMSR717_AOI02_DEL_PRODUCT_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-04-06T16:59:00"
+      }
+     ]
+    },
+    {
+     "id": 648,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-06T09:58:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/FEP_PRODUCT/EMSR717_AOI02_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "45b11892-4ebe-4931-9f62-6422d5e41451",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-06T13:30:04.851068",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR717_AOI02_FEP_PRODUCT_observedEventA_v1_VT",
+      "EMSR717_AOI02_FEP_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-3",
+       "acquisitionTime": "2024-04-05T16:24:00"
+      }
+     ]
+    },
+    {
+     "id": 650,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-04-08T03:20:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT01/EMSR717_AOI02_DEL_MONIT01_v2.zip",
+     "version": {
+      "uuid": "1d34eab3-e4b4-4cfc-b18f-53e132f72ea7",
+      "number": 2,
+      "reason": "Correction of the observed event layer attributes",
+      "deliveryTime": "2024-04-08T18:26:41.075673",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 53898.8,
+        "affected": 7833.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 18427.2,
+        "affected": 586.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2690.3,
+        "affected": 324.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 8744.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 27.1,
+        "affected": 0.4
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 32
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 89.0,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 10000,
+        "affected": 750
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT01_observedEventA_v2_VT",
+      "EMSR717_AOI02_DEL_MONIT01_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT01_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-04-07T16:47:00"
+      }
+     ]
+    },
+    {
+     "id": 651,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-09T04:25:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT02/EMSR717_AOI02_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "52cfaacf-8d7c-412a-9b57-8f1ff4c37e8d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-09T03:27:39.451595",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 89340.9,
+        "affected": 9279.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 45197.3,
+        "affected": 1286.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 5029.2,
+        "affected": 393.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 10959.7
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 52.1,
+        "affected": 1.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 8
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 53.8,
+        "affected": 0.5
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 246.3,
+        "affected": 4.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 32000,
+        "affected": 600
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT02_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT02_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2024-04-08T16:14:00"
+      }
+     ]
+    },
+    {
+     "id": 654,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-11T02:25:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT03/EMSR717_AOI02_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "845165cc-1490-4a2c-89e8-a9a8028f0bc3",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-11T02:38:18.873729",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2694.7,
+        "affected": 37.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 78417.8,
+        "affected": 9368.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 36827.2,
+        "affected": 979.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4623.7,
+        "affected": 456.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 10842.9
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 33.9,
+        "affected": 0.7
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 9.6
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 47
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 189.6,
+        "affected": 1.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 184.5,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 22000,
+        "affected": 1100
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT03_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT03_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT03_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2024-04-09T16:38:00"
+      }
+     ]
+    },
+    {
+     "id": 657,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-12T03:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT04/EMSR717_AOI02_DEL_MONIT04_v1.zip",
+     "version": {
+      "uuid": "9d16cdd9-74b7-4bb5-8b8d-27f5a4b899e2",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-12T05:48:10.441303",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2694.7,
+        "affected": 37.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 78417.8,
+        "affected": 10988.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 36827.2,
+        "affected": 1183.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4623.7,
+        "affected": 739.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 12948.7
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 33.9,
+        "affected": 0.7
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 1.5
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 56
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 189.6,
+        "affected": 1.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 184.5,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 22000,
+        "affected": 1300
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT04_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT04_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT04_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-04-11T17:09:00"
+      }
+     ]
+    },
+    {
+     "id": 659,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-14T01:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT05/EMSR717_AOI02_DEL_MONIT05_v1.zip",
+     "version": {
+      "uuid": "8a2e5529-9498-4ccc-ae8f-6880e6c08adb",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-14T01:14:09.395920",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2694.7,
+        "affected": 49.3
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 78417.8,
+        "affected": 17497.6
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 36827.2,
+        "affected": 1691.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4623.7,
+        "affected": 815.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 20054.2
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 33.9,
+        "affected": 0.7
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.1
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 24
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 189.6,
+        "affected": 3.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 184.5,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 22000,
+        "affected": 1900
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT05_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT05_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT05_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-04-13T16:58:00"
+      }
+     ]
+    },
+    {
+     "id": 663,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-15T01:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT06/EMSR717_AOI02_DEL_MONIT06_v1.zip",
+     "version": {
+      "uuid": "eedce4f4-240a-4360-9a6f-f59c30bdb7d6",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-15T00:01:29.485668",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 81406.3,
+        "affected": 18394.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 37620.6,
+        "affected": 1722.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4702.0,
+        "affected": 833.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 20950.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 33.9,
+        "affected": 0.7
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.3
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 29
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 190.2,
+        "affected": 3.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 185.8,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 22000,
+        "affected": 2000
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT06_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT06_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT06_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2024-04-14T16:50:00"
+      }
+     ]
+    },
+    {
+     "id": 665,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 7,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-16T04:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT07/EMSR717_AOI02_DEL_MONIT07_v1.zip",
+     "version": {
+      "uuid": "10b59d60-1274-4910-9654-63f1bb022330",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-16T01:28:07.594519",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 81406.3,
+        "affected": 19693.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 37620.6,
+        "affected": 1759.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4702.0,
+        "affected": 834.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 22287.4
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 33.9,
+        "affected": 0.7
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.8
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 37
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 190.2,
+        "affected": 3.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 185.8,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 22000,
+        "affected": 2100
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT07_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT07_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT07_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-04-15T16:39:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-04-15T16:34:00"
+      }
+     ]
+    },
+    {
+     "id": 667,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 8,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-17T05:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT08/EMSR717_AOI02_DEL_MONIT08_v1.zip",
+     "version": {
+      "uuid": "3f183ba7-0e43-4156-9d34-d3fd950e031d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-17T01:24:12.151270",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 84955.0,
+        "affected": 20747.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 39633.1,
+        "affected": 1797.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4783.8,
+        "affected": 854.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 23399.2
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 35.3,
+        "affected": 0.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 35
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 207.0,
+        "affected": 3.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 194.1,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 23000,
+        "affected": 2200
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT08_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT08_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-04-16T17:07:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-04-16T16:52:00"
+      }
+     ]
+    },
+    {
+     "id": 671,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 9,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-18T03:20:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT09/EMSR717_AOI02_DEL_MONIT09_v1.zip",
+     "version": {
+      "uuid": "accbd36b-17fa-4fdd-ab55-fa23b79ffbc7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-18T02:13:44",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 90400.5,
+        "affected": 21466.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 41152.3,
+        "affected": 1860.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4848.6,
+        "affected": 867.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 24194.8
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 35.3,
+        "affected": 0.7
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 1.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 35
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 214.1,
+        "affected": 3.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 194.1,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 24000,
+        "affected": 2300
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT09_observedEventA_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT09_observedEventL_v1_VT",
+      "EMSR717_AOI02_DEL_MONIT09_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-04-17T17:13:00"
+      }
+     ]
+    },
+    {
+     "id": 674,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 10,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-20T03:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/DEL_MONIT10/EMSR717_AOI02_DEL_MONIT10_v2.zip",
+     "version": {
+      "uuid": "6a69ff2d-70a7-4b6f-abd0-6f5d0f5d6a9b",
+      "number": 2,
+      "reason": "Correction of estimated population info",
+      "deliveryTime": "2024-04-20T14:27:28.551367",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 95116.1,
+        "affected": 21777.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 41453.8,
+        "affected": 1987.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4911.8,
+        "affected": 903.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 24668.1
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 35.3,
+        "affected": 0.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 214.1,
+        "affected": 3.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 194.1,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 24000,
+        "affected": 2300
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_DEL_MONIT10_observedEventA_v2_VT",
+      "EMSR717_AOI02_DEL_MONIT10_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-04-19T16:57:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-04-19T16:30:00"
+      }
+     ]
+    },
+    {
+     "id": 676,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-24T05:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR717/AOI02/GRA_PRODUCT/EMSR717_AOI02_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "3b8ec46f-28d6-4da3-aaeb-e72dba5dfcb7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-24T04:58:16.201057",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 155,
+        "affected": 3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 95116.1,
+        "affected": 22214.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 41453.8,
+        "affected": 2047.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4911.8,
+        "affected": 907.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 25169.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 24000,
+        "affected": 2300
+       }
+      }
+     },
+     "layers": [
+      "EMSR717_AOI02_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR717_AOI02_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR717_AOI02_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-04-23T16:53:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

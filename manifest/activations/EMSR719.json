@@ -1,0 +1,277 @@
+{
+ "code": "EMSR719",
+ "name": "Wildfire in Tàrbena, Alicante, Spain",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "The activation is requested due to a forest fire occurred on the 14 April 2024 at 12:18.The event has evolved rapidly and has endangered population centers and scattered homes. Around 200 people have been evacuated, two roads remain closed, and the fire affects a special area of conservation (ZEC). According to the latest data, about 700 hectares have been burned. The fire is still active, although with a favourable evolution.Copernicus EMS Rapid Mapping is requested to provide initial roughestimation, fire extent and damage assessment emergency mapping.",
+ "activator": "Spain|Centro de Coordinacion Operativa (CECOP) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2024-04-14T12:18:00",
+ "activationTime": "2024-04-16T11:43:00",
+ "lastUpdate": "2024-04-22T13:03:45",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Spain"
+ ],
+ "centroid": "POINT (-0.096774 38.69491399999999)",
+ "extent": "POLYGON ((-0.117494 38.662452, -0.117494 38.754124, -0.016075 38.754124, -0.016075 38.662452, -0.117494 38.662452))",
+ "reportLink": "https://storymaps.arcgis.com/stories/b6c7586303ec488fb13d32924f40fc0b",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 0,
+  "max_extent": 627.6,
+  "Built-up [n]": 30,
+  "Population [No.]": 40
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Tàrbena",
+   "extent": "POLYGON ((-0.114823 38.754124, -0.016075 38.751149, -0.018747 38.662452, -0.117494 38.665426, -0.114823 38.754124))",
+   "products": [
+    {
+     "id": 668,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-16T23:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR719/AOI01/DEL_PRODUCT/EMSR719_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "299fba33-ab6d-4981-b89b-ff54390f7f3c",
+      "number": 2,
+      "reason": "Correction of the Observed Event Layer",
+      "deliveryTime": "2024-04-17T15:17:39.875616",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 201.2,
+        "affected": 1.3
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 667.9,
+        "affected": 17.7
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 1272.1,
+        "affected": 45.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1122.6,
+        "affected": 4.9
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 741.6,
+        "affected": 6.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 4589.5,
+        "affected": 484.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 559.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 241.1,
+        "affected": 8.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 103.2,
+        "affected": 3.0
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 52.4,
+        "affected": 2.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4100,
+        "affected": 70
+       }
+      }
+     },
+     "layers": [
+      "EMSR719_AOI01_DEL_PRODUCT_observedEventA_v2_VT",
+      "EMSR719_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2024-04-16T10:01:00"
+      }
+     ]
+    },
+    {
+     "id": 669,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "ec5bbb7a-d17f-4ef3-848b-984ac96a263e",
+      "number": 1,
+      "reason": "A Grading Product will be produced",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-04-19T11:10:00"
+      }
+     ]
+    },
+    {
+     "id": 670,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "fc8f5f5b-866a-486b-ab2e-eb8dd55e15c9",
+      "number": 1,
+      "reason": "A Grading product will be produced",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    },
+    {
+     "id": 675,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-04-20T22:52:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR719/AOI01/GRA_PRODUCT/EMSR719_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "54342fb5-9334-42e5-846c-b0ab4219d488",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-04-20T23:36:24.413513",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 107,
+        "affected": 21
+       },
+       "Building point": {
+        "unit": "",
+        "total": 20,
+        "affected": 9
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 73.1,
+        "affected": 29.0
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 109.9,
+        "affected": 50.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 61.0,
+        "affected": 4.9
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 87.9,
+        "affected": 7.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 974.8,
+        "affected": 535.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 627.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 150,
+        "affected": 40
+       }
+      }
+     },
+     "layers": [
+      "EMSR719_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR719_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR719_AOI01_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-04-20T10:58:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

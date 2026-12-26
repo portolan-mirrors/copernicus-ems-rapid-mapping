@@ -1,0 +1,810 @@
+{
+ "code": "EMSR659",
+ "name": "Flood in Emilia-Romagna, Italy",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "reason": "On the 02 May 2023, an intense phase of bad weather, with considerable rainfall, hit Emilia-Romagna, Italy. The event is on-going with river levels very high, the breaking of the Sillaro River embankment and the overflow of the Lamone River producing flooding close to the cities of Massa Lombarda and Conselice. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent and damage assessment emergency mapping.",
+ "activator": "Italy|Presidenza del Consiglio dei Ministri - Dipartimento della Protezione Civile - Centro Situazioni",
+ "eventTime": "2023-05-02T18:00:00",
+ "activationTime": "2023-05-03T09:39:00",
+ "lastUpdate": "2023-11-27T14:18:33.903422",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "FL1101976",
+ "continent": "Europe",
+ "countries": [
+  "Italy"
+ ],
+ "centroid": "POINT (11.845322 44.396995)",
+ "extent": "POLYGON ((11.249995 44.113833, 11.249995 44.61304, 12.067326 44.61304, 12.067326 44.113833, 11.249995 44.113833))",
+ "reportLink": null,
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": null,
+ "aois": [
+  {
+   "number": 1,
+   "name": "Spazzate-Sassatelli",
+   "extent": "POLYGON ((11.840962 44.476923, 11.838964 44.476923, 11.732269 44.47816, 11.72805 44.481442, 11.727277 44.486023, 11.73263 44.549079, 11.73852174073028 44.54926399185932, 11.738531 44.549374, 11.746239832029243 44.54950724693229, 11.755208 44.54979, 11.801002 44.606496, 11.816617 44.61304, 11.943026 44.607686, 11.943541 44.553908, 11.918748 44.553909, 11.857711 44.544303, 11.851157 44.52357, 11.851097178288923 44.523296289552476, 11.842362 44.482962, 11.842281956021097 44.48296279876319, 11.840962 44.476923))",
+   "products": [
+    {
+     "id": 58,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-05-04T20:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI01/DEL_PRODUCT/EMSR659_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "69ac2eea-a4d3-47aa-a202-50e466c780d6",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to replace the corrupted layers of the Image Footprint and the Observed Event layers.",
+      "deliveryTime": "2023-05-08T20:13:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "",
+        "total": 161,
+        "affected": 18
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 2900,
+        "affected": 139
+       },
+       "Buildings used as places of worship and for religious activities": {
+        "unit": "",
+        "total": 6,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 201.1,
+        "affected": 10.0
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 6156.0,
+        "affected": 1066.6
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 219.1,
+        "affected": 149.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1481.5,
+        "affected": 90.3
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 19.6,
+        "affected": 6.4
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 38.4,
+        "affected": 4.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 1316.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 117.9,
+        "affected": 16.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 47.0,
+        "affected": 1.7
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 12.0,
+        "affected": 1.9
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 0.5,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 7400,
+        "affected": 200
+       }
+      }
+     },
+     "layers": [
+      "EMSR659_AOI01_DEL_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-04T10:15:00"
+      }
+     ]
+    },
+    {
+     "id": 63,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "8faef26a-cee5-4368-9647-5514c6a49185",
+      "number": 1,
+      "reason": "Cancelled because a Grading Product was defined due to the good quality of the satellite post-event imagery acquired.",
+      "deliveryTime": "2023-04-24T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-05T10:07:00"
+      }
+     ]
+    },
+    {
+     "id": 66,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2023-05-05T22:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI01/GRA_PRODUCT/EMSR659_AOI01_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "7b171c81-0e21-4eb2-8782-116b055a0081",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the symbology files (LYR/SLD) for visualisation purposes.",
+      "deliveryTime": "2023-05-08T20:37:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI01_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR659_AOI01_GRA_PRODUCT_facilitiesA_v2_VT",
+      "EMSR659_AOI01_GRA_PRODUCT_observedEventA_v2_VT",
+      "EMSR659_AOI01_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "Aerial",
+       "sensorName": "aerial",
+       "acquisitionTime": "2023-05-05T10:00:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-05T10:07:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Lamone-Faenza",
+   "extent": "POLYGON ((11.929266567415914 44.276339902652985, 11.91348 44.27004, 11.871061 44.270257, 11.871938 44.287449, 11.872489989551196 44.28772375537576, 11.873232 44.296673, 11.902512241243532 44.296145565754514, 11.936739 44.296829, 11.935914 44.289153, 11.935793 44.288025, 11.934494 44.278426, 11.934127792272555 44.278279858475194, 11.933862 44.276316, 11.929266567415914 44.276339902652985))",
+   "products": [
+    {
+     "id": 57,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-05-04T22:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI02/DEL_PRODUCT/EMSR659_AOI02_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "b24f9d93-4647-444c-96bb-e6f1a4413643",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to replace the corrupted layers of the Image Footprint and the Observed Event layers.",
+      "deliveryTime": "2023-05-08T20:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 2820,
+        "affected": 65
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 405.7,
+        "affected": 5.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 809.5,
+        "affected": 14.6
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 34.3,
+        "affected": 1.0
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": 4.0
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 16.4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 45.5,
+        "affected": 0.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 78.6,
+        "affected": 1.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 23000,
+        "affected": 400
+       }
+      }
+     },
+     "layers": [
+      "EMSR659_AOI02_DEL_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-04T10:15:00"
+      }
+     ]
+    },
+    {
+     "id": 76,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2023-05-07T21:54:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI02/GRA_PRODUCT/EMSR659_AOI02_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "28b50c52-bef8-4899-8739-2195812be937",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the symbology files (LYR/SLD) for visualisation purposes.",
+      "deliveryTime": "2023-05-08T20:04:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI02_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR659_AOI02_GRA_PRODUCT_facilitiesA_v2_VT",
+      "EMSR659_AOI02_GRA_PRODUCT_observedEventA_v2_VT",
+      "EMSR659_AOI02_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "Aerial",
+       "sensorName": "aerial",
+       "acquisitionTime": "2023-05-05T10:00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Bagnacavallo",
+   "extent": "POLYGON ((11.925037 44.426647, 11.961403735206881 44.42593471067406, 11.961463 44.426503, 12.00116 44.467392, 12.017307 44.475104, 12.03381 44.482983, 12.0347 44.483408, 12.035111922618594 44.48326430225278, 12.041664 44.485605, 12.050386 44.484512, 12.057171 44.482119, 12.064648 44.479588, 12.065141 44.479237, 12.066301 44.475208, 12.067207904727281 44.47207218514696, 12.067326 44.472031, 12.067261092297631 44.47188827787635, 12.067306 44.471733, 12.06453 44.465629, 12.051689 44.43738, 12.050249 44.435469, 12.048937 44.433727, 12.040755 44.422859, 12.039691 44.421445, 12.034135 44.414064, 12.026785 44.383917, 12.026443 44.382514, 11.990863 44.371012, 11.974496 44.3783, 11.965953494653625 44.386866554015036, 11.925653 44.387661, 11.925037 44.426647))",
+   "products": [
+    {
+     "id": 59,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-05-04T17:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI03/DEL_PRODUCT/EMSR659_AOI03_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "1c08b1d5-1517-4792-8d98-9ddf0a284adc",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-04T20:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 5802,
+        "affected": 5
+       },
+       "Industrial buildings": {
+        "unit": "",
+        "total": 221,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 407.4,
+        "affected": 6.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 1953.4,
+        "affected": 296.9
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 390.2,
+        "affected": 9.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 3537.8,
+        "affected": 145.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 26.0,
+        "affected": 1.7
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 458.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 100.8,
+        "affected": 7.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 92.5,
+        "affected": 1.6
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 11.6,
+        "affected": 0.3
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 9.8,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 150
+       }
+      }
+     },
+     "layers": [
+      "EMSR659_AOI03_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2023-05-04T05:10:00"
+      }
+     ]
+    },
+    {
+     "id": 62,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 6,
+     "expectedDelivery": "2023-05-05T22:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI03/GRA_PRODUCT/EMSR659_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "053e3ae5-1318-4b02-88a7-80c300b52727",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-06T01:40:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI03_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR659_AOI03_GRA_PRODUCT_facilitiesA_v1_VT",
+      "EMSR659_AOI03_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR659_AOI03_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-05T10:08:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "Aerial",
+       "sensorName": "aerial",
+       "acquisitionTime": "2023-05-05T10:00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Idice-Molinella",
+   "extent": "POLYGON ((11.70594 44.590213, 11.70590999696433 44.58976650559761, 11.721626 44.589052, 11.720182 44.542039, 11.632121 44.541805, 11.624862153872689 44.5557117031689, 11.581164 44.555246, 11.579338 44.587677, 11.57954403975932 44.58768521531928, 11.579423 44.590109, 11.671256 44.591342, 11.70594 44.590213))",
+   "products": [
+    {
+     "id": 60,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2023-05-04T22:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI04/DEL_PRODUCT/EMSR659_AOI04_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "f9c538b8-ecdd-426c-9cdc-6f9f1555a28e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-05T04:42:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 834,
+        "affected": 27
+       },
+       "Industrial buildings": {
+        "unit": "",
+        "total": 26,
+        "affected": 4
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 42.3,
+        "affected": 0.9
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 3829.6,
+        "affected": 685.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 464.3,
+        "affected": 80.3
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 19.0,
+        "affected": 3.0
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 22.6,
+        "affected": 3.2
+       }
+      },
+      "Dike breach": {
+       "None": {
+        "unit": "",
+        "total": 2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 766.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 76.4,
+        "affected": 20.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 22.3,
+        "affected": 1.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2400,
+        "affected": 70
+       }
+      }
+     },
+     "layers": [
+      "EMSR659_AOI04_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR659_AOI04_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-04T10:15:00"
+      }
+     ]
+    },
+    {
+     "id": 61,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-05-03T19:35:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI04/FEP_PRODUCT/EMSR659_AOI04_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "35631e46-cf44-40b3-8e48-9dac7ec04833",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-04T04:42:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI04_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2023-05-03T05:28:00"
+      }
+     ]
+    },
+    {
+     "id": 64,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2023-05-06T01:22:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI04/GRA_PRODUCT/EMSR659_AOI04_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "d686d126-5c0a-4b38-bdf4-b74e294b6c05",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-07T22:21:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI04_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR659_AOI04_GRA_PRODUCT_facilitiesA_v1_VT",
+      "EMSR659_AOI04_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR659_AOI04_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "Aerial",
+       "sensorName": "aerial",
+       "acquisitionTime": "2023-05-05T10:00:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-05T10:08:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Modigliana",
+   "extent": "POLYGON ((11.733695 44.179356, 11.765934 44.223609, 11.880424 44.21472, 11.821788 44.113833, 11.709845 44.130052, 11.733695 44.179356))",
+   "products": [
+    {
+     "id": 72,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-05-07T02:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI05/GRA_PRODUCT/EMSR659_AOI05_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "aee46a90-8113-4fae-9c6f-1b9a1f0d693e",
+      "number": 2,
+      "reason": "The Version 2 was mostly linked to the need to improve the estimation of the affected population.",
+      "deliveryTime": "2023-05-08T17:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI05_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR659_AOI05_GRA_PRODUCT_observedEventA_v2_VT",
+      "EMSR659_AOI05_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-06T09:42:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Fontanelice",
+   "extent": "POLYGON ((11.466985 44.200688, 11.465341 44.255629, 11.504978 44.295572, 11.611969 44.30219, 11.656468 44.266723, 11.649198 44.241036, 11.603145 44.218129, 11.530162 44.198601, 11.466985 44.200688))",
+   "products": [
+    {
+     "id": 71,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-05-07T02:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI06/GRA_PRODUCT/EMSR659_AOI06_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "cfc4aa0c-9b7c-46ea-b785-f3791550d4ad",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-07T04:10:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI06_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR659_AOI06_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR659_AOI06_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-06T09:42:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Pianoro",
+   "extent": "POLYGON ((11.249995 44.299349, 11.312063 44.422654, 11.320998 44.42313, 11.472371 44.391057, 11.352201 44.256757, 11.249995 44.299349))",
+   "products": [
+    {
+     "id": 73,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2023-05-07T01:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR659/AOI07/GRA_PRODUCT/EMSR659_AOI07_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "9f55e17c-4691-44c7-bd2a-9b893697aae8",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-05-06T23:04:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR659_AOI07_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR659_AOI07_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-05-06T10:00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

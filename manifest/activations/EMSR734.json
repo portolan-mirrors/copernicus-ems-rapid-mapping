@@ -1,0 +1,1325 @@
+{
+ "code": "EMSR734",
+ "name": "Tropical Cyclone BERYL-24, Caribbean and Central America.",
+ "category": "Storm",
+ "subCategory": "Extra-tropical storm",
+ "reason": "On the 01 July 2024 at about 06:00 UTC the Tropical Cyclone BERYL-24 is reported to have affected Caribbean and Central America. The event is still on-going and over the next 48 hours, very heavy rainfall, strong winds and storm surge are forecast over the Windward islands. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent and damage assessment emergency mapping.",
+ "activator": "EU Services|EEAS",
+ "eventTime": "2024-07-01T06:00:00",
+ "activationTime": "2024-07-01T16:42:00",
+ "lastUpdate": "2024-08-26T07:35:13.242095",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "TC1001067",
+ "continent": "North America",
+ "countries": [
+  "Mexico",
+  "Saint Vincent and the Grenadines",
+  "Grenada",
+  "Barbados",
+  "Jamaica"
+ ],
+ "centroid": "POINT (-61.428223 12.495242)",
+ "extent": "POLYGON ((-97.608263 11.981812, -97.608263 25.921659, -59.473426 25.921659, -59.473426 11.981812, -97.608263 11.981812))",
+ "reportLink": "https://storymaps.arcgis.com/stories/31e195796bf144fea3e6940092e2a022",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 50.6,
+  "max_extent": 30.9,
+  "Built-up [No.]": 6957,
+  "Population [No.]": "N/A"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Kingston",
+   "extent": "POLYGON ((-77.046698 17.891319, -77.070833 17.945938, -77.080238 17.974286, -77.087338 17.998577, -77.08742 17.999341, -77.085382 18.020637, -77.074213 18.040222, -77.067736 18.05809, -77.046379 18.051055, -77.027899 18.05303, -77.013985 18.036811, -76.989833 18.061719, -76.95912 18.063025, -76.914407 18.070009, -76.895846 18.09183, -76.862719 18.085367, -76.834757 18.094919, -76.82063 18.11557, -76.798443 18.102499, -76.767764 18.092137, -76.722816 18.061313, -76.656536 17.986862, -76.647458 17.93082, -76.669781 17.929075, -76.707914 17.937786, -76.770225 17.918902, -76.771118 17.918209, -76.796048 17.923539, -76.851439 17.925433, -76.874172 17.906221, -76.890418 17.883343, -76.890991 17.882679, -76.908149 17.859419, -77.046698 17.891319))",
+   "products": [
+    {
+     "id": 893,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "3566eaea-51bc-4ec1-9089-77607e57b738",
+      "number": 1,
+      "reason": "Product replaced by damage assessment (Grading)",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    },
+    {
+     "id": 894,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "571a5393-f118-4de1-8949-838df7557619",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-06T09:55:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2024-07-04T15:33:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Carriacou",
+   "extent": "POLYGON ((-61.425791 12.523608, -61.428395 12.513248, -61.423764 12.507127, -61.418457 12.500912, -61.420481 12.485938, -61.427142 12.482928, -61.430125 12.477366, -61.429545 12.468325, -61.427423 12.463238, -61.428287 12.456833, -61.435521 12.454195, -61.44507 12.453347, -61.453172 12.454851, -61.456741 12.453814, -61.464745 12.447028, -61.470527 12.443645, -61.47202811964893 12.443893578640711, -61.473191 12.443378, -61.473546 12.443567, -61.485266 12.445108, -61.49056485903999 12.442581011478707, -61.492807 12.440901, -61.4932 12.435615, -61.493685821576655 12.43551852388942, -61.493696 12.435439, -61.498048 12.433406, -61.50002636665586 12.434259396758005, -61.500824 12.434101, -61.50076887697092 12.43457968920419, -61.502805 12.435458, -61.49988954469768 12.442215823740572, -61.499748 12.443445, -61.499189 12.464157, -61.500728 12.476216, -61.49927798271274 12.476486087212106, -61.498694 12.477951, -61.49603972420329 12.47708926085739, -61.494656 12.477347, -61.480572 12.475375, -61.479995 12.479802, -61.47630939459173 12.480437991664964, -61.474346 12.481072, -61.473504281615426 12.48092204469685, -61.473435 12.480934, -61.46358097387319 12.482059522758773, -61.46316315380602 12.482386633297793, -61.456845 12.48838, -61.455883 12.496196, -61.45547503541724 12.496785717031187, -61.455478 12.497698, -61.453139274570255 12.500355042783722, -61.453139274570255 12.500355042783724, -61.451159 12.505992, -61.451176867439244 12.507606566783027, -61.451176867439244 12.507606566783029, -61.451976 12.508217, -61.45120580127628 12.510221133511054, -61.451258 12.514938, -61.449716 12.521249, -61.438913 12.531424, -61.425791 12.523608))",
+   "products": [
+    {
+     "id": 897,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "c9edb2d0-ca21-494d-9935-d8276991ad39",
+      "number": 1,
+      "reason": "Product replaced by damage assessment (Grading)",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "ICEYE",
+       "acquisitionTime": "2024-07-02T17:46:00"
+      }
+     ]
+    },
+    {
+     "id": 898,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 6,
+     "expectedDelivery": "2024-07-03T10:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI02/GRA_PRODUCT/EMSR734_AOI02_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "daedbea1-d156-4ad0-a7a1-72a33b3dca03",
+      "number": 2,
+      "reason": "Correction of Crisis Information Package reanalysing the AoI with a full coverage of the post-event satellite imagery",
+      "deliveryTime": "2024-07-03T23:51:29.163562",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 1405,
+        "affected": 1405
+       },
+       "Building point": {
+        "unit": "",
+        "total": 235,
+        "affected": 235
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 857,
+        "affected": 857
+       },
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 27,
+        "affected": 27
+       },
+       "Hospital or institutional care buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       },
+       "Other buildings not elsewhere classified": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       },
+       "School, university and research buildings": {
+        "unit": "",
+        "total": 2,
+        "affected": 2
+       },
+       "Communication buildings, stations, terminals and associated buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4500
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI02_GRA_PRODUCT_builtUpP_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-02T15:00:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-02T14:55:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-06T14:36:00"
+      }
+     ]
+    },
+    {
+     "id": 919,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "0851bf2f-0f0b-4f42-99ba-fc20a9cabba1",
+      "number": 1,
+      "reason": "Product replaced by damage assessment (Grading)",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-06T14:33:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Petite Martinique",
+   "extent": "POLYGON ((-61.388282 12.511364, -61.38830518587075 12.511385271121664, -61.389822 12.512604, -61.390717588075624 12.514249978629454, -61.39140820313106 12.515296537748103, -61.392372 12.515252, -61.394695 12.517134, -61.394703982569396 12.517186436708547, -61.394749 12.51722, -61.395065362676064 12.519296031690212, -61.395163 12.519866, -61.391807 12.522947, -61.389011 12.525734, -61.385565 12.528132, -61.380618 12.526823, -61.379295 12.525406, -61.37712 12.519938, -61.378181 12.512219, -61.383484 12.510182, -61.38827 12.511357, -61.38827946148915 12.51136460211145, -61.388282 12.511364))",
+   "products": [
+    {
+     "id": 899,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "19be0ed6-95c2-41a3-8d21-2c8a10100355",
+      "number": 1,
+      "reason": "Product replaced by damage assessment (Grading)",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "ICEYE",
+       "acquisitionTime": "2024-07-02T17:46:00"
+      }
+     ]
+    },
+    {
+     "id": 900,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-07-03T09:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI03/GRA_PRODUCT/EMSR734_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "7756ca68-78af-4677-b2ac-09ca2881bfff",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-07-03T04:50:17.774869",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 394,
+        "affected": 384
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 3.9,
+        "affected": 1.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 3.4,
+        "affected": 0.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 750
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI03_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR734_AOI03_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-07-02T14:55:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Union Island",
+   "extent": "POLYGON ((-61.430926 12.608658, -61.423824 12.608407, -61.415245 12.606769, -61.407042 12.603099, -61.405431 12.600854, -61.404379 12.594466, -61.406275 12.592393, -61.410278 12.589661, -61.41391 12.590575, -61.41952 12.588252, -61.423558 12.587067, -61.424655 12.582564, -61.428463 12.578583, -61.432767 12.577118, -61.436555 12.577671, -61.444564 12.582093, -61.453349 12.584549, -61.462433 12.589628, -61.460471 12.595078, -61.45847 12.596007, -61.454282 12.597843, -61.453011 12.600704, -61.454609 12.603307, -61.455749 12.608195, -61.452342 12.613182, -61.443824 12.613254, -61.441321 12.617335, -61.435589 12.615935, -61.430926 12.608658))",
+   "products": [
+    {
+     "id": 901,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "575af80f-2f27-49d3-9b75-daec80fcb47a",
+      "number": 1,
+      "reason": "Product replaced by damage assessment (Grading)",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "ICEYE",
+       "acquisitionTime": "2024-07-02T17:46:00"
+      }
+     ]
+    },
+    {
+     "id": 902,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-07-03T09:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI04/GRA_PRODUCT/EMSR734_AOI04_GRA_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "ecca2e60-ba20-4b4a-b3de-5da84692d7d9",
+      "number": 3,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2024-07-05T10:03:41.340227",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1473,
+        "affected": 1452
+       },
+       "Hotels and similar buildings": {
+        "unit": "",
+        "total": 22,
+        "affected": 22
+       },
+       "Other non-residential buildings": {
+        "unit": "",
+        "total": 2,
+        "affected": 1
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 0.3,
+        "affected": 0.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 16.6,
+        "affected": 3.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 24.9,
+        "affected": 5.0
+       },
+       "No Driveway": {
+        "unit": "km",
+        "total": 1.2,
+        "affected": 1.2
+       },
+       "Airfield runways": {
+        "unit": "ha",
+        "total": 6.7,
+        "affected": 6.2
+       },
+       "Berthing Structure": {
+        "unit": "km",
+        "total": 0.4,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1800
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI04_GRA_PRODUCT_builtUpP_v3_VT",
+      "EMSR734_AOI04_GRA_PRODUCT_facilitiesA_v3_VT",
+      "EMSR734_AOI04_GRA_PRODUCT_transportationA_v3_VT",
+      "EMSR734_AOI04_GRA_PRODUCT_transportationL_v3_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-07-02T14:55:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Bridgetown",
+   "extent": "POLYGON ((-59.632636 13.12254, -59.616905 13.122229, -59.602425 13.11778, -59.599353 13.115332, -59.590424 13.113123, -59.586174 13.112624, -59.581471 13.117365, -59.581015 13.117512, -59.579189 13.117505, -59.571902 13.119727, -59.571143 13.119433, -59.569624 13.118397, -59.568712 13.117808, -59.55749 13.111137, -59.558864 13.1061, -59.567184 13.102411, -59.565214 13.099315, -59.562035 13.099907, -59.561581 13.099907, -59.560824 13.09976, -59.559916 13.099614, -59.559159 13.099467, -59.554163 13.100652, -59.553861 13.100652, -59.550529 13.098885, -59.550529 13.098148, -59.553096 13.0921, -59.553701 13.0921, -59.554458 13.091952, -59.555518 13.091508, -59.56036 13.090324, -59.560055 13.089586, -59.554737 13.086191, -59.551242 13.08309, -59.544876 13.083539, -59.544118 13.08354, -59.543816 13.083688, -59.542452 13.08369, -59.533974 13.084733, -59.533219 13.084735, -59.532918 13.084735, -59.526718 13.083268, -59.526415 13.083268, -59.518491 13.087199, -59.51566 13.089492, -59.513499 13.088978, -59.510088 13.092441, -59.503938 13.090194, -59.503038 13.089184, -59.502115 13.089183, -59.501354 13.089331, -59.499679 13.08948, -59.492094 13.090371, -59.491488 13.090372, -59.491034 13.090372, -59.484458 13.088157, -59.483394 13.087418, -59.483089 13.086975, -59.479432 13.084758, -59.478666 13.084167, -59.478515 13.083871, -59.477903 13.08328, -59.475756 13.081208, -59.475447 13.080616, -59.474988 13.080172, -59.473426 13.077477, -59.475367 13.073615, -59.475521 13.073467, -59.480848 13.068721, -59.481001 13.068573, -59.484498 13.066198, -59.485259 13.065753, -59.486324 13.065159, -59.487266 13.065879, -59.488783 13.065602, -59.491484 13.065372, -59.49281 13.065418, -59.494612 13.065695, -59.49713 13.060114, -59.497738 13.059372, -59.502385 13.05199, -59.504886 13.051363, -59.505038 13.051215, -59.510056 13.046616, -59.510664 13.046171, -59.516301 13.044248, -59.516606 13.044099, -59.51767 13.043802, -59.517974 13.043802, -59.518583 13.043801, -59.52726 13.04306, -59.528476 13.042762, -59.529541 13.042761, -59.53091 13.04276, -59.531975 13.042759, -59.5376 13.045414, -59.537752 13.045562, -59.539889 13.051935, -59.540045 13.055789, -59.53975 13.058909, -59.544755 13.062411, -59.547357 13.063345, -59.547965 13.063196, -59.548878 13.063046, -59.554507 13.06319, -59.554964 13.06319, -59.555724 13.063189, -59.556485 13.063188, -59.556941 13.063187, -59.565157 13.06318, -59.56607 13.063328, -59.566831 13.063327, -59.567439 13.063326, -59.574591 13.064656, -59.575352 13.065249, -59.575808 13.065397, -59.576417 13.065692, -59.576874 13.065839, -59.57794 13.066281, -59.584789 13.069238, -59.584941 13.069386, -59.591182 13.071453, -59.591791 13.071601, -59.592704 13.071749, -59.593464 13.071896, -59.594376 13.072193, -59.600465 13.073816, -59.601226 13.073963, -59.601834 13.074111, -59.602441 13.074259, -59.603049 13.074259, -59.609751 13.07573, -59.610969 13.075877, -59.613709 13.076763, -59.614623 13.077059, -59.612497 13.081952, -59.611587 13.084769, -59.611587 13.084917, -59.611588 13.08551, -59.611745 13.089216, -59.611745 13.08966, -59.615249 13.092472, -59.620115 13.093653, -59.620881 13.093948, -59.621033 13.094096, -59.625146 13.095722, -59.625602 13.095869, -59.62621 13.096313, -59.626667 13.096313, -59.63154 13.098975, -59.632154 13.099419, -59.634138 13.102233, -59.634291 13.102974, -59.634291 13.103567, -59.634292 13.104012, -59.634144 13.107125, -59.634144 13.10757, -59.633993 13.108015, -59.633234 13.110238, -59.632166 13.113203, -59.632167 13.113351, -59.630339 13.114982, -59.62928 13.116615, -59.62928 13.116763, -59.63004 13.119873, -59.632636 13.12254))",
+   "products": [
+    {
+     "id": 895,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "99a88d09-15c8-44bc-b5b7-3aa4dcc5357a",
+      "number": 1,
+      "reason": "Product replaced by damage assessment (Grading)",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "COSMO-SkyMed Second Generation",
+       "acquisitionTime": "2024-07-02T21:20:00"
+      }
+     ]
+    },
+    {
+     "id": 896,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "b3cf4b86-2b60-4d33-b81a-801dcbbb683e",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-02T20:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-07-02T14:55:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Mayreau",
+   "extent": "POLYGON ((-61.395251 12.648321, -61.394395 12.648529, -61.393649 12.648131, -61.391525 12.64703, -61.390662 12.647278, -61.390774 12.648188, -61.391501 12.648969, -61.391239 12.649704, -61.388891 12.651446, -61.387997 12.650773, -61.388587 12.648428, -61.388406 12.647826, -61.38668 12.646115, -61.383017 12.643379, -61.381604 12.640316, -61.382286 12.638897, -61.383328 12.637614, -61.386161 12.63765, -61.388653 12.636966, -61.390596 12.63536, -61.392529 12.632842, -61.392693 12.630047, -61.393869 12.628716, -61.398352 12.628064, -61.39977 12.628132, -61.400264 12.628821, -61.397535 12.6329, -61.396989 12.635539, -61.397379 12.636813, -61.398722 12.637514, -61.400008 12.637899, -61.3994 12.638605, -61.396652 12.641725, -61.395464 12.643951, -61.395884 12.645351, -61.395251 12.648321))",
+   "products": [
+    {
+     "id": 910,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-07-04T19:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI06/GRA_PRODUCT/EMSR734_AOI06_GRA_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "36321706-97cc-4ef0-8706-3d5af38e5d26",
+      "number": 3,
+      "reason": "Correction of overview map layout",
+      "deliveryTime": "2024-07-05T12:46:47.571377",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Building point": {
+        "unit": "",
+        "total": 2,
+        "affected": 2
+       },
+       "Hotel buildings": {
+        "unit": "",
+        "total": 10,
+        "affected": 10
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 249,
+        "affected": 233
+       },
+       "Wholesale and retail trade buildings": {
+        "unit": "",
+        "total": 8,
+        "affected": 8
+       }
+      },
+      "Transportation": {
+       "Berthing Structure": {
+        "unit": "km",
+        "total": 0.2,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 400
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI06_GRA_PRODUCT_builtUpP_v3_VT",
+      "EMSR734_AOI06_GRA_PRODUCT_transportationL_v3_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-07-02T14:55:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Canouan",
+   "extent": "POLYGON ((-61.332925 12.739752, -61.330023 12.739985, -61.326451 12.738226, -61.323134 12.735983, -61.320092 12.734089, -61.31812 12.737194, -61.316099 12.738684, -61.312096 12.739614, -61.30865 12.736812, -61.30753 12.732281, -61.306922 12.726303, -61.30672 12.719826, -61.30753 12.716531, -61.314149 12.716915, -61.318481 12.717464, -61.318799 12.713675, -61.320279 12.707979, -61.320531 12.703105, -61.321568 12.697609, -61.324666 12.694148, -61.32738 12.692461, -61.330515 12.693691, -61.332511 12.695564, -61.334729 12.695483, -61.337114 12.694167, -61.339014 12.692313, -61.341752 12.691217, -61.344306 12.691889, -61.346559 12.694889, -61.348345 12.697742, -61.350311 12.698829, -61.352031 12.697815, -61.355349 12.700058, -61.35606 12.702789, -61.355091 12.705421, -61.353026 12.706412, -61.350581 12.706153, -61.343701 12.702107, -61.340059 12.701603, -61.338242 12.703524, -61.337896 12.705598, -61.336003 12.705795, -61.334565 12.703647, -61.332437 12.70355, -61.329093 12.705839, -61.327475 12.708922, -61.328628 12.710768, -61.329656 12.714345, -61.330823 12.719365, -61.333981 12.723966, -61.335925 12.727243, -61.332925 12.739752))",
+   "products": [
+    {
+     "id": 908,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2024-07-04T20:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI07/GRA_PRODUCT/EMSR734_AOI07_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "04675609-cdc4-48b9-8419-b0337a3d28ba",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-07-04T19:36:11.354741",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Garage buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 722,
+        "affected": 722
+       },
+       "Hotels and similar buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       },
+       "Other non-residential buildings": {
+        "unit": "",
+        "total": 9,
+        "affected": 9
+       },
+       "Other short-stay accommodation buildings": {
+        "unit": "",
+        "total": 2,
+        "affected": 2
+       },
+       "School, university and research buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2200
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Blocked road / interruption": {
+        "unit": "",
+        "total": 5
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI07_GRA_PRODUCT_ancillaryCrisisInfoP_v1_VT",
+      "EMSR734_AOI07_GRA_PRODUCT_builtUpP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-05T14:37:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-07-02T14:55:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "name": "Mustique",
+   "extent": "POLYGON ((-61.183552 12.895936, -61.18138 12.896044, -61.181018 12.894889, -61.181075 12.893079, -61.178346 12.892446, -61.176516 12.894086, -61.176396 12.894175, -61.175744 12.896495, -61.173036 12.897057, -61.1693 12.897179, -61.167594 12.895537, -61.165363 12.893521, -61.166316 12.889524, -61.165454 12.884404, -61.167661 12.881483, -61.170413 12.881622, -61.171148 12.880807, -61.170613 12.877153, -61.173382 12.873525, -61.173457 12.873448, -61.176891 12.87239, -61.177191 12.869235, -61.176165 12.869318, -61.17283 12.869979, -61.17077 12.866099, -61.170767 12.866027, -61.173269 12.86243, -61.173451 12.862323, -61.175768 12.861775, -61.176065 12.861773, -61.177564 12.863421, -61.179332 12.86178, -61.180578 12.859299, -61.181168 12.855087, -61.183431 12.854401, -61.184661 12.855291, -61.184702 12.855357, -61.185555 12.858981, -61.186935 12.85921, -61.19057 12.859489, -61.191566 12.86157, -61.191585 12.861745, -61.193157 12.864179, -61.194683 12.866658, -61.196726 12.867261, -61.195727 12.869708, -61.194274 12.870731, -61.192629 12.873322, -61.18925 12.877427, -61.18924 12.87989, -61.191282 12.882094, -61.19156 12.884099, -61.191572 12.884223, -61.190073 12.886736, -61.186572 12.890209, -61.187404 12.892326, -61.186642 12.893691, -61.183552 12.895936))",
+   "products": [
+    {
+     "id": 911,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-05T19:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI08/GRA_PRODUCT/EMSR734_AOI08_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "29a171bc-e4ea-4a3f-8dc2-d2b746a6f841",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-07-05T16:40:44.454171",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 855,
+        "affected": 8
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 13.3,
+        "affected": 0.7
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 26.9,
+        "affected": 0.2
+       },
+       "No Driveway": {
+        "unit": "km",
+        "total": 0.1,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1100
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI08_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR734_AOI08_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-04T14:45:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "name": "Bequia",
+   "extent": "POLYGON ((-61.205999 13.050171, -61.201717 13.047604, -61.198879 13.040846, -61.198987 13.031116, -61.203029 13.027481, -61.209369 13.024415, -61.21292 13.021617, -61.212841 13.017342, -61.215035 13.007214, -61.215261 13.003413, -61.217619 12.998904, -61.222384 12.994224, -61.224948 12.989116, -61.228336 12.985469, -61.232366 12.985634, -61.236662 12.987, -61.240201 12.983669, -61.244676 12.983034, -61.256678 12.985121, -61.271873 12.988102, -61.280356 12.987121, -61.281163 12.987114, -61.290977 12.988036, -61.294273 12.991556, -61.287797 12.992632, -61.28739 12.992636, -61.280855 12.995153, -61.280583 12.995464, -61.271788 12.996364, -61.261239 12.998525, -61.252568 12.997668, -61.249906 13.0006, -61.249095 13.006812, -61.250105 13.012468, -61.249614 13.017569, -61.238685 13.025607, -61.238485 13.025832, -61.228601 13.033922, -61.21717 13.040686, -61.216312 13.041042, -61.212278 13.045746, -61.212284 13.046099, -61.205999 13.050171))",
+   "products": [
+    {
+     "id": 907,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-06T07:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI09/GRA_PRODUCT/EMSR734_AOI09_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "a689e285-d12f-463e-a36b-c7617d8fdf70",
+      "number": 2,
+      "reason": "Improvement of thematic accuracy with the identification of the damages.",
+      "deliveryTime": "2024-07-09T17:30:29.669701",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 2927,
+        "affected": 125
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1331.6,
+        "affected": 0.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 1108.0,
+        "affected": 1.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 53.2,
+        "affected": 0.5
+       }
+      },
+      "Facilities": {
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 0.2,
+        "affected": 0.2
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": 0.8
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 1.2
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 54.2,
+        "affected": 0.3
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 1.2,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 5400
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI09_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR734_AOI09_GRA_PRODUCT_facilitiesA_v2_VT",
+      "EMSR734_AOI09_GRA_PRODUCT_observedEventA_v2_VT",
+      "EMSR734_AOI09_GRA_PRODUCT_transportationA_v2_VT",
+      "EMSR734_AOI09_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-05T14:37:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "name": "Saint Vincent",
+   "extent": "POLYGON ((-61.141473 13.360441, -61.150702 13.373278, -61.146113 13.377181, -61.141423 13.379694, -61.137737 13.376633, -61.133086 13.373255, -61.130387 13.368694, -61.130387 13.368516, -61.128691 13.362778, -61.127906 13.35665, -61.119941 13.340497, -61.115374 13.328372, -61.11537 13.327531, -61.11278 13.29983, -61.111566 13.278382, -61.111728 13.278059, -61.112316 13.259681, -61.112314 13.258889, -61.111936 13.241911, -61.111773 13.241288, -61.114944 13.234417, -61.121734 13.224628, -61.122046 13.223857, -61.125412 13.209776, -61.12541 13.209624, -61.127838 13.20008, -61.129942 13.196775, -61.134287 13.187682, -61.137437 13.177032, -61.137562 13.176345, -61.141779 13.16526, -61.141908 13.164852, -61.142296 13.163629, -61.143178 13.154187, -61.143165 13.153651, -61.146349 13.148407, -61.14648 13.148139, -61.147014 13.147467, -61.150204 13.143184, -61.156597 13.14074, -61.1594 13.133987, -61.159533 13.133854, -61.159909 13.1328, -61.163422 13.123617, -61.171491 13.120814, -61.172444 13.120806, -61.190507 13.119861, -61.191187 13.119854, -61.198162 13.123037, -61.198735 13.123552, -61.206039 13.127266, -61.206463 13.127523, -61.206744 13.127651, -61.211733 13.133374, -61.211748 13.133637, -61.214908 13.138221, -61.215457 13.138216, -61.224679 13.134173, -61.23205 13.137532, -61.227152 13.148601, -61.229327 13.151512, -61.234548 13.155141, -61.244378 13.152598, -61.249832 13.156227, -61.249587 13.164646, -61.254827 13.167688, -61.259849 13.17467, -61.26674 13.180211, -61.271262 13.184961, -61.271645 13.189662, -61.271748 13.189991, -61.273808 13.194949, -61.275467 13.198611, -61.277382 13.200694, -61.28166 13.202172, -61.280497 13.209568, -61.278792 13.215509, -61.278913 13.22036, -61.279288 13.223673, -61.278256 13.229751, -61.277651 13.23732, -61.277989 13.243076, -61.27622 13.247553, -61.271605 13.25049, -61.264598 13.251859, -61.260556 13.250351, -61.258286 13.246067, -61.260804 13.241029, -61.260852 13.240797, -61.261233 13.236242, -61.261281 13.236013, -61.261381 13.235668, -61.262961 13.230028, -61.262953 13.229859, -61.264256 13.222466, -61.262664 13.217304, -61.259958 13.21569, -61.259732 13.215637, -61.256454 13.213385, -61.256224 13.213224, -61.253849 13.210762, -61.25379 13.210655, -61.253913 13.209418, -61.254074 13.209255, -61.254618 13.208929, -61.259369 13.207015, -61.259641 13.206906, -61.261986 13.206085, -61.261974 13.205819, -61.262486 13.202531, -61.258497 13.200672, -61.255065 13.201491, -61.254738 13.201599, -61.247753 13.203667, -61.243276 13.205721, -61.239869 13.204659, -61.234031 13.203875, -61.227605 13.205712, -61.22169 13.206603, -61.216824 13.205703, -61.215829 13.201788, -61.222177 13.200377, -61.226942 13.199223, -61.227097 13.199183, -61.22725 13.199105, -61.227484 13.199065, -61.231192 13.197477, -61.231189 13.197439, -61.231343 13.1974, -61.231682 13.197209, -61.23473 13.194867, -61.234792 13.194682, -61.235609 13.190849, -61.235593 13.19067, -61.235705 13.189384, -61.233657 13.1849, -61.231684 13.180739, -61.224078 13.18025, -61.219528 13.18077, -61.217915 13.18367, -61.21428 13.182737, -61.213773 13.182581, -61.209345 13.179906, -61.207011 13.176686, -61.206748 13.176139, -61.206574 13.175827, -61.205031 13.173499, -61.204781 13.173346, -61.198391 13.174649, -61.198144 13.174651, -61.1929 13.181408, -61.189062 13.183607, -61.182588 13.186332, -61.174452 13.189015, -61.174276 13.189263, -61.174519 13.194345, -61.179437 13.197907, -61.184926 13.200776, -61.18996 13.202238, -61.189924 13.202462, -61.182707 13.207076, -61.176565 13.207782, -61.170703 13.209759, -61.170697 13.2099, -61.170524 13.216895, -61.160529 13.218947, -61.155459 13.224258, -61.15102 13.226527, -61.145819 13.232894, -61.143979 13.239587, -61.143963 13.240123, -61.147817 13.246479, -61.146126 13.255814, -61.13915 13.256891, -61.133088 13.260008, -61.131536 13.276481, -61.131509 13.277079, -61.13146 13.27816, -61.133991 13.29678, -61.133841 13.321873, -61.136721 13.339691, -61.141473 13.360441))",
+   "products": [
+    {
+     "id": 912,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "bdc5edb5-8e9a-4cd2-9d6c-51f59d3c79ca",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-09T00:53:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-07-08T14:39:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "name": "Grenada",
+   "extent": "POLYGON ((-61.683664 12.219249, -61.663146 12.238909, -61.651191 12.237827, -61.637772 12.235041, -61.618929 12.233939, -61.608219 12.233554, -61.59963 12.224432, -61.602018 12.213513, -61.597689 12.194425, -61.595589 12.184003, -61.590695 12.162472, -61.600314 12.156499, -61.604204 12.144091, -61.60421 12.143213, -61.604807 12.133937, -61.59796 12.12705, -61.602532 12.119159, -61.612537 12.120035, -61.61359 12.119757, -61.618565 12.114186, -61.617703 12.098279, -61.61405 12.076777, -61.62475 12.058375, -61.631495 12.044716, -61.644276 12.027109, -61.657747 12.018886, -61.658669 12.017953, -61.678215 12.003703, -61.678884 12.003022, -61.679566 12.002569, -61.696423 11.994049, -61.696857 11.993604, -61.715914 11.988978, -61.739156 11.987479, -61.759178 11.981812, -61.781195 11.994006, -61.80621 11.994057, -61.809412 12.003543, -61.800479 12.010861, -61.799321 12.01109, -61.799081 12.011089, -61.797601 12.010855, -61.786679 12.023208, -61.768216 12.029578, -61.759204 12.036773, -61.761009 12.063635, -61.761349 12.073742, -61.764907 12.081391, -61.765426 12.089013, -61.761471 12.096954, -61.761192 12.097489, -61.757883 12.101613, -61.754951 12.109272, -61.755986 12.118042, -61.754078 12.124692, -61.749122 12.137142, -61.745399 12.143699, -61.741522 12.147654, -61.737344 12.152893, -61.735295 12.15814, -61.735192 12.163643, -61.735227 12.163898, -61.735217 12.164407, -61.735047 12.164918, -61.734922 12.165174, -61.734659 12.1656, -61.734017 12.166198, -61.733752 12.166627, -61.733545 12.166885, -61.730058 12.172033, -61.730008 12.172299, -61.729969 12.172655, -61.727713 12.179543, -61.727661 12.179821, -61.727451 12.180191, -61.72522 12.185262, -61.725165 12.185548, -61.72495 12.185929, -61.721241 12.189877, -61.720925 12.190169, -61.720608 12.190461, -61.720359 12.190558, -61.720033 12.190753, -61.719715 12.191046, -61.713972 12.194892, -61.713118 12.195088, -61.705191 12.200033, -61.704668 12.200133, -61.70099 12.205339, -61.696876 12.211665, -61.690969 12.21785, -61.687293 12.219186, -61.681576 12.211254, -61.683415 12.207267, -61.69339 12.199251, -61.693127 12.194284, -61.69304 12.189347, -61.698188 12.184464, -61.70488 12.184877, -61.705049 12.184878, -61.711946 12.183111, -61.715248 12.175913, -61.715385 12.175552, -61.715319 12.170641, -61.711446 12.168784, -61.711434 12.168609, -61.708144 12.167549, -61.707515 12.161681, -61.715284 12.159434, -61.72135 12.151078, -61.716808 12.145959, -61.708966 12.139286, -61.721516 12.13241, -61.722485 12.132412, -61.729465 12.130556, -61.729996 12.114509, -61.730274 12.113899, -61.7272 12.096397, -61.721728 12.094599, -61.716408 12.089844, -61.709326 12.086585, -61.70415 12.083344, -61.707105 12.068557, -61.701954 12.064537, -61.685232 12.062793, -61.672709 12.066194, -61.671191 12.06705, -61.657385 12.07162, -61.656456 12.071618, -61.656317 12.080609, -61.655902 12.091781, -61.656254 12.110679, -61.653348 12.127253, -61.649465 12.148647, -61.64213 12.163677, -61.640062 12.169287, -61.643139 12.175874, -61.643294 12.176035, -61.643503 12.176197, -61.646732 12.181472, -61.64866 12.185919, -61.649349 12.192818, -61.647442 12.198791, -61.653064 12.202067, -61.653562 12.202153, -61.660434 12.201335, -61.669376 12.201626, -61.671453 12.20139, -61.67426 12.20105, -61.675525 12.205005, -61.675391 12.208599, -61.677841 12.211029, -61.678724 12.211916, -61.679587 12.212869, -61.681216 12.214659, -61.683664 12.219249))",
+   "products": [
+    {
+     "id": 909,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "3dc39176-b6f8-41ac-a0e6-7dcda57a1451",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-05T10:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-04T15:02:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-06T14:36:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "name": "Salt Savannah",
+   "extent": "POLYGON ((-77.24377 17.744294, -77.249839 17.742007, -77.254023 17.742895, -77.252218 17.74849, -77.25276 17.750293, -77.253945 17.752296, -77.258296 17.756999, -77.262351 17.760291, -77.265907 17.766569, -77.271349 17.772196, -77.287872 17.817782, -77.282205 17.822493, -77.278674 17.822371, -77.260024 17.818013, -77.248095 17.819875, -77.245648 17.821226, -77.235708 17.820882, -77.225577 17.812834, -77.217314 17.811263, -77.203262 17.812456, -77.194621 17.814638, -77.19113 17.815656, -77.187348 17.813358, -77.184623 17.806817, -77.212005 17.78081, -77.215005 17.770616, -77.21305 17.767786, -77.204373 17.766324, -77.190894 17.756221, -77.198462 17.750894, -77.20591 17.749701, -77.211059 17.748101, -77.218362 17.747199, -77.221591 17.748043, -77.228399 17.747956, -77.234567 17.746676, -77.235731 17.743242, -77.237695 17.740404, -77.24377 17.744294))",
+   "products": [
+    {
+     "id": 918,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-07-08T04:47:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI12/GRA_PRODUCT/EMSR734_AOI12_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "1c73c987-b86f-42fc-9fb1-a511d3389a19",
+      "number": 2,
+      "reason": "Correction of the detailed map area in the overview map",
+      "deliveryTime": "2024-07-16T08:59:29.148840",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 6268,
+        "affected": 1447
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 58.6,
+        "affected": 11.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 91.6,
+        "affected": 25.8
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 2.1,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 18000
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI12_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR734_AOI12_GRA_PRODUCT_facilitiesA_v1_VT",
+      "EMSR734_AOI12_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-07T16:00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "name": "Cancun Beach",
+   "extent": "POLYGON ((-86.798905 21.158202, -86.798633 21.157902, -86.793341 21.152857, -86.792547 21.152556, -86.789228 21.149412, -86.787567 21.147605, -86.785973 21.145871, -86.784965 21.145852, -86.780332 21.147378, -86.768385 21.143149, -86.759914 21.138181, -86.749669 21.141526, -86.745695 21.139151, -86.739565 21.138485, -86.73716 21.13867, -86.740806 21.131369, -86.747302 21.127657, -86.766968 21.087539, -86.78071 21.045173, -86.778532 21.040104, -86.776038 21.038893, -86.776745 21.031393, -86.788561 21.02874, -86.794349 21.031933, -86.802915 21.031814, -86.810767 21.025032, -86.820047 21.001833, -86.829059 20.971446, -86.829069 20.969922, -86.829095 20.966021, -86.830093 20.964436, -86.83066 20.96305, -86.831209 20.961867, -86.831533 20.960682, -86.834205 20.957456, -86.837388 20.935242, -86.840529 20.935456, -86.840708 20.937526, -86.843269 20.938166, -86.842487 20.947746, -86.838423 20.947734, -86.838102 20.953623, -86.83464 20.963367, -86.833034 20.971469, -86.835854 20.973468, -86.835033 20.980892, -86.838497 20.982073, -86.844919 20.983747, -86.840172 20.991813, -86.83594 20.992392, -86.835218 20.993236, -86.8295 20.997453, -86.827573 21.000772, -86.831644 21.004697, -86.827521 21.015149, -86.828144 21.016976, -86.824646 21.029183, -86.819383 21.028139, -86.815688 21.027255, -86.806418 21.054807, -86.79156 21.050312, -86.787884 21.051419, -86.785921 21.064982, -86.788502 21.069673, -86.787686 21.073231, -86.785907 21.075452, -86.781316 21.074297, -86.774417 21.091849, -86.766499 21.107267, -86.772101 21.110942, -86.771182 21.124627, -86.766499 21.13365, -86.77044 21.134507, -86.770725 21.134608, -86.777978 21.141588, -86.789306 21.141871, -86.791912 21.141988, -86.794943 21.146534, -86.794045 21.148269, -86.797164 21.151864, -86.798519 21.152895, -86.800498 21.155118, -86.798905 21.158202))",
+   "products": [
+    {
+     "id": 921,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "ab08d76c-a056-4584-b365-31b2fd961e77",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-09T20:15:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-09T16:19:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "name": "Cancun City",
+   "extent": "POLYGON ((-86.927689 21.256367, -86.928034 21.266287, -86.896899 21.284892, -86.808145 21.335866, -86.794001 21.334822, -86.795045 21.329981, -86.805867 21.311661, -86.807291 21.306226, -86.812986 21.281166, -86.798178 21.244715, -86.796659 21.215859, -86.802294 21.204306, -86.797692 21.16438, -86.798247 21.163179, -86.847538 21.01303, -86.891963 21.021763, -86.97018 21.064668, -86.982835 21.11715, -86.981549 21.119842, -86.958552 21.167993, -86.939589 21.195833, -86.927689 21.256367))",
+   "products": [
+    {
+     "id": 920,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "d126ec16-66a6-4540-bb62-70c7c2b2a051",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-09T19:51:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-09T16:19:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "name": "Merida",
+   "extent": "POLYGON ((-89.524505 20.995777, -89.517975 20.930224, -89.594436 20.880967, -89.639953 20.873306, -89.704331 20.904103, -89.719512 20.91136, -89.733957 21.026491, -89.675056 21.095313, -89.541594 21.055885, -89.524505 20.995777))",
+   "products": [
+    {
+     "id": 926,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "060363ee-b1c1-4aad-99b8-48f90c437b00",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-07T22:21:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-07T16:47:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "name": "Progreso",
+   "extent": "POLYGON ((-89.825125 21.254473, -89.703961 21.285138, -89.54255 21.312672, -89.540524 21.28868, -89.708428 21.260699, -89.823088 21.247376, -89.825125 21.254473))",
+   "products": [
+    {
+     "id": 927,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "acd687c7-068b-4346-819e-4a27b0bc8675",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-07T20:26:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-07T16:45:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "name": "Campeche",
+   "extent": "POLYGON ((-90.570322 19.8278, -90.529478 19.866807, -90.462816 19.895144, -90.445604 19.875618, -90.485869 19.793837, -90.505501 19.788524, -90.529409 19.791393, -90.550946 19.798404, -90.570322 19.8278))",
+   "products": [
+    {
+     "id": 922,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-08T04:25:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR734/AOI17/GRA_PRODUCT/EMSR734_AOI17_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "aa87c8fa-4bd2-4b4f-8ee9-6236eca2ff6d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-07-07T22:28:15.698764",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 4228.4,
+        "affected": 0.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 2587.2,
+        "affected": 12.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1121.0,
+        "affected": 13.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 801.9,
+        "affected": 3.6
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 29.7
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 834.1,
+        "affected": 0.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 230000
+       }
+      }
+     },
+     "layers": [
+      "EMSR734_AOI17_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR734_AOI17_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-07T16:47:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "name": "Ciudad del Carmen",
+   "extent": "POLYGON ((-91.839504 18.667733, -91.798703 18.669027, -91.756683 18.677324, -91.707813 18.694604, -91.756455 18.641166, -91.785457 18.631423, -91.796952 18.636142, -91.820702 18.625561, -91.831968 18.626855, -91.847193 18.642004, -91.855947 18.643145, -91.859068 18.651214, -91.839504 18.667733))",
+   "products": [
+    {
+     "id": 924,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "4257faf7-346e-4605-ad3f-a971320dcd7d",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-06T21:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-06T16:56:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "name": "Matamoros",
+   "extent": "POLYGON ((-97.460607 25.868081, -97.459897 25.868032, -97.458402 25.869296, -97.458327 25.869359, -97.458277 25.869365, -97.457913 25.869402, -97.457827 25.868117, -97.456999 25.868094, -97.456359 25.866863, -97.452225 25.866476, -97.452522 25.862282, -97.453236 25.861122, -97.454337 25.859635, -97.455437 25.857493, -97.455259 25.855649, -97.454604 25.853805, -97.451868 25.852378, -97.446871 25.850058, -97.44354 25.84747, -97.440898 25.847298, -97.438152 25.845494, -97.429491 25.840963, -97.427007 25.840364, -97.426884 25.840272, -97.422511 25.839499, -97.417974 25.840316, -97.41665 25.839124, -97.41634 25.836371, -97.41461 25.820962, -97.419715 25.812633, -97.434349 25.796214, -97.479439 25.799189, -97.511711 25.778237, -97.507993 25.753622, -97.5187 25.750648, -97.539097 25.776534, -97.547233 25.783149, -97.552132 25.797761, -97.549562 25.817296, -97.569216 25.812347, -97.584062 25.820138, -97.585539 25.820913, -97.594962 25.826433, -97.601292 25.829003, -97.596913 25.851227, -97.608263 25.854214, -97.606003 25.860793, -97.590632 25.869597, -97.590917 25.881827, -97.590108 25.885682, -97.585064 25.891155, -97.568962 25.889103, -97.56322 25.892773, -97.560895 25.893308, -97.554749 25.894724, -97.553023 25.895432, -97.563315 25.900815, -97.564267 25.90743, -97.570311 25.908953, -97.573404 25.913236, -97.571405 25.921659, -97.538129 25.912556, -97.537253 25.91025, -97.527046 25.897401, -97.525334 25.894583, -97.524085 25.891222, -97.523579 25.88914, -97.523044 25.887356, -97.521854 25.886047, -97.520248 25.88569, -97.518404 25.886196, -97.516262 25.886404, -97.512455 25.886582, -97.511087 25.887147, -97.507875 25.889051, -97.505049 25.890984, -97.502759 25.893334, -97.499517 25.897439, -97.498535 25.898212, -97.497524 25.897855, -97.497018 25.895624, -97.497762 25.888962, -97.498059 25.885601, -97.49794 25.882507, -97.497911 25.880693, -97.497673 25.879831, -97.497405 25.879414, -97.496185 25.879265, -97.494431 25.879533, -97.492943 25.880336, -97.491427 25.881704, -97.490951 25.882329, -97.489285 25.884173, -97.488422 25.884917, -97.487709 25.884917, -97.487144 25.884024, -97.487292 25.882121, -97.487917 25.880425, -97.488125 25.879474, -97.487947 25.878819, -97.487233 25.878373, -97.486281 25.878076, -97.484615 25.878492, -97.482087 25.879414, -97.481114 25.879946, -97.480659 25.875429, -97.4737 25.875161, -97.470339 25.874655, -97.468191 25.875747, -97.462278 25.873317, -97.461416 25.867636, -97.460607 25.868081))",
+   "products": [
+    {
+     "id": 925,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "ff3240b3-93de-4afe-bd51-90f45a06860c",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-09T00:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-07-08T17:29:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

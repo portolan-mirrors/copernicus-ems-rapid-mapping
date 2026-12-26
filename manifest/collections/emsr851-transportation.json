@@ -1,0 +1,221 @@
+{
+ "collection": "emsr851-transportation",
+ "activation": "EMSR851",
+ "family": "transportation",
+ "path": "flood/2025/emsr851/emsr851-transportation",
+ "rows": 20300,
+ "bbox": [
+  79.847938,
+  6.85495,
+  81.845371,
+  9.339187
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "transportationL": 20300
+ },
+ "source_files": [
+  "EMSR851_AOI01_GRA_MONIT01_v1.zip",
+  "EMSR851_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI05_GRA_MONIT01_v1.zip",
+  "EMSR851_AOI06_GRA_MONIT01_v1.zip",
+  "EMSR851_AOI06_GRA_MONIT02_v1.zip",
+  "EMSR851_AOI06_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI07_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI09_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI15_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI17_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI18_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI19_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI20_GRA_PRODUCT_v1.zip",
+  "EMSR851_AOI21_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "transportationL": 20300
+  },
+  "product_type": {
+   "GRA": 20300
+  },
+  "notation": {
+   "Not Applicable": 20300
+  },
+  "det_method": {
+   "Photo-interpretation": 15319,
+   "Not Applicable": 4981
+  },
+  "damage_gra": {
+   "No visible damage": 14146,
+   "Not Analysed": 4637,
+   "Possibly damaged": 1455,
+   "Damaged": 57,
+   "Destroyed": 5
+  },
+  "obj_type": {
+   "211-Highways, Streets and Roads": 19984,
+   "212-Railways": 315,
+   "213-Airfield": 1
+  },
+  "info": {
+   "21122-Local Road": 16125,
+   "21124-Cart Track": 1527,
+   "21121-Secondary Road": 851,
+   "2111-Highways": 811,
+   "21120-Primary Road": 666,
+   "2121-Long-distance railways": 315,
+   "997-Not Applicable": 4,
+   "2130-Airfield runways": 1
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 7370,
+   "Not Applicable": 3832,
+   "Pleiades-1A-1B": 2651,
+   "WorldView-3": 2609,
+   "GeoEye-1": 2452,
+   "GeoEye": 694,
+   "WorldView-2": 582,
+   "Legion": 110
+  },
+  "or_src_name": {
+   "Open Street Map": 20267,
+   "WorldView-2": 27,
+   "WorldView-3": 6
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:37Z"
+}

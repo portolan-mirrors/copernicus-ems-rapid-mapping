@@ -1,0 +1,11 @@
+{
+ "https://rapidmapping.emergency.copernicus.eu/backend/EMSR680/AOI08/DEL_PRODUCT/EMSR680_AOI08_DEL_PRODUCT_v1.zip": {
+  "reason": "download answered HTTP 404"
+ },
+ "https://rapidmapping.emergency.copernicus.eu/backend/EMSR683/AOI09/DEL_MONIT01/EMSR683_AOI09_DEL_MONIT01_v2.zip": {
+  "reason": "download answered HTTP 404"
+ },
+ "https://rapidmapping.emergency.copernicus.eu/backend/EMSR914/AOI01/GRA_PRODUCT/EMSR914_AOI01_GRA_PRODUCT_v2.zip": {
+  "reason": "download answered HTTP 404"
+ }
+}

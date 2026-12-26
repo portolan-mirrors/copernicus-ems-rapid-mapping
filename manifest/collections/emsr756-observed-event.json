@@ -1,0 +1,202 @@
+{
+ "collection": "emsr756-observed-event",
+ "activation": "EMSR756",
+ "family": "observed-event",
+ "path": "flood/2024/emsr756/emsr756-observed-event",
+ "rows": 53252,
+ "bbox": [
+  15.055015,
+  49.81911,
+  18.474108,
+  52.069303
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "floodDepthA": 35952,
+  "observedEventA": 9234,
+  "maximumFloodExtentA": 8066
+ },
+ "source_files": [
+  "EMSR756_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR756_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI02_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI02_DEL_MONIT02_v1.zip",
+  "EMSR756_AOI02_DEL_PRODUCT_v2.zip",
+  "EMSR756_AOI03_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI03_DEL_MONIT02_v1.zip",
+  "EMSR756_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI04_DEL_MONIT02_v1.zip",
+  "EMSR756_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI05_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI05_DEL_MONIT02_v1.zip",
+  "EMSR756_AOI05_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI06_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI06_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI07_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI07_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI08_DEL_MONIT01_v1.zip",
+  "EMSR756_AOI08_DEL_PRODUCT_v3.zip",
+  "EMSR756_AOI09_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI10_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI11_DEL_PRODUCT_v1.zip",
+  "EMSR756_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR756_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR756_AOI15_GRA_MONIT01_v1.zip",
+  "EMSR756_AOI15_GRA_PRODUCT_v1.zip",
+  "EMSR756_AOI16_GRA_PRODUCT_v1.zip",
+  "EMSR756_AOI17_GRA_PRODUCT_v1.zip",
+  "EMSR756_AOI18_GRA_PRODUCT_v1.zip",
+  "EMSR756_AOI19_GRA_MONIT01_v1.zip",
+  "EMSR756_AOI19_GRA_PRODUCT_v1.zip",
+  "EMSR756_AOI20_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "floodDepthA": 35952,
+   "observedEventA": 9234,
+   "maximumFloodExtentA": 8066
+  },
+  "product_type": {
+   "DEL": 52398,
+   "GRA": 854
+  },
+  "event_type": {
+   "<null>": 35952,
+   "5-Flood": 17290,
+   "6-Mass Movement": 10
+  },
+  "obj_desc": {
+   "Estimated Flood Depth": 35952,
+   "Riverine flood": 16772,
+   "Flash flood": 487,
+   "Coastal flood": 31,
+   "Landslide": 10
+  },
+  "notation": {
+   "<null>": 35952,
+   "Maximum flood extent": 8066,
+   "Flooded area": 7956,
+   "Flood trace": 1268,
+   "500": 5,
+   "Not Applicable": 5
+  },
+  "det_method": {
+   "Semi-automatic extraction": 49472,
+   "2": 2229,
+   "Photo-interpretation": 1551
+  },
+  "dmg_src_name": {
+   "Not Applicable": 44018,
+   "Sentinel-2": 3027,
+   "PAZ-1": 2049,
+   "COSMO-SkyMed Second Generation": 1650,
+   "Sentinel-1": 1051,
+   "GeoEye-1": 549,
+   "COSMO-SkyMed": 319,
+   "WorldView-3": 305,
+   "RADARSAT-2": 172,
+   "PlanetScope": 112
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:47Z"
+}

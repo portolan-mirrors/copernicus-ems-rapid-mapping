@@ -1,0 +1,191 @@
+{
+ "collection": "emsr839-natural-land-use",
+ "activation": "EMSR839",
+ "family": "natural-land-use",
+ "path": "earthquake/emsr839/emsr839-natural-land-use",
+ "rows": 9557,
+ "bbox": [
+  70.25817,
+  34.435558,
+  71.183591,
+  35.021367
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "naturalLandUseA": 9557
+ },
+ "source_files": [
+  "EMSR839_AOI01_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI02_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI05_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI06_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI07_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI08_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI09_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI10_REF_PRODUCT_v2.zip",
+  "EMSR839_AOI11_REF_PRODUCT_v2.zip",
+  "EMSR839_AOI12_REF_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "naturalLandUseA": 9557
+  },
+  "product_type": {
+   "REF": 9557
+  },
+  "notation": {
+   "Not Applicable": 9557
+  },
+  "det_method": {
+   "Not Applicable": 9557
+  },
+  "obj_type": {
+   "3-Forests and Semi-natural Areas": 8449,
+   "998-Other": 730,
+   "2-Agricultural Areas": 268,
+   "4-Wetlands": 110
+  },
+  "info": {
+   "32-Shrub and/or herbaceous vegetation association": 2174,
+   "31-Forests": 1983,
+   "33-Open spaces with little or no vegetation": 1846,
+   "321-Natural grassland": 1519,
+   "998-Other": 730,
+   "312-Coniferous forest": 436,
+   "333-Sparsely vegetated areas": 285,
+   "24-Heterogeneous agricultural areas": 268,
+   "323-Sclerophyllous vegetation": 206,
+   "411-Inland marshes": 110
+  },
+  "dmg_src_name": {
+   "Not Applicable": 9557
+  },
+  "or_src_name": {
+   "GlobeLand30": 4979,
+   "Copernicus Global Land Cover": 4578
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:37Z"
+}

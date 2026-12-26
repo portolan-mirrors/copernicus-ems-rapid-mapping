@@ -1,0 +1,202 @@
+{
+ "collection": "emsr916-built-up",
+ "activation": "EMSR916",
+ "family": "built-up",
+ "path": "earthquake/emsr916/emsr916-built-up",
+ "rows": 878,
+ "bbox": [
+  -77.08006,
+  3.442823,
+  -75.683692,
+  5.692757
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 878
+ },
+ "source_files": [
+  "EMSR916_AOI01_GRA_PRODUCT_v2.zip",
+  "EMSR916_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR916_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR916_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR916_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR916_AOI06_GRA_MONIT01_v2.zip",
+  "EMSR916_AOI06_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 878
+  },
+  "product_type": {
+   "GRA": 878
+  },
+  "notation": {
+   "Building point": 878
+  },
+  "det_method": {
+   "Photo-interpretation": 878
+  },
+  "damage_gra": {
+   "Damaged": 394,
+   "Destroyed": 350,
+   "Possibly damaged": 134
+  },
+  "obj_type": {
+   "11-Residential Buildings": 855,
+   "12-Non-residential Buildings": 23
+  },
+  "info": {
+   "997-Not Applicable": 855,
+   "127-Other non-residential buildings": 21,
+   "1263-School, university and research buildings": 2
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 659,
+   "Pleiades-1A-1B": 203,
+   "SkySat": 16
+  },
+  "or_src_name": {
+   "Pleiades Neo": 591,
+   "Pleiades-1A-1B": 270,
+   "Overture": 17
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:48Z"
+}

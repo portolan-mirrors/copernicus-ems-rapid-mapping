@@ -1,0 +1,146 @@
+{
+ "collection": "emsr912-analysis-extent",
+ "activation": "EMSR912",
+ "family": "analysis-extent",
+ "path": "volcanic-activity/emsr912/emsr912-analysis-extent",
+ "rows": 13,
+ "bbox": [
+  -91.077948,
+  14.133646,
+  -90.604673,
+  14.686443
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "imageFootprintA": 7,
+  "notAnalysedA": 4,
+  "areaOfInterestA": 2
+ },
+ "source_files": [
+  "EMSR912_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR912_AOI01_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "imageFootprintA": 7,
+   "notAnalysedA": 4,
+   "areaOfInterestA": 2
+  },
+  "product_type": {
+   "DEL": 13
+  },
+  "obj_type": {
+   "Image Footprint": 7,
+   "Not Analysed": 4,
+   "<null>": 2
+  },
+  "or_src_name": {
+   "Legion": 7,
+   "<null>": 2,
+   "SPOT-6-7": 2,
+   "COSMO-SkyMed Second Generation": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:41Z"
+}

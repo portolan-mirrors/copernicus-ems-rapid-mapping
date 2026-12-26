@@ -1,0 +1,142 @@
+{
+ "collection": "emsr790-observed-event",
+ "activation": "EMSR790",
+ "family": "observed-event",
+ "path": "storm/2025/emsr790/emsr790-observed-event",
+ "rows": 105,
+ "bbox": [
+  55.388892,
+  -20.95554,
+  55.574043,
+  -20.871884
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 105
+ },
+ "source_files": [
+  "EMSR790_AOI02_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 105
+  },
+  "product_type": {
+   "GRA": 105
+  },
+  "event_type": {
+   "5-Flood": 92,
+   "6-Mass Movement": 8,
+   "3-Storm": 5
+  },
+  "obj_desc": {
+   "Flash flood": 92,
+   "Landslide": 8,
+   "Tropical Cyclone, Hurricane, Typhoon": 5
+  },
+  "notation": {
+   "Flood trace": 92,
+   "Not Applicable": 13
+  },
+  "det_method": {
+   "Photo-interpretation": 105
+  },
+  "dmg_src_name": {
+   "WorldView-3": 105
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:49Z"
+}

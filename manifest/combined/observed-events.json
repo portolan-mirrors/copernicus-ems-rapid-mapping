@@ -1,0 +1,347 @@
+{
+ "collection": "observed-events",
+ "family": "observed-event",
+ "path": "combined/observed-events",
+ "rows": 4289101,
+ "activations": 247,
+ "bbox": [
+  -100.107655,
+  -38.268723,
+  168.447525,
+  69.987241
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "category",
+   "type": "large_string"
+  },
+  {
+   "name": "subcategory",
+   "type": "large_string"
+  },
+  {
+   "name": "countries",
+   "type": "list<element: string>"
+  },
+  {
+   "name": "activation_name",
+   "type": "large_string"
+  },
+  {
+   "name": "event_time",
+   "type": "timestamp[ns, tz=UTC]"
+  },
+  {
+   "name": "activation_time",
+   "type": "timestamp[ns, tz=UTC]"
+  },
+  {
+   "name": "activation_year",
+   "type": "int64"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "AREA_M2",
+   "type": "string"
+  },
+  {
+   "name": "AREA_HA",
+   "type": "double"
+  },
+  {
+   "name": "Shape_Leng",
+   "type": "double"
+  },
+  {
+   "name": "Shape_Area",
+   "type": "double"
+  },
+  {
+   "name": "aream2",
+   "type": "large_string"
+  },
+  {
+   "name": "SHAPE_Leng",
+   "type": "double"
+  },
+  {
+   "name": "SHAPE_Area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "floodDepthA": 1525335,
+  "observedEventA": 1087136,
+  "waterDepthA": 898538,
+  "modelledEventA": 292314,
+  "maximumFloodExtentA": 271531,
+  "maximumWaterExtentA": 91215,
+  "waterExtentA": 83255,
+  "observedEventP": 23781,
+  "previousObservedEventA": 11111,
+  "observedEventL": 4270,
+  "groundMovementA": 615
+ },
+ "profiles": {
+  "source_layer": {
+   "floodDepthA": 1525335,
+   "observedEventA": 1087136,
+   "waterDepthA": 898538,
+   "modelledEventA": 292314,
+   "maximumFloodExtentA": 271531,
+   "maximumWaterExtentA": 91215,
+   "waterExtentA": 83255,
+   "observedEventP": 23781,
+   "previousObservedEventA": 11111,
+   "observedEventL": 4270,
+   "groundMovementA": 615
+  },
+  "product_type": {
+   "DEL": 3976384,
+   "GRA": 292058,
+   "FEP": 20044,
+   "GRM": 615
+  },
+  "event_type": {
+   "<null>": 2598973,
+   "5-Flood": 1057020,
+   "8-Wildfire": 595598,
+   "998-Other": 15800,
+   "6-Mass Movement": 11114,
+   "5": 10581,
+   "2-Volcanic Activity": 8,
+   "3-Storm": 6,
+   "7-Withdrawn water": 1
+  },
+  "obj_desc": {
+   "Estimated Flood Depth": 1508603,
+   "Riverine flood": 957363,
+   "Water Depth": 898538,
+   "Forest Fire": 575762,
+   "Maximum Water Extent": 91215,
+   "Water Extent": 83255,
+   "Flash flood": 59514,
+   "Coastal flood": 31647,
+   "1": 25021,
+   "Land fire: Brush, bush, Pasture": 19701,
+   "Other": 15800,
+   "Landslide": 10826,
+   "51": 10581,
+   "LOS Displacement": 615,
+   "Riverine Flood": 207,
+   "Mudflow": 193,
+   "<null>": 148,
+   "Debris, Rockfall": 95,
+   "Pyroclastic flow": 7,
+   "Tropical Cyclone, Hurricane, Typhoon": 6,
+   "Urban fires": 2,
+   "Ash fall": 1,
+   "Withdrawn water": 1
+  },
+  "notation": {
+   "<null>": 2424621,
+   "Flooded area": 738670,
+   "Burnt area": 561004,
+   "Maximum flood extent": 261311,
+   "Not Applicable": 180133,
+   "Flood trace": 53484,
+   "Active Flames": 23364,
+   "Loss of tree cover": 15727,
+   "507": 10018,
+   "Previous burnt area": 6843,
+   "Previous flooded area": 5160,
+   "Fire Fronts": 4269,
+   "997": 3567,
+   "Not Analyzed": 586,
+   "Flooded Area": 207,
+   "Oil Spill": 72,
+   "Dike breach": 37,
+   "Erosion": 20,
+   "500": 5,
+   "Deposit": 1,
+   "Traffic jam": 1,
+   "Withdrawn water": 1
+  },
+  "det_method": {
+   "Semi-automatic extraction": 2745482,
+   "Modelling": 1399697,
+   "Photo-interpretation": 91107,
+   "4": 35602,
+   "2": 10657,
+   "Automatic extraction": 6541,
+   "<null>": 15
+  },
+  "dmg_src_name": {
+   "Not Applicable": 3143934,
+   "Legion": 199242,
+   "Sentinel-2": 191072,
+   "SPOT-6-7": 150613,
+   "Sentinel-1": 131804,
+   "WorldView-2": 74554,
+   "COSMO-SkyMed Second Generation": 52387,
+   "GeoEye-1": 52036,
+   "COSMO-SkyMed": 48830,
+   "WorldView-3": 47596,
+   "ICEYE": 46982,
+   "Pleiades-1A-1B": 31889,
+   "PAZ-1": 30061,
+   "Pleiades Neo": 29744,
+   "RADARSAT-2": 22473,
+   "Landsat-8": 9829,
+   "TerraSAR-X": 9793,
+   "PlanetScope": 4650,
+   "Plane Imagery": 3833,
+   "GeoSat-2": 2079,
+   "TERRASAR-X": 1594,
+   "Aerial Imagery": 1146,
+   "<null>": 1145,
+   "ESRI World Imagery": 829,
+   "Drone Imagery": 705,
+   "RCM": 173,
+   "Sentinel-3": 35,
+   "GeoEye": 33,
+   "Worldview-2": 22,
+   "SkySat": 11,
+   "RESURSP": 5,
+   "ALOS": 2
+  },
+  "value": {
+   "<null>": 1864613,
+   "Below 0.50": 624151,
+   "0.50 - 1.00": 458190,
+   "0.15 - 0.50": 403825,
+   "1.00 - 2.00": 269382,
+   "0.50 to 1.00": 191365,
+   "1.00 to 2.00": 156256,
+   "2.00 to 4.00": 140087,
+   "2.00 - 4.00": 82500,
+   "Above 4.00": 76388,
+   "4.00 - 6.00": 21671,
+   "0.05 to 0.1": 189,
+   "0.1 to 0.2": 131,
+   "0 to 0.05": 105,
+   "-0.05 to 0": 86,
+   "0.2 to 0.5": 64,
+   "above 6.00": 58,
+   "-0.1 to -0.05": 28,
+   "-0.2 to -0.1": 9,
+   "-0.5 to -0.2": 2,
+   "Above 0.5": 1
+  },
+  "category": {
+   "Flood": 3499255,
+   "Wildfire": 595597,
+   "Storm": 192419,
+   "Earthquake": 1578,
+   "Mass movement": 171,
+   "Other": 72,
+   "Volcanic activity": 8,
+   "Industrial accident": 1
+  }
+ },
+ "first_activation": "2023-03-24 12:39:00+00:00",
+ "last_activation": "2026-12-12 12:58:00+00:00",
+ "built": "2026-12-26T02:32:44Z"
+}

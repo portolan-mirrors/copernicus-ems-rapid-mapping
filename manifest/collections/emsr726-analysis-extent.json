@@ -1,0 +1,152 @@
+{
+ "collection": "emsr726-analysis-extent",
+ "activation": "EMSR726",
+ "family": "analysis-extent",
+ "path": "wildfire/2024/emsr726/emsr726-analysis-extent",
+ "rows": 1801,
+ "bbox": [
+  -89.821637,
+  15.270577,
+  -88.120509,
+  17.181875
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "imageFootprintA": 1791,
+  "areaOfInterestA": 10
+ },
+ "source_files": [
+  "EMSR726_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR726_AOI01_DEL_MONIT02_v2.zip",
+  "EMSR726_AOI01_DEL_MONIT03_v1.zip",
+  "EMSR726_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR726_AOI02_DEL_MONIT01_v2.zip",
+  "EMSR726_AOI02_DEL_PRODUCT_v1.zip",
+  "EMSR726_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR726_AOI03_DEL_MONIT01_v2.zip",
+  "EMSR726_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR726_AOI04_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "imageFootprintA": 1791,
+   "areaOfInterestA": 10
+  },
+  "product_type": {
+   "DEL": 1654,
+   "GRA": 147
+  },
+  "obj_type": {
+   "Not Analysed": 1771,
+   "Image Footprint": 20,
+   "<null>": 10
+  },
+  "or_src_name": {
+   "SPOT-6-7": 809,
+   "WorldView-2": 626,
+   "Sentinel-2": 234,
+   "WorldView-3": 101,
+   "Not Applicable": 21,
+   "<null>": 10
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:43Z"
+}

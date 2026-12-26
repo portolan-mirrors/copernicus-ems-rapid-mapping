@@ -1,0 +1,1514 @@
+{
+ "code": "EMSR859",
+ "name": "Wildfires in the Biobio and Nuble Regions, Chile",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "A major wildfire event occurred in Chile beginning on 16 January 2026, with multiple large fires igniting in the Nuble and Biobio regions amid extreme heat, strong winds, and drought conditions. The fires were subsequently contained. Authorities reported at least 19 deaths and mass evacuations during the emergency. Copernicus EMS Rapid Mapping was requested to provide wildfire extent emergency mapping.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2026-01-16T19:00:00",
+ "activationTime": "2026-01-21T03:02:00",
+ "lastUpdate": "2026-02-10T13:16:47.069139",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "WF1027016",
+ "continent": "South America",
+ "countries": [
+  "Chile"
+ ],
+ "centroid": "POINT (-72.65780628504181 -37.42899636551011)",
+ "extent": "POLYGON ((-73.059 -38.072494, -73.059 -36.459, -72.284988 -36.459, -72.284988 -38.072494, -73.059 -38.072494))",
+ "reportLink": "https://storymaps.arcgis.com/stories/fe3263bf32fb4089be69f0717fa058a8",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [ha]": 0.0,
+  "Roads [km]": 797.6,
+  "max_extent": 26629.8,
+  "Built-up [ha]": 143.4,
+  "Built-up [No.]": 7586,
+  "Population [No.]": 9340
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "San Rosendo",
+   "extent": "POLYGON ((-72.62 -37.217, -72.574 -37.276, -72.548 -37.377, -72.574 -37.426, -72.64 -37.433, -72.681 -37.408, -72.705 -37.35, -72.732 -37.267, -72.71 -37.242, -72.673 -37.229, -72.62 -37.217))",
+   "products": [
+    {
+     "id": 2260,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-01-22T10:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI01/GRA_PRODUCT/EMSR859_AOI01_GRA_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "f9310139-4a55-4fe9-975e-f2faacec0e47",
+      "number": 3,
+      "reason": "Correction of Crisis information package and Land Cover layer",
+      "deliveryTime": "2026-01-26T15:35:44.752629",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1317,
+        "affected": 78
+       },
+       "Other non-residential buildings": {
+        "unit": "",
+        "total": 101,
+        "affected": 5
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1791.2,
+        "affected": 4.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 10850.2,
+        "affected": 1061.0
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 603.9,
+        "affected": 19.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 10346.1,
+        "affected": 1100.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 3383.8,
+        "affected": 364.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2548.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 24000,
+        "affected": 40
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2548.9
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI01_GRA_PRODUCT_builtUpP_v3_VT",
+      "EMSR859_AOI01_GRA_PRODUCT_naturalLandUseA_v3_VT",
+      "EMSR859_AOI01_GRA_PRODUCT_observedEventA_v3_VT",
+      "EMSR859_AOI01_GRA_PRODUCT_transportationL_v3_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2026-01-21T15:23:00"
+      },
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2026-01-20T15:21:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Chiguaihue",
+   "extent": "POLYGON ((-72.733355 -37.878164, -72.682246 -37.837881, -72.653797 -37.845182, -72.601 -37.888, -72.552532 -37.887134, -72.542658 -37.891747, -72.510289 -37.906865, -72.437878 -37.837388, -72.353777 -37.909431, -72.387054 -38.015034, -72.407075 -38.072494, -72.585641 -38.046211, -72.608557 -38.031049, -72.702818 -37.925918, -72.733355 -37.878164))",
+   "products": [
+    {
+     "id": 2258,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-01-21T17:08:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI02/DEL_PRODUCT/EMSR859_AOI02_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "622544b9-cd67-4c0e-85aa-e8e180562c9d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-01-21T21:18:54.401446",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 18344.6,
+        "affected": 703.4
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 90.8,
+        "affected": 8.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 14052.2,
+        "affected": 255.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 5560.2,
+        "affected": 230.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1197.6
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 29.7,
+        "affected": 1.8
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 642.2,
+        "affected": 12.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 170.1,
+        "affected": 3.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4200,
+        "affected": 30
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI02_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR859_AOI02_DEL_PRODUCT_observedEventP_v1_VT",
+      "EMSR859_AOI02_DEL_PRODUCT_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2026-01-20T14:51:00"
+      }
+     ]
+    },
+    {
+     "id": 2264,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-01-23T02:01:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI02/DEL_MONIT01/EMSR859_AOI02_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "f6e72f8a-639d-45fc-b3da-e0033b3ce748",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-01-23T02:10:47.771701",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 27208.0,
+        "affected": 1204.8
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 260.0,
+        "affected": 13.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 18629.8,
+        "affected": 900.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6768.4,
+        "affected": 336.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 2455.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 52.7,
+        "affected": 2.2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 833.6,
+        "affected": 28.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 269.1,
+        "affected": 4.6
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 27.5,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 17000,
+        "affected": 30
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI02_DEL_MONIT01_observedEventA_v1_VT",
+      "EMSR859_AOI02_DEL_MONIT01_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-01-22T14:37:00"
+      }
+     ]
+    },
+    {
+     "id": 2272,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-01-24T10:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI02/DEL_MONIT02/EMSR859_AOI02_DEL_MONIT02_v2.zip",
+     "version": {
+      "uuid": "8c29da62-0dbb-4db4-a679-3485a7572b1b",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-01-26T17:21:56.225929",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR859_AOI02_DEL_MONIT02_observedEventA_v2_VT",
+      "EMSR859_AOI02_DEL_MONIT02_observedEventP_v1_VT",
+      "EMSR859_AOI02_DEL_MONIT02_previousObservedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-01-23T17:04:00"
+      }
+     ]
+    },
+    {
+     "id": 2279,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-01-25T07:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI02/DEL_MONIT03/EMSR859_AOI02_DEL_MONIT03_v2.zip",
+     "version": {
+      "uuid": "4f488c4d-07fe-437f-9d57-d39803ad8c4a",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-01-26T17:42:00.689528",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR859_AOI02_DEL_MONIT03_observedEventA_v2_VT",
+      "EMSR859_AOI02_DEL_MONIT03_observedEventP_v1_VT",
+      "EMSR859_AOI02_DEL_MONIT03_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-01-24T21:47:00"
+      }
+     ]
+    },
+    {
+     "id": 2288,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 5,
+     "expectedDelivery": "2026-01-26T02:55:02",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI02/GRA_PRODUCT/EMSR859_AOI02_GRA_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "e2435334-f157-4e2f-957f-63e53d5bd5a2",
+      "number": 3,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-01-30T15:45:05.445280",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR859_AOI02_GRA_PRODUCT_builtUpP_v3_VT",
+      "EMSR859_AOI02_GRA_PRODUCT_facilitiesL_v2_VT",
+      "EMSR859_AOI02_GRA_PRODUCT_naturalLandUseA_v2_VT",
+      "EMSR859_AOI02_GRA_PRODUCT_observedEventA_v2_VT",
+      "EMSR859_AOI02_GRA_PRODUCT_previousObservedEventA_v2_VT",
+      "EMSR859_AOI02_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2026-01-25T14:46:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Santa Barbara",
+   "extent": "POLYGON ((-72.575697 -36.852865, -72.588098 -36.857673, -72.691392 -36.825597, -72.716 -36.829, -72.767 -36.745, -72.812 -36.65, -72.78 -36.53, -72.666 -36.459, -72.55 -36.473, -72.502 -36.568, -72.541 -36.636, -72.578779 -36.672061, -72.502432 -36.68968, -72.445919 -36.71274, -72.446055 -36.719915, -72.284988 -36.758536, -72.342295 -36.898438, -72.493957 -36.855798, -72.506005 -36.866364, -72.575697 -36.852865))",
+   "products": [
+    {
+     "id": 2259,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-01-22T08:22:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI03/DEL_PRODUCT/EMSR859_AOI03_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "897ef0f9-b28e-4a83-8f69-0f3ce6a2108e",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2026-01-23T16:59:11.213178",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1322.2,
+        "affected": 0.8
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 54672.3,
+        "affected": 3933.2
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 577.4,
+        "affected": 37.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 14914.1,
+        "affected": 1056.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 338.4,
+        "affected": 0.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 29356.8,
+        "affected": 1286.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 6314.0
+       }
+      },
+      "Facilities": {
+       "Dams": {
+        "unit": "km",
+        "total": 0.3,
+        "affected": 0.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 5
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 1293.4,
+        "affected": 74.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 778.2,
+        "affected": 30.0
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 138.8,
+        "affected": 3.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 39000,
+        "affected": 200
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI03_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR859_AOI03_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2026-01-21T15:23:00"
+      }
+     ]
+    },
+    {
+     "id": 2266,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-01-23T01:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI03/DEL_MONIT01/EMSR859_AOI03_DEL_MONIT01_v2.zip",
+     "version": {
+      "uuid": "dd5b3303-91b3-4483-a40d-9e12432fa27b",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2026-01-23T18:00:34.483830",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 49.6,
+        "affected": 0.7
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 974.2,
+        "affected": 278.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1566.5,
+        "affected": 1.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 58677.8,
+        "affected": 4953.5
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 904.7,
+        "affected": 79.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 28597.1,
+        "affected": 1731.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 32422.7,
+        "affected": 1737.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 8502.8
+       }
+      },
+      "Facilities": {
+       "Dams": {
+        "unit": "km",
+        "total": 0.4,
+        "affected": 0.1
+       },
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 9.0,
+        "affected": 7.4
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 1.4
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 11
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 1458.5,
+        "affected": 103.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1054.7,
+        "affected": 56.3
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 180.2,
+        "affected": 3.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 49000,
+        "affected": 700
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI03_DEL_MONIT01_observedEventA_v1_VT",
+      "EMSR859_AOI03_DEL_MONIT01_observedEventL_v1_VT",
+      "EMSR859_AOI03_DEL_MONIT01_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-01-22T14:37:00"
+      }
+     ]
+    },
+    {
+     "id": 2274,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2026-01-25T03:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI03/GRA_PRODUCT/EMSR859_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "73080259-e966-4310-895e-a1e92db3d488",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-01-25T11:49:13.566970",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 806,
+        "affected": 806
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 318.4,
+        "affected": 1.6
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 17159.8,
+        "affected": 4725.8
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 466.1,
+        "affected": 47.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 7791.8,
+        "affected": 1528.0
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 137.9,
+        "affected": 0.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 9262.4,
+        "affected": 1591.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 7894.5
+       }
+      },
+      "Facilities": {
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 9.0,
+        "affected": 9.0
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 6400,
+        "affected": 500
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 7894.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI03_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR859_AOI03_GRA_PRODUCT_facilitiesA_v1_VT",
+      "EMSR859_AOI03_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR859_AOI03_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2026-01-24T14:32:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Conception",
+   "extent": "POLYGON ((-72.836992 -36.807435, -72.768767 -36.810073, -72.769996 -36.835933, -72.83646698276748 -36.83791499948617, -72.835 -36.923, -72.9 -36.948, -73.036 -36.845, -73.059 -36.79, -73.023 -36.743, -72.98 -36.627, -72.945 -36.618, -72.876 -36.709, -72.837 -36.807, -72.836992 -36.807435))",
+   "products": [
+    {
+     "id": 2257,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-01-22T07:31:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI04/DEL_PRODUCT/EMSR859_AOI04_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "fc18503d-e52c-44c7-81e6-f6aa9364d9fb",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-01-22T16:35:34.262522",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 161.5,
+        "affected": 5.9
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1260.5,
+        "affected": 89.5
+       },
+       "School, university and research buildings": {
+        "unit": "ha",
+        "total": 62.0,
+        "affected": 0.9
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 5161.7,
+        "affected": 76.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 36021.6,
+        "affected": 12765.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 319.0,
+        "affected": 69.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1137.4,
+        "affected": 103.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2530.9,
+        "affected": 331.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 13347.1
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 13.1,
+        "affected": 0.2
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 129.9,
+        "affected": 1.7
+       },
+       "Other civil engineering works not elsewhere classified": {
+        "unit": "ha",
+        "total": 50.3,
+        "affected": 0.3
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 94.5,
+        "affected": 22.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 4
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 116.1,
+        "affected": 24.8
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1279.7,
+        "affected": 526.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 686.2,
+        "affected": 76.7
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 93.8,
+        "affected": 19.0
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 42.2,
+        "affected": 0.1
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 26.7,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 220000,
+        "affected": 8700
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI04_DEL_PRODUCT_observedEventA_v2_VT",
+      "EMSR859_AOI04_DEL_PRODUCT_observedEventP_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2026-01-21T15:25:00"
+      }
+     ]
+    },
+    {
+     "id": 2265,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-01-23T00:55:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI04/DEL_MONIT01/EMSR859_AOI04_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "e452dc78-cc5c-4c71-a8c8-a742c1a3397f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-01-22T23:38:15.235194",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 161.5,
+        "affected": 5.9
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1260.5,
+        "affected": 89.5
+       },
+       "School, university and research buildings": {
+        "unit": "ha",
+        "total": 62.0,
+        "affected": 0.9
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 5161.7,
+        "affected": 76.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 37578.6,
+        "affected": 12696.2
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 319.0,
+        "affected": 70.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1207.3,
+        "affected": 106.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2782.4,
+        "affected": 387.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 13337.4
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 13.1,
+        "affected": 0.2
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 130.6,
+        "affected": 1.7
+       },
+       "Other civil engineering works not elsewhere classified": {
+        "unit": "ha",
+        "total": 50.3,
+        "affected": 0.3
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 94.5,
+        "affected": 22.5
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": "NA",
+        "affected": 0.9
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 18
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 116.1,
+        "affected": 24.8
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1333.2,
+        "affected": 529.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 696.6,
+        "affected": 76.6
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 100.8,
+        "affected": 19.0
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 42.2,
+        "affected": 0.1
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 26.7,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 230000,
+        "affected": 8700
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI04_DEL_MONIT01_observedEventA_v1_VT",
+      "EMSR859_AOI04_DEL_MONIT01_observedEventL_v1_VT",
+      "EMSR859_AOI04_DEL_MONIT01_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-01-22T14:37:00"
+      }
+     ]
+    },
+    {
+     "id": 2273,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-01-24T09:21:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI04/DEL_MONIT02/EMSR859_AOI04_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "0c43684c-86f0-499e-b05d-2cdeed6ac385",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-01-24T06:01:40.259833",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 161.5,
+        "affected": 5.9
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1260.5,
+        "affected": 89.5
+       },
+       "School, university and research buildings": {
+        "unit": "ha",
+        "total": 62.0,
+        "affected": 0.9
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 5161.7,
+        "affected": 76.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 37578.6,
+        "affected": 12753.2
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 319.0,
+        "affected": 70.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1207.3,
+        "affected": 106.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2782.4,
+        "affected": 390.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 13398.1
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 13.1,
+        "affected": 0.2
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 130.6,
+        "affected": 1.7
+       },
+       "Other civil engineering works not elsewhere classified": {
+        "unit": "ha",
+        "total": 50.3,
+        "affected": 0.3
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 94.5,
+        "affected": 22.5
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 11
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 116.1,
+        "affected": 24.8
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1333.2,
+        "affected": 531.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 696.6,
+        "affected": 76.7
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 100.8,
+        "affected": 19.0
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 42.2,
+        "affected": 0.1
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 26.7,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 230000,
+        "affected": 8700
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI04_DEL_MONIT02_observedEventA_v1_VT",
+      "EMSR859_AOI04_DEL_MONIT02_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-01-23T23:21:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-01-23T23:21:00"
+      }
+     ]
+    },
+    {
+     "id": 2276,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-01-24T23:53:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI04/DEL_MONIT03/EMSR859_AOI04_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "fb79c860-eaec-4128-a25a-249e275033e7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-01-24T22:42:09.159797",
+      "lastUpdateTime": "2026-01-25T08:20:27",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 161.5,
+        "affected": 7.6
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1260.5,
+        "affected": 89.8
+       },
+       "School, university and research buildings": {
+        "unit": "ha",
+        "total": 62.0,
+        "affected": 0.9
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 5161.7,
+        "affected": 79.1
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 37578.6,
+        "affected": 13006.0
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 319.0,
+        "affected": 71.6
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1207.3,
+        "affected": 111.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 2782.4,
+        "affected": 403.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 13672.3
+       }
+      },
+      "Facilities": {
+       "Local pipelines and cables": {
+        "unit": "km",
+        "total": 13.1,
+        "affected": 0.2
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 130.6,
+        "affected": 1.7
+       },
+       "Other civil engineering works not elsewhere classified": {
+        "unit": "ha",
+        "total": 50.3,
+        "affected": 0.3
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 94.5,
+        "affected": 23.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 3
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 116.1,
+        "affected": 24.9
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 1333.2,
+        "affected": 537.7
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 696.6,
+        "affected": 76.9
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 100.8,
+        "affected": 19.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 42.2,
+        "affected": 0.1
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 26.7,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 230000,
+        "affected": 8800
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI04_DEL_MONIT03_observedEventA_v1_VT",
+      "EMSR859_AOI04_DEL_MONIT03_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2026-01-24T14:33:00"
+      }
+     ]
+    },
+    {
+     "id": 2287,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-01-26T03:58:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR859/AOI04/GRA_PRODUCT/EMSR859_AOI04_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "f2fa1ea1-f1e4-4e9b-9de9-e7500e830016",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2026-01-29T19:07:35.884727",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 111505,
+        "affected": 6765
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 5161.7,
+        "affected": 74.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 319.0,
+        "affected": 68.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1207.3,
+        "affected": 99.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 12780.9
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 126.1,
+        "affected": 1.3
+       },
+       "Other civil engineering works not elsewhere classified": {
+        "unit": "",
+        "total": 2,
+        "affected": 2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 230000,
+        "affected": 8300
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 12780.9
+       }
+      }
+     },
+     "layers": [
+      "EMSR859_AOI04_GRA_PRODUCT_builtUpA_v1_VT",
+      "EMSR859_AOI04_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR859_AOI04_GRA_PRODUCT_facilitiesA_v2_VT",
+      "EMSR859_AOI04_GRA_PRODUCT_facilitiesP_v2_VT",
+      "EMSR859_AOI04_GRA_PRODUCT_naturalLandUseA_v2_VT",
+      "EMSR859_AOI04_GRA_PRODUCT_observedEventA_v2_VT",
+      "EMSR859_AOI04_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2026-01-25T14:46:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

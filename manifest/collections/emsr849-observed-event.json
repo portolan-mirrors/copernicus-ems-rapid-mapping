@@ -1,0 +1,180 @@
+{
+ "collection": "emsr849-observed-event",
+ "activation": "EMSR849",
+ "family": "observed-event",
+ "path": "storm/2025/emsr849/emsr849-observed-event",
+ "rows": 53062,
+ "bbox": [
+  -8.363613,
+  52.27098,
+  -6.996685,
+  53.555729
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "floodDepthA": 34502,
+  "observedEventA": 7523,
+  "modelledEventA": 6379,
+  "maximumFloodExtentA": 4658
+ },
+ "source_files": [
+  "EMSR849_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR849_AOI01_DEL_MONIT02_v2.zip",
+  "EMSR849_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR849_AOI02_DEL_MONIT01_v1.zip",
+  "EMSR849_AOI02_DEL_MONIT02_v1.zip",
+  "EMSR849_AOI02_DEL_MONIT03_v1.zip",
+  "EMSR849_AOI02_DEL_PRODUCT_v1.zip",
+  "EMSR849_AOI03_DEL_MONIT01_v1.zip",
+  "EMSR849_AOI03_DEL_MONIT02_v1.zip",
+  "EMSR849_AOI03_DEL_MONIT03_v1.zip",
+  "EMSR849_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR849_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR849_AOI04_DEL_MONIT02_v1.zip",
+  "EMSR849_AOI04_DEL_MONIT03_v1.zip",
+  "EMSR849_AOI04_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "floodDepthA": 34502,
+   "observedEventA": 7523,
+   "modelledEventA": 6379,
+   "maximumFloodExtentA": 4658
+  },
+  "product_type": {
+   "DEL": 53062
+  },
+  "event_type": {
+   "<null>": 34502,
+   "5-Flood": 18560
+  },
+  "obj_desc": {
+   "Estimated Flood Depth": 34502,
+   "Riverine flood": 18016,
+   "Flash flood": 337,
+   "Riverine Flood": 207
+  },
+  "notation": {
+   "<null>": 34502,
+   "Flooded area": 13695,
+   "Maximum flood extent": 4658,
+   "Flooded Area": 207
+  },
+  "det_method": {
+   "Modelling": 45539,
+   "Semi-automatic extraction": 7523
+  },
+  "dmg_src_name": {
+   "Not Applicable": 45539,
+   "Sentinel-1": 3955,
+   "ICEYE": 3568
+  },
+  "value": {
+   "<null>": 18560,
+   "Below 0.50": 13633,
+   "2.00 to 4.00": 7282,
+   "0.50 to 1.00": 6441,
+   "1.00 to 2.00": 5699,
+   "Above 4.00": 1447
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:20Z"
+}

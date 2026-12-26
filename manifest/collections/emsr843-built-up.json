@@ -1,0 +1,185 @@
+{
+ "collection": "emsr843-built-up",
+ "activation": "EMSR843",
+ "family": "built-up",
+ "path": "flood/2025/emsr843/emsr843-built-up",
+ "rows": 34,
+ "bbox": [
+  9.100094,
+  45.835925,
+  9.103471,
+  45.838129
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 34
+ },
+ "source_files": [
+  "EMSR843_AOI02_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 34
+  },
+  "product_type": {
+   "GRA": 34
+  },
+  "notation": {
+   "Building point": 34
+  },
+  "det_method": {
+   "Photo-interpretation": 34
+  },
+  "damage_gra": {
+   "Possibly damaged": 26,
+   "Damaged": 8
+  },
+  "obj_type": {
+   "995-Unclassified": 27,
+   "11-Residential Buildings": 5,
+   "12-Non-residential Buildings": 2
+  },
+  "info": {
+   "997-Not Applicable": 32,
+   "1242-Garage buildings": 1,
+   "1273-Historic or protected monuments": 1
+  },
+  "dmg_src_name": {
+   "GeoEye-1": 34
+  },
+  "or_src_name": {
+   "Open Street Map": 30,
+   "ESRI World Imagery": 4
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:17Z"
+}

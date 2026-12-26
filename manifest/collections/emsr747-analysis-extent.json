@@ -1,0 +1,141 @@
+{
+ "collection": "emsr747-analysis-extent",
+ "activation": "EMSR747",
+ "family": "analysis-extent",
+ "path": "wildfire/2024/emsr747/emsr747-analysis-extent",
+ "rows": 14,
+ "bbox": [
+  23.361619,
+  40.514195,
+  24.704775,
+  41.526812
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "imageFootprintA": 12,
+  "areaOfInterestA": 2
+ },
+ "source_files": [
+  "EMSR747_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR747_AOI01_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "imageFootprintA": 12,
+   "areaOfInterestA": 2
+  },
+  "product_type": {
+   "DEL": 14
+  },
+  "obj_type": {
+   "Not Analysed": 8,
+   "Image Footprint": 4,
+   "<null>": 2
+  },
+  "or_src_name": {
+   "GeoEye-1": 8,
+   "<null>": 2,
+   "Sentinel-2": 2,
+   "Pleiades-1A-1B": 1,
+   "Not Applicable": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:44Z"
+}

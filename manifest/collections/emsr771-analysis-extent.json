@@ -1,0 +1,157 @@
+{
+ "collection": "emsr771-analysis-extent",
+ "activation": "EMSR771",
+ "family": "analysis-extent",
+ "path": "flood/2024/emsr771/emsr771-analysis-extent",
+ "rows": 57,
+ "bbox": [
+  8.366726,
+  43.484049,
+  13.452123,
+  45.83049
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "imageFootprintA": 42,
+  "areaOfInterestA": 15
+ },
+ "source_files": [
+  "EMSR771_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR771_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR771_AOI01_DEL_MONIT03_v2.zip",
+  "EMSR771_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR771_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR771_AOI05_DEL_PRODUCT_v2.zip",
+  "EMSR771_AOI06_DEL_MONIT01_v1.zip",
+  "EMSR771_AOI06_DEL_MONIT02_v1.zip",
+  "EMSR771_AOI06_DEL_MONIT03_v1.zip",
+  "EMSR771_AOI06_DEL_PRODUCT_v1.zip",
+  "EMSR771_AOI07_DEL_PRODUCT_v1.zip",
+  "EMSR771_AOI08_DEL_MONIT01_v1.zip",
+  "EMSR771_AOI08_DEL_MONIT02_v2.zip",
+  "EMSR771_AOI08_DEL_MONIT03_v1.zip",
+  "EMSR771_AOI08_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "imageFootprintA": 42,
+   "areaOfInterestA": 15
+  },
+  "product_type": {
+   "DEL": 57
+  },
+  "obj_type": {
+   "Image Footprint": 33,
+   "<null>": 15,
+   "Not Analysed - No data": 9
+  },
+  "or_src_name": {
+   "<null>": 15,
+   "Sentinel-2": 15,
+   "COSMO-SkyMed": 10,
+   "Sentinel-1": 7,
+   "COSMO-SkyMed Second Generation": 5,
+   "Not Applicable": 4,
+   "PAZ-1": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:48Z"
+}

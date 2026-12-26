@@ -1,0 +1,166 @@
+{
+ "collection": "emsr935-observed-event",
+ "activation": "EMSR935",
+ "family": "observed-event",
+ "path": "flood/2026/emsr935/emsr935-observed-event",
+ "rows": 2536,
+ "bbox": [
+  -0.200581,
+  38.851428,
+  -0.01048,
+  38.991535
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 1678,
+  "floodDepthA": 524,
+  "modelledEventA": 334
+ },
+ "source_files": [
+  "EMSR935_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR935_AOI02_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 1678,
+   "floodDepthA": 524,
+   "modelledEventA": 334
+  },
+  "product_type": {
+   "GRA": 1676,
+   "DEL": 860
+  },
+  "event_type": {
+   "5-Flood": 2012,
+   "<null>": 524
+  },
+  "obj_desc": {
+   "Riverine flood": 2012,
+   "Estimated Flood Depth": 524
+  },
+  "notation": {
+   "Flooded area": 1947,
+   "<null>": 524,
+   "Flood trace": 65
+  },
+  "det_method": {
+   "Semi-automatic extraction": 1677,
+   "Modelling": 858,
+   "Photo-interpretation": 1
+  },
+  "dmg_src_name": {
+   "GeoEye-1": 1642,
+   "Not Applicable": 858,
+   "SPOT-6-7": 36
+  },
+  "value": {
+   "<null>": 2012,
+   "Below 0.50": 238,
+   "0.50 to 1.00": 226,
+   "1.00 to 2.00": 55,
+   "2.00 to 4.00": 5
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:52Z"
+}

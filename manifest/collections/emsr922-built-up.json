@@ -1,0 +1,191 @@
+{
+ "collection": "emsr922-built-up",
+ "activation": "EMSR922",
+ "family": "built-up",
+ "path": "wildfire/2026/emsr922/emsr922-built-up",
+ "rows": 49,
+ "bbox": [
+  19.265618,
+  41.951981,
+  19.457587,
+  42.566279
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 49
+ },
+ "source_files": [
+  "EMSR922_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR922_AOI04_GRA_MONIT01_v1.zip",
+  "EMSR922_AOI04_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 49
+  },
+  "product_type": {
+   "GRA": 49
+  },
+  "notation": {
+   "Building point": 49
+  },
+  "det_method": {
+   "Not Applicable": 47,
+   "Photo-interpretation": 2
+  },
+  "damage_gra": {
+   "Possibly damaged": 48,
+   "Damaged": 1
+  },
+  "obj_type": {
+   "995-Unclassified": 49
+  },
+  "info": {
+   "997-Not Applicable": 49
+  },
+  "dmg_src_name": {
+   "Legion": 49
+  },
+  "or_src_name": {
+   "Open Street Map": 49
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:08:20Z"
+}

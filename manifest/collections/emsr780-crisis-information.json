@@ -1,0 +1,170 @@
+{
+ "collection": "emsr780-crisis-information",
+ "activation": "EMSR780",
+ "family": "crisis-information",
+ "path": "storm/2024/emsr780/emsr780-crisis-information",
+ "rows": 28,
+ "bbox": [
+  45.197969,
+  -12.776197,
+  45.233986,
+  -12.7319
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "elem_count",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "ancillaryCrisisInfoP": 28
+ },
+ "source_files": [
+  "EMSR780_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR780_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR780_AOI04_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "ancillaryCrisisInfoP": 28
+  },
+  "product_type": {
+   "GRA": 28
+  },
+  "obj_desc": {
+   "Blocked road / interruption": 28
+  },
+  "notation": {
+   "Not Applicable": 28
+  },
+  "det_method": {
+   "Photo-interpretation": 28
+  },
+  "obj_type": {
+   "Physical Barrier": 28
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 28
+  },
+  "or_src_name": {
+   "Pleiades-1A-1B": 28
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:49Z"
+}

@@ -1,0 +1,148 @@
+{
+ "collection": "emsr703-observed-event",
+ "activation": "EMSR703",
+ "family": "observed-event",
+ "path": "storm/2023/emsr703/emsr703-observed-event",
+ "rows": 10075,
+ "bbox": [
+  -100.003689,
+  16.732193,
+  -99.722006,
+  16.964698
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 10075
+ },
+ "source_files": [
+  "EMSR703_AOI01_GRA_MONIT01_v2.zip",
+  "EMSR703_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR703_AOI02_GRA_MONIT01_v2.zip",
+  "EMSR703_AOI02_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 10075
+  },
+  "product_type": {
+   "GRA": 10075
+  },
+  "event_type": {
+   "5-Flood": 9801,
+   "6-Mass Movement": 274
+  },
+  "obj_desc": {
+   "Flash flood": 8367,
+   "Riverine flood": 1434,
+   "Landslide": 274
+  },
+  "notation": {
+   "Flooded area": 8928,
+   "Flood trace": 873,
+   "Not Applicable": 274
+  },
+  "det_method": {
+   "Semi-automatic extraction": 8300,
+   "Photo-interpretation": 1775
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 10008,
+   "WorldView-3": 67
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:41Z"
+}

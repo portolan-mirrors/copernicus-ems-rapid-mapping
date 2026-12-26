@@ -1,0 +1,62 @@
+{
+ "code": "EMSR804",
+ "name": "Wildfires in western Germany",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 14 June 2025 at 14:45 UTC wildfires were reported to have affected Rhineland-Palatinate, Germany. The event was on-going in the vicinity of Bad Kreuznach, Rhineland-Palatinate in impassable, difficult to reach and rugged terrain. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation, wildfire extent and  damage assessment emergency mapping.",
+ "activator": "Germany|Bundesamt fur Bevolkerungsschutz und Katastrophenhilfe (BBK) - Gemeinsames Melde - und Lagezentrum von Bund und Landern (GMLZ)",
+ "eventTime": "2025-06-14T14:45:00",
+ "activationTime": "2025-06-14T16:22:00",
+ "lastUpdate": "2025-06-23T08:30:25.271690",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Germany"
+ ],
+ "centroid": "POINT (7.851641 49.812989)",
+ "extent": "POLYGON ((7.837701 49.797534, 7.837701 49.830794, 7.879469 49.830794, 7.879469 49.797534, 7.837701 49.797534))",
+ "reportLink": "https://storymaps.arcgis.com/stories/8057e988f6214e02969e7037f7fa0688",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": null,
+ "aois": [
+  {
+   "number": 1,
+   "name": "Bad Kreuznach",
+   "extent": "POLYGON ((7.838769 49.797534, 7.837701 49.830794, 7.879469 49.830207, 7.876505 49.798229, 7.838769 49.797534))",
+   "products": [
+    {
+     "id": 1622,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "207c015b-13de-400c-bd8f-604f90269c51",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2025-06-17T16:27:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2025-06-17T10:51:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

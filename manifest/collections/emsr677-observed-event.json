@@ -1,0 +1,155 @@
+{
+ "collection": "emsr677-observed-event",
+ "activation": "EMSR677",
+ "family": "observed-event",
+ "path": "wildfire/2023/emsr677/emsr677-observed-event",
+ "rows": 101,
+ "bbox": [
+  19.851435,
+  39.727874,
+  19.913235,
+  39.798039
+ ],
+ "geometry_types": [
+  "LineString",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 69,
+  "observedEventP": 24,
+  "observedEventL": 8
+ },
+ "source_files": [
+  "EMSR677_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR677_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR677_AOI01_DEL_MONIT03_v1.zip",
+  "EMSR677_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR677_AOI01_FEP_PRODUCT_v1.zip",
+  "EMSR677_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 69,
+   "observedEventP": 24,
+   "observedEventL": 8
+  },
+  "product_type": {
+   "DEL": 84,
+   "GRA": 16,
+   "FEP": 1
+  },
+  "event_type": {
+   "8-Wildfire": 101
+  },
+  "obj_desc": {
+   "Forest Fire": 101
+  },
+  "notation": {
+   "Burnt area": 69,
+   "Active Flames": 24,
+   "Fire Fronts": 8
+  },
+  "det_method": {
+   "Photo-interpretation": 101
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 49,
+   "Sentinel-2": 30,
+   "GeoEye-1": 21,
+   "Sentinel-3": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:40Z"
+}

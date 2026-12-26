@@ -1,0 +1,360 @@
+{
+ "code": "EMSR733",
+ "name": "Wildfire in Attica, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On weekend 29-30 June 2024, three serious wildfires are reported to have affected the Region of Attica, Greece. The fires are under control and fire fighters are still in the area for mop-up and monitoring operations. Copernicus EMS Rapid Mapping is requested to provide wildfire extent and damage assessment emergency mapping.",
+ "activator": "Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response",
+ "eventTime": "2024-06-29T11:50:00",
+ "activationTime": "2024-07-01T08:44:00",
+ "lastUpdate": "2024-07-09T09:05:59.101569",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (23.895049 38.118071)",
+ "extent": "POLYGON ((23.772009 37.718463, 23.772009 38.192227, 24.054636 38.192227, 24.054636 37.718463, 23.772009 37.718463))",
+ "reportLink": "https://storymaps.arcgis.com/stories/cf602fa5b3754495990d3a0099eae27b",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": 555.1,
+  "Population [No.]": 140,
+  "Built-up [ha.]/[n°]": "3,5 [ha] + 142[n°]"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Katsimidhi",
+   "extent": "POLYGON ((23.77218 38.192227, 23.800268 38.190717, 23.799993 38.16171, 23.772009 38.16114, 23.77218 38.192227))",
+   "products": [
+    {
+     "id": 906,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-02T20:22:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR733/AOI01/GRA_PRODUCT/EMSR733_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "abdbe304-c899-451a-9914-da9613f543dd",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-07-02T19:43:34.019178",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 0.8,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 661.5,
+        "affected": 35.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 122.9,
+        "affected": 28.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 64.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 40
+       }
+      }
+     },
+     "layers": [
+      "EMSR733_AOI01_GRA_PRODUCT_builtUpA_v1_VT",
+      "EMSR733_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR733_AOI01_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2024-07-02T09:15:00"
+      }
+     ]
+    },
+    {
+     "id": 915,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "40de78f2-c9f5-4bd6-a918-7b88d1096852",
+      "number": 1,
+      "reason": "Due to no visible active fires, Grading in production",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-02T08:47:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Stamata",
+   "extent": "POLYGON ((23.880215 38.143255, 23.913389 38.140949, 23.904369 38.108345, 23.894374 38.108303, 23.883682 38.110231, 23.87382 38.115174, 23.880215 38.143255))",
+   "products": [
+    {
+     "id": 905,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-02T20:25:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR733/AOI02/GRA_PRODUCT/EMSR733_AOI02_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "25ab15b9-a749-4bfe-b19b-9375eecb1daa",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-07-02T18:42:23.051774",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 33.5,
+        "affected": 3.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 181.2,
+        "affected": 1.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 248.3,
+        "affected": 26.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 525.7,
+        "affected": 102.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 130.0
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 1.7,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1800,
+        "affected": 40
+       }
+      }
+     },
+     "layers": [
+      "EMSR733_AOI02_GRA_PRODUCT_builtUpA_v1_VT",
+      "EMSR733_AOI02_GRA_PRODUCT_facilitiesA_v1_VT",
+      "EMSR733_AOI02_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR733_AOI02_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2024-07-02T09:15:00"
+      }
+     ]
+    },
+    {
+     "id": 917,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "d59eb3e1-68c6-4581-87f8-51c122ee8abb",
+      "number": 1,
+      "reason": "Due to no visible active fires, Grading in production",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-02T08:47:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Keratea",
+   "extent": "POLYGON ((23.992419 37.775433, 24.054636 37.770997, 24.03718 37.720691, 23.997214 37.718463, 23.980218 37.72141, 23.992419 37.775433))",
+   "products": [
+    {
+     "id": 904,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-02T20:25:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR733/AOI03/GRA_PRODUCT/EMSR733_AOI03_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "481f4e3d-892b-423d-925f-55d7348c2eb8",
+      "number": 2,
+      "reason": "Correction of Built-Up layer",
+      "deliveryTime": "2024-07-04T07:08:36.065208",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 225,
+        "affected": 142
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 302.8,
+        "affected": 0.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 418.5,
+        "affected": 0.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1156.3,
+        "affected": 3.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1279.4,
+        "affected": 3.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 360.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1800,
+        "affected": 100
+       }
+      }
+     },
+     "layers": [
+      "EMSR733_AOI03_GRA_PRODUCT_builtUpA_v1_VT",
+      "EMSR733_AOI03_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR733_AOI03_GRA_PRODUCT_naturalLandUseA_v2_VT",
+      "EMSR733_AOI03_GRA_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2024-07-02T09:15:00"
+      }
+     ]
+    },
+    {
+     "id": 916,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "fa176599-da78-498f-9cbf-4fc28c205187",
+      "number": 1,
+      "reason": "Due to no visible active fires, Grading in production",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-07-02T08:47:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

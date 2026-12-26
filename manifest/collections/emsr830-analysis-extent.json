@@ -1,0 +1,150 @@
+{
+ "collection": "emsr830-analysis-extent",
+ "activation": "EMSR830",
+ "family": "analysis-extent",
+ "path": "wildfire/2025/emsr830/emsr830-analysis-extent",
+ "rows": 18,
+ "bbox": [
+  13.800551,
+  40.556707,
+  15.117032,
+  41.551785
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "imageFootprintA": 9,
+  "areaOfInterestA": 5,
+  "notAnalysedA": 4
+ },
+ "source_files": [
+  "EMSR830_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR830_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR830_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR830_AOI01_FEP_PRODUCT_v1.zip",
+  "EMSR830_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "imageFootprintA": 9,
+   "areaOfInterestA": 5,
+   "notAnalysedA": 4
+  },
+  "product_type": {
+   "DEL": 9,
+   "FEP": 6,
+   "GRA": 3
+  },
+  "obj_type": {
+   "Image Footprint": 9,
+   "<null>": 5,
+   "Not Analysed": 4
+  },
+  "or_src_name": {
+   "Sentinel-2": 5,
+   "<null>": 5,
+   "ESRI World Imagery": 4,
+   "SPOT-6-7": 1,
+   "WorldView-2": 1,
+   "WorldView-3": 1,
+   "Legion": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:35Z"
+}

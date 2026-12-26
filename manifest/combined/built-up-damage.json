@@ -1,0 +1,328 @@
+{
+ "collection": "built-up-damage",
+ "family": "built-up",
+ "path": "combined/built-up-damage",
+ "rows": 780362,
+ "activations": 139,
+ "bbox": [
+  -100.109517,
+  -38.021014,
+  168.839161,
+  56.962465
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "category",
+   "type": "large_string"
+  },
+  {
+   "name": "subcategory",
+   "type": "large_string"
+  },
+  {
+   "name": "countries",
+   "type": "list<element: string>"
+  },
+  {
+   "name": "activation_name",
+   "type": "large_string"
+  },
+  {
+   "name": "event_time",
+   "type": "timestamp[ns, tz=UTC]"
+  },
+  {
+   "name": "activation_time",
+   "type": "timestamp[ns, tz=UTC]"
+  },
+  {
+   "name": "activation_year",
+   "type": "int64"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "real",
+   "type": "large_string"
+  },
+  {
+   "name": "Area_m2",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 738312,
+  "builtUpA": 42050
+ },
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 738312,
+   "builtUpA": 42050
+  },
+  "product_type": {
+   "GRA": 445573,
+   "REF": 334789
+  },
+  "notation": {
+   "Building point": 738310,
+   "Building block": 41999,
+   "Not Applicable": 41,
+   "Built up area": 7,
+   "Building footprint": 5
+  },
+  "det_method": {
+   "Photo-interpretation": 642746,
+   "Not Applicable": 119959,
+   "Semi-automatic extraction": 17656,
+   "Automatic extraction": 1
+  },
+  "damage_gra": {
+   "<null>": 334789,
+   "Possibly damaged": 211284,
+   "Damaged": 138794,
+   "Destroyed": 95495
+  },
+  "obj_type": {
+   "11-Residential Buildings": 624186,
+   "995-Unclassified": 112067,
+   "12-Non-residential Buildings": 44109
+  },
+  "info": {
+   "997-Not Applicable": 740226,
+   "127-Other non-residential buildings": 24074,
+   "1272-Buildings used as places of worship and for religious activities": 3757,
+   "1251-Industrial buildings": 2915,
+   "1271-Non-residential farm buildings": 2424,
+   "1274-Other buildings not elsewhere classified": 1475,
+   "1263-School, university and research buildings": 1054,
+   "125-Industrial buildings and warehouses": 1012,
+   "123-Wholesale and retail trade buildings": 865,
+   "1252-Reservoirs, silos and warehouses": 411,
+   "1279-Military": 396,
+   "1280-Cemetery": 288,
+   "1273-Historic or protected monuments": 263,
+   "122-Office buildings": 257,
+   "1264-Hospital or institutional care buildings": 241,
+   "1211-Hotel buildings": 135,
+   "1241-Communication buildings, stations, terminals and associated buildings": 134,
+   "121-Hotels and similar buildings": 84,
+   "126-Public entertainment, education, hospital or institutional care buildings": 59,
+   "1224-Correctional": 58,
+   "1242-Garage buildings": 42,
+   "1221-Institutional": 31,
+   "1232-Open-air market": 27,
+   "127": 24,
+   "1262-Museums and libraries": 20,
+   "1220-Administrative": 15,
+   "1261-Public entertainment buildings": 15,
+   "1212-Other short-stay accommodation buildings": 12,
+   "1265-Sports halls": 12,
+   "1223-Fire station": 11,
+   "1222-Police station": 9,
+   "1278-Shelter": 4,
+   "124-Traffic and communication buildings": 3,
+   "1271": 3,
+   "1251": 2,
+   "1221": 1,
+   "1252": 1,
+   "1263": 1,
+   "1264": 1
+  },
+  "dmg_src_name": {
+   "Not Applicable": 334790,
+   "Pleiades-1A-1B": 138469,
+   "Legion": 108900,
+   "GeoEye-1": 69045,
+   "Pleiades Neo": 53852,
+   "WorldView-2": 24274,
+   "SPOT-6-7": 17455,
+   "WorldView-3": 16704,
+   "<null>": 4125,
+   "Plane Imagery": 3257,
+   "RESURSP": 2533,
+   "ALOS": 2343,
+   "Aerial Imagery": 1532,
+   "GeoEye": 1179,
+   "Drone Imagery": 691,
+   "PERUSAT": 525,
+   "Other": 480,
+   "PlanetScope": 84,
+   "Pleiades-Neo": 62,
+   "SkySat": 45,
+   "GeoSat-2": 13,
+   "Sentinel-2": 4
+  },
+  "or_src_name": {
+   "Open Street Map": 202224,
+   "Pleiades Neo": 192874,
+   "ESRI World Imagery": 119184,
+   "WorldView-2": 92152,
+   "WorldView-3": 44788,
+   "Pleiades-1A-1B": 36149,
+   "Legion": 26396,
+   "Overture": 23329,
+   "SPOT-6-7": 17568,
+   "GeoEye-1": 16577,
+   "PlanetScope": 2713,
+   "Other": 2477,
+   "Overture Maps": 1465,
+   "Sentinel-2": 1073,
+   "Overturemaps": 636,
+   "<null>": 394,
+   "WorldView-1": 236,
+   "Plane Imagery": 46,
+   "Pleiades-Neo": 34,
+   "Drone Imagery": 25,
+   "Aerial Imagery": 13,
+   "GeoSat-2": 7,
+   "Not Applicable": 2
+  },
+  "category": {
+   "Earthquake": 330509,
+   "Storm": 262897,
+   "Flood": 157660,
+   "Wildfire": 27694,
+   "Mass movement": 1576,
+   "Other": 22,
+   "Industrial accident": 4
+  }
+ },
+ "first_activation": "2023-03-24 12:39:00+00:00",
+ "last_activation": "2026-12-07 14:15:00+00:00",
+ "built": "2026-12-26T02:29:38Z"
+}

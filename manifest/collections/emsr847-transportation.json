@@ -1,0 +1,266 @@
+{
+ "collection": "emsr847-transportation",
+ "activation": "EMSR847",
+ "family": "transportation",
+ "path": "storm/2025/emsr847/emsr847-transportation",
+ "rows": 81168,
+ "bbox": [
+  -78.368123,
+  17.860561,
+  -75.750651,
+  20.922857
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "transportationL": 81148,
+  "transportationA": 11,
+  "transportationP": 9
+ },
+ "source_files": [
+  "EMSR847_AOI01_REF_PRODUCT_v1.zip",
+  "EMSR847_AOI02_REF_PRODUCT_v1.zip",
+  "EMSR847_AOI03_REF_PRODUCT_v1.zip",
+  "EMSR847_AOI04_REF_PRODUCT_v1.zip",
+  "EMSR847_AOI13_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI16_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI16_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI16_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI17_GRA_MONIT01_v2.zip",
+  "EMSR847_AOI17_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI17_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI18_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI18_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI19_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI19_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI20_GRA_MONIT01_v2.zip",
+  "EMSR847_AOI20_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI20_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI21_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI23_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI24_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI24_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI25_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI26_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI26_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI26_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI27_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI27_GRA_PRODUCT_v2.zip",
+  "EMSR847_AOI28_GRA_PRODUCT_v2.zip",
+  "EMSR847_AOI29_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI29_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI30_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI30_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI31_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI31_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI32_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI32_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI33_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI34_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI35_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI36_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI37_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI37_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI38_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI39_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "transportationL": 81148,
+   "transportationA": 11,
+   "transportationP": 9
+  },
+  "product_type": {
+   "GRA": 65005,
+   "REF": 16163
+  },
+  "notation": {
+   "Not Applicable": 81034,
+   "500": 134
+  },
+  "det_method": {
+   "Photo-interpretation": 53102,
+   "Not Applicable": 28066
+  },
+  "damage_gra": {
+   "No visible damage": 51276,
+   "<null>": 16163,
+   "Not Analysed": 9766,
+   "Possibly damaged": 3354,
+   "Destroyed": 379,
+   "Damaged": 230
+  },
+  "obj_type": {
+   "211-Highways, Streets and Roads": 80347,
+   "212-Railways": 722,
+   "213-Airfield": 69,
+   "215-Harbours, waterways, dams and other waterworksÂ ": 12,
+   "214-Bridges, Elevated Highways, Tunnels and Subways": 9,
+   "215-Harbours, waterways, dams and other waterworks": 9
+  },
+  "info": {
+   "21122-Local Road": 63934,
+   "21124-Cart Track": 9046,
+   "21120-Primary Road": 3671,
+   "21121-Secondary Road": 2492,
+   "2111-Highways": 1199,
+   "2121-Long-distance railways": 722,
+   "2130-Airfield runways": 69,
+   "21510-Harbours": 12,
+   "997-Not Applicable": 10,
+   "2141-Bridges and elevated highways": 9,
+   "21511-Berthing Structure": 4
+  },
+  "dmg_src_name": {
+   "Not Applicable": 19619,
+   "Pleiades Neo": 16630,
+   "Pleiades-1A-1B": 15663,
+   "WorldView-3": 12396,
+   "Legion": 8866,
+   "GeoEye-1": 5501,
+   "WorldView-2": 2493
+  },
+  "or_src_name": {
+   "Open Street Map": 75458,
+   "WorldView-3": 5640,
+   "ESRI World Imagery": 23,
+   "Pleiades-1A-1B": 20,
+   "GeoEye-1": 18,
+   "Legion": 8,
+   "Pleiades Neo": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:46Z"
+}

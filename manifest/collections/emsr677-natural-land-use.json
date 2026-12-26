@@ -1,0 +1,184 @@
+{
+ "collection": "emsr677-natural-land-use",
+ "activation": "EMSR677",
+ "family": "natural-land-use",
+ "path": "wildfire/2023/emsr677/emsr677-natural-land-use",
+ "rows": 137,
+ "bbox": [
+  19.851435,
+  39.727874,
+  19.911247,
+  39.798039
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "naturalLandUseA": 137
+ },
+ "source_files": [
+  "EMSR677_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "naturalLandUseA": 137
+  },
+  "product_type": {
+   "GRA": 137
+  },
+  "notation": {
+   "Not Applicable": 137
+  },
+  "det_method": {
+   "Automatic extraction": 137
+  },
+  "damage_gra": {
+   "Affected": 137
+  },
+  "obj_type": {
+   "3-Forests and Semi-natural Areas": 88,
+   "2-Agricultural Areas": 44,
+   "998-Other": 5
+  },
+  "info": {
+   "323-Sclerophyllous vegetation": 61,
+   "243-Land principally occupied by agriculture, with significant areas of natural vegetation": 31,
+   "321-Natural grassland": 13,
+   "242-Complex cultivation patterns": 11,
+   "333-Sparsely vegetated areas": 11,
+   "998-Other": 5,
+   "313-Mixed forest": 3,
+   "223-Olive groves": 2
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 137
+  },
+  "or_src_name": {
+   "CLC": 137
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:40Z"
+}

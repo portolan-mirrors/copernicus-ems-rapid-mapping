@@ -1,0 +1,190 @@
+{
+ "collection": "emsr695-transportation",
+ "activation": "EMSR695",
+ "family": "transportation",
+ "path": "earthquake/emsr695/emsr695-transportation",
+ "rows": 17,
+ "bbox": [
+  -8.580357,
+  30.980259,
+  -7.963417,
+  31.289161
+ ],
+ "geometry_types": [
+  "LineString"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "transportationL": 17
+ },
+ "source_files": [
+  "EMSR695_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR695_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR695_AOI07_GRA_PRODUCT_v2.zip",
+  "EMSR695_AOI08_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "transportationL": 17
+  },
+  "product_type": {
+   "GRA": 17
+  },
+  "notation": {
+   "Not Applicable": 17
+  },
+  "det_method": {
+   "Photo-interpretation": 14,
+   "Not Applicable": 3
+  },
+  "damage_gra": {
+   "Damaged": 14,
+   "Possibly damaged": 3
+  },
+  "obj_type": {
+   "211-Highways, Streets and Roads": 17
+  },
+  "info": {
+   "21124-Cart Track": 10,
+   "21122-Local Road": 5,
+   "21120-Primary Road": 2
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 10,
+   "Other": 4,
+   "WorldView-3": 3
+  },
+  "or_src_name": {
+   "Open Street Map": 12,
+   "Pleiades-1A-1B": 3,
+   "ESRI World Imagery": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:41Z"
+}

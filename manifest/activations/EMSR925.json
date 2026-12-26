@@ -1,0 +1,137 @@
+{
+ "code": "EMSR925",
+ "name": "Wildfire in Segorbe, Spain",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On 20 August 2026 afternoon, a wildfire was reported to have affected Segorbe area, in Spain’s Castellón province near the Calderona Natural Park. The event was ongoing and spreading on 21 August. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping.",
+ "activator": "Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2026-08-20T10:08:00",
+ "activationTime": "2026-08-21T19:57:00",
+ "lastUpdate": "2026-08-24T13:03:44.621486",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Spain"
+ ],
+ "centroid": "POINT (-0.501254009851049 39.77763469360275)",
+ "extent": "POLYGON ((-0.576205 39.739122, -0.576205 39.815399, -0.43586 39.815399, -0.43586 39.739122, -0.576205 39.739122))",
+ "reportLink": "https://storymaps.arcgis.com/stories/845de077e4f24bc2812bb6c405216207",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 8,
+  "max_extent": 530,
+  "Population [No.]": 20,
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": 11
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Gátova",
+   "extent": "POLYGON ((-0.574109 39.739122, -0.576205 39.815399, -0.43586 39.815264, -0.436176 39.739137, -0.574109 39.739122))",
+   "products": [
+    {
+     "id": 2829,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-08-22T21:35:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR925/AOI01/GRA_PRODUCT/EMSR925_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "1594e28b-9ba3-4cb4-9632-872ce02fbd3e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-22T19:04:45.989695",
+      "lastUpdateTime": "2026-08-22T21:03:01",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 1103,
+        "affected": 11
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 473.1,
+        "affected": 2.9
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 1131.7,
+        "affected": 28.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 914.5,
+        "affected": 33.3
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 1398.2,
+        "affected": 77.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6099.0,
+        "affected": 388.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 529.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 700,
+        "affected": 20
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 529.3
+       }
+      }
+     },
+     "layers": [
+      "EMSR925_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR925_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR925_AOI01_GRA_PRODUCT_notAnalysedA_v1_VT",
+      "EMSR925_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR925_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2026-08-22T10:12:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoSat-2",
+       "acquisitionTime": "2026-08-22T08:54:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

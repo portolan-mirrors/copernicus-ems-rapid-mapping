@@ -1,0 +1,181 @@
+{
+ "collection": "emsr796-observed-event",
+ "activation": "EMSR796",
+ "family": "observed-event",
+ "path": "flood/2025/emsr796/emsr796-observed-event",
+ "rows": 6359,
+ "bbox": [
+  -79.969511,
+  -4.123672,
+  -79.453707,
+  -2.115801
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 5971,
+  "floodDepthA": 289,
+  "maximumFloodExtentA": 99
+ },
+ "source_files": [
+  "EMSR796_AOI01_GRA_MONIT01_v1.zip",
+  "EMSR796_AOI01_GRA_MONIT02_v1.zip",
+  "EMSR796_AOI01_GRA_PRODUCT_v2.zip",
+  "EMSR796_AOI02_GRA_MONIT01_v1.zip",
+  "EMSR796_AOI02_GRA_MONIT02_v1.zip",
+  "EMSR796_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI03_GRA_MONIT01_v2.zip",
+  "EMSR796_AOI03_GRA_MONIT02_v1.zip",
+  "EMSR796_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI05_DEL_PRODUCT_v1.zip",
+  "EMSR796_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI06_DEL_MONIT01_v2.zip",
+  "EMSR796_AOI06_DEL_MONIT02_v1.zip",
+  "EMSR796_AOI06_DEL_PRODUCT_v1.zip",
+  "EMSR796_AOI07_GRA_MONIT01_v1.zip",
+  "EMSR796_AOI07_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 5971,
+   "floodDepthA": 289,
+   "maximumFloodExtentA": 99
+  },
+  "product_type": {
+   "GRA": 5442,
+   "DEL": 917
+  },
+  "event_type": {
+   "6-Mass Movement": 5505,
+   "5-Flood": 565,
+   "<null>": 289
+  },
+  "obj_desc": {
+   "Landslide": 5465,
+   "Estimated Flood Depth": 289,
+   "Coastal flood": 263,
+   "Flash flood": 180,
+   "Riverine flood": 122,
+   "Mudflow": 31,
+   "Debris, Rockfall": 9
+  },
+  "notation": {
+   "Not Applicable": 5505,
+   "Flood trace": 301,
+   "<null>": 289,
+   "Flooded area": 165,
+   "Maximum flood extent": 99
+  },
+  "det_method": {
+   "Photo-interpretation": 4630,
+   "Semi-automatic extraction": 1729
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 5376,
+   "Not Applicable": 388,
+   "WorldView-3": 338,
+   "ICEYE": 97,
+   "Pleiades-1A-1B": 93,
+   "COSMO-SkyMed Second Generation": 67
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:52Z"
+}

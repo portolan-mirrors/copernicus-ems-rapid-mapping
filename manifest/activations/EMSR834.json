@@ -1,0 +1,395 @@
+{
+ "code": "EMSR834",
+ "name": "Wildfire in Chios, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 12 August 2025 at 11:17 UTC, a wildfire was reported to have affected Chios Island, Greece, approximately 2 km north of the village Nea Potamia, rapidly spreading towards the settlements of Pirama, Parparia, Volissos, Limnia, Limnos, Chori, and Spartouda. The event related damages were reported to affect buildings, infrastructure, and forested areas; residents from several settlements have been evacuated. Copernicus EMS Rapid Mapping was requested to provide wildfire extent and damage assessment emergency mapping.",
+ "activator": "Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection",
+ "eventTime": "2025-08-12T11:17:00",
+ "activationTime": "2025-08-12T14:00:00",
+ "lastUpdate": "2025-09-03T09:17:31.249352",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (25.90782 38.48951)",
+ "extent": "POLYGON ((25.825031 38.420093, 25.825031 38.612959, 26.171365 38.612959, 26.171365 38.420093, 25.825031 38.420093))",
+ "reportLink": "https://storymaps.arcgis.com/stories/b201a300bb344094a4c362fb1fe55fc2",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 160.9,
+  "Built-up [ha]": 9.1,
+  "Population [No.]": 250,
+  "Event Extent [ha]": 6656
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Volissos",
+   "extent": "POLYGON ((25.936259 38.459197, 25.925152 38.462465, 25.907271 38.467086, 25.906955 38.467346, 25.882764 38.475044, 25.882154 38.475315, 25.867426 38.481375, 25.866907 38.482216, 25.852308 38.494375, 25.839848 38.518383, 25.825031 38.549581, 25.841611 38.587852, 25.998191 38.612959, 26.075503 38.599548, 26.081971 38.583359, 26.082662 38.58336, 26.109635 38.570448, 26.142627 38.57258, 26.171365 38.540185, 26.156212 38.519737, 26.156378 38.519401, 26.16211 38.497391, 26.137758 38.484763, 26.154749 38.480541, 26.157959 38.462713, 26.142551 38.420093, 25.948355 38.42153, 25.947431 38.42832, 25.946327 38.439145, 25.936259 38.459197))",
+   "products": [
+    {
+     "id": 1767,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-08-13T18:05:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR834/AOI01/DEL_PRODUCT/EMSR834_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "dcb02b20-7490-40a0-9bb7-c82ada1a2071",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-13T16:33:48.536280",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 123.1,
+        "affected": 6.2
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 6753.1,
+        "affected": 7.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 1187.9,
+        "affected": 580.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 3437.9,
+        "affected": 350.6
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 2460.4,
+        "affected": 327.4
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 3898.1,
+        "affected": 0.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 29355.9,
+        "affected": 2979.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 4246.6
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 2.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 18
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 834.5,
+        "affected": 72.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 210.5,
+        "affected": 12.2
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 139.9,
+        "affected": 5.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4900,
+        "affected": 200
+       }
+      }
+     },
+     "layers": [
+      "EMSR834_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR834_AOI01_DEL_PRODUCT_observedEventL_v1_VT",
+      "EMSR834_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2025-08-13T09:03:00"
+      }
+     ]
+    },
+    {
+     "id": 1773,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-08-14T18:54:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR834/AOI01/DEL_MONIT01/EMSR834_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "5f30132a-c0c7-4aad-93d4-4cbbc52109fb",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-14T17:50:05.659084",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 72.3,
+        "affected": 9.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1815.4,
+        "affected": 7.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 461.5,
+        "affected": 1.8
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 626.1,
+        "affected": 580.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 2344.9,
+        "affected": 561.6
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1411.7,
+        "affected": 361.9
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 604.9,
+        "affected": 1.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 15638.3,
+        "affected": 4961.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 6476.5
+       }
+      },
+      "Facilities": {
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 5.9,
+        "affected": 0.3
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 1.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 24
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 554.9,
+        "affected": 127.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 111.2,
+        "affected": 22.2
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 86.5,
+        "affected": 9.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1100,
+        "affected": 250
+       }
+      }
+     },
+     "layers": [
+      "EMSR834_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+      "EMSR834_AOI01_DEL_MONIT01_observedEventL_v1_VT",
+      "EMSR834_AOI01_DEL_MONIT01_observedEventP_v1_VT",
+      "EMSR834_AOI01_DEL_MONIT01_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2025-08-14T09:36:00"
+      }
+     ]
+    },
+    {
+     "id": 1779,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-08-15T20:01:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR834/AOI01/DEL_MONIT02/EMSR834_AOI01_DEL_MONIT02_v2.zip",
+     "version": {
+      "uuid": "7eab579d-c437-4239-9048-85872942aaf6",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer",
+      "deliveryTime": "2025-08-18T20:43:34.251766",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 72.3,
+        "affected": 9.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1815.4,
+        "affected": 7.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 461.5,
+        "affected": 1.1
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 626.1,
+        "affected": 580.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 2344.9,
+        "affected": 560.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1411.7,
+        "affected": 361.5
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 604.9,
+        "affected": 1.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 15638.3,
+        "affected": 5142.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 6656.0
+       }
+      },
+      "Facilities": {
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 5.9,
+        "affected": 0.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 554.9,
+        "affected": 128.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 111.2,
+        "affected": 22.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 86.5,
+        "affected": 9.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1100,
+        "affected": 250
+       }
+      }
+     },
+     "layers": [
+      "EMSR834_AOI01_DEL_MONIT02_observedEventA_v2_VT",
+      "EMSR834_AOI01_DEL_MONIT02_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2025-08-15T09:12:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

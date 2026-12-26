@@ -1,0 +1,113 @@
+{
+ "code": "EMSR825",
+ "name": "Wildfire in Central Macedonia, Greece",
+ "category": "Wildfire",
+ "subCategory": "Land fire: brush, bush, pasture",
+ "reason": "On the 29 July 2025 at 14:00, a wildfire started at the area of Lagadas Municipality, Central Macedonia Region, Greece. The event was ongoing and spreading, and a large number of firefighters, ground forces, and volunteers supported by aerial means had been mobilized to suppress the fire. Copernicus EMS Rapid Mapping was requested to provide emergency mapping of the fire extent",
+ "activator": "Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection",
+ "eventTime": "2025-07-29T14:00:00",
+ "activationTime": "2025-07-30T08:50:00",
+ "lastUpdate": "2025-08-04T14:26:09.741567",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (23.120728 40.643136)",
+ "extent": "POLYGON ((22.956589 40.758756, 22.956589 40.89553, 23.18239 40.89553, 23.18239 40.758756, 22.956589 40.758756))",
+ "reportLink": "https://storymaps.arcgis.com/stories/8aaf90ebe44e4de5b49955c08458aa73",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": "831.9",
+  "Built-up [ha]": "-",
+  "Population [No.]": 20,
+  "Event Extent [ha]": "831.9"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Assiros",
+   "extent": "POLYGON ((22.956589 40.764731, 22.957594 40.89553, 23.18239 40.882315, 23.169808 40.758756, 22.956589 40.764731))",
+   "products": [
+    {
+     "id": 1733,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-08-02T18:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR825/AOI01/DEL_PRODUCT/EMSR825_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "45edc337-833e-4a72-8759-017b293768f2",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-08-02T16:53:55.673902",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 593.6,
+        "affected": 31.7
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 12022.1,
+        "affected": 210.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 3422.0,
+        "affected": 168.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 9231.6,
+        "affected": 421.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 831.9
+       }
+      },
+      "Facilities": {
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 32.4,
+        "affected": 1.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 9600,
+        "affected": 20
+       }
+      }
+     },
+     "layers": [
+      "EMSR825_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2025-08-02T08:45:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

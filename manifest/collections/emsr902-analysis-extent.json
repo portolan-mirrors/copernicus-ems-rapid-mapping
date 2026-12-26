@@ -1,0 +1,148 @@
+{
+ "collection": "emsr902-analysis-extent",
+ "activation": "EMSR902",
+ "family": "analysis-extent",
+ "path": "wildfire/2026/emsr902/emsr902-analysis-extent",
+ "rows": 145,
+ "bbox": [
+  -1.749383,
+  44.135251,
+  -0.332379,
+  45.146753
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 133,
+  "imageFootprintA": 9,
+  "areaOfInterestA": 3
+ },
+ "source_files": [
+  "EMSR902_AOI01_DEL_MONIT01_v2.zip",
+  "EMSR902_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR902_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 133,
+   "imageFootprintA": 9,
+   "areaOfInterestA": 3
+  },
+  "product_type": {
+   "DEL": 140,
+   "GRA": 5
+  },
+  "obj_type": {
+   "Not Analysed": 133,
+   "Image Footprint": 8,
+   "<null>": 3,
+   "Not Analysed - No data": 1
+  },
+  "or_src_name": {
+   "Sentinel-2": 131,
+   "Legion": 11,
+   "<null>": 3
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:42Z"
+}

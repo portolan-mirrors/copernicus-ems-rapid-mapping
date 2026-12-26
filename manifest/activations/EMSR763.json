@@ -1,0 +1,1143 @@
+{
+ "code": "EMSR763",
+ "name": "Flood in Germany",
+ "category": "Flood",
+ "subCategory": "Coastal flood",
+ "reason": "On the 22 September a flood event is forecast to hit Brandenburg's rivers between the confluence of Oder and Neisse at the state border between Germany and Poland. The raising surface in the affected areas is due to the heavy rainfalls occurred in Middle and Eastern Europe.Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent and damage assessment emergency mapping.",
+ "activator": "Germany|Bundesamt fur Bevolkerungsschutz und Katastrophenhilfe (BBK) - Gemeinsames Melde - und Lagezentrum von Bund und Landern (GMLZ)",
+ "eventTime": "2024-09-22T12:00:00",
+ "activationTime": "2024-09-20T13:01:00",
+ "lastUpdate": "2024-10-14T16:09:49",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Germany"
+ ],
+ "centroid": "POINT (14.735793999999997 52.075383)",
+ "extent": "POLYGON ((13.869769 51.973113, 13.869769 53.28058, 14.767076 53.28058, 14.767076 51.973113, 13.869769 51.973113))",
+ "reportLink": "https://storymaps.arcgis.com/stories/fd7279bc4e6a47e193150f2b23b4f5e2",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 57.1,
+  "max_extent": 9010.7,
+  "Built-up [ha]": 0.1,
+  "Facilities  [ha]": 1.5,
+  "Facilities  [km]": 0.5,
+  "Population [No.]": 30,
+  "Event Extent [ha]": 3475.3
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "BRANDENBURG",
+   "extent": "POLYGON ((14.51919 52.393821, 14.515906 52.39839, 14.516192 52.409525, 14.525072 52.416655, 14.55117 52.45978, 14.571186 52.494508, 14.561947 52.490951, 14.523901 52.475199, 14.512194 52.476198, 14.51405 52.468346, 14.510338 52.463634, 14.491207 52.460779, 14.462225 52.46549, 14.428247 52.502896, 14.39955 52.521598, 14.387415 52.53202, 14.379706 52.55472, 14.316252 52.576449, 14.315936 52.576242, 14.235629 52.607473, 14.232809 52.615839, 14.213898 52.602249, 14.194119 52.598085, 14.187129 52.601506, 14.177909 52.613254, 14.189806 52.623218, 14.191888 52.63348, 14.173447 52.639874, 14.16274 52.656382, 14.147273 52.663818, 14.143258 52.690438, 14.144022 52.693996, 14.142267 52.694405, 14.139243 52.691925, 14.127048 52.695197, 14.121992 52.708879, 14.124074 52.719289, 14.124789 52.721614, 14.117221 52.720574, 14.103515 52.727998, 14.098946 52.73447, 14.099642 52.735862, 14.092855 52.74532, 14.078959 52.759978, 14.024796 52.780031, 14.007777 52.776729, 13.957511 52.793385, 13.936394 52.810042, 13.92866 52.820154, 13.925983 52.821641, 13.872743 52.831457, 13.869769 52.852872, 13.882261 52.857036, 13.926557 52.839479, 13.930742 52.852872, 13.953942 52.868041, 14.055069 52.876072, 14.131482 52.879443, 14.130532956071155 52.880937333826836, 14.130515 52.880957, 14.130511 52.880962, 14.130507 52.880966, 14.130301 52.881233, 14.130124 52.881507, 14.129978 52.881787, 14.129950237818006 52.88185486311154, 14.122289 52.893918, 14.116031 52.906313, 14.10831 52.907897, 14.106822 52.924553, 14.087192 52.959055, 14.094611 52.983597, 14.132402 52.996829, 14.197539 53.007834, 14.225498 53.026275, 14.229067 53.036983, 14.266246 53.06048, 14.288256 53.091413, 14.272534 53.103641, 14.258874 53.115731, 14.26763 53.124868, 14.297707 53.122964, 14.300372 53.124678, 14.300784 53.124604, 14.315063 53.122054, 14.339621 53.147084, 14.337903 53.163996, 14.318456 53.16332, 14.303227 53.173219, 14.29942 53.188828, 14.319598 53.214145, 14.338443 53.220046, 14.373599 53.216182, 14.390887 53.215164, 14.409446 53.241176, 14.432059 53.259798, 14.433051 53.276773, 14.443139 53.28058, 14.453038 53.277344, 14.460272 53.261164, 14.454942 53.254311, 14.447327 53.2486, 14.442577 53.244152, 14.442949 53.242509, 14.435906 53.233181, 14.429796 53.232184, 14.417202 53.22039, 14.415947 53.207839, 14.399885 53.199808, 14.390902 53.199946, 14.386696 53.198959, 14.382979 53.184092, 14.3752 53.172962, 14.375936 53.173432, 14.381212 53.159135, 14.384126 53.155784, 14.398695 53.143593, 14.378315 53.091343, 14.376435 53.086522, 14.372819 53.072507, 14.358077 53.056479, 14.357387 53.055505, 14.355432560544767 53.05381879923155, 14.355369 53.053714, 14.355172 53.053446, 14.354946 53.053185, 14.354693 53.052935, 14.354303 53.052576, 14.354302 53.052575, 14.35423 53.05251, 14.353739 53.052075, 14.353663 53.052009, 14.35316 53.051581, 14.353087 53.051519, 14.352572 53.051095, 14.352512 53.051046, 14.352493 53.051031, 14.351966 53.050613, 14.351926 53.050582, 14.349394791723542 53.04860968907017, 14.340075 53.040569, 14.264694 53.000404, 14.262860613025559 52.99969015404381, 14.262672 52.999591, 14.262583 52.999545, 14.262149 52.999324, 14.262039 52.99927, 14.261598 52.999054, 14.261507 52.99901, 14.261062 52.998799, 14.261053 52.998795, 14.26066 52.998621, 14.260249 52.998463, 14.259821 52.998322, 14.259379 52.998198, 14.258925 52.998091, 14.258587522509501 52.99802713329212, 14.256331 52.997149, 14.25450204876171 52.9964371138827, 14.254181 52.996226, 14.253829 52.996023, 14.253455 52.995834, 14.253062 52.99566, 14.252931 52.995607, 14.252906 52.995597, 14.252905 52.995597, 14.252701 52.995517, 14.251511 52.99503, 14.251439 52.995, 14.251027 52.994842, 14.250834 52.994778, 14.250377 52.994568, 14.250235 52.994497, 14.250072 52.994418, 14.249869 52.994325, 14.249573 52.994195, 14.249567 52.994192, 14.249188 52.994025, 14.248025 52.993493, 14.247908 52.993438, 14.247361 52.993183, 14.247331 52.993169, 14.246944 52.99299, 14.246863 52.992953, 14.2461 52.99261, 14.246007 52.992569, 14.245235 52.992233, 14.245124 52.992185, 14.244343 52.991858, 14.2443 52.99184, 14.244235 52.991814, 14.243444 52.991495, 14.243327 52.991449, 14.242526 52.991139, 14.242427 52.991101, 14.241619 52.990799, 14.241508 52.990759, 14.24069 52.990465, 14.240671 52.990458, 14.240576 52.990424, 14.23975 52.990139, 14.239634 52.9901, 14.2388 52.989824, 14.238683 52.989786, 14.237841 52.989519, 14.237741 52.989488, 14.237726 52.989484, 14.236877 52.989226, 14.236769 52.989193, 14.236116 52.989003, 14.235798 52.988916, 14.235344 52.988809, 14.234879 52.988721, 14.2345548508568 52.988673028668025, 14.172751 52.964617, 14.168050653663471 52.96302653891834, 14.168028 52.963012, 14.168014 52.963004, 14.167866 52.962913, 14.167742 52.962838, 14.167592 52.96275, 14.167539 52.96272, 14.167386 52.962632, 14.167257 52.962559, 14.167102 52.962474, 14.16707 52.962457, 14.167016 52.962428, 14.166858 52.962344, 14.16679 52.962308, 14.16663 52.962225, 14.166509 52.962164, 14.166346 52.962083, 14.166216 52.962019, 14.166205 52.962014, 14.16604 52.961936, 14.166005 52.96192, 14.165838 52.961842, 14.165692 52.961775, 14.165523 52.9617, 14.165451 52.961669, 14.16528 52.961595, 14.165152 52.96154, 14.164978 52.961468, 14.164977 52.961468, 14.164881 52.961429, 14.164706 52.961359, 14.164575 52.961308, 14.164397 52.96124, 14.164281 52.961196, 14.164101 52.96113, 14.164034 52.961106, 14.163999 52.961094, 14.163818 52.96103, 14.163743 52.961003, 14.16356 52.96094, 14.163395 52.960885, 14.16321 52.960825, 14.163135 52.960801, 14.162948 52.960742, 14.162871 52.960718, 14.162794 52.960695, 14.162606 52.960639, 14.162531 52.960617, 14.162341 52.960562, 14.162169 52.960514, 14.161977 52.960462, 14.161915 52.960445, 14.161726 52.960396, 14.161671 52.960381, 14.161558 52.960352, 14.161431 52.960321, 14.161426 52.96032, 14.161419 52.960318, 14.161084 52.960241, 14.16062 52.960153, 14.160146 52.960083, 14.159667 52.960031, 14.159183 52.959999, 14.159096430507105 52.95999668911005, 14.150651 52.957139, 14.170741 52.88726, 14.164792 52.872091, 14.16429 52.871683, 14.1639 52.870604, 14.1392 52.851274, 14.132839 52.846296, 14.130416 52.842424, 14.131508 52.840285, 14.134194 52.835025, 14.135804 52.831872, 14.135842 52.831928, 14.141841 52.82946, 14.142113 52.829438, 14.21952 52.823312, 14.277684 52.782468, 14.316347 52.769187, 14.316394 52.769226, 14.320485 52.767801, 14.320506 52.767873, 14.324848 52.766368, 14.32600880074484 52.7659811580003, 14.32617 52.765936, 14.326278 52.765905, 14.326287 52.765902, 14.326853 52.765736, 14.327273 52.765603, 14.327687 52.76545, 14.327991087830302 52.76532055203194, 14.329073 52.76496, 14.329092 52.764897, 14.335527 52.762668, 14.335535 52.762595, 14.355911 52.755596, 14.379129 52.74067, 14.432951 52.696497, 14.436411 52.691477, 14.461747 52.679159, 14.466873 52.672526, 14.469703 52.667478, 14.470218 52.668124, 14.602992 52.614348, 14.616793 52.601024, 14.618347 52.59332, 14.647488 52.577467, 14.647726 52.565332, 14.625121 52.551769, 14.613462 52.531305, 14.620838 52.512746, 14.642729 52.504417, 14.643205 52.489189, 14.62189 52.470507, 14.622155 52.470121, 14.61416 52.458129, 14.590821 52.443277, 14.581577 52.435175, 14.556888 52.431135, 14.555107 52.430632, 14.555023 52.429832, 14.554471 52.411916, 14.543764 52.395557, 14.559825 52.378901, 14.573209 52.333691, 14.583322 52.326553, 14.593732 52.304245, 14.586031 52.292939, 14.590401 52.29098, 14.604202 52.279558, 14.700808 52.260999, 14.726982 52.23768, 14.715323 52.206449, 14.693312 52.194054, 14.705656 52.186373, 14.713836 52.17626, 14.713389 52.163322, 14.688322 52.14365, 14.693015 52.121979, 14.690267 52.11546, 14.702575 52.10384, 14.702682 52.103984, 14.725882 52.100117, 14.744322 52.092235, 14.766927 52.06963, 14.767076 52.05922, 14.758153 52.052082, 14.756517 52.025462, 14.729748 52.001221, 14.731533 51.990959, 14.717405 51.973113, 14.669667 51.982483, 14.676359 51.998395, 14.693420398736484 52.009562398736485, 14.693427 52.009569, 14.693472 52.009613, 14.693488 52.009628, 14.693576 52.009717, 14.693598 52.009739, 14.693643 52.009783, 14.693665 52.009805, 14.693671 52.00981, 14.693682 52.00982, 14.693687 52.009825, 14.693709 52.009845, 14.693715 52.00985, 14.693726 52.00986, 14.693732 52.009865, 14.69377 52.0099, 14.693788 52.009916, 14.693825 52.009949, 14.693844 52.009965, 14.693903 52.010016, 14.693933 52.010042, 14.693955 52.010062, 14.694052 52.010146, 14.694076 52.010167, 14.694126 52.010209, 14.694151 52.010229, 14.694177 52.01025, 14.694229 52.01029, 14.694255 52.01031, 14.694338 52.010373, 14.694354 52.010387, 14.694404 52.010428, 14.694429 52.010449, 14.694454 52.010469, 14.694506 52.01051, 14.694533 52.01053, 14.694639 52.01061, 14.694666 52.01063, 14.69472 52.01067, 14.694747 52.010689, 14.694776 52.010709, 14.694834 52.010748, 14.694864 52.010768, 14.694929 52.010811, 14.694935 52.010815, 14.694963 52.010835, 14.694977 52.010845, 14.695001 52.010861, 14.695027 52.010879, 14.69508 52.010915, 14.695107 52.010933, 14.695215 52.011003, 14.695242 52.011021, 14.695297 52.011055, 14.695325 52.011073, 14.695355 52.011091, 14.695415 52.011126, 14.695446 52.011144, 14.695571 52.011215, 14.695583 52.011223, 14.695611 52.01124, 14.695625 52.011248, 14.695652 52.011264, 14.695672 52.011277, 14.695704 52.011297, 14.695721 52.011307, 14.695748 52.011323, 14.695764 52.011333, 14.695782 52.011343, 14.695807 52.011358, 14.695857 52.011387, 14.695882 52.011401, 14.695983 52.011459, 14.696009 52.011473, 14.69606 52.011501, 14.696086 52.011515, 14.696118 52.011532, 14.696182 52.011565, 14.696215 52.011581, 14.696345 52.011646, 14.696378 52.011662, 14.696444 52.011694, 14.696478 52.011709, 14.696502 52.01172, 14.696551 52.011743, 14.696576 52.011753, 14.696675 52.011797, 14.696699 52.011808, 14.696749 52.011829, 14.696774 52.011839, 14.696796 52.011848, 14.696806 52.011852, 14.696825 52.01186, 14.696835 52.011864, 14.696873 52.01188, 14.696883 52.011884, 14.696903 52.011892, 14.696912 52.011896, 14.696948 52.01191, 14.697019 52.011937, 14.697055 52.01195, 14.697086066038286 52.01196173123124, 14.716222 52.024487, 14.716474 52.025965, 14.716179 52.029888, 14.717362 52.031183, 14.722671 52.06236, 14.718351 52.062576, 14.710171 52.06793, 14.711772 52.072258, 14.680755 52.07207, 14.668192 52.073403, 14.641161 52.089202, 14.638683 52.097576, 14.637687 52.097721, 14.635403 52.107429, 14.635675 52.107742, 14.636359 52.108527, 14.642909 52.116048, 14.642024 52.117776, 14.635545 52.121563, 14.637544 52.127274, 14.684096 52.160658, 14.685719 52.165436, 14.652392 52.179527, 14.601852 52.213791, 14.601884 52.214395, 14.583721 52.226926, 14.578438 52.237062, 14.543032 52.232494, 14.537179 52.237633, 14.538606 52.243201, 14.573636 52.25143, 14.56873 52.266615, 14.572201 52.269704, 14.567874 52.279892, 14.556738 52.30145, 14.556804 52.301493, 14.556231 52.301805, 14.548029 52.301736, 14.544169 52.306836, 14.543157 52.316407, 14.544109 52.337228, 14.546711 52.344812, 14.545031 52.345207, 14.539034 52.342139, 14.528041 52.344281, 14.513907 52.35042, 14.51662 52.359557, 14.537651 52.35716, 14.527328 52.365553, 14.517191 52.386683, 14.51919 52.393821))",
+   "products": [
+    {
+     "id": 1090,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-09-24T13:37:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_PRODUCT/EMSR763_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "787fbaa0-d3a1-4543-ba95-25271b6683b4",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-09-24T16:46:55.826013",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 13010.2,
+        "affected": 62.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 10788.5,
+        "affected": 17.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 19081.7,
+        "affected": 999.7
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 69658.2,
+        "affected": 62.3
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 420.7,
+        "affected": 8.9
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 74.9,
+        "affected": 15.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1271.4,
+        "affected": 94.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7587.6,
+        "affected": 277.9
+       }
+      },
+      "Facilities": {
+       "Breakwater": {
+        "unit": "km",
+        "total": 3.9,
+        "affected": 0.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 150.6,
+        "affected": 0.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 1539.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2167.1,
+        "affected": 13.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1317.3,
+        "affected": 0.7
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 210.8,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 92000
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-09-23T16:44:00"
+      }
+     ]
+    },
+    {
+     "id": 1124,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2024-09-25T15:36:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_MONIT01/EMSR763_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "ea26b3ec-bf18-4e5f-80d8-d6ac3b0a3861",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-09-25T14:30:36.329497",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 13010.2,
+        "affected": 128.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 10788.5,
+        "affected": 102.8
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 19081.7,
+        "affected": 1465.3
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 69658.2,
+        "affected": 18.4
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 420.7,
+        "affected": 47.4
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 74.9,
+        "affected": 24.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1271.4,
+        "affected": 179.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7587.6,
+        "affected": 601.6
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 150.6,
+        "affected": 0.3
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 2568.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2167.1,
+        "affected": 27.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1317.3,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 92000,
+        "affected": 40
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 2786.3
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_MONIT01_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT01_maximumFloodExtentA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-09-25T05:17:00"
+      }
+     ]
+    },
+    {
+     "id": 1125,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2024-09-27T01:05:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_MONIT02/EMSR763_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "89225081-70aa-4b1d-87e2-30438292901d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-09-27T00:14:18.470739",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 13010.2,
+        "affected": 97.8
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 10788.5,
+        "affected": 79.4
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 19081.7,
+        "affected": 1629.7
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 69658.2,
+        "affected": 5.5
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 420.7,
+        "affected": 21.1
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 74.9,
+        "affected": 10.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1271.4,
+        "affected": 184.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7587.6,
+        "affected": 535.2
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 150.6,
+        "affected": 0.3
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 2563.8
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2167.1,
+        "affected": 36.7
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1317.3,
+        "affected": 0.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 210.8,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 284.5,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 92000
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 3520.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_MONIT02_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT02_maximumFloodExtentA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT02_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed",
+       "acquisitionTime": "2024-09-26T16:42:00"
+      }
+     ]
+    },
+    {
+     "id": 1128,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-09-29T02:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_MONIT03/EMSR763_AOI01_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "4b397191-a48b-4eea-ad62-73340b8dd1c2",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-09-29T03:34:43.840874",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Office buildings": {
+        "unit": "ha",
+        "total": 254.4,
+        "affected": 0.1
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 4234.2,
+        "affected": 0.2
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 14228.8,
+        "affected": 212.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 13839.2,
+        "affected": 133.7
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 20815.2,
+        "affected": 3224.6
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 72492.4,
+        "affected": 30.6
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 450.2,
+        "affected": 52.2
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 74.9,
+        "affected": 26.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1424.4,
+        "affected": 281.2
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7682.3,
+        "affected": 2300.9
+       }
+      },
+      "Facilities": {
+       "Breakwater": {
+        "unit": "km",
+        "total": 4.0,
+        "affected": 0.1
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 236.4,
+        "affected": 6.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 161.9,
+        "affected": 1.0
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 6262.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2370.4,
+        "affected": 101.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1467.0,
+        "affected": 1.5
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 223.1,
+        "affected": 0.8
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.9,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 110000,
+        "affected": 100
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 6866.1
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_MONIT03_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT03_maximumFloodExtentA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT03_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-09-28T17:01:00"
+      }
+     ]
+    },
+    {
+     "id": 1131,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-10-01T01:20:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_MONIT04/EMSR763_AOI01_DEL_MONIT04_v1.zip",
+     "version": {
+      "uuid": "cb8fd023-cd8c-4388-af8c-ffa4b2e7312b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-10-01T15:34:00.869906",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Office buildings": {
+        "unit": "ha",
+        "total": 254.4,
+        "affected": 0.2
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 4234.2,
+        "affected": 0.5
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 14228.8,
+        "affected": 238.1
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 13839.2,
+        "affected": 125.2
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 20815.2,
+        "affected": 3603.5
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 72492.4,
+        "affected": 38.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 450.2,
+        "affected": 55.8
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 74.9,
+        "affected": 30.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1424.4,
+        "affected": 311.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7682.3,
+        "affected": 3471.1
+       }
+      },
+      "Facilities": {
+       "Breakwater": {
+        "unit": "km",
+        "total": 4.0,
+        "affected": 0.1
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 236.4,
+        "affected": 3.7
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 161.9,
+        "affected": 0.7
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 7874.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2370.4,
+        "affected": 141.7
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1467.0,
+        "affected": 2.8
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 238.4,
+        "affected": 0.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 223.1,
+        "affected": 0.8
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.9,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 110000,
+        "affected": 100
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 8725.0
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_MONIT04_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT04_maximumFloodExtentA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT04_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed Second Generation",
+       "acquisitionTime": "2024-09-30T16:53:00"
+      }
+     ]
+    },
+    {
+     "id": 1141,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "364ad197-0d56-4635-9cae-ba17a9bf2c9c",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-10-02T19:40:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed",
+       "acquisitionTime": "2024-10-02T16:53:00"
+      }
+     ]
+    },
+    {
+     "id": 1149,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-10-05T01:03:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_MONIT06/EMSR763_AOI01_DEL_MONIT06_v1.zip",
+     "version": {
+      "uuid": "1bdb22bf-333f-46f2-a836-f52ac70032a2",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-10-04T23:49:25.473865",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 4234.2,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 14228.8,
+        "affected": 74.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 13839.2,
+        "affected": 12.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 20815.2,
+        "affected": 1889.1
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 72492.4,
+        "affected": 13.2
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 450.2,
+        "affected": 21.7
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 74.9,
+        "affected": 7.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1424.4,
+        "affected": 117.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7682.3,
+        "affected": 2140.9
+       }
+      },
+      "Facilities": {
+       "Breakwater": {
+        "unit": "km",
+        "total": 4.0,
+        "affected": 0.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 161.9,
+        "affected": 0.4
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 4276.9
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2370.4,
+        "affected": 49.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 223.1,
+        "affected": 0.4
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.9,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 110000,
+        "affected": 30
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 8781.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_MONIT06_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT06_maximumFloodExtentA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT06_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-10-04T16:52:00"
+      }
+     ]
+    },
+    {
+     "id": 1165,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 7,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-10-06T13:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_MONIT07/EMSR763_AOI01_DEL_MONIT07_v1.zip",
+     "version": {
+      "uuid": "dcef1134-9978-43c2-9ceb-64e4c9448db3",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-10-06T14:09:59.469128",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Office buildings": {
+        "unit": "ha",
+        "total": 254.4,
+        "affected": 0.2
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 4234.2,
+        "affected": 0.3
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 14228.8,
+        "affected": 69.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 13839.2,
+        "affected": 12.0
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 20815.2,
+        "affected": 1755.7
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 72492.4,
+        "affected": 17.6
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 450.2,
+        "affected": 19.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1424.4,
+        "affected": 70.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7682.3,
+        "affected": 2419.2
+       }
+      },
+      "Facilities": {
+       "Breakwater": {
+        "unit": "km",
+        "total": 4.0,
+        "affected": 0.1
+       },
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 359.2,
+        "affected": 3.4
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 236.4,
+        "affected": 1.8
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 161.9,
+        "affected": 0.5
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 4365.0
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 12.5,
+        "affected": 0.4
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 2370.4,
+        "affected": 78.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1467.0,
+        "affected": 3.2
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 238.4,
+        "affected": 0.2
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 223.1,
+        "affected": 1.0
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.9,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 110000,
+        "affected": 60
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 8968.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_MONIT07_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT07_maximumFloodExtentA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT07_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed Second Generation",
+       "acquisitionTime": "2024-10-06T04:36:00"
+      }
+     ]
+    },
+    {
+     "id": 1169,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 8,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-10-07T13:23:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR763/AOI01/DEL_MONIT08/EMSR763_AOI01_DEL_MONIT08_v1.zip",
+     "version": {
+      "uuid": "1c4c83e5-5857-496e-9f23-3fe7c7cbe122",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-10-07T12:23:16.561350",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 4234.2,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 14228.8,
+        "affected": 50.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 13839.2,
+        "affected": 4.3
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 20815.2,
+        "affected": 1514.1
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 72492.4,
+        "affected": 8.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 450.2,
+        "affected": 20.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1424.4,
+        "affected": 31.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7682.3,
+        "affected": 1845.4
+       }
+      },
+      "Facilities": {
+       "Breakwater": {
+        "unit": "km",
+        "total": 4.0,
+        "affected": 0.1
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 236.4,
+        "affected": 1.5
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 161.9,
+        "affected": 0.4
+       }
+      },
+      "Flooded area*": {
+       "None": {
+        "unit": "ha",
+        "total": 3475.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2370.4,
+        "affected": 53.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1467.0,
+        "affected": 2.9
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 223.1,
+        "affected": 0.3
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 316.9,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 110000,
+        "affected": 30
+       }
+      },
+      "Maximum flood extent**": {
+       "None": {
+        "unit": "ha",
+        "total": 9010.7
+       }
+      }
+     },
+     "layers": [
+      "EMSR763_AOI01_DEL_MONIT08_floodDepthA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT08_maximumFloodExtentA_v1_VT",
+      "EMSR763_AOI01_DEL_MONIT08_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-10-07T05:17:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

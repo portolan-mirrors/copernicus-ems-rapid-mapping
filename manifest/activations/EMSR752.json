@@ -1,0 +1,239 @@
+{
+ "code": "EMSR752",
+ "name": "Wildfires in Saxony-Anhalt, Germany",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 06 September 2024 at 00:00, a Wildfire is reported to have affected the towns of Oranienbaum and Wernigerode. The event is on-going an the fires are being fought from the ground and from the air. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, burnt area extent and damage assessment emergency mapping.",
+ "activator": "Germany|Bundesamt fur Bevolkerungsschutz und Katastrophenhilfe (BBK) - Gemeinsames Melde - und Lagezentrum von Bund und Landern (GMLZ)",
+ "eventTime": "2024-09-06T00:00:00",
+ "activationTime": "2024-09-07T20:58:00",
+ "lastUpdate": "2024-09-09T18:39:33.007404",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Germany"
+ ],
+ "centroid": "POINT (12.40477 51.778454)",
+ "extent": "POLYGON ((10.298554 51.647269, 10.298554 51.945263, 12.401721 51.945263, 12.401721 51.647269, 10.298554 51.647269))",
+ "reportLink": "https://storymaps.arcgis.com/stories/6c05bf5c45c94960a11eb4c3ee61d1c1",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 1.2,
+  "max_extent": 28.4,
+  "Built-up [ha.]": 0,
+  "Population [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Wernigerode",
+   "extent": "POLYGON ((10.315106 51.739536, 10.298554 51.945263, 10.874403 51.846977, 10.870393 51.647269, 10.315106 51.739536))",
+   "products": [
+    {
+     "id": 1007,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2024-09-08T00:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR752/AOI01/FEP_PRODUCT/EMSR752_AOI01_FEP_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "9ccd9824-2355-493d-903b-e8036b1bd5bf",
+      "number": 2,
+      "reason": "Correction of delivery package format.",
+      "deliveryTime": "2024-09-09T17:44:21.126130",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR752_AOI01_FEP_PRODUCT_observedEventA_v2_VT",
+      "EMSR752_AOI01_FEP_PRODUCT_observedEventL_v2_VT",
+      "EMSR752_AOI01_FEP_PRODUCT_observedEventP_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2024-09-07T10:20:00"
+      }
+     ]
+    },
+    {
+     "id": 1009,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-09-09T21:06:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR752/AOI01/GRA_PRODUCT/EMSR752_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "e041f63e-2167-4d33-89ca-b8fb294f38c7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-09-09T17:28:12.453190",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 550.3,
+        "affected": 11.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 80.2,
+        "affected": 1.7
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 13.4
+       }
+      },
+      "Transportation": {
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 4.5,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 0
+       }
+      }
+     },
+     "layers": [
+      "EMSR752_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR752_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR752_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-09-09T09:57:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Oranienbaum",
+   "extent": "POLYGON ((12.372076 51.791725, 12.371676 51.804303, 12.375671 51.804334, 12.40103 51.803552, 12.401721 51.791725, 12.372076 51.791725))",
+   "products": [
+    {
+     "id": 1006,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-09-08T00:11:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR752/AOI02/FEP_PRODUCT/EMSR752_AOI02_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "f844c6cb-55b3-4945-8c1e-009193486e05",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-09-08T00:18:35.980866",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR752_AOI02_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2024-09-07T10:20:00"
+      }
+     ]
+    },
+    {
+     "id": 1008,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-09-08T21:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR752/AOI02/GRA_PRODUCT/EMSR752_AOI02_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "532df411-1384-48b9-b921-94111ba8832b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-09-08T17:00:18.415970",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 180.4,
+        "affected": 15.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 15.0
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 7.4,
+        "affected": 0.6
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 4.6,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 550
+       }
+      }
+     },
+     "layers": [
+      "EMSR752_AOI02_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR752_AOI02_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR752_AOI02_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-09-08T09:43:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

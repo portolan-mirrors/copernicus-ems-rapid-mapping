@@ -1,0 +1,150 @@
+{
+ "collection": "emsr814-analysis-extent",
+ "activation": "EMSR814",
+ "family": "analysis-extent",
+ "path": "earthquake/emsr814/emsr814-analysis-extent",
+ "rows": 73,
+ "bbox": [
+  -90.787683,
+  14.370825,
+  -90.483621,
+  14.638069
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 41,
+  "imageFootprintA": 25,
+  "areaOfInterestA": 7
+ },
+ "source_files": [
+  "EMSR814_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR814_AOI11_GRA_MONIT02_v1.zip",
+  "EMSR814_AOI12_GRA_MONIT01_v1.zip",
+  "EMSR814_AOI12_GRA_MONIT02_v1.zip",
+  "EMSR814_AOI12_GRA_PRODUCT_v2.zip",
+  "EMSR814_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR814_AOI15_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 41,
+   "imageFootprintA": 25,
+   "areaOfInterestA": 7
+  },
+  "product_type": {
+   "GRA": 73
+  },
+  "obj_type": {
+   "Not Analysed": 41,
+   "Image Footprint": 23,
+   "<null>": 7,
+   "Not Analysed - No data": 2
+  },
+  "or_src_name": {
+   "Pleiades Neo": 46,
+   "WorldView-2": 11,
+   "<null>": 7,
+   "Pleiades-1A-1B": 7,
+   "ESRI World Imagery": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:14Z"
+}

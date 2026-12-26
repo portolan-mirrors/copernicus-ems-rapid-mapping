@@ -1,0 +1,140 @@
+{
+ "collection": "emsr672-observed-event",
+ "activation": "EMSR672",
+ "family": "observed-event",
+ "path": "wildfire/2023/emsr672/emsr672-observed-event",
+ "rows": 21,
+ "bbox": [
+  23.902198,
+  37.74677,
+  23.985045,
+  37.83501
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 21
+ },
+ "source_files": [
+  "EMSR672_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR672_AOI01_GRA_PRODUCT_v3.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 21
+  },
+  "product_type": {
+   "GRA": 12,
+   "DEL": 9
+  },
+  "event_type": {
+   "8-Wildfire": 21
+  },
+  "obj_desc": {
+   "Forest Fire": 16,
+   "Land fire: Brush, bush, Pasture": 5
+  },
+  "notation": {
+   "Burnt area": 21
+  },
+  "det_method": {
+   "Photo-interpretation": 21
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 21
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:40Z"
+}

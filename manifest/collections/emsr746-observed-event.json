@@ -1,0 +1,156 @@
+{
+ "collection": "emsr746-observed-event",
+ "activation": "EMSR746",
+ "family": "observed-event",
+ "path": "wildfire/2024/emsr746/emsr746-observed-event",
+ "rows": 361,
+ "bbox": [
+  23.848111,
+  38.025478,
+  23.966503,
+  38.244319
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventP": 173,
+  "observedEventA": 163,
+  "observedEventL": 21,
+  "previousObservedEventA": 4
+ },
+ "source_files": [
+  "EMSR746_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR746_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR746_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR746_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventP": 173,
+   "observedEventA": 163,
+   "observedEventL": 21,
+   "previousObservedEventA": 4
+  },
+  "product_type": {
+   "DEL": 320,
+   "GRA": 41
+  },
+  "event_type": {
+   "8-Wildfire": 361
+  },
+  "obj_desc": {
+   "Land fire: Brush, bush, Pasture": 361
+  },
+  "notation": {
+   "Active Flames": 173,
+   "Burnt area": 163,
+   "Fire Fronts": 21,
+   "Previous burnt area": 4
+  },
+  "det_method": {
+   "Semi-automatic extraction": 235,
+   "Photo-interpretation": 126
+  },
+  "dmg_src_name": {
+   "Sentinel-2": 239,
+   "WorldView-2": 82,
+   "GeoEye-1": 40
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:44Z"
+}

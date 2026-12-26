@@ -1,0 +1,541 @@
+{
+ "code": "EMSR695",
+ "name": "Earthquake in Marrakesh-Safi Region, Morocco",
+ "category": "Earthquake",
+ "subCategory": "Ground shaking",
+ "reason": "On the 08 September 2023 at 22:11 UTC, an earthquake is reported to have affected the Marrakesh-Safi Region of Morocco. The epicentre was approximately 72 km South-West from Marrakesh city (population of 840,000 people). Many casualties are reported and it is thought that many people are still trapped under the rubble or injured. Copernicus EMS Rapid Mapping is requested to provide damage assessment.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2023-09-08T22:11:00",
+ "activationTime": "2023-09-09T09:06:00",
+ "lastUpdate": "2023-11-28T09:24:44",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "EQ1390643",
+ "continent": "Africa",
+ "countries": [
+  "Morocco"
+ ],
+ "centroid": "POINT (-8.313904 31.813978999999975)",
+ "extent": "POLYGON ((-9.698571 30.472681, -9.698571 31.389402, -7.900712 31.389402, -7.900712 30.472681, -9.698571 30.472681))",
+ "reportLink": "https://storymaps.arcgis.com/stories/ef895cd6d85d4322ad0d4974a9a60dab",
+ "charterNumber": "838",
+ "charterUrl": "https://disasterscharter.org/web/guest/activations/-/article/earthquake-in-morocco-activation-838-",
+ "stats": {
+  "Roads [km]": 3.0,
+  "Built-up [No.]": 1663,
+  "Population [No.]": "Not Available"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Tamarirt",
+   "extent": "POLYGON ((-8.640289 31.207307, -8.688087 31.199324, -8.707251 31.245803, -8.702886 31.28828, -8.6412 31.303813, -8.623762 31.32623, -8.573778 31.330944, -8.513294 31.309892, -8.511651 31.232574, -8.582408 31.218159, -8.640289 31.207307))",
+   "products": [
+    {
+     "id": 305,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2023-09-10T22:53:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI01/GRA_PRODUCT/EMSR695_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "4bae8beb-39cf-4025-822f-b0b8f9f6749e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-09-12T09:12:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 299,
+        "affected": 273
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 257.2,
+        "affected": 0.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 36000
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR695_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-09-10T11:16:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Amizmiz",
+   "extent": "POLYGON ((-8.279391 31.18591, -8.279644 31.262722, -8.189812 31.263108, -8.189812 31.18591, -8.279391 31.18591))",
+   "products": [
+    {
+     "id": 304,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2023-09-11T04:11:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI02/GRA_PRODUCT/EMSR695_AOI02_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "44501d0d-657b-4266-a3b1-669980b91fe8",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-09-12T09:54:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 192,
+        "affected": 192
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 136.4,
+        "affected": 1.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 23000
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": 1
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI02_GRA_PRODUCT_ancillaryCrisisInfoP_v1_VT",
+      "EMSR695_AOI02_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR695_AOI02_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-09-10T11:16:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Asni",
+   "extent": "POLYGON ((-8.02133 31.206297, -8.021583 31.283108, -7.931751 31.283495, -7.931751 31.206297, -8.02133 31.206297))",
+   "products": [
+    {
+     "id": 307,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-09-10T23:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI03/GRA_PRODUCT/EMSR695_AOI03_GRA_PRODUCT_v4.zip",
+     "version": {
+      "uuid": "5fec2542-9572-4d9f-b43d-efc37d6204fc",
+      "number": 4,
+      "reason": "Correction of the map pdf file (the overview map appeared twice)",
+      "deliveryTime": "2023-09-13T15:35:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 2766,
+        "affected": 97
+       },
+       "Wholesale and retail trade buildings": {
+        "unit": "",
+        "total": 75,
+        "affected": 1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 17000
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": 141
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI03_GRA_PRODUCT_ancillaryCrisisInfoP_v1_VT",
+      "EMSR695_AOI03_GRA_PRODUCT_builtUpP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2023-09-10T11:24:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Assakoui-Ighil",
+   "extent": "POLYGON ((-8.4551 31.285901, -8.455353 31.389016, -8.388909 31.389402, -8.388909 31.285901, -8.4551 31.285901))",
+   "products": [
+    {
+     "id": 308,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-09-11T03:38:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI04/GRA_PRODUCT/EMSR695_AOI04_GRA_PRODUCT_v3.zip",
+     "version": {
+      "uuid": "20c477e1-b67d-44be-948f-a8aabc8b8ff8",
+      "number": 3,
+      "reason": "Correction of the map pdf file (the overview map appeared twice)",
+      "deliveryTime": "2023-09-13T15:33:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1546,
+        "affected": 36
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 3300
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI04_GRA_PRODUCT_builtUpP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-09-10T11:15:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Aourir",
+   "extent": "POLYGON ((-9.670147 30.472681, -9.698319 30.472681, -9.698518594125613 30.53351839834304, -9.698519 30.533519, -9.698571 30.549492, -9.60874 30.549878, -9.60874 30.472681, -9.670147 30.472681))",
+   "products": [
+    {
+     "id": 306,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-09-10T23:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI05/GRA_PRODUCT/EMSR695_AOI05_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "a3f63846-fe61-4ed7-a834-d9ad225c9b04",
+      "number": 2,
+      "reason": "Correction of the map marginalia",
+      "deliveryTime": "2023-09-12T11:01:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Building point": {
+        "unit": "",
+        "total": 3,
+        "affected": 3
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 81,
+        "affected": 79
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 50000
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI05_GRA_PRODUCT_builtUpP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2023-09-10T11:25:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Imzilene",
+   "extent": "POLYGON ((-9.618478 31.188591, -9.618731 31.265402, -9.528899 31.265789, -9.528899 31.188591, -9.618478 31.188591))",
+   "products": [
+    {
+     "id": 309,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-09-11T03:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI06/GRA_PRODUCT/EMSR695_AOI06_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "c3bd8d9f-4219-4d1a-a8e4-1805f246b345",
+      "number": 2,
+      "reason": "Correction of the map marginalia",
+      "deliveryTime": "2023-09-12T11:01:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Building point": {
+        "unit": "",
+        "total": 2,
+        "affected": 2
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 130,
+        "affected": 130
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 7500
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI06_GRA_PRODUCT_builtUpP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-09-10T11:16:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Talat-NYaaqoub",
+   "extent": "POLYGON ((-8.231361 30.943308, -8.231613 31.02012, -8.141782 31.020506, -8.141782 30.943308, -8.231361 30.943308))",
+   "products": [
+    {
+     "id": 310,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-09-11T00:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI07/GRA_PRODUCT/EMSR695_AOI07_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "872dcbcc-f401-41db-8c2d-a12f7321b7da",
+      "number": 2,
+      "reason": "Correction of the map marginalia",
+      "deliveryTime": "2023-09-12T13:36:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 737,
+        "affected": 238
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1036,
+        "affected": 518
+       },
+       "Buildings used as places of worship and for religious activities": {
+        "unit": "",
+        "total": 4,
+        "affected": 1
+       }
+      },
+      "Transportation": {
+       "Primary Road": {
+        "unit": "km",
+        "total": 22.9,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 14000
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Blocked road / interruption": {
+        "unit": "",
+        "total": 3
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI07_GRA_PRODUCT_ancillaryCrisisInfoP_v1_VT",
+      "EMSR695_AOI07_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR695_AOI07_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2023-09-10T11:25:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "name": "Tahnaout",
+   "extent": "POLYGON ((-7.98253 31.377614, -7.900712 31.369369, -7.922558 31.253498, -7.931751 31.255363, -7.931751 31.283495, -7.999659 31.283203, -7.98253 31.377614))",
+   "products": [
+    {
+     "id": 322,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2023-09-12T03:35:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR695/AOI08/GRA_PRODUCT/EMSR695_AOI08_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "41e00ce9-9ae8-4950-9079-044e6ac79e28",
+      "number": 2,
+      "reason": "Correction of the Situation as of time (in the map)",
+      "deliveryTime": "2023-09-13T14:21:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 371,
+        "affected": 1
+       },
+       "Hotel buildings": {
+        "unit": "",
+        "total": 43,
+        "affected": 1
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 100,
+        "affected": 91
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 62.3,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 23000
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": 20
+       }
+      }
+     },
+     "layers": [
+      "EMSR695_AOI08_GRA_PRODUCT_ancillaryCrisisInfoP_v1_VT",
+      "EMSR695_AOI08_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR695_AOI08_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "SkySat",
+       "acquisitionTime": "2023-09-10T08:18:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

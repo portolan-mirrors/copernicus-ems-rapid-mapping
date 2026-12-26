@@ -1,0 +1,146 @@
+{
+ "collection": "emsr808-observed-event",
+ "activation": "EMSR808",
+ "family": "observed-event",
+ "path": "storm/2025/emsr808/emsr808-observed-event",
+ "rows": 243,
+ "bbox": [
+  -1.119773,
+  44.709504,
+  -0.909608,
+  45.066416
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 243
+ },
+ "source_files": [
+  "EMSR808_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR808_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR808_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR808_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR808_AOI07_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 243
+  },
+  "product_type": {
+   "GRA": 207,
+   "DEL": 36
+  },
+  "event_type": {
+   "998-Other": 243
+  },
+  "obj_desc": {
+   "Other": 243
+  },
+  "notation": {
+   "Loss of tree cover": 243
+  },
+  "det_method": {
+   "Photo-interpretation": 243
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 91,
+   "Legion": 86,
+   "SPOT-6-7": 36,
+   "GeoEye-1": 30
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:14Z"
+}

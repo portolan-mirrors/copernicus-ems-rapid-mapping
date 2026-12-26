@@ -1,0 +1,176 @@
+{
+ "code": "EMSR709",
+ "name": "Wildfires in Bolivia",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 20 November 2023, a wildfire is reported to have affected Bolivia. The event is on-going and spreading with damage expected to affect forests and urban areas. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation and wildfire extent emergency mapping.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2023-11-20T06:00:00",
+ "activationTime": "2023-11-21T17:03:00",
+ "lastUpdate": "2023-12-02T12:50:01.300299",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "WF1018546",
+ "continent": "South America",
+ "countries": [
+  "Bolivia"
+ ],
+ "centroid": "POINT (-64.674378 -12.323921)",
+ "extent": "POLYGON ((-67.714826 -16.681021, -67.714826 -14.166161, -64.885632 -14.166161, -64.885632 -16.681021, -67.714826 -16.681021))",
+ "reportLink": "https://storymaps.arcgis.com/stories/4d46c2a0f7604a90992855074ea1cd5f",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 1,
+  "max_extent": "-",
+  "Built-up [ha]": 1.4,
+  "Built-up [No.]": "-",
+  "Population [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Pilón Lajas",
+   "extent": "POLYGON ((-66.535179 -15.124687, -66.937196 -15.25934, -66.971589 -15.185741, -67.088529 -15.159908, -67.157123 -15.077939, -67.314551 -14.88947, -67.385677 -14.804164, -67.388932 -14.799609, -67.418724 -14.742727, -67.489552 -14.687466, -67.535279 -14.624421, -67.57439 -14.675012, -67.585287 -14.72249, -67.599452 -14.739566, -67.606059 -14.712089, -67.714826 -14.255001, -67.094364 -14.166161, -66.535179 -15.124687))",
+   "products": [
+    {
+     "id": 513,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-11-23T01:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR709/AOI01/DEL_PRODUCT/EMSR709_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "3c4e6219-514d-4c43-bc91-b0f9a866646d",
+      "number": 2,
+      "reason": "correction of the Observed Event (JSON file)",
+      "deliveryTime": "2023-11-23T19:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 3289.0,
+        "affected": 1.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 9816.1,
+        "affected": 0.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 576050.1,
+        "affected": 1584.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 47092.0,
+        "affected": 381.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 156581.7,
+        "affected": 2551.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 4517.3
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 161.3,
+        "affected": 0.6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 1365.6,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 150,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR709_AOI01_DEL_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2023-11-22T14:08:00"
+      }
+     ]
+    },
+    {
+     "id": 515,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "61825d97-1570-4d88-8cce-6d14fa4aa78e",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Isiboro Park",
+   "extent": "POLYGON ((-66.117517 -15.904417, -65.319403 -15.648014, -64.885632 -16.237095, -65.480629 -16.681021, -66.117517 -15.904417))",
+   "products": [
+    {
+     "id": 512,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "c7b8b141-06e9-4d74-8103-de674cc9be11",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": null,
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    }
+   ]
+  }
+ ]
+}

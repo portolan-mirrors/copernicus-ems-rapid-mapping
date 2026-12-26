@@ -1,0 +1,189 @@
+{
+ "collection": "emsr859-natural-land-use",
+ "activation": "EMSR859",
+ "family": "natural-land-use",
+ "path": "wildfire/2026/emsr859/emsr859-natural-land-use",
+ "rows": 8771,
+ "bbox": [
+  -73.021631,
+  -38.060635,
+  -72.396782,
+  -36.647085
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "naturalLandUseA": 8771
+ },
+ "source_files": [
+  "EMSR859_AOI01_GRA_PRODUCT_v3.zip",
+  "EMSR859_AOI02_GRA_PRODUCT_v3.zip",
+  "EMSR859_AOI04_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "naturalLandUseA": 8771
+  },
+  "product_type": {
+   "GRA": 8771
+  },
+  "notation": {
+   "Not Applicable": 8771
+  },
+  "det_method": {
+   "Automatic extraction": 7969,
+   "Semi-automatic extraction": 802
+  },
+  "damage_gra": {
+   "Affected": 8771
+  },
+  "obj_type": {
+   "3-Forests and Semi-natural Areas": 7969,
+   "2-Agricultural Areas": 576,
+   "4-Wetlands": 149,
+   "998-Other": 77
+  },
+  "info": {
+   "311-Broad-leaved forest": 4101,
+   "31-Forests": 2872,
+   "32-Shrub and/or herbaceous vegetation association": 995,
+   "24-Heterogeneous agricultural areas": 576,
+   "411-Inland marshes": 149,
+   "998-Other": 77,
+   "333-Sparsely vegetated areas": 1
+  },
+  "dmg_src_name": {
+   "SPOT-6-7": 7983,
+   "PlanetScope": 788
+  },
+  "or_src_name": {
+   "Copernicus Global Land Cover": 8771
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:11Z"
+}

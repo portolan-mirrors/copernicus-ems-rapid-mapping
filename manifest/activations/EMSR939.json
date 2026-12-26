@@ -1,0 +1,464 @@
+{
+ "code": "EMSR939",
+ "name": "Flood in Manabi, Ecuador",
+ "category": "Flood",
+ "subCategory": "Flash flood",
+ "reason": "On the 4 December 2026 at 22:00 UTC, a heavy rainfall was reported to have affected San Vicente in Manabi province, Ecuador, triggering flooding and landslides. The force of the water and mud flooded much of the urban area, swept away vehicles, affected homes, damaged road infrastructure, and caused sinkholes to form in several areas. Damage to roads and access routes cut off several communities. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation flood and landslide extent and damage assessment emergency mapping.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2026-12-04T22:00:00",
+ "activationTime": "2026-12-07T14:15:00",
+ "lastUpdate": "2026-12-21T09:42:24.567940",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": "FL1104167",
+ "continent": "South America",
+ "countries": [
+  "Ecuador"
+ ],
+ "centroid": "POINT (-80.408174 -0.585691)",
+ "extent": "POLYGON ((-80.421786 -0.618019, -80.421786 -0.558683, -80.331843 -0.558683, -80.331843 -0.618019, -80.421786 -0.618019))",
+ "reportLink": "https://storymaps.arcgis.com/stories/41785cdd15e84b629d636c700ec1d16d",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 50,
+  "max_extent": 810,
+  "Population [No.]": 6500,
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": 299
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "San Vicente",
+   "extent": "POLYGON ((-80.40894 -0.60133, -80.408625 -0.597564, -80.409729 -0.596653, -80.409799 -0.591837, -80.410885 -0.58709, -80.412251 -0.584725, -80.413705 -0.582641, -80.416717 -0.579768, -80.421786 -0.5736, -80.419914 -0.569031, -80.338254 -0.558683, -80.331843 -0.607445, -80.405153 -0.618019, -80.40866 -0.617392, -80.409571 -0.614852, -80.407819 -0.610281, -80.40831 -0.607618, -80.40803 -0.603642, -80.40894 -0.60133))",
+   "products": [
+    {
+     "id": 2989,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-12-09T23:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR939/AOI01/DEL_PRODUCT/EMSR939_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "d70b3189-e126-4d46-9b23-c049d3ea25a2",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-12-10T02:38:20.625046",
+      "lastUpdateTime": "2026-12-10T03:28:22",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Fire station": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       },
+       "Unclassified": {
+        "unit": "",
+        "total": 2351,
+        "affected": 1015
+       },
+       "Industrial buildings": {
+        "unit": "",
+        "total": 4,
+        "affected": 3
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1440,
+        "affected": 455
+       },
+       "Public entertainment buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       },
+       "Wholesale and retail trade buildings": {
+        "unit": "",
+        "total": 11,
+        "affected": 2
+       },
+       "Buildings used as places of worship and for religious activities": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 237.6,
+        "affected": 60.6
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 2559.1,
+        "affected": 220.3
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 70.5,
+        "affected": 0.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 69.6,
+        "affected": 8.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1831.9,
+        "affected": 297.4
+       }
+      },
+      "Landslide": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 471.2
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 3.2,
+        "affected": 3.0
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 115.6
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 6.6,
+        "affected": 3.0
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 54.3,
+        "affected": 9.6
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 62.7,
+        "affected": 24.0
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 4.5,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 586.8
+       }
+      }
+     },
+     "layers": [
+      "EMSR939_AOI01_DEL_PRODUCT_notAnalysedA_v1_VT",
+      "EMSR939_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2026-12-08T16:24:00"
+      }
+     ]
+    },
+    {
+     "id": 2990,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-12-12T03:01:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR939/AOI01/GRA_PRODUCT/EMSR939_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "fa4ba221-4229-4ec8-a3cc-d53e338c72e7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-12-12T08:30:30.992339",
+      "lastUpdateTime": "2026-12-12T09:31:28",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 2374,
+        "affected": 60
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1445,
+        "affected": 17
+       },
+       "Other non-residential buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 237.6,
+        "affected": 46.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 2559.1,
+        "affected": 110.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 69.6,
+        "affected": 2.6
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1831.9,
+        "affected": 140.4
+       }
+      },
+      "Landslide": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 172.9
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 126.6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 54.4,
+        "affected": 3.7
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 63.7,
+        "affected": 5.1
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 4.5,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 4400
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 299.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR939_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR939_AOI01_GRA_PRODUCT_notAnalysedA_v1_VT",
+      "EMSR939_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR939_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-12-11T16:06:00"
+      }
+     ]
+    },
+    {
+     "id": 2991,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 5,
+     "expectedDelivery": "2026-12-13T04:01:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR939/AOI01/GRA_MONIT01/EMSR939_AOI01_GRA_MONIT01_v1.zip",
+     "version": {
+      "uuid": "47ae1753-5261-4a24-b912-23ddbb122aa1",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-12-13T08:35:30.781260",
+      "lastUpdateTime": "2026-12-13T09:20:16",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 2353,
+        "affected": 194
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1441,
+        "affected": 79
+       },
+       "Other non-residential buildings": {
+        "unit": "",
+        "total": 26,
+        "affected": 26
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 237.6,
+        "affected": 48.1
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 2559.1,
+        "affected": 228.2
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 70.5,
+        "affected": 0.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 69.6,
+        "affected": 8.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1831.9,
+        "affected": 238.9
+       }
+      },
+      "Landslide": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 384.3
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 139.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 52.6,
+        "affected": 9.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 62.7,
+        "affected": 9.9
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 4.5,
+        "affected": 0.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 12000,
+        "affected": 4800
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 523.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR939_AOI01_GRA_MONIT01_builtUpP_v1_VT",
+      "EMSR939_AOI01_GRA_MONIT01_notAnalysedA_v1_VT",
+      "EMSR939_AOI01_GRA_MONIT01_observedEventA_v1_VT",
+      "EMSR939_AOI01_GRA_MONIT01_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2026-12-12T16:10:00"
+      }
+     ]
+    },
+    {
+     "id": 3021,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "9ac8abdf-5599-4ca8-bad4-c2c48261bd5c",
+      "number": 1,
+      "reason": "Product cancelled because of persistent cloud coverage",
+      "deliveryTime": "2026-12-21T09:10:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": null,
+       "acquisitionTime": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

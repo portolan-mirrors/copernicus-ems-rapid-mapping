@@ -1,0 +1,149 @@
+{
+ "collection": "emsr867-observed-event",
+ "activation": "EMSR867",
+ "family": "observed-event",
+ "path": "storm/2026/emsr867/emsr867-observed-event",
+ "rows": 4817,
+ "bbox": [
+  47.450762,
+  -19.005735,
+  49.411544,
+  -17.755137
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 4817
+ },
+ "source_files": [
+  "EMSR867_AOI01_GRA_MONIT01_v1.zip",
+  "EMSR867_AOI01_GRA_PRODUCT_v3.zip",
+  "EMSR867_AOI03_GRA_MONIT01_v1.zip",
+  "EMSR867_AOI03_GRA_PRODUCT_v2.zip",
+  "EMSR867_AOI04_GRA_PRODUCT_v2.zip",
+  "EMSR867_AOI07_GRA_PRODUCT_v1.zip",
+  "EMSR867_AOI08_GRA_MONIT01_v1.zip",
+  "EMSR867_AOI08_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 4817
+  },
+  "product_type": {
+   "GRA": 4817
+  },
+  "event_type": {
+   "5-Flood": 4817
+  },
+  "obj_desc": {
+   "Riverine flood": 4817
+  },
+  "notation": {
+   "Flooded area": 4510,
+   "Flood trace": 307
+  },
+  "det_method": {
+   "Semi-automatic extraction": 3902,
+   "Photo-interpretation": 915
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 3482,
+   "WorldView-3": 750,
+   "Legion": 585
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:28Z"
+}

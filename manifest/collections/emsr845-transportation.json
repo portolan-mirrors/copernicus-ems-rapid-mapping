@@ -1,0 +1,200 @@
+{
+ "collection": "emsr845-transportation",
+ "activation": "EMSR845",
+ "family": "transportation",
+ "path": "flood/2025/emsr845/emsr845-transportation",
+ "rows": 11444,
+ "bbox": [
+  -98.091983,
+  20.141121,
+  -97.196243,
+  20.75055
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "transportationL": 11442,
+  "transportationA": 2
+ },
+ "source_files": [
+  "EMSR845_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR845_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR845_AOI05_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "transportationL": 11442,
+   "transportationA": 2
+  },
+  "product_type": {
+   "GRA": 11444
+  },
+  "notation": {
+   "Not Applicable": 11444
+  },
+  "det_method": {
+   "Photo-interpretation": 9796,
+   "Not Applicable": 1648
+  },
+  "damage_gra": {
+   "No visible damage": 9451,
+   "Not Analysed": 1772,
+   "Possibly damaged": 204,
+   "Damaged": 10,
+   "Destroyed": 7
+  },
+  "obj_type": {
+   "211-Highways, Streets and Roads": 11440,
+   "213-Airfield": 3,
+   "212-Railways": 1
+  },
+  "info": {
+   "21122-Local Road": 9922,
+   "21124-Cart Track": 884,
+   "21121-Secondary Road": 360,
+   "21120-Primary Road": 208,
+   "2111-Highways": 66,
+   "2130-Airfield runways": 2,
+   "2121-Long-distance railways": 1,
+   "21312-Helipad": 1
+  },
+  "dmg_src_name": {
+   "GeoEye-1": 6730,
+   "Legion": 4714
+  },
+  "or_src_name": {
+   "Open Street Map": 11444
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:35Z"
+}

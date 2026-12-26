@@ -1,0 +1,154 @@
+{
+ "collection": "emsr754-analysis-extent",
+ "activation": "EMSR754",
+ "family": "analysis-extent",
+ "path": "flood/2024/emsr754/emsr754-analysis-extent",
+ "rows": 844,
+ "bbox": [
+  105.196012,
+  19.731632,
+  107.186617,
+  21.412346
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "imageFootprintA": 833,
+  "areaOfInterestA": 11
+ },
+ "source_files": [
+  "EMSR754_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR754_AOI02_DEL_PRODUCT_v2.zip",
+  "EMSR754_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR754_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR754_AOI05_DEL_PRODUCT_v1.zip",
+  "EMSR754_AOI06_DEL_PRODUCT_v1.zip",
+  "EMSR754_AOI07_DEL_PRODUCT_v1.zip",
+  "EMSR754_AOI08_DEL_PRODUCT_v1.zip",
+  "EMSR754_AOI09_DEL_PRODUCT_v2.zip",
+  "EMSR754_AOI10_DEL_PRODUCT_v1.zip",
+  "EMSR754_AOI11_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "imageFootprintA": 833,
+   "areaOfInterestA": 11
+  },
+  "product_type": {
+   "DEL": 844
+  },
+  "obj_type": {
+   "Not Analysed": 809,
+   "Image Footprint": 22,
+   "<null>": 11,
+   "Not Analysed - No data": 2
+  },
+  "or_src_name": {
+   "WorldView-2": 393,
+   "WorldView-3": 238,
+   "Pleiades-1A-1B": 152,
+   "GeoEye-1": 39,
+   "<null>": 11,
+   "PlanetScope": 9,
+   "ESRI World Imagery": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:45Z"
+}

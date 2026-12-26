@@ -1,0 +1,129 @@
+{
+ "code": "EMSR878",
+ "name": "Wildfire in Mazovia, Poland",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On 27 May 2026 at 22:00 UTC, a wildfire was reported to have affected the Wołomin district in the Masovian region, Poland. The event was ongoing and spreading. Copernicus EMS Rapid Mapping was requested to provide fire extent and damage assessment emergency mapping.",
+ "activator": "Poland|The National Centre for Coordination of Rescue Operations and Protection of Population/ National HQ of the State Fire Service",
+ "eventTime": "2026-05-27T22:00:00",
+ "activationTime": "2026-05-28T19:29:00",
+ "lastUpdate": "2026-06-08T10:13:27.904826",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Poland"
+ ],
+ "centroid": "POINT (20.690457191974083 53.14217770427738)",
+ "extent": "POLYGON ((21.420295 52.262586, 21.420295 52.425093, 21.65336 52.425093, 21.65336 52.262586, 21.420295 52.262586))",
+ "reportLink": "https://storymaps.arcgis.com/stories/e895e21758bb4b549acfe28a66b49a70",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "max_extent": 161.9,
+  "Population [No.]": 0
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Miedzyles",
+   "extent": "POLYGON ((21.420295 52.425093, 21.65336 52.425093, 21.65336 52.262586, 21.420295 52.262586, 21.420295 52.425093))",
+   "products": [
+    {
+     "id": 2575,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-06-02T02:06:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR878/AOI01/DEL_PRODUCT/EMSR878_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "d5487736-d56a-40d6-9516-84360a130172",
+      "number": 2,
+      "reason": "Correction of the Built-up layer",
+      "deliveryTime": "2026-06-03T18:30:56.551332",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 10678.7,
+        "affected": 150.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1628.8,
+        "affected": 11.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 162.0
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 473.6,
+        "affected": 1.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 16000
+       }
+      }
+     },
+     "layers": [
+      "EMSR878_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoSat-2",
+       "acquisitionTime": "2026-05-30T07:21:00"
+      }
+     ]
+    },
+    {
+     "id": 2584,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "6bf970fd-5cda-4182-9d56-9a320c74c962",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": "2026-06-08T11:23:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": null,
+       "acquisitionTime": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

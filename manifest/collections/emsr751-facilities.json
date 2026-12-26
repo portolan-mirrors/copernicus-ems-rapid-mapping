@@ -1,0 +1,179 @@
+{
+ "collection": "emsr751-facilities",
+ "activation": "EMSR751",
+ "family": "facilities",
+ "path": "mass-movement/emsr751/emsr751-facilities",
+ "rows": 3,
+ "bbox": [
+  14.481218,
+  40.998437,
+  14.509224,
+  41.011625
+ ],
+ "geometry_types": [
+  "LineString",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "facilitiesA": 2,
+  "facilitiesL": 1
+ },
+ "source_files": [
+  "EMSR751_AOI01_REF_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "facilitiesA": 2,
+   "facilitiesL": 1
+  },
+  "product_type": {
+   "REF": 3
+  },
+  "notation": {
+   "Not Applicable": 3
+  },
+  "det_method": {
+   "Photo-interpretation": 3
+  },
+  "obj_type": {
+   "24-Other Civil Engineering Works": 2,
+   "22-Pipelines, Communication and Electricity Lines": 1
+  },
+  "info": {
+   "2412-Other sport and recreation constructions": 1,
+   "242-Other civil engineering works not elsewhere classified": 1,
+   "2214-Long-distance electricity lines": 1
+  },
+  "dmg_src_name": {
+   "Not Applicable": 3
+  },
+  "or_src_name": {
+   "Open Street Map": 2,
+   "Pleiades Neo": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:40:22Z"
+}

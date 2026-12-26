@@ -1,0 +1,138 @@
+{
+ "collection": "emsr751-observed-event",
+ "activation": "EMSR751",
+ "family": "observed-event",
+ "path": "mass-movement/emsr751/emsr751-observed-event",
+ "rows": 26,
+ "bbox": [
+  14.479464,
+  41.005827,
+  14.503329,
+  41.011858
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 26
+ },
+ "source_files": [
+  "EMSR751_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 26
+  },
+  "product_type": {
+   "GRA": 26
+  },
+  "event_type": {
+   "6-Mass Movement": 26
+  },
+  "obj_desc": {
+   "Mudflow": 18,
+   "Landslide": 8
+  },
+  "notation": {
+   "Not Applicable": 26
+  },
+  "det_method": {
+   "Photo-interpretation": 26
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 26
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:40:22Z"
+}

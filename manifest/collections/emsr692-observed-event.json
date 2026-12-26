@@ -1,0 +1,207 @@
+{
+ "collection": "emsr692-observed-event",
+ "activation": "EMSR692",
+ "family": "observed-event",
+ "path": "flood/2023/emsr692/emsr692-observed-event",
+ "rows": 158449,
+ "bbox": [
+  21.592262,
+  39.100289,
+  23.506092,
+  39.945798
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "AREA_M2",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "waterDepthA": 90599,
+  "observedEventA": 32030,
+  "maximumWaterExtentA": 20537,
+  "waterExtentA": 15263,
+  "observedEventP": 20
+ },
+ "source_files": [
+  "EMSR692_AOI01_DEL_MONIT01_v3.zip",
+  "EMSR692_AOI01_DEL_MONIT02_v4.zip",
+  "EMSR692_AOI01_DEL_MONIT03_v3.zip",
+  "EMSR692_AOI02_DEL_MONIT01_v3.zip",
+  "EMSR692_AOI02_DEL_MONIT02_v2.zip",
+  "EMSR692_AOI02_DEL_MONIT03_v3.zip",
+  "EMSR692_AOI02_DEL_MONIT04_v2.zip",
+  "EMSR692_AOI02_DEL_MONIT05_v2.zip",
+  "EMSR692_AOI02_DEL_PRODUCT_v2.zip",
+  "EMSR692_AOI03_DEL_MONIT01_v3.zip",
+  "EMSR692_AOI03_DEL_MONIT02_v2.zip",
+  "EMSR692_AOI03_DEL_MONIT03_v2.zip",
+  "EMSR692_AOI03_DEL_MONIT04_v2.zip",
+  "EMSR692_AOI03_DEL_MONIT05_v2.zip",
+  "EMSR692_AOI03_DEL_PRODUCT_v3.zip",
+  "EMSR692_AOI04_DEL_MONIT01_v3.zip",
+  "EMSR692_AOI04_DEL_MONIT02_v2.zip",
+  "EMSR692_AOI04_DEL_MONIT03_v3.zip",
+  "EMSR692_AOI04_DEL_MONIT04_v2.zip",
+  "EMSR692_AOI04_DEL_PRODUCT_v2.zip",
+  "EMSR692_AOI05_DEL_MONIT01_v2.zip",
+  "EMSR692_AOI05_DEL_MONIT02_v3.zip",
+  "EMSR692_AOI05_DEL_MONIT03_v3.zip",
+  "EMSR692_AOI05_DEL_MONIT04_v2.zip",
+  "EMSR692_AOI05_DEL_MONIT05_v2.zip",
+  "EMSR692_AOI05_DEL_PRODUCT_v2.zip",
+  "EMSR692_AOI06_DEL_MONIT01_v3.zip",
+  "EMSR692_AOI07_DEL_MONIT01_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "waterDepthA": 90599,
+   "observedEventA": 32030,
+   "maximumWaterExtentA": 20537,
+   "waterExtentA": 15263,
+   "observedEventP": 20
+  },
+  "product_type": {
+   "DEL": 158449
+  },
+  "event_type": {
+   "<null>": 126399,
+   "5-Flood": 32050
+  },
+  "obj_desc": {
+   "Water Depth": 90599,
+   "Riverine flood": 32050,
+   "Maximum Water Extent": 20537,
+   "Water Extent": 15263
+  },
+  "notation": {
+   "<null>": 90599,
+   "Not Applicable": 35737,
+   "Flood trace": 16758,
+   "Flooded area": 15272,
+   "997": 63,
+   "Dike breach": 20
+  },
+  "det_method": {
+   "Semi-automatic extraction": 153661,
+   "Photo-interpretation": 2502,
+   "Automatic extraction": 2286
+  },
+  "dmg_src_name": {
+   "Not Applicable": 126399,
+   "GeoEye-1": 12656,
+   "SPOT-6-7": 6336,
+   "Sentinel-1": 6276,
+   "WorldView-3": 3352,
+   "Sentinel-2": 2038,
+   "WorldView-2": 1392
+  },
+  "value": {
+   "<null>": 67850,
+   "0.15 - 0.50": 35566,
+   "0.50 - 1.00": 29884,
+   "1.00 - 2.00": 17067,
+   "2.00 - 4.00": 6577,
+   "4.00 - 6.00": 1505
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:39:32Z"
+}

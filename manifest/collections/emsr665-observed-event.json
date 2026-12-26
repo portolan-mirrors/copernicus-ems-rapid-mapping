@@ -1,0 +1,141 @@
+{
+ "collection": "emsr665-observed-event",
+ "activation": "EMSR665",
+ "family": "observed-event",
+ "path": "flood/2023/emsr665/emsr665-observed-event",
+ "rows": 339,
+ "bbox": [
+  15.871576,
+  44.392943,
+  16.722576,
+  45.024027
+ ],
+ "geometry_types": [
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 339
+ },
+ "source_files": [
+  "EMSR665_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR665_AOI02_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 339
+  },
+  "product_type": {
+   "DEL": 339
+  },
+  "event_type": {
+   "5-Flood": 339
+  },
+  "obj_desc": {
+   "Riverine flood": 207,
+   "Flash flood": 132
+  },
+  "notation": {
+   "Flooded area": 339
+  },
+  "det_method": {
+   "Semi-automatic extraction": 207,
+   "Photo-interpretation": 132
+  },
+  "dmg_src_name": {
+   "RADARSAT-2": 207,
+   "COSMO-SkyMed": 132
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:39Z"
+}

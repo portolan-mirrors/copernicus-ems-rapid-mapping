@@ -1,0 +1,141 @@
+{
+ "collection": "emsr694-observed-event",
+ "activation": "EMSR694",
+ "family": "observed-event",
+ "path": "flood/2023/emsr694/emsr694-observed-event",
+ "rows": 270,
+ "bbox": [
+  -4.45449,
+  40.130052,
+  -3.941445,
+  40.323263
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 270
+ },
+ "source_files": [
+  "EMSR694_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR694_AOI03_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 270
+  },
+  "product_type": {
+   "GRA": 270
+  },
+  "event_type": {
+   "5-Flood": 270
+  },
+  "obj_desc": {
+   "Flash flood": 172,
+   "Riverine flood": 98
+  },
+  "notation": {
+   "Flood trace": 224,
+   "Flooded area": 46
+  },
+  "det_method": {
+   "Photo-interpretation": 270
+  },
+  "dmg_src_name": {
+   "Pleiades-1A-1B": 270
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:41Z"
+}

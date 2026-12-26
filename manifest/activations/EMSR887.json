@@ -1,0 +1,177 @@
+{
+ "code": "EMSR887",
+ "name": "Wildfire in Congosto, Spain",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On 24 June 2026 at 21:27, a wildfire was reported to have affected the Congosto area, León Province, Castilla y León, Spain. The event is on-going and spreading, with damage reported to affect forestry, natural vegetation and potentially nearby infrastructure. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, wildfire extent and damage assessment emergency mapping.",
+ "activator": "Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2026-06-24T19:17:00",
+ "activationTime": "2026-07-03T11:17:00",
+ "lastUpdate": "2026-08-27T11:37:44.362398",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Spain"
+ ],
+ "centroid": "POINT (-6.494080932059824 42.64167229370756)",
+ "extent": "POLYGON ((-6.52066 42.628381, -6.52066 42.657575, -6.467023 42.657575, -6.467023 42.628381, -6.52066 42.628381))",
+ "reportLink": "https://storymaps.arcgis.com/stories/6853439b5b5b4e94b7059ea94fa06e59",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 8,
+  "max_extent": 400,
+  "Population [No.]": "-",
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": 1
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Congosto",
+   "extent": "POLYGON ((-6.515776 42.650734, -6.51134 42.654107, -6.501497 42.654982, -6.491225 42.65549, -6.479585 42.657575, -6.475077 42.656947, -6.471993 42.651796, -6.467564 42.649444, -6.467313 42.644303, -6.467124 42.64009, -6.467023 42.634838, -6.469236 42.631965, -6.473673 42.62991, -6.481412 42.628819, -6.493924 42.628381, -6.502709 42.628521, -6.510532 42.6288, -6.517205 42.628939, -6.52066 42.630703, -6.515776 42.650734))",
+   "products": [
+    {
+     "id": 2622,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-07-03T19:49:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR887/AOI01/DEL_PRODUCT/EMSR887_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "097045c9-ab06-4f6f-9228-954162a86754",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-07-03T18:21:07.063253",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 929.4,
+        "affected": 337.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 246.1,
+        "affected": 34.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 372.2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 27.3,
+        "affected": 7.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      }
+     },
+     "layers": [
+      "EMSR887_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-07-02T11:21:00"
+      }
+     ]
+    },
+    {
+     "id": 2623,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-07-04T22:20:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR887/AOI01/GRA_PRODUCT/EMSR887_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "776b4cc2-be37-4533-bd67-dbc3937f7511",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-07-04T17:16:10.632107",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Other non-residential buildings": {
+        "unit": "",
+        "total": 3,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 929.4,
+        "affected": 332.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 246.1,
+        "affected": 31.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 363.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 363.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR887_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR887_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR887_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR887_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-07-04T11:23:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

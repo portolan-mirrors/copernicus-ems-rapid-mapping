@@ -1,0 +1,164 @@
+{
+ "collection": "emsr796-analysis-extent",
+ "activation": "EMSR796",
+ "family": "analysis-extent",
+ "path": "flood/2025/emsr796/emsr796-analysis-extent",
+ "rows": 490,
+ "bbox": [
+  -80.072714,
+  -4.134788,
+  -79.264071,
+  -1.866917
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 284,
+  "imageFootprintA": 189,
+  "areaOfInterestA": 17
+ },
+ "source_files": [
+  "EMSR796_AOI01_GRA_MONIT01_v1.zip",
+  "EMSR796_AOI01_GRA_MONIT02_v1.zip",
+  "EMSR796_AOI01_GRA_PRODUCT_v2.zip",
+  "EMSR796_AOI02_GRA_MONIT01_v1.zip",
+  "EMSR796_AOI02_GRA_MONIT02_v1.zip",
+  "EMSR796_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI03_GRA_MONIT01_v2.zip",
+  "EMSR796_AOI03_GRA_MONIT02_v1.zip",
+  "EMSR796_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI05_DEL_PRODUCT_v1.zip",
+  "EMSR796_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR796_AOI06_DEL_MONIT01_v2.zip",
+  "EMSR796_AOI06_DEL_MONIT02_v1.zip",
+  "EMSR796_AOI06_DEL_PRODUCT_v1.zip",
+  "EMSR796_AOI07_GRA_MONIT01_v1.zip",
+  "EMSR796_AOI07_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 284,
+   "imageFootprintA": 189,
+   "areaOfInterestA": 17
+  },
+  "product_type": {
+   "GRA": 473,
+   "DEL": 17
+  },
+  "obj_type": {
+   "Not Analysed": 422,
+   "Image Footprint": 49,
+   "<null>": 17,
+   "Not Analysed - No data": 2
+  },
+  "or_src_name": {
+   "Pleiades Neo": 259,
+   "Not Applicable": 158,
+   "Pleiades-1A-1B": 28,
+   "WorldView-3": 19,
+   "<null>": 17,
+   "ICEYE": 4,
+   "GeoEye-1": 3,
+   "COSMO-SkyMed Second Generation": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:52Z"
+}

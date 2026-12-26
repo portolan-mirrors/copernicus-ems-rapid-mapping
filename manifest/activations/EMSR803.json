@@ -1,0 +1,250 @@
+{
+ "code": "EMSR803",
+ "name": "Public event in Austria",
+ "category": "Other",
+ "subCategory": "Other",
+ "reason": "Between June 11 and 14, 2025, one of Austria's largest rock festivals will be held in the municipality of Nickelsdorf, Burgenland, attracting more than 200,000 visitors. For the authorities and organizations responsible for public safety, this presents a great challenge every year. Copernicus EMS Rapid Mapping is requested to provide emergency mapping with an initial rough estimate and delineation of infrastructure for the use of possible evacuation routes and monitoring during the event.",
+ "activator": "Autorised User",
+ "eventTime": "2025-06-11T12:00:00",
+ "activationTime": "2025-06-06T16:39:00",
+ "lastUpdate": "2025-06-17T07:27:21.363144",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Austria"
+ ],
+ "centroid": "POINT (17.074398 47.924773)",
+ "extent": "POLYGON ((17.072865 47.893907, 17.072865 47.924716, 17.110006 47.924716, 17.110006 47.893907, 17.072865 47.893907))",
+ "reportLink": "https://storymaps.arcgis.com/stories/aa482ae926d442729fc24d78e2df11fb",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": "-",
+  "Built-up [No.]": "-",
+  "Population [No.]": "-",
+  "Temporary camp/Tents [ha.]": 66
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Pannonia Fields II",
+   "extent": "POLYGON ((17.072865 47.894969, 17.074589 47.924716, 17.110006 47.923907, 17.108211 47.893907, 17.072865 47.894969))",
+   "products": [
+    {
+     "id": 1618,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-06-10T18:22:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR803/AOI01/DEL_PRODUCT/EMSR803_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "b0d15c0b-f36b-4008-8f59-a72bf7dc7598",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-06-10T20:39:35.350331",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 2068
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 4
+       },
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": 52
+       }
+      }
+     },
+     "layers": [
+      "EMSR803_AOI01_DEL_PRODUCT_ancillaryCrisisInfoA_v1_VT",
+      "EMSR803_AOI01_DEL_PRODUCT_ancillaryCrisisInfoP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2025-06-10T09:51:00"
+      }
+     ]
+    },
+    {
+     "id": 1619,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-06-12T18:25:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR803/AOI01/DEL_MONIT01/EMSR803_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "55856abc-64d2-4645-bbae-8da9e358c904",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-06-12T17:21:33.447656",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 2299
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 4
+       },
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": 74
+       }
+      }
+     },
+     "layers": [
+      "EMSR803_AOI01_DEL_MONIT01_ancillaryCrisisInfoA_v1_VT",
+      "EMSR803_AOI01_DEL_MONIT01_ancillaryCrisisInfoP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2025-06-12T09:50:00"
+      }
+     ]
+    },
+    {
+     "id": 1620,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-06-13T18:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR803/AOI01/DEL_MONIT02/EMSR803_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "d715b57d-62aa-4963-b1b6-2943bf65c55f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-06-13T14:35:13.156614",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 2278
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 4
+       },
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": 75
+       }
+      }
+     },
+     "layers": [
+      "EMSR803_AOI01_DEL_MONIT02_ancillaryCrisisInfoA_v1_VT",
+      "EMSR803_AOI01_DEL_MONIT02_ancillaryCrisisInfoP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2025-06-13T09:44:00"
+      }
+     ]
+    },
+    {
+     "id": 1621,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-06-14T18:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR803/AOI01/DEL_MONIT03/EMSR803_AOI01_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "003964f5-fccb-4631-81a3-872f3cd257dd",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-06-14T14:21:55.909766",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Ancillary Crisis Information": {
+       "Shelter": {
+        "unit": "",
+        "total": 2262
+       },
+       "Physical closure": {
+        "unit": "",
+        "total": 4
+       },
+       "Temporary camp/Tents": {
+        "unit": "",
+        "total": 75
+       }
+      }
+     },
+     "layers": [
+      "EMSR803_AOI01_DEL_MONIT03_ancillaryCrisisInfoA_v1_VT",
+      "EMSR803_AOI01_DEL_MONIT03_ancillaryCrisisInfoP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2025-06-14T10:22:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

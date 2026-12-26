@@ -1,0 +1,209 @@
+{
+ "collection": "emsr847-observed-event",
+ "activation": "EMSR847",
+ "family": "observed-event",
+ "path": "storm/2025/emsr847/emsr847-observed-event",
+ "rows": 33898,
+ "bbox": [
+  -78.33682,
+  17.858125,
+  -75.077543,
+  20.905874
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 28819,
+  "floodDepthA": 3907,
+  "modelledEventA": 1171,
+  "observedEventP": 1
+ },
+ "source_files": [
+  "EMSR847_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI13_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI14_DEL_PRODUCT_v1.zip",
+  "EMSR847_AOI15_DEL_PRODUCT_v2.zip",
+  "EMSR847_AOI16_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI16_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI16_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI17_GRA_MONIT01_v2.zip",
+  "EMSR847_AOI17_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI17_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI18_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI18_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI19_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI19_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI20_GRA_MONIT01_v2.zip",
+  "EMSR847_AOI20_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI20_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI21_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI23_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI24_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI24_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI25_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI26_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI26_GRA_MONIT02_v1.zip",
+  "EMSR847_AOI26_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI27_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI27_GRA_PRODUCT_v2.zip",
+  "EMSR847_AOI28_GRA_PRODUCT_v2.zip",
+  "EMSR847_AOI29_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI29_GRA_PRODUCT_v1.zip",
+  "EMSR847_AOI37_GRA_MONIT01_v1.zip",
+  "EMSR847_AOI37_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 28819,
+   "floodDepthA": 3907,
+   "modelledEventA": 1171,
+   "observedEventP": 1
+  },
+  "product_type": {
+   "GRA": 27572,
+   "DEL": 6326
+  },
+  "event_type": {
+   "5-Flood": 29921,
+   "<null>": 3907,
+   "6-Mass Movement": 70
+  },
+  "obj_desc": {
+   "Flash flood": 12705,
+   "Coastal flood": 12021,
+   "Riverine flood": 5195,
+   "Estimated Flood Depth": 3907,
+   "Landslide": 70
+  },
+  "notation": {
+   "Flooded area": 25358,
+   "Flood trace": 4563,
+   "<null>": 3907,
+   "Not Applicable": 70
+  },
+  "det_method": {
+   "Semi-automatic extraction": 27458,
+   "Modelling": 5078,
+   "Photo-interpretation": 1362
+  },
+  "dmg_src_name": {
+   "Legion": 9842,
+   "GeoEye-1": 7654,
+   "Not Applicable": 5078,
+   "Pleiades Neo": 3557,
+   "Pleiades-1A-1B": 3039,
+   "WorldView-2": 2374,
+   "WorldView-3": 1106,
+   "RADARSAT-2": 732,
+   "PAZ-1": 516
+  },
+  "value": {
+   "<null>": 29991,
+   "Below 0.50": 1780,
+   "0.50 to 1.00": 961,
+   "1.00 to 2.00": 870,
+   "2.00 to 4.00": 242,
+   "Above 4.00": 54
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:46Z"
+}

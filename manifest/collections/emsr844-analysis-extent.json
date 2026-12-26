@@ -1,0 +1,146 @@
+{
+ "collection": "emsr844-analysis-extent",
+ "activation": "EMSR844",
+ "family": "analysis-extent",
+ "path": "flood/2025/emsr844/emsr844-analysis-extent",
+ "rows": 195,
+ "bbox": [
+  105.348404,
+  20.45511,
+  106.872086,
+  21.883606
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 185,
+  "imageFootprintA": 7,
+  "areaOfInterestA": 3
+ },
+ "source_files": [
+  "EMSR844_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR844_AOI01_DEL_MONIT02_v2.zip",
+  "EMSR844_AOI01_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 185,
+   "imageFootprintA": 7,
+   "areaOfInterestA": 3
+  },
+  "product_type": {
+   "DEL": 195
+  },
+  "obj_type": {
+   "Not Analysed": 185,
+   "Image Footprint": 6,
+   "<null>": 3,
+   "Not Analysed - No data": 1
+  },
+  "or_src_name": {
+   "Sentinel-2": 189,
+   "<null>": 3,
+   "ICEYE": 1,
+   "COSMO-SkyMed": 1,
+   "Not Applicable": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:17Z"
+}

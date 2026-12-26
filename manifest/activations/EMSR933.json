@@ -1,0 +1,1109 @@
+{
+ "code": "EMSR933",
+ "name": "Flood in Crete, Greece",
+ "category": "Flood",
+ "subCategory": "Flash flood",
+ "reason": "On 01 October 2026, a severe rainfall and flooding event was reported to have affected Crete, Greece. The event was ongoing and intensifying, with damage reported to have affected buildings, critical infrastructure, transportation networks, agricultural areas and private properties. Copernicus EMS Rapid Mapping was requested to provide flood extent and damage assessment emergency mapping.",
+ "activator": "Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection",
+ "eventTime": "2026-10-01T07:00:00",
+ "activationTime": "2026-10-04T11:02:00",
+ "lastUpdate": "2026-10-13T07:56:53.539027",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (24.978601792058495 35.22506250241993)",
+ "extent": "POLYGON ((23.807688 34.998965, 23.807688 35.365561, 25.936537 35.365561, 25.936537 34.998965, 23.807688 34.998965))",
+ "reportLink": "https://storymaps.arcgis.com/stories/f78383e3a2bb423a88b193a37a68abe9",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 40,
+  "max_extent": 630,
+  "Population [No.]": 100,
+  "Built-up area [ha]": 10,
+  "Identified buildings [No.]": 5
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Kastelli",
+   "extent": "POLYGON ((25.408716 35.256111, 25.403296 35.115055, 25.22968 35.118741, 25.231838 35.261837, 25.408716 35.256111))",
+   "products": [
+    {
+     "id": 2948,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "cb6486c2-23dc-4763-a6e4-50598980d988",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-04T21:30:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2026-10-04T16:22:00"
+      }
+     ]
+    },
+    {
+     "id": 2962,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-10-06T19:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR933/AOI01/DEL_MONIT01/EMSR933_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "9d7a0e69-f9ef-4477-953f-58fc0a6c7c2b",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-06T19:57:29.888334",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Military": {
+        "unit": "ha",
+        "total": 435.5,
+        "affected": 12.8
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 256.0,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 515.0,
+        "affected": 2.1
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 11826.0,
+        "affected": 60.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 3460.8,
+        "affected": 1.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 9154.5,
+        "affected": 0.7
+       }
+      },
+      "Facilities": {
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 43.2,
+        "affected": 1.5
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 14.3
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 51.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 714.2,
+        "affected": 0.9
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 385.4,
+        "affected": 0.8
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 67.9,
+        "affected": 0.1
+       },
+       "Airfield runways": {
+        "unit": "ha",
+        "total": 446.0,
+        "affected": 13.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 15000
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 65.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR933_AOI01_DEL_MONIT01_floodDepthA_v1_VT",
+      "EMSR933_AOI01_DEL_MONIT01_modelledEventA_v1_VT",
+      "EMSR933_AOI01_DEL_MONIT01_notAnalysedA_v1_VT",
+      "EMSR933_AOI01_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-10-06T10:47:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Irakleio",
+   "extent": "POLYGON ((25.099086 35.339703, 25.137251 35.347778, 25.156128 35.349923, 25.186168 35.346694, 25.186427 35.230932, 25.062498 35.233749, 25.063177 35.340857, 25.099086 35.339703))",
+   "products": [
+    {
+     "id": 2952,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "3b532826-65b3-4fdb-af2c-da1950d43d04",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-04T21:33:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2026-10-04T16:22:00"
+      }
+     ]
+    },
+    {
+     "id": 2963,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "23b29102-0827-426b-942f-f0f186c47104",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-06T18:14:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-10-06T10:47:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Tzermiado",
+   "extent": "POLYGON ((25.418393 35.227122, 25.589521 35.224622, 25.587845 35.1245, 25.416643 35.126312, 25.418393 35.227122))",
+   "products": [
+    {
+     "id": 2955,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-10-05T01:41:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR933/AOI03/DEL_PRODUCT/EMSR933_AOI03_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "d68a909f-2e3d-4e53-b616-bf85b4f399cd",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-04T20:06:37.876443",
+      "lastUpdateTime": "2026-10-04T20:58:07",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Arable land": {
+        "unit": "ha",
+        "total": 2225.3,
+        "affected": 380.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1941.1,
+        "affected": 2.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 10075.9,
+        "affected": 8.7
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 391.7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 438.2,
+        "affected": 25.8
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 137.2,
+        "affected": 0.9
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 43.9,
+        "affected": 1.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2900
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 391.7
+       }
+      }
+     },
+     "layers": [
+      "EMSR933_AOI03_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR933_AOI03_DEL_PRODUCT_modelledEventA_v1_VT",
+      "EMSR933_AOI03_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2026-10-04T16:22:00"
+      }
+     ]
+    },
+    {
+     "id": 2956,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "f6515b40-6e12-41f8-989b-b7bb075f3c07",
+      "number": 1,
+      "reason": "Because of no change of situation detected",
+      "deliveryTime": "2026-10-05T10:39:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2026-10-05T04:23:00"
+      }
+     ]
+    },
+    {
+     "id": 2959,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-10-08T19:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR933/AOI03/DEL_MONIT02/EMSR933_AOI03_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "848614c0-5d3e-48ac-adac-f42e7a4eed7a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-08T17:53:13.419977",
+      "lastUpdateTime": "2026-10-09T14:45:30",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Building block": {
+        "unit": "ha",
+        "total": 15.0,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Pastures ": {
+        "unit": "ha",
+        "total": 388.6,
+        "affected": 0.4
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 2225.3,
+        "affected": 432.5
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 385.7,
+        "affected": 0.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1941.1,
+        "affected": 1.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 10075.9,
+        "affected": 6.1
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 124.9
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 316.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 438.2,
+        "affected": 25.7
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 137.2,
+        "affected": 1.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 43.9,
+        "affected": 1.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2900
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 441.0
+       }
+      }
+     },
+     "layers": [
+      "EMSR933_AOI03_DEL_MONIT02_floodDepthA_v1_VT",
+      "EMSR933_AOI03_DEL_MONIT02_maximumFloodExtentA_v1_VT",
+      "EMSR933_AOI03_DEL_MONIT02_modelledEventA_v1_VT",
+      "EMSR933_AOI03_DEL_MONIT02_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2026-10-08T09:02:00"
+      }
+     ]
+    },
+    {
+     "id": 2965,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-10-09T21:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR933/AOI03/GRA_PRODUCT/EMSR933_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "41200c91-a76c-43b2-89f1-0ae8b185ecf1",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-09T19:51:48.052155",
+      "lastUpdateTime": "2026-10-09T19:55:55",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1839,
+        "affected": 5
+       }
+      },
+      "Land use": {
+       "Arable land": {
+        "unit": "ha",
+        "total": 2147.0,
+        "affected": 401.2
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 33.6,
+        "affected": 0.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 684.6,
+        "affected": 2.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1425.4,
+        "affected": 2.1
+       }
+      },
+      "Facilities": {
+       "Power plant constructions": {
+        "unit": "ha",
+        "total": 0.1,
+        "affected": 0.1
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 150.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 255.4
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 251.4,
+        "affected": 35.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 72.3,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2300,
+        "affected": 60
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 405.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR933_AOI03_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR933_AOI03_GRA_PRODUCT_facilitiesA_v1_VT",
+      "EMSR933_AOI03_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR933_AOI03_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-10-09T09:32:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Agios Ioannis",
+   "extent": "POLYGON ((25.808132 35.063447, 25.85609 35.062814, 25.85608801147138 35.06271059651167, 25.936173 35.06166, 25.936537 35.033214, 25.933271 35.032497, 25.930319 35.031907, 25.920274 35.029648, 25.907104 35.027537, 25.888143 35.021999, 25.87129 35.016052, 25.847223 35.014063, 25.831997 35.0073, 25.81434 34.998965, 25.806254 35.000468, 25.807816 35.054305, 25.807957462871773 35.05775898806382, 25.807913 35.057758, 25.808132 35.063447))",
+   "products": [
+    {
+     "id": 2949,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "0b65181c-a129-4d93-8ef7-a6307bb55763",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-05T06:57:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "ICEYE",
+       "acquisitionTime": "2026-10-04T23:16:00"
+      }
+     ]
+    },
+    {
+     "id": 2957,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-10-06T22:26:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR933/AOI04/DEL_MONIT01/EMSR933_AOI04_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "f924312e-a678-4a5d-b72f-e364f5895e6c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-06T19:06:12.567023",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Other non-residential buildings": {
+        "unit": "ha",
+        "total": 16.7,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 313.1,
+        "affected": 0.2
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 1651.8,
+        "affected": 0.4
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 681.0,
+        "affected": 2.6
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 3.2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 279.7,
+        "affected": 0.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 129.1,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1600
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 3.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR933_AOI04_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-10-06T10:46:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Anogeia",
+   "extent": "POLYGON ((24.929299 35.364578, 24.928412 35.272459, 24.750526 35.272558, 24.751386 35.365561, 24.929299 35.364578))",
+   "products": [
+    {
+     "id": 2951,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "1a5c3452-b05f-44fd-9fc2-4fd80fc4b6ba",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-04T21:06:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2026-10-04T16:22:00"
+      }
+     ]
+    },
+    {
+     "id": 2961,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "7712e6bc-f453-48d8-828d-f1f4bdacd403",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-08T15:09:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2026-10-08T09:48:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Agios Nikolaos",
+   "extent": "POLYGON ((25.725652 35.273861, 25.736043 35.252092, 25.740485 35.235295, 25.741343 35.225237, 25.724773 35.220599, 25.722311 35.212223, 25.736386 35.201541, 25.734898 35.19038, 25.593847 35.194918, 25.594019 35.275993, 25.725652 35.273861))",
+   "products": [
+    {
+     "id": 2950,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "6c8ae2dd-81f2-46c3-a5db-c5555c3dd18e",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-05T10:38:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2026-10-05T04:23:00"
+      }
+     ]
+    },
+    {
+     "id": 2960,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-10-08T18:20:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR933/AOI06/DEL_MONIT01/EMSR933_AOI06_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "5995cedb-c2d7-48c1-b8f6-1059814b585d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-08T15:43:04.831092",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Mudflow": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 0.2
+       }
+      },
+      "Land use": {
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 3306.6,
+        "affected": 5.8
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 6041.2,
+        "affected": 0.1
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 5.7
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 320.6,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 13000
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 5.9
+       }
+      }
+     },
+     "layers": [
+      "EMSR933_AOI06_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-10-08T08:55:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Omalos",
+   "extent": "POLYGON ((24.016331 35.355534, 24.013481 35.218779, 24.013666 35.206847, 23.987331 35.225079, 23.963986 35.224404, 23.921785 35.219036, 23.890511 35.229404, 23.864121 35.234062, 23.807688 35.245984, 23.808843 35.355384, 24.016331 35.355534))",
+   "products": [
+    {
+     "id": 2954,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "f7a51009-b956-4f9a-9260-1b36511517bc",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-04T21:10:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2026-10-04T16:21:00"
+      }
+     ]
+    },
+    {
+     "id": 2964,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-10-06T18:57:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR933/AOI07/DEL_MONIT01/EMSR933_AOI07_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "afffdf8b-b589-4e3b-a207-f5e3ad466ed1",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-10-06T15:22:44.473173",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 1026.7,
+        "affected": 1.5
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 8377.6,
+        "affected": 0.1
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 327.3,
+        "affected": 21.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 844.6,
+        "affected": 17.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 13667.4,
+        "affected": 3.2
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 43.5
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 117.4,
+        "affected": 1.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 55.4,
+        "affected": 0.6
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 17.2,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 700
+       }
+      },
+      "Maximum of all extents**": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 43.5
+       }
+      }
+     },
+     "layers": [
+      "EMSR933_AOI07_DEL_MONIT01_floodDepthA_v1_VT",
+      "EMSR933_AOI07_DEL_MONIT01_modelledEventA_v1_VT",
+      "EMSR933_AOI07_DEL_MONIT01_notAnalysedA_v1_VT",
+      "EMSR933_AOI07_DEL_MONIT01_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-10-06T10:45:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "name": "Monastiraki",
+   "extent": "POLYGON ((25.786424 35.121833, 25.79046 35.11932, 25.797 35.115547, 25.808712 35.112409, 25.819853 35.117436, 25.827731 35.127955, 25.856111 35.127841, 25.85609 35.062814, 25.808132 35.063447, 25.807913 35.057758, 25.770172 35.057628, 25.771644 35.122608, 25.786424 35.121833))",
+   "products": [
+    {
+     "id": 2953,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "be91582c-0d1d-4f13-a245-c7b446221dc3",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-05T06:53:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "ICEYE",
+       "acquisitionTime": "2026-10-04T23:16:00"
+      }
+     ]
+    },
+    {
+     "id": 2958,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "86506b94-67d8-4803-b463-b918d116037d",
+      "number": 1,
+      "reason": "Because of remote sensing limitations",
+      "deliveryTime": "2026-10-06T18:58:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-10-06T10:46:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

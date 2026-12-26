@@ -1,0 +1,168 @@
+{
+ "collection": "emsr698-observed-event",
+ "activation": "EMSR698",
+ "family": "observed-event",
+ "path": "flood/2023/emsr698/emsr698-observed-event",
+ "rows": 33426,
+ "bbox": [
+  -4.655228,
+  55.866816,
+  -3.042213,
+  57.66347
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "waterDepthA": 30898,
+  "waterExtentA": 1251,
+  "observedEventA": 648,
+  "maximumWaterExtentA": 629
+ },
+ "source_files": [
+  "EMSR698_AOI01_DEL_MONIT01_v3.zip",
+  "EMSR698_AOI01_DEL_PRODUCT_v5.zip",
+  "EMSR698_AOI02_DEL_MONIT01_v4.zip",
+  "EMSR698_AOI02_DEL_PRODUCT_v3.zip",
+  "EMSR698_AOI03_DEL_PRODUCT_v3.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "waterDepthA": 30898,
+   "waterExtentA": 1251,
+   "observedEventA": 648,
+   "maximumWaterExtentA": 629
+  },
+  "product_type": {
+   "DEL": 33426
+  },
+  "event_type": {
+   "<null>": 32778,
+   "5-Flood": 648
+  },
+  "obj_desc": {
+   "Water Depth": 30898,
+   "Water Extent": 1251,
+   "Maximum Water Extent": 629,
+   "Riverine flood": 525,
+   "Flash flood": 123
+  },
+  "notation": {
+   "<null>": 30898,
+   "Not Applicable": 1880,
+   "Flooded area": 648
+  },
+  "det_method": {
+   "Semi-automatic extraction": 33426
+  },
+  "dmg_src_name": {
+   "Not Applicable": 32778,
+   "Sentinel-1": 648
+  },
+  "value": {
+   "0.50 - 1.00": 10567,
+   "0.15 - 0.50": 9996,
+   "1.00 - 2.00": 7618,
+   "<null>": 2528,
+   "2.00 - 4.00": 2446,
+   "4.00 - 6.00": 271
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:33:47Z"
+}

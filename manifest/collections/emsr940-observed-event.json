@@ -1,0 +1,159 @@
+{
+ "collection": "emsr940-observed-event",
+ "activation": "EMSR940",
+ "family": "observed-event",
+ "path": "flood/2026/emsr940/emsr940-observed-event",
+ "rows": 40,
+ "bbox": [
+  73.487663,
+  1.822823,
+  73.547412,
+  1.927673
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 32,
+  "floodDepthA": 4,
+  "modelledEventA": 4
+ },
+ "source_files": [
+  "EMSR940_AOI02_DEL_PRODUCT_v3.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 32,
+   "floodDepthA": 4,
+   "modelledEventA": 4
+  },
+  "product_type": {
+   "DEL": 40
+  },
+  "event_type": {
+   "5-Flood": 36,
+   "<null>": 4
+  },
+  "obj_desc": {
+   "Coastal flood": 36,
+   "Estimated Flood Depth": 4
+  },
+  "notation": {
+   "Flood trace": 26,
+   "Flooded area": 10,
+   "<null>": 4
+  },
+  "det_method": {
+   "Semi-automatic extraction": 36,
+   "Modelling": 4
+  },
+  "dmg_src_name": {
+   "Sentinel-2": 32,
+   "Not Applicable": 8
+  },
+  "value": {
+   "<null>": 36,
+   "Below 0.50": 4
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:52Z"
+}

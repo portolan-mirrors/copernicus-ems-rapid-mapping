@@ -1,0 +1,144 @@
+{
+ "collection": "emsr937-observed-event",
+ "activation": "EMSR937",
+ "family": "observed-event",
+ "path": "mass-movement/emsr937/emsr937-observed-event",
+ "rows": 10,
+ "bbox": [
+  -7.545374,
+  40.397197,
+  -7.53699,
+  40.409312
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 10
+ },
+ "source_files": [
+  "EMSR937_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 10
+  },
+  "product_type": {
+   "GRA": 10
+  },
+  "event_type": {
+   "6-Mass Movement": 7,
+   "5-Flood": 3
+  },
+  "obj_desc": {
+   "Mudflow": 7,
+   "Flash flood": 3
+  },
+  "notation": {
+   "Not Applicable": 7,
+   "Flood trace": 3
+  },
+  "det_method": {
+   "Photo-interpretation": 10
+  },
+  "dmg_src_name": {
+   "Pleiades Neo": 10
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:52Z"
+}

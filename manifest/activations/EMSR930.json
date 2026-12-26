@@ -1,0 +1,236 @@
+{
+ "code": "EMSR930",
+ "name": "Storm in Basilicata, Italy.",
+ "category": "Storm",
+ "subCategory": "Convective storm",
+ "reason": "On the 2 September 2026, at 13:00 UTC a storm was reported to have affected the cities of Policoro and Scanzano Jonico, in the Basilicata region, Italy. The storm hit the cities, the coast and the countryside, downing trees, damaging beach establishments, structures and greenhouses, ripping off roofs and causing power outages. Copernicus EMS Rapid Mapping is requested to provide damage assessment emergency mapping.",
+ "activator": "Italy|Presidency of the Council of Ministers - Italian Department of Civil Protection",
+ "eventTime": "2026-09-02T13:00:00",
+ "activationTime": "2026-09-07T14:44:00",
+ "lastUpdate": "2026-09-15T14:01:14.382140",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Italy"
+ ],
+ "centroid": "POINT (16.688524454669405 40.230673340667245)",
+ "extent": "POLYGON ((16.597505 40.144059, 16.597505 40.316905, 16.781536 40.316905, 16.781536 40.144059, 16.597505 40.144059))",
+ "reportLink": "https://storymaps.arcgis.com/stories/16ff3922758c42f6b05cbec7db37ee15",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": 0.1,
+  "Population [No.]": 0,
+  "Built-up area [ha]": "-",
+  "Identified buildings [No.]": 275
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Policoro",
+   "extent": "POLYGON ((16.71275 40.179862, 16.688051 40.148632, 16.681753 40.144059, 16.664109 40.150203, 16.638277 40.168649, 16.620541 40.178867, 16.602231 40.190663, 16.597505 40.198625, 16.606016 40.208693, 16.627856 40.220212, 16.64041 40.234266, 16.643269 40.23828, 16.64373 40.238201, 16.656186 40.242682, 16.68304 40.236047, 16.701698 40.226306, 16.720033 40.222741, 16.739912 40.222426, 16.740023 40.222532, 16.741327 40.217113, 16.73684 40.204666, 16.71275 40.179862))",
+   "products": [
+    {
+     "id": 2923,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-09-08T23:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI01/GRA_PRODUCT/EMSR930_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "34ac91ce-2a31-41aa-b4d6-6dd6e7a23572",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-08T22:03:36.146038",
+      "lastUpdateTime": "2026-09-08T22:08:26",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 138,
+        "affected": 129
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 189.0,
+        "affected": 1.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 15000
+       }
+      }
+     },
+     "layers": [
+      "EMSR930_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR930_AOI01_GRA_PRODUCT_facilitiesA_v1_VT",
+      "EMSR930_AOI01_GRA_PRODUCT_notAnalysedA_v1_VT",
+      "EMSR930_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR930_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-09-08T10:50:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-09-08T09:42:00"
+      }
+     ]
+    },
+    {
+     "id": 2928,
+     "type": "GRA",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2026-09-09T21:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI01/GRA_MONIT01/EMSR930_AOI01_GRA_MONIT01_v1.zip",
+     "version": {
+      "uuid": "28946601-a5e2-4f5f-8d37-4bcce9233a3a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-09-09T17:18:21.257216",
+      "lastUpdateTime": "2026-09-09T18:11:50",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Sports halls": {
+        "unit": "",
+        "total": 11,
+        "affected": 1
+       },
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 237,
+        "affected": 228
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 777.2,
+        "affected": 0.1
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 189.4,
+        "affected": 1.7
+       }
+      },
+      "Loss of tree cover": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 15000
+       }
+      }
+     },
+     "layers": [
+      "EMSR930_AOI01_GRA_MONIT01_builtUpP_v1_VT",
+      "EMSR930_AOI01_GRA_MONIT01_facilitiesA_v1_VT",
+      "EMSR930_AOI01_GRA_MONIT01_notAnalysedA_v1_VT",
+      "EMSR930_AOI01_GRA_MONIT01_observedEventA_v1_VT",
+      "EMSR930_AOI01_GRA_MONIT01_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2026-09-09T09:58:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Scanzano Jonico",
+   "extent": "POLYGON ((16.739912 40.222426, 16.720033 40.222741, 16.701698 40.226306, 16.68304 40.236047, 16.656186 40.242682, 16.64373 40.238201, 16.61644 40.24287, 16.617607 40.252982, 16.645723 40.24814, 16.650613 40.254468, 16.647243 40.264308, 16.650386 40.271096, 16.661052 40.27378, 16.670238 40.27114, 16.68663 40.292116, 16.670765 40.298029, 16.660968 40.307874, 16.658537 40.313278, 16.658845 40.316905, 16.680046 40.315143, 16.70393 40.304013, 16.71764 40.299902, 16.735438 40.297073, 16.740223 40.302128, 16.760312 40.296913, 16.781536 40.293007, 16.753872 40.249774, 16.743003 40.225367, 16.739912 40.222426))",
+   "products": [
+    {
+     "id": 2924,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-09-08T23:28:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR930/AOI02/GRA_PRODUCT/EMSR930_AOI02_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "1909d8d0-4611-4ca1-ab2c-f40be22b86ee",
+      "number": 2,
+      "reason": "Correction of the Observed Event layer and the Image Footprint layer",
+      "deliveryTime": "2026-09-09T19:17:17.224290",
+      "lastUpdateTime": "2026-09-09T19:20:07",
+      "statusCode": "F"
+     },
+     "stats": {
+      "NA": {
+       "None": {
+        "unit": "",
+        "total": "NA"
+       }
+      },
+      "Built-up": {
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 46,
+        "affected": 46
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 6600
+       }
+      }
+     },
+     "layers": [
+      "EMSR930_AOI02_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR930_AOI02_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-09-08T12:10:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

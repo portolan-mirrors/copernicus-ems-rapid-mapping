@@ -1,0 +1,192 @@
+{
+ "collection": "emsr914-analysis-extent",
+ "activation": "EMSR914",
+ "family": "analysis-extent",
+ "path": "wildfire/2026/emsr914/emsr914-analysis-extent",
+ "rows": 6256,
+ "bbox": [
+  19.747018,
+  42.356322,
+  22.465333,
+  45.153837
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 6136,
+  "imageFootprintA": 80,
+  "areaOfInterestA": 40
+ },
+ "source_files": [
+  "EMSR914_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT03_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT04_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT05_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT06_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT07_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT08_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT09_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT10_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT11_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT12_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT13_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT14_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT15_v1.zip",
+  "EMSR914_AOI01_DEL_MONIT16_v1.zip",
+  "EMSR914_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR914_AOI01_FEP_PRODUCT_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT01_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT02_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT03_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT04_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT05_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT06_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT07_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT08_v2.zip",
+  "EMSR914_AOI02_DEL_MONIT09_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT10_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT11_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT12_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT13_v2.zip",
+  "EMSR914_AOI02_DEL_MONIT14_v1.zip",
+  "EMSR914_AOI02_DEL_MONIT15_v1.zip",
+  "EMSR914_AOI02_DEL_PRODUCT_v1.zip",
+  "EMSR914_AOI02_FEP_PRODUCT_v2.zip",
+  "EMSR914_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR914_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR914_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR914_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR914_AOI04_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 6136,
+   "imageFootprintA": 80,
+   "areaOfInterestA": 40
+  },
+  "product_type": {
+   "DEL": 6231,
+   "FEP": 16,
+   "GRA": 9
+  },
+  "obj_type": {
+   "Not Analysed": 6136,
+   "Image Footprint": 79,
+   "<null>": 40,
+   "Not Analysed - No data": 1
+  },
+  "or_src_name": {
+   "Legion": 5773,
+   "SPOT-6-7": 385,
+   "Sentinel-2": 52,
+   "<null>": 40,
+   "Not Applicable": 4,
+   "Pleiades-1A-1B": 1,
+   "GeoSat-2": 1
+  }
+ },
+ "missing_packages": [
+  "EMSR914_AOI01_GRA_PRODUCT_v2.zip"
+ ],
+ "built": "2026-12-26T02:07:59Z"
+}

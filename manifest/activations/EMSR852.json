@@ -1,0 +1,302 @@
+{
+ "code": "EMSR852",
+ "name": "Wildfire in New Caledonia",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 30th of November, a wildfire started on the Isle of Pines in New Caledonia. At the time, it was still active and continued to spread towards Vao at a speed close to 100 metres per hour. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation and wildfire extent emergency mapping.",
+ "activator": "France|Centre Operationnel de Gestion Interministeriel de Crises (C.O.G.I.C)",
+ "eventTime": "2025-11-30T23:00:00",
+ "activationTime": "2025-12-07T15:40:00",
+ "lastUpdate": "2025-12-12T09:52:31.747830",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Oceania",
+ "countries": [
+  "France",
+  "New Caledonia"
+ ],
+ "centroid": "POINT (167.47479667732875 -22.619006142424645)",
+ "extent": "POLYGON ((167.397716 -22.703286, 167.397716 -22.526442, 167.564571 -22.526442, 167.564571 -22.703286, 167.397716 -22.703286))",
+ "reportLink": "https://storymaps.arcgis.com/stories/8a42cbaf3885476b87b57439eb5c995a",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 40.8,
+  "max_extent": 1916.4,
+  "Built-up [ha]": 1,
+  "Built-up [No.]": 49,
+  "Population [No.]": 30
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Isle of Pines",
+   "extent": "POLYGON ((167.564571 -22.610139, 167.557018 -22.703286, 167.397716 -22.688716, 167.399089 -22.526442, 167.458828 -22.527711, 167.522686 -22.554981, 167.564571 -22.610139))",
+   "products": [
+    {
+     "id": 2140,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-12-08T02:40:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR852/AOI01/DEL_PRODUCT/EMSR852_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "836b3f62-5cdc-466e-9450-4adc646f3bc3",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-12-08T02:11:23.956915",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 323.3,
+        "affected": 0.9
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 13899.1,
+        "affected": 1580.0
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 235.3,
+        "affected": 9.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1589.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 15
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 121.2,
+        "affected": 38.4
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 50.0,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1900,
+        "affected": 20
+       }
+      }
+     },
+     "layers": [
+      "EMSR852_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR852_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2025-12-06T23:32:00"
+      }
+     ]
+    },
+    {
+     "id": 2141,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-12-08T19:05:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR852/AOI01/DEL_MONIT01/EMSR852_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "dd1da725-47d7-4df5-9073-8b468ba4d5de",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-12-08T17:04:50.275252",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Cemetery": {
+        "unit": "ha",
+        "total": 1.5,
+        "affected": 0.1
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 323.3,
+        "affected": 0.9
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 13899.1,
+        "affected": 1847.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 235.3,
+        "affected": 9.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1856.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 121.2,
+        "affected": 40.4
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 50.0,
+        "affected": 0.4
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1900,
+        "affected": 30
+       }
+      }
+     },
+     "layers": [
+      "EMSR852_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+      "EMSR852_AOI01_DEL_MONIT01_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoSat-2",
+       "acquisitionTime": "2025-12-07T22:49:00"
+      }
+     ]
+    },
+    {
+     "id": 2142,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-12-10T10:04:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR852/AOI01/GRA_PRODUCT/EMSR852_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "66344cba-738d-447e-bc3e-661eee497843",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-12-10T08:03:05.339016",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "",
+        "total": 2,
+        "affected": 2
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 1064,
+        "affected": 47
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 13899.1,
+        "affected": 1908.1
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 235.3,
+        "affected": 8.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1916.4
+       }
+      },
+      "Transportation": {
+       "Primary Road": {
+        "unit": "km",
+        "total": 50.0,
+        "affected": 1.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1900,
+        "affected": 30
+       }
+      },
+      "Maximum of all extents*": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 1916.4
+       }
+      }
+     },
+     "layers": [
+      "EMSR852_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR852_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR852_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR852_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2025-12-09T22:01:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

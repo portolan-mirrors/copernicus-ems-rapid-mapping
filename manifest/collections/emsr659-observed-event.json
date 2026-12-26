@@ -1,0 +1,169 @@
+{
+ "collection": "emsr659-observed-event",
+ "activation": "EMSR659",
+ "family": "observed-event",
+ "path": "flood/2023/emsr659/emsr659-observed-event",
+ "rows": 1209,
+ "bbox": [
+  11.280717,
+  44.12018,
+  12.063308,
+  44.61304
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 1207,
+  "observedEventP": 2
+ },
+ "source_files": [
+  "EMSR659_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR659_AOI01_GRA_PRODUCT_v2.zip",
+  "EMSR659_AOI02_DEL_PRODUCT_v2.zip",
+  "EMSR659_AOI02_GRA_PRODUCT_v2.zip",
+  "EMSR659_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR659_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR659_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR659_AOI04_FEP_PRODUCT_v1.zip",
+  "EMSR659_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR659_AOI05_GRA_PRODUCT_v2.zip",
+  "EMSR659_AOI06_GRA_PRODUCT_v1.zip",
+  "EMSR659_AOI07_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 1207,
+   "observedEventP": 2
+  },
+  "product_type": {
+   "GRA": 800,
+   "DEL": 408,
+   "FEP": 1
+  },
+  "event_type": {
+   "5-Flood": 1182,
+   "<null>": 15,
+   "6-Mass Movement": 12
+  },
+  "obj_desc": {
+   "Riverine flood": 1181,
+   "<null>": 15,
+   "Landslide": 12,
+   "Flash flood": 1
+  },
+  "notation": {
+   "Flooded area": 898,
+   "Flood trace": 282,
+   "<null>": 15,
+   "Not Applicable": 12,
+   "Dike breach": 2
+  },
+  "det_method": {
+   "Semi-automatic extraction": 960,
+   "Photo-interpretation": 234,
+   "<null>": 15
+  },
+  "dmg_src_name": {
+   "Aerial Imagery": 568,
+   "Pleiades-1A-1B": 401,
+   "PAZ-1": 224,
+   "<null>": 15,
+   "Sentinel-1": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:04:40Z"
+}

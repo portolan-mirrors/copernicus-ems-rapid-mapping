@@ -1,0 +1,170 @@
+{
+ "collection": "emsr859-observed-event",
+ "activation": "EMSR859",
+ "family": "observed-event",
+ "path": "wildfire/2026/emsr859/emsr859-observed-event",
+ "rows": 103320,
+ "bbox": [
+  -73.021631,
+  -38.060669,
+  -72.386571,
+  -36.482859
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 103171,
+  "previousObservedEventA": 78,
+  "observedEventP": 65,
+  "observedEventL": 6
+ },
+ "source_files": [
+  "EMSR859_AOI01_GRA_PRODUCT_v3.zip",
+  "EMSR859_AOI02_DEL_MONIT01_v1.zip",
+  "EMSR859_AOI02_DEL_MONIT02_v2.zip",
+  "EMSR859_AOI02_DEL_MONIT03_v2.zip",
+  "EMSR859_AOI02_DEL_PRODUCT_v1.zip",
+  "EMSR859_AOI02_GRA_PRODUCT_v3.zip",
+  "EMSR859_AOI03_DEL_MONIT01_v2.zip",
+  "EMSR859_AOI03_DEL_PRODUCT_v2.zip",
+  "EMSR859_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR859_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR859_AOI04_DEL_MONIT02_v1.zip",
+  "EMSR859_AOI04_DEL_MONIT03_v1.zip",
+  "EMSR859_AOI04_DEL_PRODUCT_v2.zip",
+  "EMSR859_AOI04_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 103171,
+   "previousObservedEventA": 78,
+   "observedEventP": 65,
+   "observedEventL": 6
+  },
+  "product_type": {
+   "GRA": 74910,
+   "DEL": 28410
+  },
+  "event_type": {
+   "8-Wildfire": 103320
+  },
+  "obj_desc": {
+   "Forest Fire": 103132,
+   "Land fire: Brush, bush, Pasture": 188
+  },
+  "notation": {
+   "Burnt area": 103171,
+   "Previous burnt area": 78,
+   "Active Flames": 65,
+   "Fire Fronts": 6
+  },
+  "det_method": {
+   "Semi-automatic extraction": 102193,
+   "Photo-interpretation": 1127
+  },
+  "dmg_src_name": {
+   "SPOT-6-7": 73923,
+   "Legion": 25078,
+   "Pleiades-1A-1B": 1701,
+   "PlanetScope": 1290,
+   "Sentinel-2": 1283,
+   "ESRI World Imagery": 45
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:11Z"
+}

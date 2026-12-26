@@ -1,0 +1,178 @@
+{
+ "code": "EMSR842",
+ "name": "Wildfire in Spain and Portugal",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On September 8, at 7:00 PM, a forest fire broke out in Castromil-Hermisende (Zamora), Castile and León. The CopernicusEMS Rapid Mapping classification product was used to\r\nassess the damage and obtain detailed maps of the affected area and vegetation. The fire was already under control.",
+ "activator": "Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias",
+ "eventTime": "2025-09-08T19:00:00",
+ "activationTime": "2025-09-19T09:53:00",
+ "lastUpdate": "2025-09-29T08:01:04.144689",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Spain"
+ ],
+ "centroid": "POINT (-6.972019 41.975269)",
+ "extent": "POLYGON ((-7.001363 41.959103, -7.001363 43.049807, -5.639964 43.049807, -5.639964 41.959103, -7.001363 41.959103))",
+ "reportLink": "https://storymaps.arcgis.com/stories/5ea3a53eaf18421a935c7a18c86c5369",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 2,
+  "Built-up [ha]": 1,
+  "Population [No.]": "-",
+  "Event Extent [ha]": 657.8
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Zamora",
+   "extent": "POLYGON ((-6.981267 42.01644, -6.980345 42.018271, -6.952763 42.016983, -6.922174 41.980112, -6.978841 41.959103, -7.001363 41.98741, -6.981509 42.003748, -6.982817 42.006956, -6.98463 42.009266, -6.981267 42.01644))",
+   "products": [
+    {
+     "id": 1955,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-09-21T22:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR842/AOI01/GRA_PRODUCT/EMSR842_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "41030326-0270-40d6-b966-287441057c4e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-09-21T18:53:53.876489",
+      "lastUpdateTime": "2025-10-10T13:52:19",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 344,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Pastures ": {
+        "unit": "ha",
+        "total": 69.4,
+        "affected": 51.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 642.6,
+        "affected": 81.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1248.6,
+        "affected": 239.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 372.6
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 43.6,
+        "affected": 2.0
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 90
+       }
+      }
+     },
+     "layers": [
+      "EMSR842_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR842_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR842_AOI01_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR842_AOI01_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoSat-2",
+       "acquisitionTime": "2025-09-21T09:41:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Pendilla de Arbas",
+   "extent": "POLYGON ((-5.650652 43.049807, -5.639964 42.990481, -5.754141 42.979684, -5.754213 43.041957, -5.650652 43.049807))",
+   "products": [
+    {
+     "id": 1959,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-09-26T14:27:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR842/AOI02/GRA_PRODUCT/EMSR842_AOI02_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "1a0da3ce-da9b-497a-821a-ebd0d42b9e04",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-09-25T11:33:38.979151",
+      "lastUpdateTime": "2025-10-10T13:52:47",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 5221.7,
+        "affected": 285.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 285.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 80
+       }
+      }
+     },
+     "layers": [
+      "EMSR842_AOI02_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR842_AOI02_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR842_AOI02_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2025-09-24T11:31:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

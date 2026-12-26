@@ -1,0 +1,202 @@
+{
+ "collection": "emsr765-observed-event",
+ "activation": "EMSR765",
+ "family": "observed-event",
+ "path": "wildfire/2024/emsr765/emsr765-observed-event",
+ "rows": 122438,
+ "bbox": [
+  -64.99662,
+  -18.714884,
+  -58.142229,
+  -12.686555
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "Shape_Leng",
+   "type": "double"
+  },
+  {
+   "name": "Shape_Area",
+   "type": "double"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 101893,
+  "observedEventP": 13478,
+  "previousObservedEventA": 5285,
+  "observedEventL": 1782
+ },
+ "source_files": [
+  "EMSR765_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI01_DEL_MONIT03_v1.zip",
+  "EMSR765_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR765_AOI02_DEL_MONIT01_v2.zip",
+  "EMSR765_AOI02_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI02_DEL_MONIT03_v1.zip",
+  "EMSR765_AOI02_DEL_PRODUCT_v1.zip",
+  "EMSR765_AOI03_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI03_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI03_DEL_MONIT03_v1.zip",
+  "EMSR765_AOI03_DEL_MONIT04_v1.zip",
+  "EMSR765_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR765_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI04_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI04_DEL_MONIT03_v1.zip",
+  "EMSR765_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR765_AOI05_DEL_MONIT01_v2.zip",
+  "EMSR765_AOI05_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI05_DEL_MONIT03_v2.zip",
+  "EMSR765_AOI05_DEL_PRODUCT_v2.zip",
+  "EMSR765_AOI06_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI06_DEL_PRODUCT_v2.zip",
+  "EMSR765_AOI07_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI07_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI07_DEL_PRODUCT_v2.zip",
+  "EMSR765_AOI08_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI08_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI08_DEL_PRODUCT_v2.zip",
+  "EMSR765_AOI09_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI09_DEL_MONIT02_v2.zip",
+  "EMSR765_AOI09_DEL_PRODUCT_v2.zip",
+  "EMSR765_AOI10_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI10_DEL_MONIT02_v1.zip",
+  "EMSR765_AOI10_DEL_PRODUCT_v2.zip",
+  "EMSR765_AOI11_DEL_MONIT01_v1.zip",
+  "EMSR765_AOI11_DEL_PRODUCT_v1.zip",
+  "EMSR765_AOI12_DEL_PRODUCT_v1.zip",
+  "EMSR765_AOI13_DEL_PRODUCT_v1.zip",
+  "EMSR765_AOI14_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 101893,
+   "observedEventP": 13478,
+   "previousObservedEventA": 5285,
+   "observedEventL": 1782
+  },
+  "product_type": {
+   "DEL": 122438
+  },
+  "event_type": {
+   "8-Wildfire": 122438
+  },
+  "obj_desc": {
+   "Forest Fire": 122305,
+   "<null>": 133
+  },
+  "notation": {
+   "Burnt area": 102153,
+   "Active Flames": 13100,
+   "Previous burnt area": 5285,
+   "Fire Fronts": 1782,
+   "<null>": 118
+  },
+  "det_method": {
+   "Semi-automatic extraction": 108327,
+   "Photo-interpretation": 14111
+  },
+  "dmg_src_name": {
+   "Sentinel-2": 110014,
+   "Landsat-8": 8732,
+   "SPOT-6-7": 3692
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T01:05:51Z"
+}

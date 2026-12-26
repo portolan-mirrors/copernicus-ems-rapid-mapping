@@ -1,0 +1,153 @@
+{
+ "collection": "emsr908-observed-event",
+ "activation": "EMSR908",
+ "family": "observed-event",
+ "path": "wildfire/2026/emsr908/emsr908-observed-event",
+ "rows": 1128,
+ "bbox": [
+  -6.415908,
+  41.275252,
+  -6.194851,
+  41.412059
+ ],
+ "geometry_types": [
+  "MultiLineString",
+  "MultiPolygon",
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 1125,
+  "observedEventP": 2,
+  "observedEventL": 1
+ },
+ "source_files": [
+  "EMSR908_AOI01_FEP_PRODUCT_v2.zip",
+  "EMSR908_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 1125,
+   "observedEventP": 2,
+   "observedEventL": 1
+  },
+  "product_type": {
+   "GRA": 1124,
+   "FEP": 4
+  },
+  "event_type": {
+   "8-Wildfire": 1128
+  },
+  "obj_desc": {
+   "Land fire: Brush, bush, Pasture": 1128
+  },
+  "notation": {
+   "Burnt area": 1125,
+   "Active Flames": 2,
+   "Fire Fronts": 1
+  },
+  "det_method": {
+   "Semi-automatic extraction": 1125,
+   "Photo-interpretation": 3
+  },
+  "dmg_src_name": {
+   "SPOT-6-7": 1124,
+   "Sentinel-2": 4
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:45Z"
+}

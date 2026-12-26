@@ -1,0 +1,220 @@
+{
+ "collection": "emsr848-transportation",
+ "activation": "EMSR848",
+ "family": "transportation",
+ "path": "flood/2025/emsr848/emsr848-transportation",
+ "rows": 39713,
+ "bbox": [
+  107.253658,
+  15.551075,
+  108.557424,
+  16.708404
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "transportationL": 39704,
+  "transportationP": 8,
+  "transportationA": 1
+ },
+ "source_files": [
+  "EMSR848_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI05_REF_PRODUCT_v1.zip",
+  "EMSR848_AOI06_REF_PRODUCT_v1.zip",
+  "EMSR848_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI09_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI12_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI15_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "transportationL": 39704,
+   "transportationP": 8,
+   "transportationA": 1
+  },
+  "product_type": {
+   "REF": 22691,
+   "GRA": 17022
+  },
+  "notation": {
+   "Not Applicable": 39713
+  },
+  "det_method": {
+   "Not Applicable": 27078,
+   "Photo-interpretation": 12635
+  },
+  "damage_gra": {
+   "<null>": 22691,
+   "No visible damage": 9972,
+   "Not Analysed": 4523,
+   "Possibly damaged": 1934,
+   "Damaged": 566,
+   "Destroyed": 27
+  },
+  "obj_type": {
+   "211-Highways, Streets and Roads": 39581,
+   "212-Railways": 103,
+   "213-Airfield": 21,
+   "214-Bridges, Elevated Highways, Tunnels and Subways": 8
+  },
+  "info": {
+   "21122-Local Road": 33610,
+   "21124-Cart Track": 4347,
+   "2111-Highways": 593,
+   "21121-Secondary Road": 519,
+   "21120-Primary Road": 506,
+   "2121-Long-distance railways": 103,
+   "2130-Airfield runways": 21,
+   "2141-Bridges and elevated highways": 8,
+   "997-Not Applicable": 6
+  },
+  "dmg_src_name": {
+   "Not Applicable": 24119,
+   "Legion": 10859,
+   "GeoEye-1": 2717,
+   "WorldView-2": 2018
+  },
+  "or_src_name": {
+   "Open Street Map": 39699,
+   "Legion": 12,
+   "SPOT-6-7": 2
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:51Z"
+}

@@ -1,0 +1,230 @@
+{
+ "collection": "emsr837-observed-event",
+ "activation": "EMSR837",
+ "family": "observed-event",
+ "path": "wildfire/2025/emsr837/emsr837-observed-event",
+ "rows": 70740,
+ "bbox": [
+  -7.689544,
+  38.142641,
+  -4.321645,
+  43.279873
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 68526,
+  "observedEventP": 1651,
+  "observedEventL": 538,
+  "previousObservedEventA": 25
+ },
+ "source_files": [
+  "EMSR837_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR837_AOI01_DEL_MONIT02_v2.zip",
+  "EMSR837_AOI01_DEL_MONIT03_v2.zip",
+  "EMSR837_AOI01_DEL_MONIT04_v2.zip",
+  "EMSR837_AOI01_DEL_MONIT05_v2.zip",
+  "EMSR837_AOI01_DEL_MONIT06_v2.zip",
+  "EMSR837_AOI01_DEL_MONIT07_v1.zip",
+  "EMSR837_AOI01_DEL_MONIT08_v2.zip",
+  "EMSR837_AOI01_DEL_MONIT09_v2.zip",
+  "EMSR837_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI01_FEP_PRODUCT_v1.zip",
+  "EMSR837_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI02_DEL_MONIT01_v1.zip",
+  "EMSR837_AOI02_DEL_MONIT02_v1.zip",
+  "EMSR837_AOI02_DEL_MONIT03_v2.zip",
+  "EMSR837_AOI02_DEL_MONIT04_v2.zip",
+  "EMSR837_AOI02_DEL_MONIT05_v2.zip",
+  "EMSR837_AOI02_DEL_MONIT07_v1.zip",
+  "EMSR837_AOI02_DEL_PRODUCT_v3.zip",
+  "EMSR837_AOI02_GRA_MONIT01_v2.zip",
+  "EMSR837_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT01_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT02_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT03_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT04_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT05_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT06_v2.zip",
+  "EMSR837_AOI03_DEL_MONIT07_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT08_v1.zip",
+  "EMSR837_AOI03_DEL_MONIT09_v2.zip",
+  "EMSR837_AOI03_DEL_MONIT10_v1.zip",
+  "EMSR837_AOI03_DEL_PRODUCT_v2.zip",
+  "EMSR837_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR837_AOI04_DEL_MONIT02_v1.zip",
+  "EMSR837_AOI04_DEL_MONIT03_v2.zip",
+  "EMSR837_AOI04_DEL_MONIT04_v3.zip",
+  "EMSR837_AOI04_DEL_MONIT05_v1.zip",
+  "EMSR837_AOI04_DEL_MONIT06_v2.zip",
+  "EMSR837_AOI04_DEL_MONIT07_v1.zip",
+  "EMSR837_AOI04_DEL_MONIT08_v2.zip",
+  "EMSR837_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI04_GRA_MONIT01_v1.zip",
+  "EMSR837_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI05_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI05_GRA_PRODUCT_v3.zip",
+  "EMSR837_AOI06_DEL_PRODUCT_v2.zip",
+  "EMSR837_AOI06_GRA_PRODUCT_v3.zip",
+  "EMSR837_AOI07_DEL_MONIT01_v1.zip",
+  "EMSR837_AOI07_DEL_MONIT02_v1.zip",
+  "EMSR837_AOI07_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI07_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI08_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI09_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI12_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI13_GRA_MONIT01_v1.zip",
+  "EMSR837_AOI13_GRA_PRODUCT_v2.zip",
+  "EMSR837_AOI14_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI15_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI15_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI16_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI16_GRA_PRODUCT_v2.zip",
+  "EMSR837_AOI17_DEL_PRODUCT_v1.zip",
+  "EMSR837_AOI17_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 68526,
+   "observedEventP": 1651,
+   "observedEventL": 538,
+   "previousObservedEventA": 25
+  },
+  "product_type": {
+   "DEL": 51061,
+   "GRA": 19394,
+   "FEP": 285
+  },
+  "event_type": {
+   "8-Wildfire": 70740
+  },
+  "obj_desc": {
+   "Forest Fire": 69164,
+   "Land fire: Brush, bush, Pasture": 1576
+  },
+  "notation": {
+   "Burnt area": 68526,
+   "Active Flames": 1651,
+   "Fire Fronts": 538,
+   "Previous burnt area": 25
+  },
+  "det_method": {
+   "Semi-automatic extraction": 66410,
+   "Automatic extraction": 2222,
+   "Photo-interpretation": 2108
+  },
+  "dmg_src_name": {
+   "WorldView-2": 20730,
+   "SPOT-6-7": 17140,
+   "Sentinel-2": 13605,
+   "Legion": 8986,
+   "WorldView-3": 6946,
+   "GeoEye-1": 2631,
+   "Pleiades-1A-1B": 314,
+   "PlanetScope": 235,
+   "GeoSat-2": 153
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:09:32Z"
+}

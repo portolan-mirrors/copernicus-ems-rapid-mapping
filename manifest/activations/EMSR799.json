@@ -1,0 +1,615 @@
+{
+ "code": "EMSR799",
+ "name": "Flood in Bolivia",
+ "category": "Flood",
+ "subCategory": "Riverine flood",
+ "reason": "On the 04 April 2025 at 00:00, heavy rains were reported to have affected Bolivia, primarily affecting the departments of La Paz, Beni and Oruro, causing flooding. The event caused significant damage. Copernicus EMS Rapid Mapping provided initial rough estimation, flood  extent and damage assessment emergency mapping.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2025-04-04T00:00:00",
+ "activationTime": "2025-04-11T11:17:00",
+ "lastUpdate": "2025-05-07T08:38:49.699151",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "South America",
+ "countries": [
+  "Bolivia"
+ ],
+ "centroid": "POINT (-66.677651 -18.331144)",
+ "extent": "POLYGON ((-69.089533 -18.758684, -69.089533 -14.508629, -64.802795 -14.508629, -64.802795 -18.758684, -69.089533 -18.758684))",
+ "reportLink": "https://storymaps.arcgis.com/stories/c32f35c9601648e488142ef09b94f916",
+ "charterNumber": "955",
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 129,
+  "max_extent": 20805.4,
+  "Built-up [No]": 333,
+  "Built-up [ha]": 6.6,
+  "Population [No.]": 580,
+  "Event Extent [ha]": 12137.9
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "La Paz",
+   "extent": "POLYGON ((-68.083483 -16.5263, -68.071853 -16.519244, -68.071436 -16.520023, -68.069601 -16.521348, -68.070244 -16.522707, -68.070725 -16.52441, -68.07012 -16.524082, -68.069181 -16.5233, -68.068267 -16.52214, -68.066586 -16.517237, -68.065236 -16.515162, -68.049099 -16.505298, -68.048882 -16.513856, -68.050442 -16.515479, -68.053301 -16.516039, -68.051639 -16.516739, -68.050479 -16.516714, -68.050349 -16.517888, -68.05027 -16.520218, -68.049764 -16.520571, -68.048489 -16.520747, -68.048422 -16.520767, -68.047298 -16.520551, -68.046741 -16.522025, -68.046742 -16.522055, -68.046027 -16.522794, -68.044969 -16.523015, -68.044287 -16.523067, -68.045584 -16.546165, -68.049018 -16.548827, -68.048178 -16.553348, -68.05618 -16.55454, -68.059214 -16.556952, -68.059489 -16.556612, -68.0591 -16.555528, -68.058985 -16.554634, -68.05941 -16.554734, -68.060238 -16.554682, -68.061043 -16.552634, -68.062439 -16.552607, -68.062864 -16.55709, -68.066103 -16.555855, -68.072141 -16.552024, -68.072926 -16.551836, -68.073731 -16.552639, -68.073935 -16.552756, -68.075617 -16.553923, -68.075735 -16.554128, -68.076765 -16.554058, -68.076844 -16.553961, -68.076962 -16.55385, -68.077834 -16.553138, -68.07799 -16.553128, -68.078776 -16.553049, -68.078891 -16.553084, -68.078989 -16.553439, -68.078708 -16.555079, -68.079833 -16.554945, -68.080815 -16.555298, -68.082641 -16.555237, -68.084491 -16.554231, -68.084669 -16.553924, -68.08607 -16.553469, -68.087863 -16.552608, -68.087918 -16.55254, -68.089417 -16.551369, -68.090575 -16.550991, -68.091464 -16.5511, -68.091728 -16.552683, -68.091606 -16.553426, -68.093006 -16.554684, -68.09372 -16.556292, -68.093332 -16.557361, -68.092659 -16.558461, -68.091665 -16.559317, -68.090303 -16.560336, -68.08922 -16.561425, -68.087698 -16.562032, -68.087241 -16.562796, -68.087418 -16.563542, -68.086592 -16.564492, -68.094151 -16.569632, -68.10592 -16.55714, -68.107043 -16.555991, -68.106686 -16.555099, -68.104134 -16.556306, -68.101362 -16.558482, -68.099894 -16.558631, -68.098513 -16.558592, -68.096129 -16.55949, -68.095455 -16.559664, -68.095833 -16.558996, -68.095863 -16.558028, -68.095622 -16.556791, -68.095584 -16.555862, -68.095212 -16.555046, -68.094501 -16.552583, -68.094493 -16.552367, -68.095054 -16.551452, -68.095085 -16.551413, -68.096244 -16.550718, -68.09732 -16.550928, -68.098322 -16.550461, -68.098328 -16.550422, -68.099189 -16.549956, -68.10007 -16.54806, -68.101282 -16.545609, -68.101735 -16.543945, -68.101729 -16.542614, -68.100143 -16.541155, -68.099867 -16.541466, -68.099608 -16.541574, -68.099097 -16.541757, -68.099042 -16.541774, -68.099042 -16.541722, -68.09878 -16.54186, -68.098743 -16.541863, -68.09871 -16.541877, -68.098645 -16.5419, -68.09853 -16.542016, -68.098486 -16.542077, -68.098425 -16.542169, -68.098369 -16.542239, -68.097794 -16.542631, -68.096983 -16.542659, -68.096787 -16.543026, -68.096675 -16.543074, -68.096698 -16.54288, -68.096826 -16.542342, -68.097473 -16.541552, -68.097181 -16.540356, -68.097324 -16.540014, -68.097576 -16.539594, -68.097908 -16.538994, -68.095511 -16.537033, -68.089888 -16.532036, -68.08976 -16.532241, -68.089739 -16.532275, -68.089592 -16.532763, -68.089635 -16.533523, -68.089669 -16.533579, -68.090016 -16.533846, -68.090072 -16.535018, -68.090648 -16.536114, -68.090779 -16.53684, -68.090789 -16.53687, -68.090796 -16.536888, -68.090807 -16.536912, -68.091067 -16.537453, -68.091085 -16.537503, -68.091092 -16.537519, -68.091086 -16.537555, -68.091348 -16.538204, -68.092277 -16.538746, -68.092828 -16.539807, -68.092419 -16.539938, -68.091879 -16.539137, -68.090758 -16.538488, -68.089884 -16.538279, -68.088624 -16.537556, -68.088217 -16.536882, -68.087823 -16.53569, -68.087919 -16.53492, -68.088243 -16.534021, -68.088511 -16.532803, -68.088736 -16.531082, -68.083483 -16.5263))",
+   "products": [
+    {
+     "id": 1586,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "38690d8e-936f-4bc4-b8bb-a1d57a6b9bfd",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2025-04-13T06:23:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2025-04-12T14:39:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Rio Desaguadero",
+   "extent": "POLYGON ((-68.982399 -16.624459, -68.957932 -16.625966, -68.940518 -16.615, -68.927848 -16.622724, -68.910518 -16.633082, -68.884683 -16.646975, -68.865187 -16.659352, -68.860701 -16.677338, -68.845767 -16.675224, -68.838491 -16.693726, -68.827417 -16.694519, -68.811276 -16.690441, -68.796927 -16.700974, -68.792237 -16.705848, -68.790086 -16.718691, -68.782805 -16.745225, -68.760919 -16.761795, -68.724861 -16.7669, -68.694323 -16.771467, -68.676962 -16.778164, -68.467277 -16.989055, -68.506043 -17.188226, -68.773288 -17.267316, -68.893115 -17.24528, -69.02053 -17.09057, -69.076215 -16.870567, -69.089533 -16.707868, -69.04324 -16.688955, -69.032415 -16.683845, -69.024698 -16.675896, -68.992772 -16.654772, -68.99572 -16.649994, -68.996357 -16.639729, -69.013969 -16.627386, -69.011121 -16.609468, -68.982399 -16.624459))",
+   "products": [
+    {
+     "id": 1588,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-04-11T20:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR799/AOI02/FEP_PRODUCT/EMSR799_AOI02_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "39c11ed1-78d7-4a17-8ffd-c0df9ce47b95",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-11T21:56:49.120243",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR799_AOI02_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2025-04-08T23:08:00"
+      }
+     ]
+    },
+    {
+     "id": 1591,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-04-15T13:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR799/AOI02/DEL_PRODUCT/EMSR799_AOI02_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "c3aa9866-c788-4ff4-b5b0-9a96ef2f4877",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-15T03:58:46.477515",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 388.8,
+        "affected": 0.8
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 492.5,
+        "affected": 283.4
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 5688.9,
+        "affected": 2020.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 42409.1,
+        "affected": 1479.8
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 2818.9,
+        "affected": 350.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 260799.9,
+        "affected": 2587.6
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 1.0,
+        "affected": 0.4
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": 1718.7
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 5003.3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 2566.9,
+        "affected": 8.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 278.9,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 36000,
+        "affected": 20
+       }
+      }
+     },
+     "layers": [
+      "EMSR799_AOI02_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR799_AOI02_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2025-04-12T14:47:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Rio Mamore",
+   "extent": "POLYGON ((-64.861541 -14.603954, -64.842646 -14.663584, -64.826543 -14.710408, -64.829741 -14.754927, -64.802795 -14.822375, -64.804555 -14.846353, -64.886204 -14.909695, -64.937061 -14.944254, -64.974002 -14.969553, -65.035779 -14.99253, -65.099509 -14.974014, -65.076878 -14.76851, -65.032541 -14.613093, -64.993787 -14.508629, -64.864772 -14.517253, -64.861541 -14.603954))",
+   "products": [
+    {
+     "id": 1589,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-04-15T09:35:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR799/AOI03/DEL_PRODUCT/EMSR799_AOI03_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "f3720e39-6b8f-4aab-993f-2c86a9b3135c",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-13T17:13:39.457055",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 1714.4,
+        "affected": 37.4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 6464.2,
+        "affected": 97.7
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 59208.6,
+        "affected": 1543.7
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 13859.2,
+        "affected": 3075.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 121.9,
+        "affected": 0.1
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 1114.2,
+        "affected": 84.9
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 34712.4,
+        "affected": 6076.7
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 21.8,
+        "affected": 4.6
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 10878.9
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 77.4,
+        "affected": 4.1
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 320.0,
+        "affected": 37.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 684.9,
+        "affected": 11.3
+       },
+       "Airfield runways": {
+        "unit": "km",
+        "total": 5.0,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 120000,
+        "affected": 300
+       }
+      }
+     },
+     "layers": [
+      "EMSR799_AOI03_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR799_AOI03_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "VHR2",
+       "sensorName": "ICEYE",
+       "acquisitionTime": "2025-04-12T17:46:00"
+      }
+     ]
+    },
+    {
+     "id": 1590,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-04-11T19:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR799/AOI03/FEP_PRODUCT/EMSR799_AOI03_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "6a792d11-f992-4264-a96c-0bf9c2fd045a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-11T19:55:49.964102",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR799_AOI03_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2025-04-04T09:51:00"
+      }
+     ]
+    },
+    {
+     "id": 1602,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-05-03T17:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR799/AOI03/GRA_PRODUCT/EMSR799_AOI03_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "18aee0f8-9d68-43e1-a023-43d1ccb330e2",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-05-02T18:52:18.438413",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 13701,
+        "affected": 333
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 2527.1,
+        "affected": 18.2
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 5067.0,
+        "affected": 400.1
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 2321.7,
+        "affected": 588.6
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 117.2,
+        "affected": 0.4
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 7.0,
+        "affected": 0.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 7889.1,
+        "affected": 1203.6
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 2211.4
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 33.6,
+        "affected": 0.9
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 179.9,
+        "affected": 44.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 621.0,
+        "affected": 16.7
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 120000,
+        "affected": 500
+       }
+      }
+     },
+     "layers": [
+      "EMSR799_AOI03_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR799_AOI03_GRA_PRODUCT_observedEventA_v1_VT",
+      "EMSR799_AOI03_GRA_PRODUCT_transportationL_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2025-05-01T14:38:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Toledo",
+   "extent": "POLYGON ((-67.386511 -18.086974, -67.305405 -18.255502, -67.316195 -18.447248, -67.435039 -18.658437, -67.55634 -18.758684, -67.646521 -18.686915, -67.730477 -18.561262, -67.784932 -18.409616, -67.781411 -18.304339, -67.811686 -18.198437, -67.824462 -18.098096, -67.81922 -18.05374, -67.678475 -17.995074, -67.564287 -18.019294, -67.386511 -18.086974))",
+   "products": [
+    {
+     "id": 1587,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-04-11T19:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR799/AOI04/FEP_PRODUCT/EMSR799_AOI04_FEP_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "6ab6a074-f443-422c-bd32-ae7e7bbcf1e7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-11T19:09:40.365125",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR799_AOI04_FEP_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2025-04-09T09:59:00"
+      }
+     ]
+    },
+    {
+     "id": 1592,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2025-04-14T17:07:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR799/AOI04/DEL_PRODUCT/EMSR799_AOI04_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "16f11fbd-55e8-4193-b0f3-880cfcaa9c0a",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-15T04:04:58.293113",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 373.0,
+        "affected": 5.8
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 238.0,
+        "affected": 2.9
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 51.8,
+        "affected": 8.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 13944.4,
+        "affected": 1645.0
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 28208.4,
+        "affected": 3053.0
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 284730.3,
+        "affected": 6493.9
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 12.8,
+        "affected": 0.1
+       },
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 23.2,
+        "affected": 1.8
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": 6280.5
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 4923.2
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 3597.3,
+        "affected": 57.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 218.6,
+        "affected": 1.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 17000,
+        "affected": 60
+       }
+      }
+     },
+     "layers": [
+      "EMSR799_AOI04_DEL_PRODUCT_floodDepthA_v1_VT",
+      "EMSR799_AOI04_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2025-04-12T14:37:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

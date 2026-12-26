@@ -1,0 +1,141 @@
+{
+ "collection": "emsr932-observed-event",
+ "activation": "EMSR932",
+ "family": "observed-event",
+ "path": "wildfire/2026/emsr932/emsr932-observed-event",
+ "rows": 20,
+ "bbox": [
+  -7.248844,
+  37.782582,
+  -7.213754,
+  37.802172
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "observedEventA": 20
+ },
+ "source_files": [
+  "EMSR932_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "observedEventA": 20
+  },
+  "product_type": {
+   "GRA": 20
+  },
+  "event_type": {
+   "8-Wildfire": 20
+  },
+  "obj_desc": {
+   "Forest Fire": 20
+  },
+  "notation": {
+   "Burnt area": 20
+  },
+  "det_method": {
+   "Semi-automatic extraction": 20
+  },
+  "dmg_src_name": {
+   "Legion": 20
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:50Z"
+}

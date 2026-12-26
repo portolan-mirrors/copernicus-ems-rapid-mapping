@@ -1,0 +1,152 @@
+{
+ "collection": "emsr839-hydrography",
+ "activation": "EMSR839",
+ "family": "hydrography",
+ "path": "earthquake/emsr839/emsr839-hydrography",
+ "rows": 602,
+ "bbox": [
+  70.262895,
+  34.435558,
+  71.175157,
+  35.018869
+ ],
+ "geometry_types": [
+  "LineString",
+  "MultiLineString",
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "hydrographyL": 536,
+  "hydrographyA": 66
+ },
+ "source_files": [
+  "EMSR839_AOI01_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI02_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI05_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI06_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI07_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI08_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI09_REF_PRODUCT_v1.zip",
+  "EMSR839_AOI10_REF_PRODUCT_v2.zip",
+  "EMSR839_AOI11_REF_PRODUCT_v2.zip",
+  "EMSR839_AOI12_REF_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "hydrographyL": 536,
+   "hydrographyA": 66
+  },
+  "product_type": {
+   "REF": 602
+  },
+  "notation": {
+   "Not Applicable": 602
+  },
+  "obj_type": {
+   "BH141-Stream": 362,
+   "BH140-River": 189,
+   "BH130-Reservoir": 43,
+   "BH080-Lake": 8
+  },
+  "or_src_name": {
+   "ESRI World Imagery": 253,
+   "Open Street Map": 184,
+   "WorldView-2": 87,
+   "WorldView-3": 46,
+   "Legion": 32
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:37Z"
+}

@@ -1,0 +1,245 @@
+{
+ "code": "EMSR801",
+ "name": "Wildfire in Poland",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 20 April 2025 at 12:30 UTC, a wildfire started in Biebrza National Park, at the border of the Augustow and Monki districts in northeastern Poland. The fire covered approximately 100 ha. Firefighters were facing difficulties due to warm and windy conditions. Copernicus EMS Rapid Mapping was requested to provide wildfire extent emergency mapping.",
+ "activator": "Poland|The National Centre for Coordination of Rescue Operations and Protection of Population/ National HQ of the State Fire Service",
+ "eventTime": "2025-04-20T12:30:00",
+ "activationTime": "2025-04-20T21:17:00",
+ "lastUpdate": "2025-05-06T11:55:32",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Poland"
+ ],
+ "centroid": "POINT (23.154626999999998 53.85468699999999)",
+ "extent": "POLYGON ((22.727581 53.508815, 22.727581 53.700723, 23.037519 53.700723, 23.037519 53.508815, 22.727581 53.508815))",
+ "reportLink": "https://storymaps.arcgis.com/stories/01370f4f2e6c42959d5f0754c30a6ba1",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": 175.2,
+  "Built-up [No.]": "-",
+  "Population [No.]": "NA",
+  "Event Extent [ha]": 175.2
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Biebrza National Park",
+   "extent": "POLYGON ((22.727581 53.508815, 22.727808 53.700477, 23.035989 53.700723, 23.037519 53.508849, 22.727581 53.508815))",
+   "products": [
+    {
+     "id": 1606,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-04-21T17:16:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR801/AOI01/DEL_PRODUCT/EMSR801_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "9795864b-6a78-47a6-84b2-aceafa1fc6b7",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-21T15:22:40.002005",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 13271.8,
+        "affected": 4.4
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 11042.3,
+        "affected": 0.1
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 7462.8,
+        "affected": 149.4
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 153.8
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.2
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 5000
+       }
+      }
+     },
+     "layers": [
+      "EMSR801_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR801_AOI01_DEL_PRODUCT_observedEventL_v1_VT",
+      "EMSR801_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-3",
+       "acquisitionTime": "2025-04-21T09:36:00"
+      }
+     ]
+    },
+    {
+     "id": 1607,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2025-04-22T17:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR801/AOI01/DEL_MONIT01/EMSR801_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "9c347da3-dcb5-43e3-9828-da1716b56589",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-22T18:23:51.820080",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 13271.8,
+        "affected": 5.9
+       },
+       "Pastures ": {
+        "unit": "ha",
+        "total": 11042.3,
+        "affected": 0.3
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 7462.8,
+        "affected": 175.3
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 181.5
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 5000
+       }
+      }
+     },
+     "layers": [
+      "EMSR801_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+      "EMSR801_AOI01_DEL_MONIT01_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2025-04-22T09:55:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades Neo",
+       "acquisitionTime": "2025-04-22T09:56:00"
+      }
+     ]
+    },
+    {
+     "id": 1608,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2025-04-23T23:15:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR801/AOI01/DEL_MONIT02/EMSR801_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "90ce38f1-6eba-4f31-9c13-b081cef38e88",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2025-04-23T19:16:50.439180",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 782.7,
+        "affected": 6.1
+       },
+       "Inland wetlands ": {
+        "unit": "ha",
+        "total": 549.0,
+        "affected": 169.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 175.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 150
+       }
+      }
+     },
+     "layers": [
+      "EMSR801_AOI01_DEL_MONIT02_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2025-04-23T09:46:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

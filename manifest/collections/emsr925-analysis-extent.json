@@ -1,0 +1,146 @@
+{
+ "collection": "emsr925-analysis-extent",
+ "activation": "EMSR925",
+ "family": "analysis-extent",
+ "path": "wildfire/2026/emsr925/emsr925-analysis-extent",
+ "rows": 19,
+ "bbox": [
+  -0.600731,
+  39.722339,
+  -0.417984,
+  39.822899
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 15,
+  "imageFootprintA": 3,
+  "areaOfInterestA": 1
+ },
+ "source_files": [
+  "EMSR925_AOI01_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 15,
+   "imageFootprintA": 3,
+   "areaOfInterestA": 1
+  },
+  "product_type": {
+   "GRA": 19
+  },
+  "obj_type": {
+   "Not Analysed": 15,
+   "Image Footprint": 3,
+   "<null>": 1
+  },
+  "or_src_name": {
+   "Not Applicable": 15,
+   "<null>": 1,
+   "ESRI World Imagery": 1,
+   "GeoSat-2": 1,
+   "SPOT-6-7": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:48Z"
+}

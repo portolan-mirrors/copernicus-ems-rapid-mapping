@@ -1,0 +1,172 @@
+{
+ "collection": "emsr843-observed-event",
+ "activation": "EMSR843",
+ "family": "observed-event",
+ "path": "flood/2025/emsr843/emsr843-observed-event",
+ "rows": 2159,
+ "bbox": [
+  9.041159,
+  45.492551,
+  9.215003,
+  45.838065
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string"
+  },
+  {
+   "name": "value",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "event_type",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "area",
+   "type": "double"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "floodDepthA": 1072,
+  "modelledEventA": 471,
+  "maximumFloodExtentA": 395,
+  "observedEventA": 221
+ },
+ "source_files": [
+  "EMSR843_AOI01_DEL_MONIT01_v3.zip",
+  "EMSR843_AOI01_DEL_PRODUCT_v2.zip",
+  "EMSR843_AOI02_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "floodDepthA": 1072,
+   "modelledEventA": 471,
+   "maximumFloodExtentA": 395,
+   "observedEventA": 221
+  },
+  "product_type": {
+   "DEL": 2155,
+   "GRA": 4
+  },
+  "event_type": {
+   "5-Flood": 1083,
+   "<null>": 1072,
+   "6-Mass Movement": 4
+  },
+  "obj_desc": {
+   "Riverine flood": 1083,
+   "Estimated Flood Depth": 1072,
+   "Debris, Rockfall": 2,
+   "Mudflow": 2
+  },
+  "notation": {
+   "<null>": 1072,
+   "Flooded area": 611,
+   "Maximum flood extent": 395,
+   "Flood trace": 77,
+   "Not Applicable": 4
+  },
+  "det_method": {
+   "Modelling": 1938,
+   "Semi-automatic extraction": 217,
+   "Photo-interpretation": 4
+  },
+  "dmg_src_name": {
+   "Not Applicable": 1938,
+   "WorldView-2": 159,
+   "SPOT-6-7": 58,
+   "ESRI World Imagery": 4
+  },
+  "value": {
+   "<null>": 1087,
+   "Below 0.50": 785,
+   "0.50 to 1.00": 201,
+   "1.00 to 2.00": 67,
+   "2.00 to 4.00": 19
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:04:17Z"
+}

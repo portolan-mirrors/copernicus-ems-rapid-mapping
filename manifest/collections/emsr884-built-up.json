@@ -1,0 +1,220 @@
+{
+ "collection": "emsr884-built-up",
+ "activation": "EMSR884",
+ "family": "built-up",
+ "path": "earthquake/emsr884/emsr884-built-up",
+ "rows": 6061,
+ "bbox": [
+  -68.855198,
+  10.212395,
+  -66.552406,
+  10.627014
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "real",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 5706,
+  "builtUpA": 355
+ },
+ "source_files": [
+  "EMSR884_AOI02_GRA_MONIT01_v2.zip",
+  "EMSR884_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR884_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR884_AOI06_GRA_MONIT01_v2.zip",
+  "EMSR884_AOI06_GRA_PRODUCT_v1.zip",
+  "EMSR884_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR884_AOI12_GRA_MONIT01_v3.zip",
+  "EMSR884_AOI12_GRA_MONIT02_v1.zip",
+  "EMSR884_AOI12_GRA_PRODUCT_v2.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 5706,
+   "builtUpA": 355
+  },
+  "product_type": {
+   "GRA": 6061
+  },
+  "notation": {
+   "Building point": 5706,
+   "Building block": 355
+  },
+  "det_method": {
+   "Photo-interpretation": 6015,
+   "Not Applicable": 46
+  },
+  "damage_gra": {
+   "Possibly damaged": 2899,
+   "Damaged": 1771,
+   "Destroyed": 1391
+  },
+  "obj_type": {
+   "995-Unclassified": 4829,
+   "11-Residential Buildings": 738,
+   "12-Non-residential Buildings": 494
+  },
+  "info": {
+   "997-Not Applicable": 5567,
+   "127-Other non-residential buildings": 480,
+   "1251-Industrial buildings": 6,
+   "125-Industrial buildings and warehouses": 5,
+   "122-Office buildings": 3
+  },
+  "dmg_src_name": {
+   "Legion": 5934,
+   "Pleiades Neo": 77,
+   "GeoEye-1": 47,
+   "WorldView-3": 3
+  },
+  "or_src_name": {
+   "Overture": 4902,
+   "Pleiades Neo": 805,
+   "Open Street Map": 183,
+   "<null>": 128,
+   "ESRI World Imagery": 42,
+   "Legion": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:10:31Z"
+}

@@ -1,0 +1,162 @@
+{
+ "code": "EMSR681",
+ "name": "Wildfire in Portugal",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 04 August 2023 at 14:00, a wildfire is reported to have affected Sarzedas, Portugal.\r\nThe event is on-going and reached already aproximatively 4600 hectares, involving 800 operationals, 260 terrestrial means and 13 aircrafts.\r\nCopernicus EMS Rapid Mapping is requested to provide wildfire extent emergency mapping.",
+ "activator": "Portugal|National Command for Relief Operations - National Authority for Civil Protection",
+ "eventTime": "2023-08-04T14:00:00",
+ "activationTime": "2023-08-05T10:47:00",
+ "lastUpdate": "2023-11-28T09:55:47.943803",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Portugal"
+ ],
+ "centroid": "POINT (-7.615585 39.717091)",
+ "extent": "POLYGON ((-8.146186 39.490203, -8.146186 39.896505, -7.624042 39.896505, -7.624042 39.490203, -8.146186 39.490203))",
+ "reportLink": "https://storymaps.arcgis.com/stories/ecdc40eef55e4e86b706ee5b200403a9",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": null,
+ "aois": [
+  {
+   "number": 1,
+   "name": "Carrascal",
+   "extent": "POLYGON ((-7.771698 39.896505, -7.624042 39.809847, -7.86104 39.490203, -8.146186 39.658448, -7.771698 39.896505))",
+   "products": [
+    {
+     "id": 193,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-08-06T19:44:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR681/AOI01/DEL_PRODUCT/EMSR681_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "47007385-2920-43e5-9b9e-177915f6d124",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-08-06T17:47:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 1839,
+        "affected": 11
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 17331.0,
+        "affected": 1569.4
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 3907.5,
+        "affected": 226.9
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 15935.6,
+        "affected": 452.1
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 55489.9,
+        "affected": 4269.0
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 6517.4
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 204.6,
+        "affected": 7.6
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 72.8,
+        "affected": 2.5
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 4302.1,
+        "affected": 321.4
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 756.6,
+        "affected": 18.2
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 115.4,
+        "affected": 8.8
+       },
+       "Airfield runways": {
+        "unit": "ha",
+        "total": 14.4,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 11000,
+        "affected": 100
+       }
+      }
+     },
+     "layers": [
+      "EMSR681_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2023-08-06T11:06:00"
+      }
+     ]
+    },
+    {
+     "id": 197,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "227029e8-8f63-4fea-8315-75b4eca2e4bb",
+      "number": 1,
+      "reason": "Product cancelled at the request of the Authorised User",
+      "deliveryTime": "2023-08-07T17:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    }
+   ]
+  }
+ ]
+}

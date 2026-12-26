@@ -1,0 +1,387 @@
+{
+ "code": "EMSR741",
+ "name": "Oil Spill in Manila Bay, Philippines",
+ "category": "Other",
+ "subCategory": "Other",
+ "reason": "On the morning of 25 July 2024 , a Philippine tanker, the MT Terra Nova, capsized in Manila Bay, possibly spilling fuel oil within the bay. To assist\r\nvarious government agencies operating on the ground, the Philippine Space Agency hopes to obtain satellite images and mapping\r\nto cover the extent of the possible oil spill. Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation, oil spill extent and damage assessment emergency mapping.",
+ "activator": "EC Services|DG ECHO",
+ "eventTime": "2024-07-25T09:00:00",
+ "activationTime": "2024-07-25T11:00:00",
+ "lastUpdate": "2024-09-05T15:07:49.038497",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Asia",
+ "countries": [
+  "Philippines"
+ ],
+ "centroid": "POINT (120.722 14.494)",
+ "extent": "POLYGON ((120.300039 14.117495, 120.300039 14.829199, 121.00571 14.829199, 121.00571 14.117495, 120.300039 14.117495))",
+ "reportLink": "https://storymaps.arcgis.com/stories/f6a95cdbbd5344f4a9497ee78dd11b97",
+ "charterNumber": "897",
+ "charterUrl": "https://disasterscharter.org/web/guest/activations/-/article/oil-spill-in-philippines-activation-897-",
+ "stats": {
+  "Roads [km]": "-",
+  "max_extent": 892.9,
+  "Built-up [ha.]": "-",
+  "Population [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Manila Bay",
+   "extent": "POLYGON ((120.775938 14.829199, 121.00571 14.829199, 121.00571 14.487576, 121.00571 14.417204, 120.886331 14.417204, 120.850628 14.417204, 120.850628 14.379383, 120.850628 14.117495, 120.63036 14.117495, 120.300039 14.117495, 120.300039 14.466968, 120.416172 14.466968, 120.546886 14.466968, 120.546886 14.665701, 120.546886 14.829199, 120.775938 14.829199))",
+   "products": [
+    {
+     "id": 942,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-26T15:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR741/AOI01/DEL_PRODUCT/EMSR741_AOI01_DEL_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "648cac66-3565-410f-9a25-838f8627c29e",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2024-07-26T16:22:23.538490",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 348059.4,
+        "affected": 1500.9
+       }
+      },
+      "Oil Spill": {
+       "None": {
+        "unit": "ha",
+        "total": 1500.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 7.2
+       }
+      }
+     },
+     "layers": [
+      "EMSR741_AOI01_DEL_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "RADARSAT-2",
+       "acquisitionTime": "2024-07-25T21:40:00"
+      }
+     ]
+    },
+    {
+     "id": 943,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-26T18:45:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR741/AOI01/DEL_MONIT01/EMSR741_AOI01_DEL_MONIT01_v4.zip",
+     "version": {
+      "uuid": "b19e2400-5320-4401-ace1-0addd1aff3bf",
+      "number": 4,
+      "reason": "Correction of the Observed Event layer",
+      "deliveryTime": "2024-07-30T15:50:57.690720",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 330186.8,
+        "affected": 4606.2
+       }
+      },
+      "Oil Spill": {
+       "None": {
+        "unit": "ha",
+        "total": 4606.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4.4
+       }
+      }
+     },
+     "layers": [
+      "EMSR741_AOI01_DEL_MONIT01_observedEventA_v4_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-07-26T09:57:00"
+      }
+     ]
+    },
+    {
+     "id": 945,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-27T22:01:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR741/AOI01/DEL_MONIT02/EMSR741_AOI01_DEL_MONIT02_v3.zip",
+     "version": {
+      "uuid": "12209030-826e-49c3-90c9-07f15c70d638",
+      "number": 3,
+      "reason": "Correction of the Observed Event layer",
+      "deliveryTime": "2024-07-30T15:51:15.612195",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 330186.8,
+        "affected": 1161.2
+       }
+      },
+      "Oil Spill": {
+       "None": {
+        "unit": "ha",
+        "total": 1161.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4.4
+       }
+      }
+     },
+     "layers": [
+      "EMSR741_AOI01_DEL_MONIT02_observedEventA_v3_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "TerraSAR-X",
+       "acquisitionTime": "2024-07-27T10:07:00"
+      }
+     ]
+    },
+    {
+     "id": 946,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "0cd9799e-8e1d-4ca7-8310-aa38dca74467",
+      "number": 1,
+      "reason": "The map initially provided should be disregarded. A subsequent image revealed that the oil spill’s extent had been significantly overestimated. Sea conditions (to which SAR technology is sensitive) at the time of image acquisition led to inaccurate evaluation. This has been corrected with new data acquired under more favorable conditions (see Delineation Monitoring 5). More details in the SITUATIONAL REPORTING.",
+      "deliveryTime": "2024-07-28T22:09:55.941524",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-07-27T21:55:00"
+      }
+     ]
+    },
+    {
+     "id": 948,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "ba3d22f2-3045-4553-948e-2c70dda6b173",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-07-29T00:38:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "COSMO-SkyMed",
+       "acquisitionTime": "2024-07-28T09:28:00"
+      }
+     ]
+    },
+    {
+     "id": 949,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 5,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-07-30T20:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR741/AOI01/DEL_MONIT05/EMSR741_AOI01_DEL_MONIT05_v1.zip",
+     "version": {
+      "uuid": "335c721d-2ba8-4284-96a4-96173609cd7e",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-07-30T19:12:35.534907",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 330186.8,
+        "affected": 892.9
+       }
+      },
+      "Oil Spill": {
+       "None": {
+        "unit": "ha",
+        "total": 892.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 4.4
+       }
+      }
+     },
+     "layers": [
+      "EMSR741_AOI01_DEL_MONIT05_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-07-30T10:07:00"
+      }
+     ]
+    },
+    {
+     "id": 957,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 6,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "4d319b0e-21cf-4043-84dd-90e552fcc3b9",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-08-01T15:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-07-31T21:50:00"
+      }
+     ]
+    },
+    {
+     "id": 963,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 7,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "88bb339e-b26e-4b37-9c04-2f54d07d728c",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-08-04T01:31:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-1",
+       "acquisitionTime": "2024-08-03T21:47:00"
+      }
+     ]
+    },
+    {
+     "id": 970,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 8,
+     "feasible": true,
+     "mapsCount": 0,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "aab78b0d-b504-49d5-8790-1313dcc1bb67",
+      "number": 1,
+      "reason": "Not produced because of remote sensing limitations",
+      "deliveryTime": "2024-08-05T15:00:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "sar",
+       "resolutionClass": "HR+",
+       "sensorName": "PAZ",
+       "acquisitionTime": "2024-08-05T10:14:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

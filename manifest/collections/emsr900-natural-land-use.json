@@ -1,0 +1,210 @@
+{
+ "collection": "emsr900-natural-land-use",
+ "activation": "EMSR900",
+ "family": "natural-land-use",
+ "path": "wildfire/2026/emsr900/emsr900-natural-land-use",
+ "rows": 51984,
+ "bbox": [
+  -4.825456,
+  40.252232,
+  -3.929551,
+  41.104084
+ ],
+ "geometry_types": [
+  "MultiPolygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "naturalLandUseA": 51984
+ },
+ "source_files": [
+  "EMSR900_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR900_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR900_AOI04_GRA_MONIT01_v1.zip",
+  "EMSR900_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR900_AOI05_GRA_MONIT01_v1.zip",
+  "EMSR900_AOI05_GRA_PRODUCT_v1.zip",
+  "EMSR900_AOI06_GRA_PRODUCT_v1.zip",
+  "EMSR900_AOI07_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "naturalLandUseA": 51984
+  },
+  "product_type": {
+   "GRA": 51984
+  },
+  "notation": {
+   "Not Applicable": 51984
+  },
+  "det_method": {
+   "Automatic extraction": 51984
+  },
+  "damage_gra": {
+   "Affected": 51984
+  },
+  "obj_type": {
+   "3-Forests and Semi-natural Areas": 34637,
+   "2-Agricultural Areas": 12591,
+   "998-Other": 4756
+  },
+  "info": {
+   "313-Mixed forest": 11951,
+   "312-Coniferous forest": 6668,
+   "311-Broad-leaved forest": 5594,
+   "998-Other": 4756,
+   "231-Pastures": 4285,
+   "321-Natural grassland": 4178,
+   "221-Vineyards": 3645,
+   "323-Sclerophyllous vegetation": 3122,
+   "324-Transitional woodland shrub": 2981,
+   "242-Complex cultivation patterns": 2464,
+   "223-Olive groves": 649,
+   "243-Land principally occupied by agriculture, with significant areas of natural vegetation": 563,
+   "211-Non-irrigated arable land": 504,
+   "244-Agro-forestry areas": 473,
+   "333-Sparsely vegetated areas": 134,
+   "332-Bare rock": 8,
+   "241-Annual crops associated with permanent crops": 8,
+   "334-Burnt areas": 1
+  },
+  "dmg_src_name": {
+   "Legion": 47389,
+   "Pleiades-1A-1B": 4595
+  },
+  "or_src_name": {
+   "CLC": 51984
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:08:01Z"
+}

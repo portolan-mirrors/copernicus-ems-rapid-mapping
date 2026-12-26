@@ -1,0 +1,532 @@
+{
+ "code": "EMSR915",
+ "name": "Wildfire in Mallakaster municipality, Albania",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On 05 August 2026, during the morning, several wildfires were reported to have affected the area of Riban village, Mallakaster municipality, Fier district, and Dardhës mountain, Librazhd municipality, Elbasan district. The event was ongoing and spreading. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping.",
+ "activator": "Albania|National Civil protection Agency (NCPA)",
+ "eventTime": "2026-08-05T06:00:00",
+ "activationTime": "2026-08-10T07:38:00",
+ "lastUpdate": "2026-08-18T07:52:52.650900",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Albania"
+ ],
+ "centroid": "POINT (20.175944339073325 40.92481764445288)",
+ "extent": "POLYGON ((19.723544 40.616054, 19.723544 40.68486, 19.807127 40.68486, 19.807127 40.616054, 19.723544 40.616054))",
+ "reportLink": "https://storymaps.arcgis.com/stories/5da76f7a91784ae79254a14d5ede7ff1",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 2,
+  "max_extent": 300,
+  "Population [No.]": 20,
+  "Built-up area [ha]": 0.1,
+  "Identified buildings [No.]": "-"
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Riban",
+   "extent": "POLYGON ((19.792873 40.616054, 19.771556 40.620302, 19.752816 40.630287, 19.733502 40.638949, 19.723544 40.660873, 19.763135 40.68486, 19.778241601966847 40.66788086892502, 19.778316 40.667888, 19.77843693682008 40.66766132146598, 19.807127 40.635415, 19.792873 40.616054))",
+   "products": [
+    {
+     "id": 2744,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-08-10T17:20:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR915/AOI01/DEL_PRODUCT/EMSR915_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "9cd17710-e35e-4aaa-ae2b-747cac6b62b9",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-10T13:38:55.671524",
+      "lastUpdateTime": "2026-08-10T13:41:45",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 14.2,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1167.6,
+        "affected": 125.8
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 639.1,
+        "affected": 6.1
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 117.6,
+        "affected": 7.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 861.9,
+        "affected": 7.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 146.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 2
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 34.7,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 650,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR915_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR915_AOI01_DEL_PRODUCT_observedEventP_v1_VT",
+      "EMSR915_AOI01_DEL_PRODUCT_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-08-08T09:30:00"
+      }
+     ]
+    },
+    {
+     "id": 2745,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2026-08-10T11:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR915/AOI01/FEP_PRODUCT/EMSR915_AOI01_FEP_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "ca80ffa3-86c3-4034-a0ad-c005686be702",
+      "number": 2,
+      "reason": "",
+      "deliveryTime": "2026-08-10T16:25:28.703762",
+      "lastUpdateTime": "2026-08-10T16:28:28",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 82.5574820247,
+        "affected": null
+       }
+      },
+      "Fire Fronts": {
+       "None": {
+        "unit": "km",
+        "total": 0.7418658364,
+        "affected": null
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 8,
+        "affected": null
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 200,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR915_AOI01_FEP_PRODUCT_observedEventA_v2_VT",
+      "EMSR915_AOI01_FEP_PRODUCT_observedEventL_v1_VT",
+      "EMSR915_AOI01_FEP_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2026-08-05T09:31:00"
+      }
+     ]
+    },
+    {
+     "id": 2747,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-08-11T17:10:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR915/AOI01/DEL_MONIT01/EMSR915_AOI01_DEL_MONIT01_v1.zip",
+     "version": {
+      "uuid": "7cb5eee9-22eb-4079-a268-6c948a83df9d",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-11T15:27:03.879674",
+      "lastUpdateTime": "2026-08-11T15:29:55",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 14.2,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1167.6,
+        "affected": 181.5
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 639.1,
+        "affected": 8.9
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 117.6,
+        "affected": 9.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 861.9,
+        "affected": 21.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 221.0
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 6
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 34.7,
+        "affected": 0.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 650,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR915_AOI01_DEL_MONIT01_observedEventA_v1_VT",
+      "EMSR915_AOI01_DEL_MONIT01_observedEventP_v1_VT",
+      "EMSR915_AOI01_DEL_MONIT01_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2026-08-11T09:08:00"
+      }
+     ]
+    },
+    {
+     "id": 2755,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 2,
+     "feasible": true,
+     "mapsCount": 2,
+     "expectedDelivery": "2026-08-12T15:46:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR915/AOI01/DEL_MONIT02/EMSR915_AOI01_DEL_MONIT02_v1.zip",
+     "version": {
+      "uuid": "1d9a2754-58a1-4f48-984e-a21e304b5dec",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-12T13:56:22.642025",
+      "lastUpdateTime": "2026-08-12T13:59:21",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 14.2,
+        "affected": 0.1
+       }
+      },
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1167.6,
+        "affected": 181.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 639.1,
+        "affected": 11.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 117.6,
+        "affected": 9.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 861.9,
+        "affected": 21.1
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 223.9
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": "NA",
+        "affected": 2
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 34.7,
+        "affected": 0.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 650,
+        "affected": 20
+       }
+      }
+     },
+     "layers": [
+      "EMSR915_AOI01_DEL_MONIT02_observedEventA_v1_VT",
+      "EMSR915_AOI01_DEL_MONIT02_observedEventP_v1_VT",
+      "EMSR915_AOI01_DEL_MONIT02_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoSat-2",
+       "acquisitionTime": "2026-08-12T07:46:00"
+      }
+     ]
+    },
+    {
+     "id": 2759,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 3,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-08-14T18:08:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR915/AOI01/DEL_MONIT03/EMSR915_AOI01_DEL_MONIT03_v1.zip",
+     "version": {
+      "uuid": "dbda3cb6-5c0b-418d-8495-3052ae992069",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-14T15:20:52.947693",
+      "lastUpdateTime": "2026-08-14T17:22:17",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1167.6,
+        "affected": 145.2
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 639.1,
+        "affected": 17.6
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 117.6,
+        "affected": 4.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 861.9,
+        "affected": 22.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 189.7
+       }
+      },
+      "Transportation": {
+       "Local Road": {
+        "unit": "km",
+        "total": 34.7,
+        "affected": 0.9
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 650,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR915_AOI01_DEL_MONIT03_notAnalysedA_v1_VT",
+      "EMSR915_AOI01_DEL_MONIT03_observedEventA_v1_VT",
+      "EMSR915_AOI01_DEL_MONIT03_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "SPOT-6-7",
+       "acquisitionTime": "2026-08-14T09:34:00"
+      }
+     ]
+    },
+    {
+     "id": 2781,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 4,
+     "feasible": true,
+     "mapsCount": 3,
+     "expectedDelivery": "2026-08-15T22:01:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR915/AOI01/DEL_MONIT04/EMSR915_AOI01_DEL_MONIT04_v1.zip",
+     "version": {
+      "uuid": "312d2267-8fe5-47d5-889e-a6abf0424712",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2026-08-15T16:30:50.151338",
+      "lastUpdateTime": "2026-08-15T16:33:52",
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Forests ": {
+        "unit": "ha",
+        "total": 1167.6,
+        "affected": 173.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 639.1,
+        "affected": 13.8
+       },
+       "Open spaces with little or no vegetation": {
+        "unit": "ha",
+        "total": 117.6,
+        "affected": 5.4
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 861.9,
+        "affected": 13.6
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": "NA",
+        "affected": 206.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 14.7,
+        "affected": 0.3
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 34.7,
+        "affected": 0.6
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 650,
+        "affected": 10
+       }
+      }
+     },
+     "layers": [
+      "EMSR915_AOI01_DEL_MONIT04_observedEventA_v1_VT",
+      "EMSR915_AOI01_DEL_MONIT04_previousObservedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Legion",
+       "acquisitionTime": "2026-08-15T07:55:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "code": "EMSR721",
+ "name": "Flood in Lombardy, Italy",
+ "category": "Flood",
+ "subCategory": "Riverine flood",
+ "reason": "On 14 May 2024 at 14:00, an intense weather system hit northern Italy bringing heavy thunderstorms, in Lombardy and Milan municipality. Heavy rainfall caused the Lambro River to overflow with flooding in neighboring areas and causing difficulties in the city's secondary network. The situation is still ongoing, precipitation is still expected for the next few hours although the forecast looks better for following days. Copernicus EMS Rapid Mapping is requested to provide flood extent and damage assessment emergency mapping.",
+ "activator": "Italy|Presidenza del Consiglio dei Ministri - Dipartimento della Protezione Civile - Centro Situazioni",
+ "eventTime": "2024-05-14T14:00:00",
+ "activationTime": "2024-05-16T15:29:00",
+ "lastUpdate": "2024-05-24T08:48:28.688460",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Italy"
+ ],
+ "centroid": "POINT (9.396557 45.596479)",
+ "extent": "POLYGON ((9.227597 45.424734, 9.227597 45.593553, 9.517869 45.593553, 9.517869 45.424734, 9.227597 45.424734))",
+ "reportLink": "https://storymaps.arcgis.com/stories/63c014fd9d4e4f5d92ae6ceadcd76893",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 4.4,
+  "max_extent": 50.8,
+  "Built-up [No.]": 25,
+  "Population [No.]": 350
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Gorgonzola",
+   "extent": "POLYGON ((9.496456 45.424734, 9.227597 45.425828, 9.227913 45.432516, 9.251792 45.451748, 9.257713 45.593553, 9.374562 45.593079, 9.374391 45.57321, 9.46877 45.573516, 9.466466 45.500091, 9.517869 45.49962, 9.496456 45.424734))",
+   "products": [
+    {
+     "id": 693,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 4,
+     "expectedDelivery": "2024-05-18T20:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR721/AOI01/GRA_PRODUCT/EMSR721_AOI01_GRA_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "f5d5937e-432e-485b-af86-43d382cd7e52",
+      "number": 2,
+      "reason": "Correction of the vector files and RTP Map by adding the information from previous Grading product",
+      "deliveryTime": "2024-05-22T01:28:49.804602",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Unclassified": {
+        "unit": "",
+        "total": 26124,
+        "affected": 18
+       },
+       "Industrial buildings": {
+        "unit": "",
+        "total": 3106,
+        "affected": 3
+       },
+       "Residential Buildings": {
+        "unit": "",
+        "total": 14377,
+        "affected": 2
+       },
+       "Wholesale and retail trade buildings": {
+        "unit": "",
+        "total": 772,
+        "affected": 4
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 12467.9,
+        "affected": 26.0
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 613.7,
+        "affected": 20.2
+       },
+       "Arable land": {
+        "unit": "ha",
+        "total": 18143.2,
+        "affected": 78.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 906.2,
+        "affected": 0.7
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 84.7,
+        "affected": 2.8
+       }
+      },
+      "Facilities": {
+       "Sport and recreation constructions": {
+        "unit": "ha",
+        "total": 1737.1,
+        "affected": 21.0
+       },
+       "Constructions for mining or extraction": {
+        "unit": "ha",
+        "total": 577.7,
+        "affected": 19.3
+       }
+      },
+      "Flood trace": {
+       "None": {
+        "unit": "ha",
+        "total": 65.5
+       }
+      },
+      "Flooded area": {
+       "None": {
+        "unit": "ha",
+        "total": 62.1
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 1124.5,
+        "affected": 3.0
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 1730.5,
+        "affected": 2.7
+       },
+       "No Driveway": {
+        "unit": "km",
+        "total": 2.1,
+        "affected": 2.1
+       },
+       "Primary Road": {
+        "unit": "km",
+        "total": 175.0,
+        "affected": 0.1
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 112.5,
+        "affected": 0.2
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 530000,
+        "affected": 350
+       }
+      }
+     },
+     "layers": [
+      "EMSR721_AOI01_GRA_PRODUCT_builtUpA_v1_VT",
+      "EMSR721_AOI01_GRA_PRODUCT_builtUpP_v2_VT",
+      "EMSR721_AOI01_GRA_PRODUCT_facilitiesA_v2_VT",
+      "EMSR721_AOI01_GRA_PRODUCT_observedEventA_v2_VT",
+      "EMSR721_AOI01_GRA_PRODUCT_transportationL_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR1",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2024-05-18T10:40:00"
+      },
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "GeoEye-1",
+       "acquisitionTime": "2024-05-18T09:52:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

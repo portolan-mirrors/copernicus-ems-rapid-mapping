@@ -1,0 +1,216 @@
+{
+ "collection": "emsr837-built-up",
+ "activation": "EMSR837",
+ "family": "built-up",
+ "path": "wildfire/2025/emsr837/emsr837-built-up",
+ "rows": 1791,
+ "bbox": [
+  -7.651668,
+  40.102452,
+  -4.349187,
+  43.154878
+ ],
+ "geometry_types": [
+  "Point"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "name",
+   "type": "large_string"
+  },
+  {
+   "name": "info",
+   "type": "large_string"
+  },
+  {
+   "name": "simplified",
+   "type": "large_string"
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string"
+  },
+  {
+   "name": "det_method",
+   "type": "large_string"
+  },
+  {
+   "name": "notation",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "builtUpP": 1791
+ },
+ "source_files": [
+  "EMSR837_AOI01_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI02_GRA_MONIT01_v2.zip",
+  "EMSR837_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI04_GRA_MONIT01_v1.zip",
+  "EMSR837_AOI04_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI05_GRA_PRODUCT_v3.zip",
+  "EMSR837_AOI06_GRA_PRODUCT_v3.zip",
+  "EMSR837_AOI07_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI12_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI13_GRA_MONIT01_v1.zip",
+  "EMSR837_AOI13_GRA_PRODUCT_v2.zip",
+  "EMSR837_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR837_AOI16_GRA_PRODUCT_v2.zip",
+  "EMSR837_AOI17_GRA_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "builtUpP": 1791
+  },
+  "product_type": {
+   "GRA": 1791
+  },
+  "notation": {
+   "Building point": 1791
+  },
+  "det_method": {
+   "Photo-interpretation": 1228,
+   "Not Applicable": 563
+  },
+  "damage_gra": {
+   "Possibly damaged": 1785,
+   "Damaged": 6
+  },
+  "obj_type": {
+   "11-Residential Buildings": 769,
+   "995-Unclassified": 525,
+   "12-Non-residential Buildings": 497
+  },
+  "info": {
+   "997-Not Applicable": 1305,
+   "127-Other non-residential buildings": 240,
+   "1271-Non-residential farm buildings": 208,
+   "1272-Buildings used as places of worship and for religious activities": 19,
+   "1251-Industrial buildings": 12,
+   "1274-Other buildings not elsewhere classified": 3,
+   "122-Office buildings": 2,
+   "1263-School, university and research buildings": 1,
+   "1211-Hotel buildings": 1
+  },
+  "dmg_src_name": {
+   "SPOT-6-7": 779,
+   "GeoEye-1": 550,
+   "WorldView-3": 238,
+   "Legion": 134,
+   "WorldView-2": 85,
+   "GeoSat-2": 5
+  },
+  "or_src_name": {
+   "Sentinel-2": 519,
+   "Open Street Map": 501,
+   "ESRI World Imagery": 411,
+   "SPOT-6-7": 335,
+   "WorldView-2": 25
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:09:32Z"
+}

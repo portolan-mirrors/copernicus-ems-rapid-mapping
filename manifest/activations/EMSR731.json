@@ -1,0 +1,210 @@
+{
+ "code": "EMSR731",
+ "name": "Wildfire in Alpochori, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "On the 21 June 2024, after the two wildfires that started in Achaia and Ilia Regional Units a third fire started a few kilometres north of Pyrgos near the village of Alpochori, southwest of the previously mentioned fires. The fire expanded rapidly due to strong winds and threatened many settlements which were evacuated. Many 112 cell-broadcasting messages were sent for this purpose. 53 vehicles with 62 firefighters, 8 ground forces 5 helicopters and 10 airplanes were used for fire suppression, assisted by municipality vehicles/machinery and volunteer organizations. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, fire extent and damage assessment emergency mapping.",
+ "activator": "Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response",
+ "eventTime": "2024-06-21T14:00:00",
+ "activationTime": "2024-06-23T08:34:00",
+ "lastUpdate": "2024-06-26T09:48:53.763521",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (21.3726 37.7336)",
+ "extent": "POLYGON ((21.336185 37.709247, 21.336185 37.75402, 21.407341 37.75402, 21.407341 37.709247, 21.336185 37.709247))",
+ "reportLink": "https://storymaps.arcgis.com/stories/8d38602d2d5140d68d78c4fb4cf381cc",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": {
+  "Roads [km]": 0,
+  "max_extent": 103.3,
+  "Built-up [No.]": 34,
+  "Population [No.]": 30
+ },
+ "aois": [
+  {
+   "number": 1,
+   "name": "Alpochori",
+   "extent": "POLYGON ((21.405449 37.75336, 21.407341 37.709247, 21.340199 37.71021, 21.336185 37.75402, 21.405449 37.75336))",
+   "products": [
+    {
+     "id": 886,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-06-23T18:30:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR731/AOI01/DEL_PRODUCT/EMSR731_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "d98e5f1d-71ff-42fc-b1e9-8214c2d2c007",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-06-23T17:38:56.711554",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Industrial buildings": {
+        "unit": "ha",
+        "total": 9.9,
+        "affected": 0.6
+       },
+       "Residential Buildings": {
+        "unit": "ha",
+        "total": 39.9,
+        "affected": 0.5
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 92.7,
+        "affected": 6.0
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 1470.4,
+        "affected": 55.7
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 849.6,
+        "affected": 26.5
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 88.2
+       }
+      },
+      "Transportation": {
+       "Highways": {
+        "unit": "km",
+        "total": 12.6,
+        "affected": 0.3
+       },
+       "Cart Track": {
+        "unit": "km",
+        "total": 115.4,
+        "affected": 1.2
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 49.6,
+        "affected": 0.3
+       },
+       "Secondary Road": {
+        "unit": "km",
+        "total": 14.8,
+        "affected": 0.1
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2000,
+        "affected": 30
+       }
+      }
+     },
+     "layers": [
+      "EMSR731_AOI01_DEL_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": false,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "PlanetScope",
+       "acquisitionTime": "2024-06-22T08:36:00"
+      }
+     ]
+    },
+    {
+     "id": 887,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2024-06-24T20:00:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR731/AOI01/GRA_PRODUCT/EMSR731_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "86f0c960-e22f-457f-b663-ea244b42e56f",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2024-06-24T17:54:29.517100",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 21,
+        "affected": 21
+       },
+       "Non-residential Buildings": {
+        "unit": "",
+        "total": 13,
+        "affected": 13
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 90.8,
+        "affected": 6.9
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 708.6,
+        "affected": 65.1
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 359.2,
+        "affected": 31.2
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 103.3
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 1200,
+        "affected": 30
+       }
+      }
+     },
+     "layers": [
+      "EMSR731_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR731_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR731_AOI01_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "WorldView-2",
+       "acquisitionTime": "2024-06-24T09:34:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

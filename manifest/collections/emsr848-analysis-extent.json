@@ -1,0 +1,194 @@
+{
+ "collection": "emsr848-analysis-extent",
+ "activation": "EMSR848",
+ "family": "analysis-extent",
+ "path": "flood/2025/emsr848/emsr848-analysis-extent",
+ "rows": 1337,
+ "bbox": [
+  105.526167,
+  11.217019,
+  110.162471,
+  18.480534
+ ],
+ "geometry_types": [
+  "MultiPolygon",
+  "Polygon"
+ ],
+ "columns": [
+  {
+   "name": "activation",
+   "type": "large_string"
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64"
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string"
+  },
+  {
+   "name": "product_type",
+   "type": "large_string"
+  },
+  {
+   "name": "product",
+   "type": "large_string"
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64"
+  },
+  {
+   "name": "product_version",
+   "type": "int64"
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string"
+  },
+  {
+   "name": "source_file",
+   "type": "large_string"
+  },
+  {
+   "name": "emsr_id",
+   "type": "large_string"
+  },
+  {
+   "name": "glide_no",
+   "type": "large_string"
+  },
+  {
+   "name": "area_id",
+   "type": "large_string"
+  },
+  {
+   "name": "locality",
+   "type": "large_string"
+  },
+  {
+   "name": "map_type",
+   "type": "large_string"
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64"
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string"
+  },
+  {
+   "name": "geometry",
+   "type": "binary"
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>"
+  }
+ ],
+ "source_layers": {
+  "notAnalysedA": 1138,
+  "imageFootprintA": 158,
+  "areaOfInterestA": 41
+ },
+ "source_files": [
+  "EMSR848_AOI01_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI01_DEL_MONIT02_v1.zip",
+  "EMSR848_AOI01_DEL_MONIT03_v1.zip",
+  "EMSR848_AOI01_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI02_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI02_DEL_MONIT02_v1.zip",
+  "EMSR848_AOI02_DEL_MONIT03_v1.zip",
+  "EMSR848_AOI02_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI02_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI03_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI03_DEL_MONIT02_v1.zip",
+  "EMSR848_AOI03_DEL_MONIT03_v1.zip",
+  "EMSR848_AOI03_DEL_MONIT04_v1.zip",
+  "EMSR848_AOI03_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI03_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI04_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI04_DEL_MONIT02_v1.zip",
+  "EMSR848_AOI04_DEL_MONIT03_v1.zip",
+  "EMSR848_AOI04_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI05_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI05_REF_PRODUCT_v1.zip",
+  "EMSR848_AOI06_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI06_REF_PRODUCT_v1.zip",
+  "EMSR848_AOI07_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI08_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI09_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI10_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI11_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI12_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI13_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI14_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI15_GRA_PRODUCT_v1.zip",
+  "EMSR848_AOI16_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI16_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI17_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI17_DEL_MONIT02_v1.zip",
+  "EMSR848_AOI17_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI18_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI18_DEL_PRODUCT_v1.zip",
+  "EMSR848_AOI19_DEL_MONIT01_v1.zip",
+  "EMSR848_AOI19_DEL_PRODUCT_v1.zip"
+ ],
+ "profiles": {
+  "source_layer": {
+   "notAnalysedA": 1138,
+   "imageFootprintA": 158,
+   "areaOfInterestA": 41
+  },
+  "product_type": {
+   "DEL": 1022,
+   "GRA": 233,
+   "REF": 82
+  },
+  "obj_type": {
+   "Not Analysed": 1138,
+   "Image Footprint": 90,
+   "Not Analysed - No data": 68,
+   "<null>": 41
+  },
+  "or_src_name": {
+   "GeoEye-1": 951,
+   "Legion": 174,
+   "SPOT-6-7": 93,
+   "<null>": 41,
+   "Sentinel-2": 34,
+   "Sentinel-1": 14,
+   "ICEYE": 13,
+   "COSMO-SkyMed": 5,
+   "COSMO-SkyMed Second Generation": 4,
+   "WorldView-2": 3,
+   "ESRI World Imagery": 2,
+   "TerraSAR-X": 2,
+   "PAZ-1": 1
+  }
+ },
+ "missing_packages": [],
+ "built": "2026-12-26T02:07:51Z"
+}

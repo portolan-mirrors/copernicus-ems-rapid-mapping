@@ -1,0 +1,282 @@
+{
+ "code": "EMSR674",
+ "name": "Wildfire in Eastern Peloponnese Region, Greece",
+ "category": "Wildfire",
+ "subCategory": "Forest fire",
+ "reason": "In the afternoon 17 July 2023, a fire broke out near Kallithea village and is still ongoing. Residents of the cities of Kalamaki, Isthmia, Paradissos, Kallithea Pefkia and Irini have been ordered to evacuate. According to the Hellenic Fire Brigade currently 120 firefighters with 43 fire engines, 4 earth crews, 9 Water bomber aircraft, 2 helicopters and municipal water tanks are engaged in response activities for this fire. Staff and assets from the municipalities, regions, armed forces and groups of volunteers have been mobilised. Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation, in order to support the monitoring and assessment of the extent of the wildfire and the damage caused.",
+ "activator": "Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response",
+ "eventTime": "2023-07-17T12:30:00",
+ "activationTime": "2023-07-18T10:25:00",
+ "lastUpdate": "2023-11-28T09:48:02.492927",
+ "closed": true,
+ "sensitive": false,
+ "gdacsId": null,
+ "continent": "Europe",
+ "countries": [
+  "Greece"
+ ],
+ "centroid": "POINT (23.761597 37.971312)",
+ "extent": "POLYGON ((22.998251 37.917528, 22.998251 37.974334, 23.063875 37.974334, 23.063875 37.917528, 22.998251 37.917528))",
+ "reportLink": "https://storymaps.arcgis.com/stories/3725967e9ad446f69b3eb9b11862109b",
+ "charterNumber": null,
+ "charterUrl": null,
+ "stats": null,
+ "aois": [
+  {
+   "number": 1,
+   "name": "Isthmia",
+   "extent": "POLYGON ((23.063875 37.9344, 23.063816 37.918153, 23.050246 37.91785, 23.001306 37.917528, 22.998251 37.974334, 23.04935 37.972524, 23.063875 37.9344))",
+   "products": [
+    {
+     "id": 142,
+     "type": "DEL",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-07-19T22:50:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR674/AOI01/DEL_PRODUCT/EMSR674_AOI01_DEL_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "236453ba-4352-48b5-b63a-81f25f7fde90",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-07-20T01:54:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 465.2,
+        "affected": 9.9
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 182.4,
+        "affected": 133.9
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 43.7,
+        "affected": 6.0
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1070.0,
+        "affected": 267.5
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1435.7,
+        "affected": 733.8
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1151.1
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 16.8,
+        "affected": 6.7
+       }
+      },
+      "Active Flames": {
+       "None": {
+        "unit": "",
+        "total": 3
+       }
+      },
+      "Transportation": {
+       "Cart Track": {
+        "unit": "km",
+        "total": 66.7,
+        "affected": 26.1
+       },
+       "Local Road": {
+        "unit": "km",
+        "total": 143.4,
+        "affected": 20.0
+       },
+       "Long-distance railways": {
+        "unit": "km",
+        "total": 15.4,
+        "affected": 0.5
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2800,
+        "affected": 400
+       }
+      }
+     },
+     "layers": [
+      "EMSR674_AOI01_DEL_PRODUCT_observedEventA_v1_VT",
+      "EMSR674_AOI01_DEL_PRODUCT_observedEventP_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-2",
+       "acquisitionTime": "2023-07-19T09:10:00"
+      }
+     ]
+    },
+    {
+     "id": 145,
+     "type": "FEP",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-07-18T19:35:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR674/AOI01/FEP_PRODUCT/EMSR674_AOI01_FEP_PRODUCT_v2.zip",
+     "version": {
+      "uuid": "4e7a779c-6327-4a36-a804-aefa14535743",
+      "number": 2,
+      "reason": "the omission/commission error in the fire extent has been corrected",
+      "deliveryTime": "2023-07-19T20:24:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": null,
+     "layers": [
+      "EMSR674_AOI01_FEP_PRODUCT_observedEventA_v2_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "HR+",
+       "sensorName": "Sentinel-3",
+       "acquisitionTime": "2023-07-18T08:47:00"
+      }
+     ]
+    },
+    {
+     "id": 148,
+     "type": "DEL",
+     "monitoring": true,
+     "monitoringNumber": 1,
+     "feasible": false,
+     "mapsCount": 1,
+     "expectedDelivery": null,
+     "downloadPath": "",
+     "version": {
+      "uuid": "b7ae3386-b62f-4b61-86a5-ca702ff19b27",
+      "number": 1,
+      "reason": "Grading map is produced because of the absence of active fires in AOI01.",
+      "deliveryTime": "2023-07-20T11:12:00",
+      "lastUpdateTime": null,
+      "statusCode": "N"
+     },
+     "stats": null,
+     "layers": [],
+     "images": []
+    },
+    {
+     "id": 153,
+     "type": "GRA",
+     "monitoring": false,
+     "monitoringNumber": 0,
+     "feasible": true,
+     "mapsCount": 1,
+     "expectedDelivery": "2023-07-20T22:07:00",
+     "downloadPath": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR674/AOI01/GRA_PRODUCT/EMSR674_AOI01_GRA_PRODUCT_v1.zip",
+     "version": {
+      "uuid": "40e46332-6e31-4942-95c4-1751f410f139",
+      "number": 1,
+      "reason": "",
+      "deliveryTime": "2023-07-20T23:15:00",
+      "lastUpdateTime": null,
+      "statusCode": "F"
+     },
+     "stats": {
+      "Built-up": {
+       "Residential Buildings": {
+        "unit": "",
+        "total": 156,
+        "affected": 156
+       },
+       "Non-residential farm buildings": {
+        "unit": "",
+        "total": 1,
+        "affected": 1
+       }
+      },
+      "Land use": {
+       "Other": {
+        "unit": "ha",
+        "total": 465.2,
+        "affected": 24.4
+       },
+       "Forests ": {
+        "unit": "ha",
+        "total": 182.4,
+        "affected": 134.3
+       },
+       "Permanent crops ": {
+        "unit": "ha",
+        "total": 43.7,
+        "affected": 6.3
+       },
+       "Heterogeneous agricultural areas ": {
+        "unit": "ha",
+        "total": 1070.0,
+        "affected": 292.3
+       },
+       "Shrub and/or herbaceous vegetation association": {
+        "unit": "ha",
+        "total": 1435.7,
+        "affected": 738.9
+       }
+      },
+      "Burnt area": {
+       "None": {
+        "unit": "ha",
+        "total": 1196.2
+       }
+      },
+      "Facilities": {
+       "Long-distance pipelines, communication and electricity lines": {
+        "unit": "km",
+        "total": 19.0,
+        "affected": 6.8
+       }
+      },
+      "Estimated population": {
+       "None": {
+        "unit": "",
+        "total": 2800,
+        "affected": 500
+       }
+      }
+     },
+     "layers": [
+      "EMSR674_AOI01_GRA_PRODUCT_builtUpP_v1_VT",
+      "EMSR674_AOI01_GRA_PRODUCT_facilitiesL_v1_VT",
+      "EMSR674_AOI01_GRA_PRODUCT_naturalLandUseA_v1_VT",
+      "EMSR674_AOI01_GRA_PRODUCT_observedEventA_v1_VT"
+     ],
+     "images": [
+      {
+       "new": true,
+       "sensorType": "optical",
+       "resolutionClass": "VHR2",
+       "sensorName": "Pleiades",
+       "acquisitionTime": "2023-07-20T09:35:00"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
