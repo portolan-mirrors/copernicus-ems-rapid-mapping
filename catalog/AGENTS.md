@@ -60,8 +60,10 @@ can run. Counts are given as queries, because the daily sync changes them.
   `waterExtentA`, `maximumWaterExtentA` and `groundMovementA`: there
   `source_layer` says what the row is.
 - **Observed, modelled and maximum extents.** Flood delineations from EMSR720
-  on can have `maximumFloodExtentA` rows (notation `Maximum flood extent`, in
-  some packages the bare code `507`), and from EMSR843 on `modelledEventA`
+  on can have `maximumFloodExtentA` rows (usually notation
+  `Maximum flood extent`, in some packages the bare code `507`, and in
+  EMSR866 `Flooded area`: `source_layer` is the reliable way to find them),
+  and from EMSR843 on `modelledEventA`
   rows with the notation `Flooded area`. Both carry the flood `event_type`
   beside the observed `observedEventA` rows, and are derived, not observed.
   A total of observed area must use `source_layer = 'observedEventA'`.
@@ -84,14 +86,16 @@ WHERE source_layer IN ('floodDepthA', 'waterDepthA', 'waterExtentA', 'maximumWat
 GROUP BY ALL;
 -->
 
-<!-- claim: modelled and maximum extents carry the flood event_type and start at EMSR843 and EMSR720.
-SELECT source_layer, min(activation) AS first
-FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
-WHERE source_layer IN ('modelledEventA', 'maximumFloodExtentA')
-GROUP BY ALL
-HAVING (source_layer = 'modelledEventA' AND min(activation) <> 'EMSR843')
-    OR (source_layer = 'maximumFloodExtentA' AND min(activation) <> 'EMSR720')
-    OR count(*) FILTER (WHERE event_type IN ('5-Flood', '5')) = 0;
+<!-- claim: modelled and maximum extents all carry the flood event_type and start at EMSR843 and EMSR720.
+SELECT l.layer, f.first, f.other
+FROM (VALUES ('modelledEventA', 843), ('maximumFloodExtentA', 720)) AS l(layer, start)
+LEFT JOIN (
+  SELECT source_layer, min(CAST(substr(activation, 5) AS INTEGER)) AS first,
+         count(*) FILTER (WHERE event_type IS NULL OR event_type NOT IN ('5-Flood', '5')) AS other
+  FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+  WHERE source_layer IN ('modelledEventA', 'maximumFloodExtentA')
+  GROUP BY ALL) AS f ON f.source_layer = l.layer
+WHERE f.first IS DISTINCT FROM l.start OR f.other > 0;
 -->
 - **Damage is an estimate.** The manual: "damage information provided by the
   Copernicus EMS service should be intended as a proxy and near-real time
