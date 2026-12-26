@@ -132,10 +132,6 @@
    "type": "large_string"
   },
   {
-   "name": "Area_km2",
-   "type": "large_string"
-  },
-  {
    "name": "area",
    "type": "double"
   },
@@ -185,5 +181,5 @@
  },
  "first_activation": "2023-03-24 12:39:00+00:00",
  "last_activation": "2026-12-12 12:58:00+00:00",
- "built": "2026-12-26T02:29:26Z"
+ "built": "2026-12-26T05:06:37Z"
 }

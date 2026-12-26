@@ -151,14 +151,6 @@
    "type": "large_string"
   },
   {
-   "name": "SHAPE_Leng",
-   "type": "double"
-  },
-  {
-   "name": "SHAPE_Area",
-   "type": "double"
-  },
-  {
    "name": "dmg_src_charter_id",
    "type": "large_string"
   },
@@ -343,5 +335,5 @@
  },
  "first_activation": "2023-03-24 12:39:00+00:00",
  "last_activation": "2026-12-12 12:58:00+00:00",
- "built": "2026-12-26T02:32:44Z"
+ "built": "2026-12-26T05:06:14Z"
 }
