@@ -72,7 +72,7 @@
  "pmtiles:center": [
   -78.855555,
   -3.985956,
-  14
+  13
  ],
  "pmtiles:layers": [
   "emsr813-transportation"
@@ -263,7 +263,7 @@
     "visual"
    ],
    "file:size": 57098,
-   "file:checksum": "122080e5793397c28025b20baadac2b4b2b9fbb0ae334a595e767a7f746a2399986b",
+   "file:checksum": "12205a2e83b0203d836860795bdba10f869c82d560b833c61d785c7de831e58fac3e",
    "pmtiles:layers": [
     "emsr813-transportation"
    ]

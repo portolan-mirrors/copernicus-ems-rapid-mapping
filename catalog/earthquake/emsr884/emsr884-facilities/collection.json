@@ -72,7 +72,7 @@
  "pmtiles:center": [
   -66.955668,
   10.600581,
-  12
+  11
  ],
  "pmtiles:layers": [
   "emsr884-facilities"
@@ -272,7 +272,7 @@
     "visual"
    ],
    "file:size": 17735,
-   "file:checksum": "1220bc7cfdd2dd52791abf71d0edde136c85c8ff89452e338ad12177b2fa034bff61",
+   "file:checksum": "1220aac773fc871f4263c8db2afd0d581bb16f7763c9b631fb853c076e77a15ee2b8",
    "pmtiles:layers": [
     "emsr884-facilities"
    ]

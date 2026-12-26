@@ -72,7 +72,7 @@
  "pmtiles:center": [
   -80.377143,
   -0.586702,
-  13
+  12
  ],
  "pmtiles:layers": [
   "emsr939-observed-event"
@@ -222,7 +222,7 @@
     "visual"
    ],
    "file:size": 644988,
-   "file:checksum": "1220fc9b6d63e48b3d3049c5904c805d687a2bb796ac36a820c3fe745aafb8f1bd32",
+   "file:checksum": "1220996c09f63a9ba5be48b22defaca5bfbc48ce25a66e2b9b5098bee970992dc4fa",
    "pmtiles:layers": [
     "emsr939-observed-event"
    ]

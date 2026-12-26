@@ -71,8 +71,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   11.037524,
-  43.907957,
-  13
+  43.907976,
+  12
  ],
  "pmtiles:layers": [
   "emsr705-transportation"
@@ -263,7 +263,7 @@
     "visual"
    ],
    "file:size": 75897,
-   "file:checksum": "122002e4f64dc4e20a61685e92d9befbcc58d2da35fd507c6b3a1b774f272b409fdd",
+   "file:checksum": "12205780698c46a02f2a565cc814f81c1c8ee45ddcf97aefb66c1e92430df12b2f69",
    "pmtiles:layers": [
     "emsr705-transportation"
    ]

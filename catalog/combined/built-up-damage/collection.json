@@ -69,8 +69,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   34.364822,
-  9.470726,
-  2
+  14.094216,
+  1
  ],
  "pmtiles:layers": [
   "built-up-damage",
@@ -317,7 +317,7 @@
     "visual"
    ],
    "file:size": 22548297,
-   "file:checksum": "122083249470f3dca273c1af47adc824e6f02596b92383488b9a26d27895edbf417e",
+   "file:checksum": "12207c5853b4cb8a65e8399a745f21612f0a2aae7ddc6decd456e95f91c0eb554932",
    "pmtiles:layers": [
     "built-up-damage",
     "built-up-damage-points"

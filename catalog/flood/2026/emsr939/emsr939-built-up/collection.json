@@ -72,7 +72,7 @@
  "pmtiles:center": [
   -80.376179,
   -0.586519,
-  14
+  13
  ],
  "pmtiles:layers": [
   "emsr939-built-up"
@@ -272,7 +272,7 @@
     "visual"
    ],
    "file:size": 27574,
-   "file:checksum": "1220fd848c4e41e3f7a1466b1d07de67781e38f6bdbd0ec6b05fe04127e89f121757",
+   "file:checksum": "1220af77be2a49da22092fff092a71adf622a633cbde511fcf4888a95872ac44e4fc",
    "pmtiles:layers": [
     "emsr939-built-up"
    ]

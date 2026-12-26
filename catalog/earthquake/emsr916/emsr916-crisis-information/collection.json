@@ -71,8 +71,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   -76.170928,
-  5.243106,
-  10
+  5.24326,
+  9
  ],
  "pmtiles:layers": [
   "emsr916-crisis-information"
@@ -262,7 +262,7 @@
     "visual"
    ],
    "file:size": 16538,
-   "file:checksum": "1220d5a46e31e8de102d46b967b136c4c56be353d4103a2cf9f040a9c096b4b9fbef",
+   "file:checksum": "12209348858fb59c5ea9e94d01e7187e17b2e91e4e88303a92a44b6b967e1b9f0b1c",
    "pmtiles:layers": [
     "emsr916-crisis-information"
    ]

@@ -71,8 +71,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   70.720844,
-  34.729855,
-  10
+  34.730369,
+  9
  ],
  "pmtiles:layers": [
   "emsr839-physiography"
@@ -213,7 +213,7 @@
     "visual"
    ],
    "file:size": 3359121,
-   "file:checksum": "1220561a208a1e0df67db43fcbbac69adac1f6ce6327f9067134d23646daa030d5b0",
+   "file:checksum": "12201bc31c1ce3a15b2aa8bfda50d5891af3fa8434ec1ba5f62e9242210ebef3c0b5",
    "pmtiles:layers": [
     "emsr839-physiography"
    ]

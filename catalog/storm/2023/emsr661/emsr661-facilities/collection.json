@@ -71,8 +71,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   93.141149,
-  20.192913,
-  11
+  20.192986,
+  10
  ],
  "pmtiles:layers": [
   "emsr661-facilities"
@@ -263,7 +263,7 @@
     "visual"
    ],
    "file:size": 17159,
-   "file:checksum": "1220701410915ef1121695c39745a35a3b1a7e5ed78d4662aa2d38503024ce352bed",
+   "file:checksum": "12202cc7ab5d68cd5e6567d8984053f6886693489f74f8b5680a95412e9c6950e51d",
    "pmtiles:layers": [
     "emsr661-facilities"
    ]

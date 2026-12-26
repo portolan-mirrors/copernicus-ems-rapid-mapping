@@ -71,8 +71,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   124.882467,
-  5.972873,
-  11
+  5.972887,
+  10
  ],
  "pmtiles:layers": [
   "emsr882-analysis-extent"
@@ -222,7 +222,7 @@
     "visual"
    ],
    "file:size": 52915,
-   "file:checksum": "1220358b965e98425c1afe72fb8c2f2fedee600f768abe00900980b2e98200ddb544",
+   "file:checksum": "1220a59c718f6530d3303b5cf3af75b3de13371cb08d65b164aea96c582521f20a97",
    "pmtiles:layers": [
     "emsr882-analysis-extent"
    ]

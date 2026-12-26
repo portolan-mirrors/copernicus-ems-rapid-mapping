@@ -73,8 +73,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   -76.681417,
-  18.021884,
-  11
+  18.021962,
+  10
  ],
  "pmtiles:layers": [
   "emsr847-natural-land-use"
@@ -255,7 +255,7 @@
     "visual"
    ],
    "file:size": 750115,
-   "file:checksum": "12203db4355ecbd3faad18b8361a94222a0b9ad808ab4241dd16c7d4d1e3dc432d9b",
+   "file:checksum": "12200e89a60c0a04a6827977b4c7b77acaf7d20770f69a5695e936a7a4b715a9f21e",
    "pmtiles:layers": [
     "emsr847-natural-land-use"
    ]

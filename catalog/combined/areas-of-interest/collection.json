@@ -69,8 +69,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   34.367622,
-  15.562537,
-  2
+  27.461977,
+  1
  ],
  "pmtiles:layers": [
   "areas-of-interest",
@@ -271,7 +271,7 @@
     "visual"
    ],
    "file:size": 3721615,
-   "file:checksum": "1220efd1c3af9a97b68e917b4ed9991511961c33a5bd90b72b1a2fd45fc455eb4034",
+   "file:checksum": "1220ea3bbe770db124e8625e1ad177613f9ad6dc58e99f22c62abd088af6efcdddd0",
    "pmtiles:layers": [
     "areas-of-interest",
     "areas-of-interest-points"

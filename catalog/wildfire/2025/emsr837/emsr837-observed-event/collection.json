@@ -71,8 +71,8 @@
  "pmtiles:tile_type": "mvt",
  "pmtiles:center": [
   -6.005594,
-  40.711258,
-  7
+  40.760861,
+  6
  ],
  "pmtiles:layers": [
   "emsr837-observed-event"
@@ -221,7 +221,7 @@
     "visual"
    ],
    "file:size": 79206986,
-   "file:checksum": "122027a8988b1e9eb83f73a45bc019a20fd62b61ff8f092e485c4821b6b98b5deb21",
+   "file:checksum": "12204f75e6d736aae3cc4b267bdb688bc0c0f15b4f894a4507ad6319d18e05ff182a",
    "pmtiles:layers": [
     "emsr837-observed-event"
    ]

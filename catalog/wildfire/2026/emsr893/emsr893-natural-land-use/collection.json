@@ -72,7 +72,7 @@
  "pmtiles:center": [
   16.846462,
   42.944276,
-  14
+  13
  ],
  "pmtiles:layers": [
   "emsr893-natural-land-use"
@@ -267,7 +267,7 @@
     "visual"
    ],
    "file:size": 161062,
-   "file:checksum": "12206082059a838d7a8a3e639bd79b781c773c6150d209eeef921a0e598b88465e69",
+   "file:checksum": "1220dba56a838ca043cf06da10d7f5e6005779f989f0011f4f6bc0810fecb4f2bf2c",
    "pmtiles:layers": [
     "emsr893-natural-land-use"
    ]

@@ -72,7 +72,7 @@
  "pmtiles:center": [
   -79.522527,
   -1.806949,
-  13
+  12
  ],
  "pmtiles:layers": [
   "emsr870-transportation"
@@ -263,7 +263,7 @@
     "visual"
    ],
    "file:size": 196262,
-   "file:checksum": "12209046d42fcabcbefa98f0a229d9f9c9cff87be5b5204f87eda393b3fac748a26c",
+   "file:checksum": "12205864515257aaed0726bb001f9d7f8b168642c6adb66a62a7b2dde46b0a42d279",
    "pmtiles:layers": [
     "emsr870-transportation"
    ]
