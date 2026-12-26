@@ -1,6 +1,6 @@
 # EMSR781 Tropical Cyclone CHIDO in Mozambique: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique): 1,064 features from 7 product package(s), AOI 03 Metuge, 04 Mieze, 05 Mecufi, 06 Chiure, 07 Namapa, 08 Lurio, 09 Odinepa. Rows by `damage_gra`: No visible damage (777), Possibly damaged (97), Not Analysed (90). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique): 1,064 features from 7 product package(s), AOI 03 Metuge, 04 Mieze, 05 Mecufi, 06 Chiure, 07 Namapa, 08 Lurio, 09 Odinepa. Rows by `damage_gra`: No visible damage (777), Possibly damaged (97), Not Analysed (90), and 2 more values (100 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

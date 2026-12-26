@@ -1,6 +1,6 @@
 # EMSR884 Earthquake in Venezuela: transportation
 
-The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela): 46,292 features from 10 product package(s), AOI 02 Caracas, 05 Santa Cruz, 06 Moron, 08 San Felipe, 12 Caraballeda. Rows by `damage_gra`: No visible damage (36,530), Not Analysed (9,758), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela): 46,292 features from 10 product package(s), AOI 02 Caracas, 05 Santa Cruz, 06 Moron, 08 San Felipe, 12 Caraballeda. Rows by `damage_gra`: No visible damage (36,530), Not Analysed (9,758), Damaged (3), and 1 more values (1 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR849 Storm Claudia in Ireland: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR849](https://mapping.emergency.copernicus.eu/activations/EMSR849/), Storm Claudia in Ireland (Storm, Ireland): 53,062 features from 15 product package(s), AOI 01 Athlone, 02 Mountmellick, 03 Durrow, 04 Tipperary. Rows by `source_layer`: floodDepthA (34,502), observedEventA (7,523), modelledEventA (6,379). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR849](https://mapping.emergency.copernicus.eu/activations/EMSR849/), Storm Claudia in Ireland (Storm, Ireland): 53,062 features from 15 product package(s), AOI 01 Athlone, 02 Mountmellick, 03 Durrow, 04 Tipperary. Rows by `source_layer`: floodDepthA (34,502), observedEventA (7,523), modelledEventA (6,379), and 1 more values (4,658 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -17,7 +17,7 @@ The analysis extent (AOI, image footprints, not analysed) layers of Copernicus E
 
 ## Values in this file
 
-Counted when the file was built; the queries below give the current counts.
+Counted when the file was built. To count a column again, run the second query below with its name.
 
 `source_layer`:
 
@@ -61,6 +61,14 @@ SELECT source_layer, aoi_number, aoi_name, product, count(*) AS n
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/emsr810/emsr810-analysis-extent/emsr810-analysis-extent.parquet')
 WHERE "source_layer" = 'notAnalysedA'
 GROUP BY ALL ORDER BY ALL;
+```
+
+The current values of `source_layer` (replace the name to count another column):
+
+```sql
+SELECT "source_layer", count(*) AS n
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/emsr810/emsr810-analysis-extent/emsr810-analysis-extent.parquet')
+GROUP BY ALL ORDER BY n DESC;
 ```
 
 Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR810.

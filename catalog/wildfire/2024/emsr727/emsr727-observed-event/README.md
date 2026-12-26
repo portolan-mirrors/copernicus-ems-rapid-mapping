@@ -1,6 +1,6 @@
 # EMSR727 Wildfires in Guatemala: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala): 14,713 features from 33 product package(s), AOI 01 Chahal, 02 La Quinta, 03 Paso Caballos, 04 El Peru, 05 Sierra del Lacandon, 06 La Union Barrios, 08 Jacaltenango. Rows by `notation`: Burnt area (14,048), Active Flames (456), Previous burnt area (168). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala): 14,713 features from 33 product package(s), AOI 01 Chahal, 02 La Quinta, 03 Paso Caballos, 04 El Peru, 05 Sierra del Lacandon, 06 La Union Barrios, 08 Jacaltenango. Rows by `notation`: Burnt area (14,048), Active Flames (456), Previous burnt area (168), and 1 more values (41 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

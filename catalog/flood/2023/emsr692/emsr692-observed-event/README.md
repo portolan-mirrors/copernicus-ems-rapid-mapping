@@ -1,6 +1,6 @@
 # EMSR692 Flood in Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`waterDepthA`, `observedEventA`, `maximumWaterExtentA`, `waterExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR692](https://mapping.emergency.copernicus.eu/activations/EMSR692/), Flood in Greece (Flood, Greece): 158,449 features from 28 product package(s), AOI 01 Magnesia, 02 Palamas, 03 Larissa, 04 Stefanovikio, 05 Karditsa, 06 Keramidi, 07 Kalamaki. Rows by `source_layer`: waterDepthA (90,599), observedEventA (32,030), maximumWaterExtentA (20,537). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`waterDepthA`, `observedEventA`, `maximumWaterExtentA`, `waterExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR692](https://mapping.emergency.copernicus.eu/activations/EMSR692/), Flood in Greece (Flood, Greece): 158,449 features from 28 product package(s), AOI 01 Magnesia, 02 Palamas, 03 Larissa, 04 Stefanovikio, 05 Karditsa, 06 Keramidi, 07 Kalamaki. Rows by `source_layer`: waterDepthA (90,599), observedEventA (32,030), maximumWaterExtentA (20,537), and 2 more values (15,283 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

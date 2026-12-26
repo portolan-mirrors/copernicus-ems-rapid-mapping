@@ -1,6 +1,6 @@
 # EMSR789 Flood in Ecuador: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador): 533 features from 2 product package(s), AOI 06 Pinas, 11 Olmedo. Rows by `damage_gra`: No visible damage (435), Not Analysed (67), Possibly damaged (15). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador): 533 features from 2 product package(s), AOI 06 Pinas, 11 Olmedo. Rows by `damage_gra`: No visible damage (435), Not Analysed (67), Possibly damaged (15), and 2 more values (16 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR690 Wildfire in North Attica, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventP`, `observedEventL`, `observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR690](https://mapping.emergency.copernicus.eu/activations/EMSR690/), Wildfire in North Attica, Greece (Wildfire, Greece): 154 features from 4 product package(s), AOI 01 Parnitha Mountain. Rows by `notation`: Active Flames (89), Fire Fronts (32), Burnt area (27). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventP`, `observedEventL`, `observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR690](https://mapping.emergency.copernicus.eu/activations/EMSR690/), Wildfire in North Attica, Greece (Wildfire, Greece): 154 features from 4 product package(s), AOI 01 Parnitha Mountain. Rows by `notation`: Active Flames (89), Fire Fronts (32), Burnt area (27), and 1 more values (6 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

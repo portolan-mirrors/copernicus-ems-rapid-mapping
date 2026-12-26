@@ -1,6 +1,6 @@
 # EMSR939 Flood in Manabi, Ecuador: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador): 2,034 features from 2 product package(s), AOI 01 San Vicente. Rows by `damage_gra`: No visible damage (939), Not Analysed (703), Destroyed (258). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador): 2,034 features from 2 product package(s), AOI 01 San Vicente. Rows by `damage_gra`: No visible damage (939), Not Analysed (703), Destroyed (258), and 2 more values (134 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

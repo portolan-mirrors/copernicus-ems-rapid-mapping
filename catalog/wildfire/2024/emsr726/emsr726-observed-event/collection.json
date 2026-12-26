@@ -9,7 +9,7 @@
  ],
  "id": "emsr726-observed-event",
  "title": "EMSR726 Forest Fires in Toledo District, Belize: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR726](https://mapping.emergency.copernicus.eu/activations/EMSR726/), Forest Fires in Toledo District, Belize (Wildfire, Belize): 1,305 features from 10 product package(s), AOI 01 Douglas da Silva, 02 San Pedro Columbia, 03 Monkey River Town, 04 Otoxha. Rows by `notation`: Burnt area (1,215), Active Flames (53), Previous burnt area (28). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR726](https://mapping.emergency.copernicus.eu/activations/EMSR726/), Forest Fires in Toledo District, Belize (Wildfire, Belize): 1,305 features from 10 product package(s), AOI 01 Douglas da Silva, 02 San Pedro Columbia, 03 Monkey River Town, 04 Otoxha. Rows by `notation`: Burnt area (1,215), Active Flames (53), Previous burnt area (28), and 1 more values (9 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

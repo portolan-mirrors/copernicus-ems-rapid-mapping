@@ -1,6 +1,6 @@
 # EMSR795 Flood in Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy): 6,644 features from 1 product package(s), AOI 02 Sesto Fiorentino. Rows by `damage_gra`: No visible damage (6,626), Possibly damaged (12), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy): 6,644 features from 1 product package(s), AOI 02 Sesto Fiorentino. Rows by `damage_gra`: No visible damage (6,626), Possibly damaged (12), Damaged (5), and 1 more values (1 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

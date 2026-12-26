@@ -1,6 +1,6 @@
 # EMSR813 Flood in Ecuador: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR813](https://mapping.emergency.copernicus.eu/activations/EMSR813/), Flood in Ecuador (Flood, Ecuador): 156 features from 1 product package(s), AOI 01 Cumbaratza. Rows by `damage_gra`: No visible damage (150), Not Analysed (2), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR813](https://mapping.emergency.copernicus.eu/activations/EMSR813/), Flood in Ecuador (Flood, Ecuador): 156 features from 1 product package(s), AOI 01 Cumbaratza. Rows by `damage_gra`: No visible damage (150), Not Analysed (2), Damaged (2), and 2 more values (2 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

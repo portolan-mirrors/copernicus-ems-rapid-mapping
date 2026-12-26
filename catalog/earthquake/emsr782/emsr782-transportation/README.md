@@ -1,6 +1,6 @@
 # EMSR782 Earthquake in Vanuatu: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu): 2,132 features from 3 product package(s), AOI 01 Port Vila, 03 Rentapao, 05 Eton. Rows by `damage_gra`: No visible damage (1,804), Not Analysed (319), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu): 2,132 features from 3 product package(s), AOI 01 Port Vila, 03 Rentapao, 05 Eton. Rows by `damage_gra`: No visible damage (1,804), Not Analysed (319), Damaged (5), and 2 more values (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

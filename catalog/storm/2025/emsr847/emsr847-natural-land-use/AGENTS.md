@@ -17,7 +17,7 @@ The natural land use layers of Copernicus EMS activation EMSR847 (Tropical Cyclo
 
 ## Values in this file
 
-Counted when the file was built; the queries below give the current counts.
+Counted when the file was built. To count a column again, run the second query below with its name.
 
 `source_layer`:
 
@@ -84,6 +84,14 @@ Rows by layer and product (DuckDB):
 SELECT source_layer, product, count(*) AS n
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2025/emsr847/emsr847-natural-land-use/emsr847-natural-land-use.parquet')
 GROUP BY ALL ORDER BY ALL;
+```
+
+The current values of `source_layer` (replace the name to count another column):
+
+```sql
+SELECT "source_layer", count(*) AS n
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2025/emsr847/emsr847-natural-land-use/emsr847-natural-land-use.parquet')
+GROUP BY ALL ORDER BY n DESC;
 ```
 
 Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR847.

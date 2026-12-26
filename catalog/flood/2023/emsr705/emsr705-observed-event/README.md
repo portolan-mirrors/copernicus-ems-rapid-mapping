@@ -1,6 +1,6 @@
 # EMSR705 Flood in Tuscany region, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR705](https://mapping.emergency.copernicus.eu/activations/EMSR705/), Flood in Tuscany region, Italy (Flood, Italy): 7,060 features from 10 product package(s), AOI 01 Prato, 02 Fucecchio, 03 Pontedera, 04 Quarrata, 06 Montemurlo, 08 Orentano. Rows by `notation`: null on 3,471; Not Applicable (2,213), Flooded area (1,223), Flood trace (147). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR705](https://mapping.emergency.copernicus.eu/activations/EMSR705/), Flood in Tuscany region, Italy (Flood, Italy): 7,060 features from 10 product package(s), AOI 01 Prato, 02 Fucecchio, 03 Pontedera, 04 Quarrata, 06 Montemurlo, 08 Orentano. Rows by `notation`: null on 3,471; Not Applicable (2,213), Flooded area (1,223), Flood trace (147), and 1 more values (6 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

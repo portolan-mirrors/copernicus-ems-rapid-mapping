@@ -1,6 +1,6 @@
 # EMSR818 Wildfire in Kythira Island, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR818](https://mapping.emergency.copernicus.eu/activations/EMSR818/), Wildfire in Kythira Island, Greece (Wildfire, Greece): 250 features from 3 product package(s), AOI 01 Kythira. Rows by `notation`: Burnt area (241), Previous burnt area (6), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR818](https://mapping.emergency.copernicus.eu/activations/EMSR818/), Wildfire in Kythira Island, Greece (Wildfire, Greece): 250 features from 3 product package(s), AOI 01 Kythira. Rows by `notation`: Burnt area (241), Previous burnt area (6), Active Flames (2), and 1 more values (1 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

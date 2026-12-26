@@ -1,6 +1,6 @@
 # EMSR927 Flood in Nepal: transportation
 
-The transportation layers (`transportationL`, `transportationP`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR927](https://mapping.emergency.copernicus.eu/activations/EMSR927/), Flood in Nepal (Flood, Nepal): 2,495 features from 6 product package(s), AOI 01 Syapru Besi, 02 Timure, 03 Bidur, 05 Phosretar. Rows by `damage_gra`: No visible damage (1,217), Destroyed (819), Possibly damaged (267). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationP`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR927](https://mapping.emergency.copernicus.eu/activations/EMSR927/), Flood in Nepal (Flood, Nepal): 2,495 features from 6 product package(s), AOI 01 Syapru Besi, 02 Timure, 03 Bidur, 05 Phosretar. Rows by `damage_gra`: No visible damage (1,217), Destroyed (819), Possibly damaged (267), and 2 more values (192 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

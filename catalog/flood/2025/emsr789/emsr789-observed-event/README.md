@@ -1,6 +1,6 @@
 # EMSR789 Flood in Ecuador: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador): 9,405 features from 16 product package(s), AOI 01 Tosagua, 02 Portoviejo, 05 Poza Honda dam, 06 Pinas, 11 Olmedo. Rows by `notation`: null on 3,223; Maximum flood extent (3,198), Flooded area (2,565), Not Applicable (340). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador): 9,405 features from 16 product package(s), AOI 01 Tosagua, 02 Portoviejo, 05 Poza Honda dam, 06 Pinas, 11 Olmedo. Rows by `notation`: null on 3,223; Maximum flood extent (3,198), Flooded area (2,565), Not Applicable (340), and 1 more values (79 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

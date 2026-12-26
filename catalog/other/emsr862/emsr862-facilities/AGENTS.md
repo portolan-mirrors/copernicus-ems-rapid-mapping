@@ -17,7 +17,7 @@ The facilities layers of Copernicus EMS activation EMSR862 (Olympic Winter Games
 
 ## Values in this file
 
-Counted when the file was built; the queries below give the current counts.
+Counted when the file was built. To count a column again, run the second query below with its name.
 
 `source_layer`:
 
@@ -79,6 +79,14 @@ Rows by layer and product (DuckDB):
 SELECT source_layer, product, count(*) AS n
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/other/emsr862/emsr862-facilities/emsr862-facilities.parquet')
 GROUP BY ALL ORDER BY ALL;
+```
+
+The current values of `source_layer` (replace the name to count another column):
+
+```sql
+SELECT "source_layer", count(*) AS n
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/other/emsr862/emsr862-facilities/emsr862-facilities.parquet')
+GROUP BY ALL ORDER BY n DESC;
 ```
 
 Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR862.

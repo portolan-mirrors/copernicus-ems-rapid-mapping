@@ -9,7 +9,7 @@
  ],
  "id": "emsr698-observed-event",
  "title": "EMSR698 Flood in Scotland, United Kingdom: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR698](https://mapping.emergency.copernicus.eu/activations/EMSR698/), Flood in Scotland, United Kingdom (Flood, United Kingdom): 33,426 features from 5 product package(s), AOI 01 River Spey, 02 River Tay, 03 Kelvin-Teith. Rows by `source_layer`: waterDepthA (30,898), waterExtentA (1,251), observedEventA (648). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR698](https://mapping.emergency.copernicus.eu/activations/EMSR698/), Flood in Scotland, United Kingdom (Flood, United Kingdom): 33,426 features from 5 product package(s), AOI 01 River Spey, 02 River Tay, 03 Kelvin-Teith. Rows by `source_layer`: waterDepthA (30,898), waterExtentA (1,251), observedEventA (648), and 1 more values (629 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

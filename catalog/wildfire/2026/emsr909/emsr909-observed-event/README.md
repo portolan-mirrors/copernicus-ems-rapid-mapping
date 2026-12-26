@@ -1,6 +1,6 @@
 # EMSR909 Wildfires in Viotia, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece): 3,026 features from 7 product package(s), AOI 01 Vilia. Rows by `notation`: Burnt area (2,912), Active Flames (80), Fire Fronts (28). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece): 3,026 features from 7 product package(s), AOI 01 Vilia. Rows by `notation`: Burnt area (2,912), Active Flames (80), Fire Fronts (28), and 1 more values (6 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

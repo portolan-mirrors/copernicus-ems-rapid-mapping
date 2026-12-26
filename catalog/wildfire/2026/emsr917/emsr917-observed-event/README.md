@@ -1,6 +1,6 @@
 # EMSR917 Wildfire in Lura National Park, Albania: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR917](https://mapping.emergency.copernicus.eu/activations/EMSR917/), Wildfire in Lura National Park, Albania (Wildfire, Albania): 989 features from 9 product package(s), AOI 01 Lura National Park, 02 Kruje. Rows by `notation`: Burnt area (841), Previous burnt area (90), Active Flames (56). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR917](https://mapping.emergency.copernicus.eu/activations/EMSR917/), Wildfire in Lura National Park, Albania (Wildfire, Albania): 989 features from 9 product package(s), AOI 01 Lura National Park, 02 Kruje. Rows by `notation`: Burnt area (841), Previous burnt area (90), Active Flames (56), and 1 more values (2 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

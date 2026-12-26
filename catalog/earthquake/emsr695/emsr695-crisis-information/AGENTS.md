@@ -17,7 +17,7 @@ The ancillary crisis information layers of Copernicus EMS activation EMSR695 (Ea
 
 ## Values in this file
 
-Counted when the file was built; the queries below give the current counts.
+Counted when the file was built. To count a column again, run the second query below with its name.
 
 `source_layer`:
 
@@ -83,6 +83,14 @@ SELECT source_layer, aoi_number, aoi_name, product, count(*) AS n
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr695/emsr695-crisis-information/emsr695-crisis-information.parquet')
 WHERE "obj_desc" = 'Temporary camp'
 GROUP BY ALL ORDER BY ALL;
+```
+
+The current values of `obj_desc` (replace the name to count another column):
+
+```sql
+SELECT "obj_desc", count(*) AS n
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr695/emsr695-crisis-information/emsr695-crisis-information.parquet')
+GROUP BY ALL ORDER BY n DESC;
 ```
 
 Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR695.

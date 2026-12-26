@@ -17,7 +17,7 @@ The observed event (hazard extent) layers of Copernicus EMS activation EMSR678 (
 
 ## Values in this file
 
-Counted when the file was built; the queries below give the current counts.
+Counted when the file was built. To count a column again, run the second query below with its name.
 
 `source_layer`:
 
@@ -77,6 +77,14 @@ SELECT source_layer, aoi_number, aoi_name, product, count(*) AS n
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr678/emsr678-observed-event/emsr678-observed-event.parquet')
 WHERE "notation" = 'Burnt area'
 GROUP BY ALL ORDER BY ALL;
+```
+
+The current values of `notation` (replace the name to count another column):
+
+```sql
+SELECT "notation", count(*) AS n
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr678/emsr678-observed-event/emsr678-observed-event.parquet')
+GROUP BY ALL ORDER BY n DESC;
 ```
 
 Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR678.

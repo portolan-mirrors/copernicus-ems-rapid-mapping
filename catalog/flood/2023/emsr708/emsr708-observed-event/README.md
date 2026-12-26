@@ -1,6 +1,6 @@
 # EMSR708 Flood in Belgium: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`waterDepthA`, `maximumWaterExtentA`, `waterExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR708](https://mapping.emergency.copernicus.eu/activations/EMSR708/), Flood in Belgium (Flood, Belgium): 245,170 features from 8 product package(s), AOI 01 Westhoek, 02 Kachtem, 03 Moorsele Wevelgem. Rows by `source_layer`: waterDepthA (236,373), maximumWaterExtentA (3,776), waterExtentA (3,615). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`waterDepthA`, `maximumWaterExtentA`, `waterExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR708](https://mapping.emergency.copernicus.eu/activations/EMSR708/), Flood in Belgium (Flood, Belgium): 245,170 features from 8 product package(s), AOI 01 Westhoek, 02 Kachtem, 03 Moorsele Wevelgem. Rows by `source_layer`: waterDepthA (236,373), maximumWaterExtentA (3,776), waterExtentA (3,615), and 1 more values (1,406 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

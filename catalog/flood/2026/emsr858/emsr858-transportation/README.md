@@ -1,6 +1,6 @@
 # EMSR858 Flood in  Southern Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR858](https://mapping.emergency.copernicus.eu/activations/EMSR858/), Flood in  Southern Italy (Flood, Italy): 5,483 features from 4 product package(s), AOI 08 Muravera, 10 Orosei, 12 Capo Comino, 14 Capoterra. Rows by `damage_gra`: No visible damage (4,946), Not Analysed (456), Possibly damaged (54). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR858](https://mapping.emergency.copernicus.eu/activations/EMSR858/), Flood in  Southern Italy (Flood, Italy): 5,483 features from 4 product package(s), AOI 08 Muravera, 10 Orosei, 12 Capo Comino, 14 Capoterra. Rows by `damage_gra`: No visible damage (4,946), Not Analysed (456), Possibly damaged (54), and 2 more values (27 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

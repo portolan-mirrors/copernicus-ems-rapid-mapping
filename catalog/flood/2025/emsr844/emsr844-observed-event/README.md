@@ -1,6 +1,6 @@
 # EMSR844 Flood in Viet Nam: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR844](https://mapping.emergency.copernicus.eu/activations/EMSR844/), Flood in Viet Nam (Flood, Viet Nam): 8,988 features from 3 product package(s), AOI 01 Quang Chau. Rows by `source_layer`: floodDepthA (6,797), modelledEventA (1,091), maximumFloodExtentA (590). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR844](https://mapping.emergency.copernicus.eu/activations/EMSR844/), Flood in Viet Nam (Flood, Viet Nam): 8,988 features from 3 product package(s), AOI 01 Quang Chau. Rows by `source_layer`: floodDepthA (6,797), modelledEventA (1,091), maximumFloodExtentA (590), and 1 more values (510 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

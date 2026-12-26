@@ -1,6 +1,6 @@
 # EMSR796 Flood In Ecuador: transportation
 
-The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR796](https://mapping.emergency.copernicus.eu/activations/EMSR796/), Flood In Ecuador (Flood, Ecuador): 3,803 features from 13 product package(s), AOI 01 Celica, 02 Portovelo, 03 San Roque, 04 Chaguarpamba, 05 Balsas, 07 Olmedo. Rows by `damage_gra`: No visible damage (2,628), Not Analysed (515), Possibly damaged (419). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR796](https://mapping.emergency.copernicus.eu/activations/EMSR796/), Flood In Ecuador (Flood, Ecuador): 3,803 features from 13 product package(s), AOI 01 Celica, 02 Portovelo, 03 San Roque, 04 Chaguarpamba, 05 Balsas, 07 Olmedo. Rows by `damage_gra`: No visible damage (2,628), Not Analysed (515), Possibly damaged (419), and 2 more values (241 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

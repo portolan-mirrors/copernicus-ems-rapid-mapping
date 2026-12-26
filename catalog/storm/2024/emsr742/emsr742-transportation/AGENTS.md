@@ -14,7 +14,7 @@ The transportation layers of Copernicus EMS activation EMSR742 (Storm in Latvia)
 
 ## Values in this file
 
-Counted when the file was built; the queries below give the current counts.
+Counted when the file was built. To count a column again, run the second query below with its name.
 
 `source_layer`:
 
@@ -82,6 +82,14 @@ SELECT source_layer, aoi_number, aoi_name, product, count(*) AS n
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/emsr742/emsr742-transportation/emsr742-transportation.parquet')
 WHERE "damage_gra" = 'Possibly damaged'
 GROUP BY ALL ORDER BY ALL;
+```
+
+The current values of `damage_gra` (replace the name to count another column):
+
+```sql
+SELECT "damage_gra", count(*) AS n
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/emsr742/emsr742-transportation/emsr742-transportation.parquet')
+GROUP BY ALL ORDER BY n DESC;
 ```
 
 Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR742.
