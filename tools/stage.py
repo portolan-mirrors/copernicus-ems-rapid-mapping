@@ -112,6 +112,33 @@ def restore_shx(zpath: Path, stem: str, names: list[str]) -> str:
     return str(shp)
 
 
+# Measures that some packages store as text: `area` with a decimal comma
+# ("3159,401432" in EMSR717 AOI02 FEP, "2774,826851" in the
+# maximumWaterExtentA layers of 2023), `elev` as "300" (EMSR751). The
+# manual defines both as numbers (hectares, metres).
+NUMERIC_TEXT = ("area", "elev")
+
+
+def decimal_comma(g, where: str):
+    """Read a decimal-comma text measure as a number; the digits are unchanged.
+
+    Fails when a non-null value is not a number in either notation, so a
+    real text column is never silently nulled.
+    """
+    import pandas as pd
+    from pandas.api import types as pt
+    for c in NUMERIC_TEXT:
+        if c not in g.columns or pt.is_numeric_dtype(g[c]):
+            continue
+        text = g[c].astype("string").str.strip()
+        num = pd.to_numeric(text.str.replace(",", ".", regex=False), errors="coerce")
+        bad = text.notna() & (text != "") & num.isna()
+        if bad.any():
+            raise RuntimeError(f"{where}: {c} holds non-numeric text, e.g. {text[bad].iloc[0]!r}")
+        g[c] = num.astype("float64")
+    return g
+
+
 def to_wgs84(g, where: str):
     """Keep EPSG:4326; accept a WGS 84 geographic CRS written without its code."""
     crs = g.crs
@@ -152,6 +179,7 @@ def read_package(zpath: Path, aoi: dict, prod: dict, code: str):
         if n == 0:
             continue
         g = to_wgs84(g, f"{zpath.name}:{name}")
+        g = decimal_comma(g, f"{zpath.name}:{name}")
         if g.geometry.name != "geometry":
             g = g.rename_geometry("geometry")
         # Rows of a layer with a source id gain that source's description.
@@ -343,6 +371,25 @@ def run(code: str, work: Path, out: Path):
         return code, [], traceback.format_exc()
 
 
+def replace_records(code: str, records: list[dict], out: Path,
+                    collections: Path | None = None) -> None:
+    """Write an activation's new collection records over its old ones.
+
+    A family no longer produced loses its record and its local files under
+    OUT, so a full upload does not send them (the bucket keeps its copy).
+    """
+    collections = collections or layout.COLLECTIONS
+    new = {r["path"] for r in records}
+    for old in collections.glob(f"{code.lower()}-*.json"):
+        gone = json.loads(old.read_text())["path"]
+        if gone not in new and (out / gone).is_dir():
+            shutil.rmtree(out / gone)
+        old.unlink()
+    for r in records:
+        (collections / f"{r['collection']}.json").write_text(
+            json.dumps(r, indent=1, ensure_ascii=False) + "\n")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True, type=Path)
@@ -361,17 +408,7 @@ def main() -> int:
                 print(f"FAIL {code}\n{err}", flush=True)
                 failed.append(code)
                 continue
-            new = {r["path"] for r in records}
-            for old in layout.COLLECTIONS.glob(f"{code.lower()}-*.json"):
-                gone = json.loads(old.read_text())["path"]
-                if gone not in new and (args.out / gone).is_dir():
-                    # A family no longer produced: drop its local files so a
-                    # full upload does not send them (the bucket keeps its copy).
-                    shutil.rmtree(args.out / gone)
-                old.unlink()
-            for r in records:
-                (layout.COLLECTIONS / f"{r['collection']}.json").write_text(
-                    json.dumps(r, indent=1, ensure_ascii=False) + "\n")
+            replace_records(code, records, args.out)
             print(f"{code}: {len(records)} collections, {sum(r['rows'] for r in records)} rows",
                   flush=True)
     print(json.dumps({"failed": failed}))

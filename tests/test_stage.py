@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Unit tests of tools/stage.py merge(): column types across product packages.
+"""Unit tests of tools/stage.py: merge() column types across product packages,
+a shapefile without .shx, replace_records() and decimal_comma().
 
 pyogrio reads an integer column with a null as float64, so one package can
 give `dmg_src_id` as int64 and the next as float64. The merge must keep the
@@ -93,6 +94,44 @@ with tempfile.TemporaryDirectory() as tmp:
     check(pyogrio.get_gdal_config_option("SHAPE_RESTORE_SHX") is None,
           "SHAPE_RESTORE_SHX is unset afterwards")
 
+# replace_records: a dropped family loses its record and local files only.
+import json  # noqa: E402
+
+from stage import decimal_comma, replace_records  # noqa: E402
+
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = Path(tmp)
+    coll, out = tmp / "collections", tmp / "publish"
+    coll.mkdir()
+    recs = {"emsr999-built-up": "flood/2024/emsr999/emsr999-built-up",
+            "emsr999-transportation": "flood/2024/emsr999/emsr999-transportation",
+            "emsr998-built-up": "flood/2024/emsr998/emsr998-built-up"}
+    for cid, path in recs.items():
+        (coll / f"{cid}.json").write_text(json.dumps({"collection": cid, "path": path}))
+        (out / path).mkdir(parents=True)
+        (out / path / f"{cid}.pmtiles").write_bytes(b"x")
+    replace_records("EMSR999", [{"collection": "emsr999-built-up", "path": recs["emsr999-built-up"]}],
+                    out, coll)
+    check(not (out / recs["emsr999-transportation"]).exists()
+          and not (coll / "emsr999-transportation.json").exists(),
+          "a dropped family loses its record and its local directory")
+    check((out / recs["emsr999-built-up"] / "emsr999-built-up.pmtiles").exists()
+          and (coll / "emsr999-built-up.json").exists(),
+          "a kept family keeps its record and its other files")
+    check((out / recs["emsr998-built-up"]).exists() and (coll / "emsr998-built-up.json").exists(),
+          "another activation is untouched")
+
+# decimal_comma: text measures become numbers, real text fails.
+g = decimal_comma(pd.DataFrame({"area": ["3159,401432", "12.5", None], "elev": ["300", "200", ""]}), "t")
+check(g["area"].tolist()[:2] == [3159.401432, 12.5] and pd.isna(g["area"].iloc[2]),
+      "decimal-comma area text reads as numbers")
+check(g["elev"].tolist()[:2] == [300.0, 200.0], "elev text reads as numbers")
+try:
+    decimal_comma(pd.DataFrame({"area": ["Not Applicable"]}), "t")
+    check(False, "non-numeric area text fails")
+except RuntimeError:
+    check(True, "non-numeric area text fails")
+
 if failures:
     raise SystemExit(1)
-print("merge type tests passed")
+print("stage tests passed")

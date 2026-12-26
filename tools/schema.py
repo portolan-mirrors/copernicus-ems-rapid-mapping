@@ -50,7 +50,8 @@ COLUMNS = {
     "or_src_id": ("\"foreign key (FK) whose values uniquely relate to the values of the primary key "
                   "(src_id) of the SOURCE table. It indicates the data source used to extract the "
                   "reference (pre-event) spatial information\" (manual 4.2.3)."),
-    "area": "\"Area Affected by the Event\", \"area expressed in hectare\" (manual 4.3.1).",
+    "area": ("\"Area Affected by the Event\", \"area expressed in hectare\" (manual 4.3.1). A few "
+             "packages store it as text with a decimal comma; the mirror reads those as numbers."),
     "obj_type": ("Element type (manual section 4): the type of built-up, facility, transport, "
                  "land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in "
                  "image footprint layers `Image Footprint` or a not-analysed reason."),
