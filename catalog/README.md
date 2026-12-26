@@ -73,7 +73,9 @@ The credit lines, from the same page:
   Management Service (© activation_year European Union), [Activation ID] Name
   of the Area of Interest (AOI): Product Type", for example "Copernicus
   Emergency Management Service (© 2025 European Union), [EMSR780] Kaweni
-  (AOI03): Grading Map".
+  (AOI03): Grading Map". The page prints 2025 in this example; EMSR780 was
+  activated on 2024-12-13, so by the page's own rule its year is 2024, as in
+  the line above.
 
 See [Regulation (EU) No 377/2014](https://eur-lex.europa.eu/eli/reg/2014/377/oj)
 and [Delegated Regulation (EU) No 1159/2013](https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj).
