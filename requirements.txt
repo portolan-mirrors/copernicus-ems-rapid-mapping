@@ -1,0 +1,8 @@
+boto3
+duckdb==2.0.1
+geopandas==1.2.1
+pillow==13.0.0
+pyarrow==27.0.0
+pyogrio==0.13.0
+pyyaml
+shapely==2.2.0

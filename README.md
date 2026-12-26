@@ -1,97 +1,115 @@
-# Portolan Catalog Template
+# Copernicus EMS Rapid Mapping products (Portolan mirror)
 
-A starting point for a [Portolan](https://www.portolan-sdi.org/) catalog whose
-metadata lives in git. Click **Use this template**, work through
-[SETUP.md](SETUP.md), and you have a repository whose CI validates every change
-before it publishes.
+This repository builds and maintains a [Portolan](https://www.portolan-sdi.org/)
+mirror of the vector products of the public
+[Copernicus Emergency Management Service (EMS) Rapid Mapping](https://mapping.emergency.copernicus.eu/activations/)
+activations. On request of an authorised user, EMS maps floods, fires,
+earthquakes, storms and other disasters from satellite and aerial imagery:
+the extent of the event, and the damage to buildings, roads and facilities.
 
-**`catalog/` is the published catalog.** Everything in it is published.
-Everything outside it never is. That boundary is the whole publish contract,
-and `tools/publish.py` has no flag or config key that widens it.
+- Published catalog: <https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/catalog.json>
+- Hosting page: <https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping>
+- Data browser: <https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/catalog.json>
+- Request: [portolan-sdi/portolan-data#145](https://github.com/portolan-sdi/portolan-data/issues/145)
+- Contact: nissim@radiant.earth
 
-## Three kinds of file
+The repository holds the STAC metadata, the API manifest and the build
+scripts. The data files are in the bucket only.
 
-| Kind | Where | Example |
-|---|---|---|
-| Tracked and published | inside `catalog/` | STAC JSON, `README.md`, `AGENTS.md`, thumbnails, logos |
-| Tracked, never published | outside `catalog/` | `tools/`, `tests/`, `docs/`, this README, `catalog.publish.yaml` |
-| Neither | gitignored | GeoParquet, COGs, PMTiles, credentials |
+## What is mirrored
 
-The data lives in object storage next to the published metadata. The
-repository references it by URL and never stores it.
+Every activation that the public EMS API lists
+(`public-activations-info`), from EMSR656 (March 2023) on. For each delivered
+product (first estimate, delineation, grading, and their monitoring
+products) the vector layers of its package are converted to GeoParquet.
+Map PDFs, the imagery COGs (third-party satellite imagery) and the summary
+spreadsheets are not mirrored.
+
+Not mirrored, and why:
+
+- **Activations before EMSR656.** The API answers "Authentication
+  credentials were not provided." for them. This mirror does not log in.
+- **Restricted products.** The API marks an activation `sensitive`, and EMS
+  can restrict a product "for security reasons or for the protection of
+  third party rights" (citation guidelines). `tools/fetch.py` skips both and
+  lists them in `manifest/skipped.json`, with every package the backend
+  refused.
 
 ## Layout
 
-| Path | What it is |
-|---|---|
-| `catalog/` | The published tree, synced 1:1 to object storage |
-| `catalog.publish.yaml` | Where it publishes, and under what public URL |
-| `tools/publish.py` | The sync. Dry run by default |
-| `tools/upload_data.py` | The data upload. Dry run by default |
-| `tests/` | The gates CI runs on every pull request |
-| `docs/conformance.md` | Any validator finding this catalog accepts, and why |
-| `SETUP.md` | The checklist. Delete it when you are done |
-
-## Publish
-
-```bash
-python3 tools/publish.py            # dry run: what would change
-python3 tools/publish.py --confirm  # upload; needs AWS credentials
+```text
+catalog/<category>/[<year>/]<code>/<code>-<family>/
+    collection.json  README.md  AGENTS.md  styles/default.json
+    <code>-<family>.parquet  <code>-<family>.pmtiles  thumbnail.png   (bucket only)
+catalog/combined/{observed-events,built-up-damage,areas-of-interest}/
 ```
 
-It never deletes. Removing a file from `catalog/` does not unpublish it, so
-delete the object yourself if that is what you meant.
+- One subcatalog per activation, under its hazard category. Flood, Wildfire
+  and Storm have a year level (the year of activation).
+- One collection per layer family. A family merges the EMS layers of one
+  kind over every AOI and product of the activation, for example
+  `observedEventA`, `observedEventL` and `observedEventP` in
+  `observed-event`. The `aoi_number`, `product`, `monitoring_number`,
+  `source_layer` and `source_file` columns name the origin of each row.
+- The combined collections hold every activation in one file, with the
+  activation's category, countries, name and times on each row.
 
-## Upload the data
+## The pipeline
 
-The data is too large for git, so it lives outside `catalog/`.
-`tools/upload_data.py` carries it to the same bucket prefix. Set `data_dir` in
-`catalog.publish.yaml` to the directory that holds it.
+| Step | Script | What it does |
+|---|---|---|
+| 1 | `tools/fetch.py` | Lists the activations, reads each one's API record into `manifest/activations/`, downloads the product packages (one request a second) |
+| 2 | `tools/stage.py` | Reads the GeoPackage (or, before late 2023, the shapefiles) of each package, merges each family, writes GeoParquet and `manifest/collections/` |
+| 3 | `tools/combine.py` | Writes the combined collections |
+| 4 | `tools/tile.py` | PMTiles with tippecanoe |
+| 5 | `tools/sld_palette.py` | Reads the EMS colours from the SLD files in the packages |
+| 6 | `tools/make_catalog.py` | Writes the STAC JSON, styles, READMEs and per-collection agent guides |
+| 7 | `tools/thumbnail.py` | 3:2 thumbnails with chiitiler, on the Esri light grey canvas |
+| 8 | `tests/run_all.py` | The gates |
 
-```bash
-python3 tools/upload_data.py            # dry run: what would change
-python3 tools/upload_data.py --confirm  # upload; needs AWS credentials
-```
+See [AGENTS.md](AGENTS.md) for the rebuild commands.
 
-Both scripts share one set of rules. `upload_data.py` imports the sentinel
-guard, the content types, the change detection, and the upload pool from
-`publish.py`. It changes one thing, the directory it walks. Only the suffixes
-in its allow-list upload, so staged scratch files stay out of the bucket.
+## How this mirror stays current
 
-## Test
+`.github/workflows/sync.yml` runs every day at 05:23 UTC with no person or
+agent in the loop:
 
-```bash
-python3 tests/run_all.py
-```
+1. It lists the public activations (three API pages) and compares each
+   activation's `lastUpdate` with its record in `manifest/activations/`.
+   Most days nothing moved and the run stops there.
+2. A new or changed activation is read again. If its set of delivered
+   packages (download path and version id) is the same, only its metadata
+   is regenerated. Otherwise the new packages are downloaded at one request a
+   second, and only that activation's collections are rebuilt.
+3. The GeoParquet that the bucket serves for each rebuilt collection is
+   checked against its `file:checksum` and archived under
+   `<collection>/versions/<date>.parquet` (an `archive` asset, never
+   overwritten). The combined collections are updated by replacing the rows
+   of the rebuilt activations.
+4. The gates run, then archives, data and metadata upload in that order with
+   the portolan-mirrors org OIDC role (no stored secret), and a separate job
+   commits `catalog/` and `manifest/` to `main`.
 
-| Gate | What it checks |
-|---|---|
-| `test_setup.py` | Template placeholders are all edited, or all untouched |
-| `test_links.py` | Every relative link and asset href resolves |
-| `test_publish.py` | Nothing outside `catalog/` can be uploaded |
-| `test_upload_data.py` | Only staged files with an allowed suffix upload |
-| `test_stac_valid.py` | Valid STAC 1.1.0 and declared extensions, via `stac-node-validator` |
-| `test_conformance.py` | Portolan conformance, via `rashid` |
+A failed run opens (or comments on) one "Sync failed" issue. Run the
+workflow by hand with `only` and `force` to rebuild given activations, or
+with `dry_run` to see what is due.
 
-Both validator gates fail when their tools are absent. CI installs both.
-For local runs, install them first (Node.js 22.12.0 or newer is required):
+## License and credit
 
-```bash
-python -m pip install 'rashid>=0.5.2,<0.6.0'
-npm install --global stac-node-validator@2.0.0
-```
+The data: Copernicus EMS citation guidelines, quoted:
 
-## What this template does not decide
+> Under Copernicus and Commission Delegated Regulations [ Regulation (EU) No
+> 377/2014 and Commission Delegated Regulation (EU) No 1159/2013 ] the
+> information produced by the Copernicus Emergency Management Service shall
+> be made available to the public on a full, open and free-of-charge basis.
 
-How a published catalog points back at the repository that maintains it. Three
-encodings are in use across real catalogs and none is standardized, so this
-template ships none of them rather than freezing one in by default. The
-tradeoffs are in
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145)
-and in the
-[git-backed catalogs guidance](https://github.com/portolan-sdi/portolan-spec/blob/main/specs/best-practices/git-backed-catalogs.md).
+Every copy must name the source: "Copernicus Emergency Management Service
+(© European Union, 2012-present_year)", or for one activation, for example,
+"Copernicus Emergency Management Service (© 2025 European Union), EMSR780"
+([citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/)).
+Many reference features (roads, buildings) come from OpenStreetMap, as their
+`or_src_name` column (`Open Street Map`) says. OpenStreetMap data is under the
+[ODbL](https://www.openstreetmap.org/copyright), which asks for the credit
+"© OpenStreetMap contributors".
 
-## License
-
-Apache-2.0, covering the tooling in this repository. The data you catalog
-carries its own license, which belongs in `catalog/README.md`.
+The code in this repository is under the license in [LICENSE](LICENSE).

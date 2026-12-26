@@ -1,0 +1,243 @@
+name: Sync
+
+# Keeps the mirror in step with the public Copernicus EMS Rapid Mapping
+# activations. See "How this mirror stays current" in README.md and the
+# docstring of tools/sync.py.
+#
+# sync:   lists the activations (three API pages) and compares each
+#         `lastUpdate` with manifest/activations/. Most days nothing moved
+#         and the run stops there. A changed activation is read again; if its
+#         product packages changed they are downloaded (one request a
+#         second), rebuilt, the old GeoParquet archived, and archives, data
+#         and metadata are published in that order with the org-wide OIDC
+#         role.
+# commit: a separate job with contents: write and no cloud credentials
+#         commits the regenerated metadata and manifest.
+# report: opens or comments on one issue when a run fails.
+
+on:
+  schedule:
+    # Daily at 05:23 UTC. EMS delivers products within hours to days of an
+    # activation, and an open activation can gain monitoring products for
+    # weeks.
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild the activations in 'only' even if nothing moved"
+        type: boolean
+        default: false
+      only:
+        description: "Comma-separated activation codes to check (default: all)"
+        default: ""
+      dry_run:
+        description: "Report what is due and stop"
+        type: boolean
+        default: false
+
+# One writer at a time: a sync never overlaps a metadata publish. A dry run
+# writes nothing, so it waits in its own group and never cancels a queued
+# publish.
+concurrency:
+  group: ${{ inputs.dry_run && 'sync-dry-run' || 'publish' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: read
+      id-token: write
+      actions: write
+    outputs:
+      changed: ${{ steps.sync.outputs.changed }}
+      sha: ${{ steps.base.outputs.sha }}
+    steps:
+      # The branch tip when the job starts, so a queued sync sees every
+      # commit that landed before it, including an earlier sync's.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: false
+
+      - name: Record the commit this run builds on
+        id: base
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: "24"
+          package-manager-cache: false
+
+      # GitHub disables a schedule after 60 days with no repository activity.
+      # Re-enabling the workflow through the API keeps it alive.
+      - name: Keep the schedule alive
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable sync.yml --repo "${{ github.repository }}"
+
+      - name: Install the tools
+        run: |
+          python -m pip install -r requirements.txt pyflakes 'rashid>=0.5.2,<0.6.0'
+          npm install --global stac-node-validator@2.0.0
+
+      - name: Probe for due activations
+        id: probe
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          python3 tools/sync.py --work "$RUNNER_TEMP/work" --only "$ONLY" --dry-run | tee probe.log
+          if grep -q ' 0 due' probe.log && [ "${{ inputs.force }}" != "true" ]; then
+            echo "due=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install the build tools
+        if: steps.probe.outputs.due == 'true' && inputs.dry_run != true
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q build-essential libsqlite3-dev zlib1g-dev
+          # v2.82.0 has no tag upstream (the newest tag is 2.79.0); pin its commit.
+          git clone -q https://github.com/felt/tippecanoe /tmp/tippecanoe
+          git -C /tmp/tippecanoe checkout -q a888304b19cf1ed144341a8218a9421f47248d4e
+          grep -q '"v2.82.0"' /tmp/tippecanoe/version.hpp
+          make -C /tmp/tippecanoe -j4 tippecanoe && sudo cp /tmp/tippecanoe/tippecanoe /usr/local/bin/
+
+      # The thumbnail renderer. tools/sync.py keeps the previous images when
+      # the server is down or a render fails its gate.
+      - name: Start chiitiler
+        if: steps.probe.outputs.due == 'true' && inputs.dry_run != true
+        continue-on-error: true
+        run: |
+          git clone -q https://github.com/Kanahiro/chiitiler /tmp/chiitiler
+          git -C /tmp/chiitiler checkout -q c584f55
+          cd /tmp/chiitiler && corepack pnpm install --frozen-lockfile
+          CHIITILER_PORT=13654 CHIITILER_PROCESSES=0 CHIITILER_CACHE_METHOD=none \
+            nohup npx tsx src/main.ts > /tmp/chiitiler.log 2>&1 &
+          for i in $(seq 60); do curl -sf localhost:13654/health && break; sleep 2; done
+
+      - name: Rebuild what changed
+        id: sync
+        if: steps.probe.outputs.due == 'true' && inputs.dry_run != true
+        env:
+          FORCE: ${{ inputs.force }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          args=(--work "$RUNNER_TEMP/work" --only "$ONLY")
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          python3 tools/sync.py "${args[@]}"
+
+      - name: Gate the regenerated catalog
+        if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
+        env:
+          CI_LIGHT: "1"
+        run: python3 tests/run_all.py
+
+      # Saved before any upload, so a run that fails part-way still leaves
+      # the metadata it was publishing.
+      - name: Save the metadata for the commit job and for recovery
+        if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: synced-metadata
+          path: |
+            catalog/
+            manifest/
+
+      - name: Refuse to publish from a branch
+        if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "sync publishes only from main, not $GITHUB_REF"; exit 1
+          fi
+
+      # The checked-in config publishes through data.source.coop with the
+      # maintainer's Source Cooperative login. CI writes the same objects
+      # through the bucket behind it, with the org-wide role.
+      - name: Point the publisher at the bucket behind Source Cooperative
+        if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
+        run: |
+          sed -i 's#^write_prefix: .*#write_prefix: s3://us-west-2.opendata.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping#' catalog.publish.yaml
+          sed -i '/^profile:/d' catalog.publish.yaml
+
+      - name: Assume the Source Cooperative write role
+        if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
+        uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a # v4
+        with:
+          role-to-assume: arn:aws:iam::939788573396:role/source-coop-portolan-mirrors
+          role-session-name: ${{ github.event.repository.name }}-${{ github.run_id }}
+          aws-region: us-west-2
+
+      # Archives before the files they preserve are replaced, then the new
+      # data, then the metadata that points at it. --force: a rebuilt file
+      # can keep its size.
+      - name: Upload archives, then data
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          if [ -d "$RUNNER_TEMP/work/stage-archive" ]; then
+            python3 tools/upload_data.py --confirm --force --data-dir "$RUNNER_TEMP/work/stage-archive"
+          fi
+          python3 tools/upload_data.py --confirm --force --data-dir "$RUNNER_TEMP/work/publish"
+
+      - name: Publish the metadata
+        if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
+        run: python3 tools/publish.py --confirm
+
+  commit:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true' || needs.sync.outputs.changed == 'metadata'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ needs.sync.outputs.sha }}
+          fetch-depth: 0
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: synced-metadata
+
+      - name: Commit the synced metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog manifest
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "chore(sync): record the EMS activations as of $(date -u +%F)"
+          # main may have moved during the run. A conflict means someone
+          # edited a generated file by hand: the job fails and the saved
+          # metadata stays on the run page.
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  report:
+    needs: [sync, commit]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open or update the sync failure issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Sync failed"
+          n=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$title\"" --json number,title \
+                --jq "[.[] | select(.title == \"$title\")][0].number // empty")
+          body="The sync run failed: $RUN. A stage guard failure means a package changed shape (a new layer name, a CRS other than EPSG:4326, or a row count that does not add up). See tools/sync.py and tools/stage.py."
+          if [ -n "$n" ]; then gh issue comment "$n" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body"; fi

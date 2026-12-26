@@ -34,6 +34,8 @@ CI_LIGHT = os.environ.get("CI_LIGHT") == "1"
 DATA_SUFFIXES = (
     ".parquet", ".pmtiles", ".tif", ".tiff", ".copc.laz", ".laz", ".gpkg",
     ".zarr", ".geojsonl", ".shp", ".zip",
+    # The 1,000+ collection thumbnails live in the bucket with the data.
+    "/thumbnail.png",
 )
 
 
@@ -76,6 +78,11 @@ for path in documents:
     for link in doc.get("links", []):
         href = link.get("href", "")
         if not href or is_remote(href):
+            continue
+        # A rel:pmtiles link points at the same archive as the PMTiles asset,
+        # which lives in object storage, so CI_LIGHT exempts it the same way.
+        if link.get("rel") == "pmtiles" and is_unpublished_data(href):
+            skipped += 1
             continue
         checked += 1
         if not (path.parent / href).resolve().exists():
