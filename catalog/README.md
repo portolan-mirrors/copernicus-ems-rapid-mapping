@@ -20,7 +20,7 @@ Start with the [agent guide](AGENTS.md), or open the catalog in the
 | [Wildfire activations](wildfire/README.md) | By year of activation |
 | [Storm activations](storm/README.md) | By year of activation |
 | [Earthquake activations](earthquake/README.md) | |
-| [Other categories](catalog.json) | Mass movement, volcanic activity, industrial and transport accidents, other |
+| [Other categories](catalog.json) | Mass movement, volcanic activity, industrial accidents, other |
 
 Each activation is a subcatalog with one collection per layer family
 (observed event, built-up, transportation, facilities, natural land use,
@@ -29,8 +29,13 @@ kind over every area of interest (AOI) and every product of the activation.
 
 ## Coverage
 
-Every activation the public EMS API lists, from EMSR656 (activated
-2023-03-24) on. The API answers "Authentication credentials were not
+The vector packages that could be downloaded for the activations the
+public EMS API lists, from EMSR656 (activated 2023-03-24) on. A few
+delivered packages answered an error and are missing; each activation's
+README names them. The activations with no package
+yet (products not produced, or waiting for data) have no subcatalog; they are
+listed with their product status in
+[without-vector-products.md](without-vector-products.md). The API answers "Authentication credentials were not
 provided." for earlier activations, so they are not here. The repository
 lists every activation and package the API refused in
 [`manifest/skipped.json`](https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/blob/main/manifest/skipped.json).
@@ -59,7 +64,7 @@ The credit lines, from the same page:
   Union, 2012-present_year)".
 - For one activation: "Copernicus Emergency Management Service (©
   activation_year European Union), Activation ID", for example
-  "Copernicus Emergency Management Service (© 2025 European Union), EMSR780".
+  "Copernicus Emergency Management Service (© 2024 European Union), EMSR780".
 
 See [Regulation (EU) No 377/2014](https://eur-lex.europa.eu/eli/reg/2014/377/oj)
 and [Delegated Regulation (EU) No 1159/2013](https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj).
@@ -87,12 +92,14 @@ Report a problem in its [issue tracker](https://github.com/portolan-mirrors/cope
 
 ## Access
 
-The flood delineations of one country and year, without a download (DuckDB):
+The flood delineations of one country and year, one row per AOI and
+observation (monitoring products map the same place again, so do not add
+them up), without a download (DuckDB):
 
 ```sql
 INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
-SELECT activation, activation_name, count(*) AS features,
-       round(sum(area)) AS hectares
+SELECT activation, activation_name, aoi_number, aoi_name, monitoring_number,
+       count(*) AS features, round(sum(area)) AS hectares
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
 WHERE category = 'Flood'
   AND list_contains(countries, 'Spain')
@@ -100,5 +107,5 @@ WHERE category = 'Flood'
   AND product_type = 'DEL'
   AND notation = 'Flooded area'
 GROUP BY ALL
-ORDER BY activation;
+ORDER BY activation, aoi_number, monitoring_number;
 ```

@@ -103,7 +103,7 @@ COMBINED_COLUMNS = {
     "activation_name": "Name of the activation, from the API (`name`).",
     "event_time": "Time of the event, UTC, from the API (`eventTime`).",
     "activation_time": "Time of the activation, UTC, from the API (`activationTime`).",
-    "activation_year": "Year of `activation_time`; the year directory of the activation in this catalog.",
+    "activation_year": "Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog.",
 }
 
 

@@ -6,9 +6,14 @@ can run. Counts are given as queries, because the daily sync changes them.
 
 ## What the catalog holds
 
-- The vector layers of every delivered product of every public EMS Rapid
-  Mapping activation from EMSR656 on. Earlier activations need a login at the
-  EMS API and are not mirrored.
+- The vector layers of the product packages that could be downloaded for
+  the public EMS Rapid Mapping activations from EMSR656 on. Earlier
+  activations need a login at the EMS API and are not mirrored. Activations
+  with no vector package have no subcatalog: see
+  [without-vector-products.md](without-vector-products.md). A few delivered
+  packages answered an error and are missing; they are listed in
+  [`manifest/skipped.json`](https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/blob/main/manifest/skipped.json) and named in the activation's README. A
+  missing activation or product is not proof that EMS made none.
 - One subcatalog per activation, at `<category>/[<year>/]<code>/`, for
   example `flood/2024/emsr773/`. Flood, Wildfire and Storm have the year
   level (the year of `activationTime`).
@@ -41,21 +46,26 @@ can run. Counts are given as queries, because the daily sync changes them.
   DEL = Delineation, GRA = Grading, REF = Reference" (OpenAPI document). A
   few activations also have `GRM` products, which the OpenAPI document does
   not list; their packages hold a ground movement layer (`groundMovementA`).
-- **Coded values keep their codes.** `event_type`, `obj_type` and `info`
-  hold values such as `5-Flood` or `11-Residential Buildings`, as EMS
-  writes them. Match on the whole string.
+- **Coded values keep their codes, and spellings vary.** `event_type`,
+  `obj_type` and `info` hold values such as `5-Flood` or
+  `11-Residential Buildings`, as EMS writes them. Some packages deliver the
+  bare code (`5`) or another spelling or case of the same class
+  (`Flooded Area`, `Flooded area`), and the values are kept as delivered.
+  List the distinct values before you filter (query below). `event_type` is
+  null in the flood depth and water extent layers: filter hazards on
+  `category` or `source_layer`.
 - **Damage is an estimate.** The manual: "damage information provided by the
   Copernicus EMS service should be intended as a proxy and near-real time
   estimation for damage, and not as ground truth data".
 - **`area` is in hectares**, "area expressed in hectare" (manual 4.3.1),
   computed by EMS. A few packages store it as text with a decimal comma
   (`3159,401432`); the mirror reads those as the same number.
-- **Flood depth.** `value` holds the depth class in metres (`0.50 - 1.00`)
-  in `floodDepthA` and `waterDepthA` rows, which overlap the flood extent
+- **Flood depth.** `value` holds the depth class in metres (`0.50 - 1.00`,
+  in some packages `0.50 to 1.00`) in `floodDepthA` and `waterDepthA` rows, which overlap the flood extent
   rows of the same product: filter on `source_layer` before you sum areas.
 - **Some rows have no geometry.** A few packages since 2025 hold features
-  with a null geometry. They are kept, as delivered, at the end of each
-  file, and are not in the tiles. Add `WHERE geometry IS NOT NULL` before a
+  with a null geometry. They are kept, as delivered, and are not in the
+  tiles. Add `WHERE geometry IS NOT NULL` before a
   spatial function.
 - **CRS.** Every geometry is EPSG:4326 as EMS delivered it, not repaired.
   The manual says "Spatial data are projected in WGS84/ UTM Zone"; the
@@ -64,7 +74,9 @@ can run. Counts are given as queries, because the daily sync changes them.
   each row was mapped from (joined from the package's source table on
   `or_src_id` and `dmg_src_id`; 997 means not applicable).
 - **Countries** in the combined collections are a list: use
-  `list_contains(countries, 'Spain')`.
+  `list_contains(countries, 'Spain')`. It lists the countries of the whole
+  activation, not the country of the row: a row of an activation over five
+  countries carries all five.
 - **Credit every use**: "Copernicus Emergency Management Service (©
   European Union, 2012-present_year)", or per activation "Copernicus
   Emergency Management Service (© activation_year European Union),
@@ -79,11 +91,14 @@ INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
 SELECT 1;
 ```
 
-Flood delineations for one country and year, by activation:
+Flood delineations for one country and year, one row per AOI and
+observation (a first product, `monitoring_number` 0, or a monitoring
+product), so that no total adds up two observations of one place. Different
+AOIs can overlap:
 
 ```sql
-SELECT activation, activation_name, count(*) AS features,
-       round(sum(area)) AS hectares
+SELECT activation, activation_name, aoi_number, aoi_name, monitoring_number,
+       count(*) AS features, round(sum(area)) AS hectares
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
 WHERE category = 'Flood'
   AND list_contains(countries, 'Spain')
@@ -91,7 +106,16 @@ WHERE category = 'Flood'
   AND product_type = 'DEL'
   AND notation = 'Flooded area'
 GROUP BY ALL
-ORDER BY activation;
+ORDER BY activation, aoi_number, monitoring_number;
+```
+
+The spellings of a coded column, before you filter on it:
+
+```sql
+SELECT event_type, count(*) AS features
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+GROUP BY ALL
+ORDER BY features DESC;
 ```
 
 Activations per category and year:
@@ -116,12 +140,15 @@ ORDER BY buildings DESC;
 The AOIs that cover a point (here Valencia), with a bbox filter first:
 
 ```sql
-SELECT activation, activation_name, aoi_number, aoi_name
+SELECT DISTINCT activation, activation_name, aoi_number, aoi_name
 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/areas-of-interest/areas-of-interest.parquet')
 WHERE bbox.xmin <= -0.38 AND bbox.xmax >= -0.38 AND bbox.ymin <= 39.47 AND bbox.ymax >= 39.47
   AND ST_Contains(geometry, ST_Point(-0.38, 39.47))
-ORDER BY activation;
+ORDER BY activation, aoi_number;
 ```
+
+The file has one AOI row per product package, so `DISTINCT` lists each AOI
+once.
 
 ## Find one activation's files
 
