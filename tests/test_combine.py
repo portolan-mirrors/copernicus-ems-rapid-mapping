@@ -97,6 +97,20 @@ check(list(fc.columns) == ["activation", "Shape_Area"] and fc["Shape_Area"].toli
 (fd,) = fold_case([a], current=["activation", "SHAPE_Area"])
 check(list(fd.columns) == ["activation", "SHAPE_Area"], "the spelling of the current file wins")
 
+# An incremental rewrite of a file that holds both spellings makes one column.
+with tempfile.TemporaryDirectory() as tmp:
+    dest = Path(tmp) / "c.parquet"
+    write(pd.concat([rows("EMSR1", 2, 0, Shape_Area=[1.0, 2.0]),
+                     rows("EMSR2", 2, 10, SHAPE_Area=[3.0, 4.0]),
+                     rows("EMSR3", 1, 20, Shape_Area=[9.0])], ignore_index=True), dest)
+    new = pd.DataFrame(rows("EMSR3", 1, 30, SHAPE_Area=[5.0]))
+    n = stream_incremental(dest, {"EMSR3"}, fold_case([new], pq.read_schema(dest).names))
+    t = pq.read_table(dest)
+    names = [c for c in t.column_names if c.lower() == "shape_area"]
+    vals = sorted(t["Shape_Area"].to_pylist()) if names == ["Shape_Area"] else None
+    check(n == 5 and names == ["Shape_Area"] and vals == [1.0, 2.0, 3.0, 4.0, 5.0],
+          f"an incremental rewrite folds both spellings of the current file ({names}, {vals})")
+
 if failures:
     raise SystemExit(1)
 print("combine tests passed")

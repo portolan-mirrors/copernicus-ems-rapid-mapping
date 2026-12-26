@@ -210,10 +210,14 @@ def stream_incremental(dest: Path, inc: set[str], frames: list, expect_new: int 
             write(g, new_path)
             sources.append(pq.ParquetFile(new_path))
         # Target schema: the current file's columns in order, then new ones.
-        fields: dict[str, pa.DataType] = {f.name: f.type for f in old_schema}
-        for src in sources[1:]:
+        # Names that differ only by case are one field, spelled as first met
+        # (a file from before fold_case() can hold both spellings).
+        canon: dict[str, str] = {}
+        fields: dict[str, pa.DataType] = {}
+        for src in sources:
             for f in src.schema_arrow:
-                fields[f.name] = _target_type(fields[f.name], f.type) if f.name in fields else f.type
+                c = canon.setdefault(f.name.lower(), f.name)
+                fields[c] = _target_type(fields[c], f.type) if c in fields else f.type
         order = [n for n in fields if n not in ("geometry", "bbox")] + ["geometry", "bbox"]
         schema = pa.schema([pa.field(n, fields[n]) for n in order])
         # GeoParquet metadata: the current file's, with the bbox widened to
@@ -240,12 +244,14 @@ def stream_incremental(dest: Path, inc: set[str], frames: list, expect_new: int 
                         t = t.filter(pc.invert(pc.is_in(t["activation"], value_set=drop)))
                     cols = []
                     for f in schema:
-                        if f.name not in t.column_names:
+                        parts = [t[n] if t[n].type == f.type else pc.cast(t[n], f.type)
+                                 for n in t.column_names if canon[n.lower()] == f.name]
+                        if not parts:
                             cols.append(pa.nulls(len(t), f.type))
-                        elif t[f.name].type != f.type:
-                            cols.append(pc.cast(t[f.name], f.type))
+                        elif len(parts) == 1:
+                            cols.append(parts[0])
                         else:
-                            cols.append(t[f.name])
+                            cols.append(pc.coalesce(*parts))
                     t = pa.Table.from_arrays(cols, schema=schema)
                     rows += len(t)
                     w.write_table(t, row_group_size=100_000)
