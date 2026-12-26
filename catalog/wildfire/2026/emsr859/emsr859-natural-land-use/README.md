@@ -1,6 +1,6 @@
 # EMSR859 Wildfires in the Biobio and Nuble Regions, Chile: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR859](https://mapping.emergency.copernicus.eu/activations/EMSR859/), Wildfires in the Biobio and Nuble Regions, Chile (Wildfire, Chile): 8,771 features from 3 product package(s), AOI 01 San Rosendo, 02 Chiguaihue, 04 Conception. Rows by `damage_gra`: Affected (8,771). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR859](https://mapping.emergency.copernicus.eu/activations/EMSR859/), Wildfires in the Biobio and Nuble Regions, Chile (Wildfire, Chile; event 2026-01-16, activated 2026-01-21): 8,771 features from 3 product package(s), AOI 01 San Rosendo, 02 Chiguaihue, 04 Conception. Rows by `damage_gra`: Affected (8,771). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR754 Flood in Viet Nam: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR754](https://mapping.emergency.copernicus.eu/activations/EMSR754/), Flood in Viet Nam (Flood, Viet Nam): 1 features from 1 product package(s), AOI 01 Co Tiet. Rows by `obj_desc`: Blocked road / interruption (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR754](https://mapping.emergency.copernicus.eu/activations/EMSR754/), Flood in Viet Nam (Flood, Viet Nam; event 2024-09-09, activated 2024-09-11): 1 features from 1 product package(s), AOI 01 Co Tiet. Rows by `obj_desc`: Blocked road / interruption (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

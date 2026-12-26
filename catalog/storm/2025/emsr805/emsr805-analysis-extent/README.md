@@ -1,6 +1,6 @@
 # EMSR805 Tropical Cyclone ERICK-25 in Mexico: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR805](https://mapping.emergency.copernicus.eu/activations/EMSR805/), Tropical Cyclone ERICK-25 in Mexico (Storm, Mexico): 6 features from 2 product package(s), AOI 01 Acapulco, 03 Corralero. Rows by `source_layer`: imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR805](https://mapping.emergency.copernicus.eu/activations/EMSR805/), Tropical Cyclone ERICK-25 in Mexico (Storm, Mexico; event 2025-06-19, activated 2025-06-19): 6 features from 2 product package(s), AOI 01 Acapulco, 03 Corralero. Rows by `source_layer`: imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR747 Wildfire in Central Macedonia region, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR747](https://mapping.emergency.copernicus.eu/activations/EMSR747/), Wildfire in Central Macedonia region, Greece (Wildfire, Greece): 237 features from 2 product package(s), AOI 01 Serres. Rows by `notation`: Burnt area (228), Active Flames (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR747](https://mapping.emergency.copernicus.eu/activations/EMSR747/), Wildfire in Central Macedonia region, Greece (Wildfire, Greece; event 2024-08-09, activated 2024-08-14): 237 features from 2 product package(s), AOI 01 Serres. Rows by `notation`: Burnt area (228), Active Flames (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

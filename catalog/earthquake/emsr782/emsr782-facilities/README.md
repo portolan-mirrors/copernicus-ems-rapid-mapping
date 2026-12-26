@@ -1,6 +1,6 @@
 # EMSR782 Earthquake in Vanuatu: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu): 1 features from 1 product package(s), AOI 01 Port Vila. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu; event 2024-12-17, activated 2024-12-17): 1 features from 1 product package(s), AOI 01 Port Vila. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

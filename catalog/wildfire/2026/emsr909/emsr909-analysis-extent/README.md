@@ -1,6 +1,6 @@
 # EMSR909 Wildfires in Viotia, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece): 58 features from 7 product package(s), AOI 01 Vilia. Rows by `source_layer`: notAnalysedA (35), imageFootprintA (16), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece; event 2026-07-31, activated 2026-07-31): 58 features from 7 product package(s), AOI 01 Vilia. Rows by `source_layer`: notAnalysedA (35), imageFootprintA (16), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR684 Flood in Sweden: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR684](https://mapping.emergency.copernicus.eu/activations/EMSR684/), Flood in Sweden (Flood, Sweden): 382 features from 5 product package(s), AOI 01 Mora, 05 Marma, 06 Soderfors, 07 Tarnsjo, 08 Sundborn. Rows by `notation`: Flooded area (382). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR684](https://mapping.emergency.copernicus.eu/activations/EMSR684/), Flood in Sweden (Flood, Sweden; event 2023-08-15, activated 2023-08-15): 382 features from 5 product package(s), AOI 01 Mora, 05 Marma, 06 Soderfors, 07 Tarnsjo, 08 Sundborn. Rows by `notation`: Flooded area (382). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

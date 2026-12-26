@@ -1,6 +1,6 @@
 # EMSR824 Wildfire in Portugal: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR824](https://mapping.emergency.copernicus.eu/activations/EMSR824/), Wildfire in Portugal (Wildfire, Portugal): 81 features from 14 product package(s), AOI 01 Arouca, 02 Ponte da Barca, 03 Vila Real. Rows by `source_layer`: notAnalysedA (37), imageFootprintA (30), areaOfInterestA (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR824](https://mapping.emergency.copernicus.eu/activations/EMSR824/), Wildfire in Portugal (Wildfire, Portugal; event 2025-07-26, activated 2025-07-29): 81 features from 14 product package(s), AOI 01 Arouca, 02 Ponte da Barca, 03 Vila Real. Rows by `source_layer`: notAnalysedA (37), imageFootprintA (30), areaOfInterestA (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

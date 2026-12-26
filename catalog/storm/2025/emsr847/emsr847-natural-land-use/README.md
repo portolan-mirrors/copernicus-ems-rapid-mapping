@@ -1,6 +1,6 @@
 # EMSR847 Tropical Cyclone Melissa in the Caribbean: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR847](https://mapping.emergency.copernicus.eu/activations/EMSR847/), Tropical Cyclone Melissa in the Caribbean (Storm, Haiti, Cuba, Jamaica): 3,770 features from 4 product package(s), AOI 01 Kingston, 02 Portmore, 03 Morant Bay, 04 Fairy Hills. Rows by `source_layer`: naturalLandUseA (3,770). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR847](https://mapping.emergency.copernicus.eu/activations/EMSR847/), Tropical Cyclone Melissa in the Caribbean (Storm, Haiti, Cuba, Jamaica; event 2025-10-26, activated 2025-10-26): 3,770 features from 4 product package(s), AOI 01 Kingston, 02 Portmore, 03 Morant Bay, 04 Fairy Hills. Rows by `source_layer`: naturalLandUseA (3,770). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

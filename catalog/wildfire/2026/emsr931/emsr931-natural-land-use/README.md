@@ -1,6 +1,6 @@
 # EMSR931 Wildfire in Island of Brac, Croatia: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia): 1,176 features from 1 product package(s), AOI 01 Podhume. Rows by `damage_gra`: Affected (1,176). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia; event 2026-09-10, activated 2026-09-12): 1,176 features from 1 product package(s), AOI 01 Podhume. Rows by `damage_gra`: Affected (1,176). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

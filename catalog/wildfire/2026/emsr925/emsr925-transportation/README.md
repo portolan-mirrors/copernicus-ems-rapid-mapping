@@ -1,6 +1,6 @@
 # EMSR925 Wildfire in Segorbe, Spain: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR925](https://mapping.emergency.copernicus.eu/activations/EMSR925/), Wildfire in Segorbe, Spain (Wildfire, Spain): 769 features from 1 product package(s), AOI 01 Gátova. Rows by `damage_gra`: No visible damage (653), Not Analysed (116). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR925](https://mapping.emergency.copernicus.eu/activations/EMSR925/), Wildfire in Segorbe, Spain (Wildfire, Spain; event 2026-08-20, activated 2026-08-21): 769 features from 1 product package(s), AOI 01 Gátova. Rows by `damage_gra`: No visible damage (653), Not Analysed (116). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR934 Earthquake in Los Santos, Panama: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR934](https://mapping.emergency.copernicus.eu/activations/EMSR934/), Earthquake in Los Santos, Panama (Earthquake, Panama): 3,477 features from 5 product package(s), AOI 03 Santiago de Veraguas, 05 Tonosí, 06 Penonomé, 08 Llano de Piedras. Rows by `damage_gra`: No visible damage (3,369), Not Analysed (108). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR934](https://mapping.emergency.copernicus.eu/activations/EMSR934/), Earthquake in Los Santos, Panama (Earthquake, Panama; event 2026-10-09, activated 2026-10-09): 3,477 features from 5 product package(s), AOI 03 Santiago de Veraguas, 05 Tonosí, 06 Penonomé, 08 Llano de Piedras. Rows by `damage_gra`: No visible damage (3,369), Not Analysed (108). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

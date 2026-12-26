@@ -1,6 +1,6 @@
 # EMSR713 Flood in Saarland region,  Germany: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR713](https://mapping.emergency.copernicus.eu/activations/EMSR713/), Flood in Saarland region,  Germany (Flood, Germany): 3 features from 1 product package(s), AOI 01 Prims River. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR713](https://mapping.emergency.copernicus.eu/activations/EMSR713/), Flood in Saarland region,  Germany (Flood, Germany; event 2024-01-02, activated 2024-01-03): 3 features from 1 product package(s), AOI 01 Prims River. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

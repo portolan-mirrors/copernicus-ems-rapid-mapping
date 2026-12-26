@@ -1,6 +1,6 @@
 # EMSR796 Flood In Ecuador: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR796](https://mapping.emergency.copernicus.eu/activations/EMSR796/), Flood In Ecuador (Flood, Ecuador): 34 features from 10 product package(s), AOI 01 Celica, 02 Portovelo, 04 Chaguarpamba, 05 Balsas, 07 Olmedo. Rows by `damage_gra`: Possibly damaged (30), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR796](https://mapping.emergency.copernicus.eu/activations/EMSR796/), Flood In Ecuador (Flood, Ecuador; event 2025-02-26, activated 2025-03-18): 34 features from 10 product package(s), AOI 01 Celica, 02 Portovelo, 04 Chaguarpamba, 05 Balsas, 07 Olmedo. Rows by `damage_gra`: Possibly damaged (30), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

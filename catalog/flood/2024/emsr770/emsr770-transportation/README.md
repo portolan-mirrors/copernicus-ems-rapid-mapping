@@ -1,6 +1,6 @@
 # EMSR770 Flood in Bosnia and Herzegovina: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina): 265 features from 5 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `damage_gra`: Possibly damaged (116), Destroyed (95), Damaged (54). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina; event 2024-10-04, activated 2024-10-04): 265 features from 5 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `damage_gra`: Possibly damaged (116), Destroyed (95), Damaged (54). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

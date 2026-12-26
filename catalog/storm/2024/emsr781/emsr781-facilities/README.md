@@ -1,6 +1,6 @@
 # EMSR781 Tropical Cyclone CHIDO in Mozambique: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique): 2 features from 2 product package(s), AOI 05 Mecufi, 06 Chiure. Rows by `damage_gra`: Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique; event 2024-12-15, activated 2024-12-15): 2 features from 2 product package(s), AOI 05 Mecufi, 06 Chiure. Rows by `damage_gra`: Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

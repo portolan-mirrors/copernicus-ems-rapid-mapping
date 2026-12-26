@@ -1,6 +1,6 @@
 # EMSR898 Wildfire in La Mierla, Spain: transportation
 
-The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain): 13,421 features from 2 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `damage_gra`: No visible damage (13,398), Possibly damaged (23). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain; event 2026-07-19, activated 2026-07-20): 13,421 features from 2 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `damage_gra`: No visible damage (13,398), Possibly damaged (23). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

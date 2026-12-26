@@ -1,6 +1,6 @@
 # EMSR881 Forest fire in Huelva, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR881](https://mapping.emergency.copernicus.eu/activations/EMSR881/), Forest fire in Huelva, Spain (Wildfire, Spain): 544 features from 3 product package(s), AOI 01 Gibraleon. Rows by `notation`: Burnt area (526), Active Flames (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR881](https://mapping.emergency.copernicus.eu/activations/EMSR881/), Forest fire in Huelva, Spain (Wildfire, Spain; event 2026-06-08, activated 2026-06-10): 544 features from 3 product package(s), AOI 01 Gibraleon. Rows by `notation`: Burnt area (526), Active Flames (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

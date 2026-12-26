@@ -1,6 +1,6 @@
 # EMSR685 Fire in Tenerife, Spain: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain): 18 features from 1 product package(s), AOI 01 Candelaria. Rows by `damage_gra`: Possibly damaged (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain; event 2023-08-15, activated 2023-08-16): 18 features from 1 product package(s), AOI 01 Candelaria. Rows by `damage_gra`: Possibly damaged (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

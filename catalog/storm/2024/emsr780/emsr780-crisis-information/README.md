@@ -1,6 +1,6 @@
 # EMSR780 Tropical Cyclone CHIDO in Mayotte, France: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France): 28 features from 3 product package(s), AOI 02 Koungou, 03 Kaweni, 04 Mamoudzou. Rows by `obj_desc`: Blocked road / interruption (28). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France; event 2024-12-14, activated 2024-12-13): 28 features from 3 product package(s), AOI 02 Koungou, 03 Kaweni, 04 Mamoudzou. Rows by `obj_desc`: Blocked road / interruption (28). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

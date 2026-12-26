@@ -1,6 +1,6 @@
 # EMSR685 Fire in Tenerife, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain): 207 features from 1 product package(s), AOI 01 Candelaria. Rows by `damage_gra`: Possibly damaged (161), Damaged (46). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain; event 2023-08-15, activated 2023-08-16): 207 features from 1 product package(s), AOI 01 Candelaria. Rows by `damage_gra`: Possibly damaged (161), Damaged (46). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

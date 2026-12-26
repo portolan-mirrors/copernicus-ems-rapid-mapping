@@ -1,6 +1,6 @@
 # EMSR743 Wildfire in Central Greece, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR743](https://mapping.emergency.copernicus.eu/activations/EMSR743/), Wildfire in Central Greece, Greece (Wildfire, Greece): 38 features from 1 product package(s), AOI 01 Petries. Rows by `damage_gra`: Affected (38). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR743](https://mapping.emergency.copernicus.eu/activations/EMSR743/), Wildfire in Central Greece, Greece (Wildfire, Greece; event 2024-07-29, activated 2024-07-30): 38 features from 1 product package(s), AOI 01 Petries. Rows by `damage_gra`: Affected (38). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

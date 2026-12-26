@@ -1,6 +1,6 @@
 # EMSR868 Flood in Evros River basin, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR868](https://mapping.emergency.copernicus.eu/activations/EMSR868/), Flood in Evros River basin, Greece (Flood, Greece): 24 features from 8 product package(s), AOI 01 Orestiada, 02 Feres. Rows by `source_layer`: imageFootprintA (16), areaOfInterestA (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR868](https://mapping.emergency.copernicus.eu/activations/EMSR868/), Flood in Evros River basin, Greece (Flood, Greece; event 2026-02-18, activated 2026-02-20): 24 features from 8 product package(s), AOI 01 Orestiada, 02 Feres. Rows by `source_layer`: imageFootprintA (16), areaOfInterestA (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

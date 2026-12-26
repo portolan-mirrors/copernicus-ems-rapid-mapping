@@ -9,7 +9,7 @@
  ],
  "id": "emsr797-analysis-extent",
  "title": "EMSR797 Flood in northern Bosnia-Herzegovina: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR797](https://mapping.emergency.copernicus.eu/activations/EMSR797/), Flood in northern Bosnia-Herzegovina (Flood, Bosnia and Herzegovina): 18 features from 6 product package(s), AOI 01 Kotor Varos, 02 Stanari, 03 Teslic. Rows by `source_layer`: imageFootprintA (12), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR797](https://mapping.emergency.copernicus.eu/activations/EMSR797/), Flood in northern Bosnia-Herzegovina (Flood, Bosnia and Herzegovina; event 2025-03-27, activated 2025-03-27): 18 features from 6 product package(s), AOI 01 Kotor Varos, 02 Stanari, 03 Teslic. Rows by `source_layer`: imageFootprintA (12), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

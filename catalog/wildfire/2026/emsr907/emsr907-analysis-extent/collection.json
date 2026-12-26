@@ -9,7 +9,7 @@
  ],
  "id": "emsr907-analysis-extent",
  "title": "EMSR907 Wildfires in Crete Island, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR907](https://mapping.emergency.copernicus.eu/activations/EMSR907/), Wildfires in Crete Island, Greece (Wildfire, Greece): 86 features from 2 product package(s), AOI 01 Agia Galini. Rows by `source_layer`: notAnalysedA (80), imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR907](https://mapping.emergency.copernicus.eu/activations/EMSR907/), Wildfires in Crete Island, Greece (Wildfire, Greece; event 2026-07-29, activated 2026-07-30): 86 features from 2 product package(s), AOI 01 Agia Galini. Rows by `source_layer`: notAnalysedA (80), imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

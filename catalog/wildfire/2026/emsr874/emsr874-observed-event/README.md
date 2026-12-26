@@ -1,6 +1,6 @@
 # EMSR874 Wildfire in Rhineland-Palatinate, Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR874](https://mapping.emergency.copernicus.eu/activations/EMSR874/), Wildfire in Rhineland-Palatinate, Germany (Wildfire, Germany): 1 features from 1 product package(s), AOI 01 Friesenhagen. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR874](https://mapping.emergency.copernicus.eu/activations/EMSR874/), Wildfire in Rhineland-Palatinate, Germany (Wildfire, Germany; event 2026-05-01, activated 2026-05-02): 1 features from 1 product package(s), AOI 01 Friesenhagen. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

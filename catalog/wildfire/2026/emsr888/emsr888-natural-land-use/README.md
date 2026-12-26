@@ -1,6 +1,6 @@
 # EMSR888 Wildfires in Les Gavarres, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR888](https://mapping.emergency.copernicus.eu/activations/EMSR888/), Wildfires in Les Gavarres, Spain (Wildfire, Spain): 576 features from 1 product package(s), AOI 01 Santa Cristina d'Aro. Rows by `damage_gra`: Affected (576). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR888](https://mapping.emergency.copernicus.eu/activations/EMSR888/), Wildfires in Les Gavarres, Spain (Wildfire, Spain; event 2026-07-03, activated 2026-07-03): 576 features from 1 product package(s), AOI 01 Santa Cristina d'Aro. Rows by `damage_gra`: Affected (576). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

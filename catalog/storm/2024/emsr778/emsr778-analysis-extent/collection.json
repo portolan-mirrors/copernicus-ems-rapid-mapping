@@ -9,7 +9,7 @@
  ],
  "id": "emsr778-analysis-extent",
  "title": "EMSR778 Tropical Storm Sara in Honduras: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR778](https://mapping.emergency.copernicus.eu/activations/EMSR778/), Tropical Storm Sara in Honduras (Storm, Honduras): 39 features from 9 product package(s), AOI 01 Gracias a Dios, 02 Trujillo, 03 Atlantida, 05 San Pedro Sula, 06 Yoro, 09 Choluteca, 10 Choloma, 11 San Esteban, 12 Lepaguare. Rows by `source_layer`: imageFootprintA (30), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR778](https://mapping.emergency.copernicus.eu/activations/EMSR778/), Tropical Storm Sara in Honduras (Storm, Honduras; event 2024-11-16, activated 2024-11-16): 39 features from 9 product package(s), AOI 01 Gracias a Dios, 02 Trujillo, 03 Atlantida, 05 San Pedro Sula, 06 Yoro, 09 Choluteca, 10 Choloma, 11 San Esteban, 12 Lepaguare. Rows by `source_layer`: imageFootprintA (30), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR819 Wildfire in Evia Island, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR819](https://mapping.emergency.copernicus.eu/activations/EMSR819/), Wildfire in Evia Island, Greece (Wildfire, Greece): 7 features from 1 product package(s), AOI 01 Pissonas. Rows by `notation`: Burnt area (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR819](https://mapping.emergency.copernicus.eu/activations/EMSR819/), Wildfire in Evia Island, Greece (Wildfire, Greece; event 2025-07-26, activated 2025-07-26): 7 features from 1 product package(s), AOI 01 Pissonas. Rows by `notation`: Burnt area (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

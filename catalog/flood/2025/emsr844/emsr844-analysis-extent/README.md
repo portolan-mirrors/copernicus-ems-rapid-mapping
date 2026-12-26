@@ -1,6 +1,6 @@
 # EMSR844 Flood in Viet Nam: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR844](https://mapping.emergency.copernicus.eu/activations/EMSR844/), Flood in Viet Nam (Flood, Viet Nam): 195 features from 3 product package(s), AOI 01 Quang Chau. Rows by `source_layer`: notAnalysedA (185), imageFootprintA (7), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR844](https://mapping.emergency.copernicus.eu/activations/EMSR844/), Flood in Viet Nam (Flood, Viet Nam; event 2025-10-08, activated 2025-10-11): 195 features from 3 product package(s), AOI 01 Quang Chau. Rows by `source_layer`: notAnalysedA (185), imageFootprintA (7), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

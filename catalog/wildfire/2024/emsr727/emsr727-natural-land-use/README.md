@@ -1,6 +1,6 @@
 # EMSR727 Wildfires in Guatemala: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala): 8,777 features from 2 product package(s), AOI 04 El Peru, 08 Jacaltenango. Rows by `damage_gra`: Affected (8,777). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala; event 2024-05-24, activated 2024-05-24): 8,777 features from 2 product package(s), AOI 04 El Peru, 08 Jacaltenango. Rows by `damage_gra`: Affected (8,777). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR889 Wildfire in Pyrenees Regional Park, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR889](https://mapping.emergency.copernicus.eu/activations/EMSR889/), Wildfire in Pyrenees Regional Park, France (Wildfire, France): 828 features from 2 product package(s), AOI 01 Trevillach. Rows by `notation`: Burnt area (791), Active Flames (31), Fire Fronts (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR889](https://mapping.emergency.copernicus.eu/activations/EMSR889/), Wildfire in Pyrenees Regional Park, France (Wildfire, France; event 2026-07-05, activated 2026-07-07): 828 features from 2 product package(s), AOI 01 Trevillach. Rows by `notation`: Burnt area (791), Active Flames (31), Fire Fronts (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

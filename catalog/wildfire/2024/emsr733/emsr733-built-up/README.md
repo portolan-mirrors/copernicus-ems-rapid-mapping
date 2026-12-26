@@ -1,6 +1,6 @@
 # EMSR733 Wildfire in Attica, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`, `builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR733](https://mapping.emergency.copernicus.eu/activations/EMSR733/), Wildfire in Attica, Greece (Wildfire, Greece): 157 features from 3 product package(s), AOI 01 Katsimidhi, 02 Stamata, 03 Keratea. Rows by `damage_gra`: Possibly damaged (131), Damaged (24), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`, `builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR733](https://mapping.emergency.copernicus.eu/activations/EMSR733/), Wildfire in Attica, Greece (Wildfire, Greece; event 2024-06-29, activated 2024-07-01): 157 features from 3 product package(s), AOI 01 Katsimidhi, 02 Stamata, 03 Keratea. Rows by `damage_gra`: Possibly damaged (131), Damaged (24), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

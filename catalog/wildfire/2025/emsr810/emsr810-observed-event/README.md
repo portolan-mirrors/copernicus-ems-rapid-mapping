@@ -1,6 +1,6 @@
 # EMSR810 Wildfire in Saxony, Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR810](https://mapping.emergency.copernicus.eu/activations/EMSR810/), Wildfire in Saxony, Germany (Wildfire, Germany): 316 features from 4 product package(s), AOI 01 Zeithain. Rows by `notation`: Burnt area (307), Active Flames (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR810](https://mapping.emergency.copernicus.eu/activations/EMSR810/), Wildfire in Saxony, Germany (Wildfire, Germany; event 2025-07-02, activated 2025-07-03): 316 features from 4 product package(s), AOI 01 Zeithain. Rows by `notation`: Burnt area (307), Active Flames (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

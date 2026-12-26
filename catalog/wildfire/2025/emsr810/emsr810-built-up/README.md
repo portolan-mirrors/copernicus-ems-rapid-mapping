@@ -1,6 +1,6 @@
 # EMSR810 Wildfire in Saxony, Germany: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR810](https://mapping.emergency.copernicus.eu/activations/EMSR810/), Wildfire in Saxony, Germany (Wildfire, Germany): 5 features from 1 product package(s), AOI 01 Zeithain. Rows by `damage_gra`: Possibly damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR810](https://mapping.emergency.copernicus.eu/activations/EMSR810/), Wildfire in Saxony, Germany (Wildfire, Germany; event 2025-07-02, activated 2025-07-03): 5 features from 1 product package(s), AOI 01 Zeithain. Rows by `damage_gra`: Possibly damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

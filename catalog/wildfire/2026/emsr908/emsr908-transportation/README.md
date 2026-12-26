@@ -1,6 +1,6 @@
 # EMSR908 Wildfires in Castilla y Leon, Spain and Norte, Portugal: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR908](https://mapping.emergency.copernicus.eu/activations/EMSR908/), Wildfires in Castilla y Leon, Spain and Norte, Portugal (Wildfire, Spain, Portugal): 5,057 features from 1 product package(s), AOI 01 Fermoselle. Rows by `damage_gra`: No visible damage (5,057). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR908](https://mapping.emergency.copernicus.eu/activations/EMSR908/), Wildfires in Castilla y Leon, Spain and Norte, Portugal (Wildfire, Spain, Portugal; event 2026-07-28, activated 2026-07-30): 5,057 features from 1 product package(s), AOI 01 Fermoselle. Rows by `damage_gra`: No visible damage (5,057). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

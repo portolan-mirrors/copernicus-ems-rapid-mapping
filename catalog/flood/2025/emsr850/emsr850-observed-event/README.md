@@ -1,6 +1,6 @@
 # EMSR850 Flood in  Albania: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR850](https://mapping.emergency.copernicus.eu/activations/EMSR850/), Flood in  Albania (Flood, Albania): 6,687 features from 6 product package(s), AOI 02 Gjirokaster, 03 Mamurras, 05 Novosele, 06 Kune Vain Tale. Rows by `source_layer`: floodDepthA (3,801), observedEventA (1,610), modelledEventA (1,276). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR850](https://mapping.emergency.copernicus.eu/activations/EMSR850/), Flood in  Albania (Flood, Albania; event 2025-11-18, activated 2025-11-19): 6,687 features from 6 product package(s), AOI 02 Gjirokaster, 03 Mamurras, 05 Novosele, 06 Kune Vain Tale. Rows by `source_layer`: floodDepthA (3,801), observedEventA (1,610), modelledEventA (1,276). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

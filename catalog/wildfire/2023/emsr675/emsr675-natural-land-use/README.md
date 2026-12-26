@@ -1,6 +1,6 @@
 # EMSR675 Wildfire on Rhodes island, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece): 695 features from 1 product package(s), AOI 01 Salakos. Rows by `damage_gra`: Affected (695). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece; event 2023-07-18, activated 2023-07-19): 695 features from 1 product package(s), AOI 01 Salakos. Rows by `damage_gra`: Affected (695). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

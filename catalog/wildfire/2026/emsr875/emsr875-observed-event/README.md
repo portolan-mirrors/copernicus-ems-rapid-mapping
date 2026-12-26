@@ -1,6 +1,6 @@
 # EMSR875 Wildfire in Bavaria, Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR875](https://mapping.emergency.copernicus.eu/activations/EMSR875/), Wildfire in Bavaria, Germany (Wildfire, Germany): 54 features from 2 product package(s), AOI 01 Sauruesselkopf. Rows by `notation`: Burnt area (52), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR875](https://mapping.emergency.copernicus.eu/activations/EMSR875/), Wildfire in Bavaria, Germany (Wildfire, Germany; event 2026-05-03, activated 2026-05-05): 54 features from 2 product package(s), AOI 01 Sauruesselkopf. Rows by `notation`: Burnt area (52), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR922 Wildfire in Montenegro and Bosnia and Herzegovina: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR922](https://mapping.emergency.copernicus.eu/activations/EMSR922/), Wildfire in Montenegro and Bosnia and Herzegovina (Wildfire, Bosnia and Herzegovina, Montenegro): 3,416 features from 3 product package(s), AOI 02 Gjerana, 04 Klopot Momce i Krzanja. Rows by `damage_gra`: Affected (3,416). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR922](https://mapping.emergency.copernicus.eu/activations/EMSR922/), Wildfire in Montenegro and Bosnia and Herzegovina (Wildfire, Bosnia and Herzegovina, Montenegro; event 2026-08-14, activated 2026-08-15): 3,416 features from 3 product package(s), AOI 02 Gjerana, 04 Klopot Momce i Krzanja. Rows by `damage_gra`: Affected (3,416). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

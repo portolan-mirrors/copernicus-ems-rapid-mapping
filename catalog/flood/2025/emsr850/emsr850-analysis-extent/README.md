@@ -1,6 +1,6 @@
 # EMSR850 Flood in  Albania: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR850](https://mapping.emergency.copernicus.eu/activations/EMSR850/), Flood in  Albania (Flood, Albania): 109 features from 6 product package(s), AOI 02 Gjirokaster, 03 Mamurras, 05 Novosele, 06 Kune Vain Tale. Rows by `source_layer`: notAnalysedA (87), imageFootprintA (16), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR850](https://mapping.emergency.copernicus.eu/activations/EMSR850/), Flood in  Albania (Flood, Albania; event 2025-11-18, activated 2025-11-19): 109 features from 6 product package(s), AOI 02 Gjirokaster, 03 Mamurras, 05 Novosele, 06 Kune Vain Tale. Rows by `source_layer`: notAnalysedA (87), imageFootprintA (16), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

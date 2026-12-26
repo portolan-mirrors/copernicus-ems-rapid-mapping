@@ -1,6 +1,6 @@
 # EMSR672 Wildfire in Attica, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR672](https://mapping.emergency.copernicus.eu/activations/EMSR672/), Wildfire in Attica, Greece (Wildfire, Greece): 21 features from 2 product package(s), AOI 01 Kouvaras. Rows by `notation`: Burnt area (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR672](https://mapping.emergency.copernicus.eu/activations/EMSR672/), Wildfire in Attica, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-17): 21 features from 2 product package(s), AOI 01 Kouvaras. Rows by `notation`: Burnt area (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

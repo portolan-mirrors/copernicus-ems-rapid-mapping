@@ -9,7 +9,7 @@
  ],
  "id": "emsr871-analysis-extent",
  "title": "EMSR871 Flood in Abruzzo, Molise and Basilicata regions, Italy: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy): 33 features from 11 product package(s), AOI 01 Romualdi, 02 Montero di Bisaccia, 03 San Paolo di Civitate, 04 Pisticci. Rows by `source_layer`: imageFootprintA (22), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy; event 2026-03-31, activated 2026-04-01): 33 features from 11 product package(s), AOI 01 Romualdi, 02 Montero di Bisaccia, 03 San Paolo di Civitate, 04 Pisticci. Rows by `source_layer`: imageFootprintA (22), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

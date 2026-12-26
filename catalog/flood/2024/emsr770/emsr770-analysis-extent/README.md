@@ -1,6 +1,6 @@
 # EMSR770 Flood in Bosnia and Herzegovina: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina): 64 features from 6 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `source_layer`: imageFootprintA (58), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina; event 2024-10-04, activated 2024-10-04): 64 features from 6 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `source_layer`: imageFootprintA (58), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

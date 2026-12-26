@@ -1,6 +1,6 @@
 # EMSR771 Flood in Emilia- Romagna, Italy: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR771](https://mapping.emergency.copernicus.eu/activations/EMSR771/), Flood in Emilia- Romagna, Italy (Flood, Italy): 57 features from 15 product package(s), AOI 01 Budrio-Molinella, 04 Idice, 05 Cento, 06 Reggio Emilia, 07 Modena, 08 Colorno. Rows by `source_layer`: imageFootprintA (42), areaOfInterestA (15). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR771](https://mapping.emergency.copernicus.eu/activations/EMSR771/), Flood in Emilia- Romagna, Italy (Flood, Italy; event 2024-10-20, activated 2024-10-20): 57 features from 15 product package(s), AOI 01 Budrio-Molinella, 04 Idice, 05 Cento, 06 Reggio Emilia, 07 Modena, 08 Colorno. Rows by `source_layer`: imageFootprintA (42), areaOfInterestA (15). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

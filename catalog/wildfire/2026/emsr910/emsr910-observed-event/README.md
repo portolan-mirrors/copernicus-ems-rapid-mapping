@@ -1,6 +1,6 @@
 # EMSR910 Wildfire in Achaia, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR910](https://mapping.emergency.copernicus.eu/activations/EMSR910/), Wildfire in Achaia, Greece (Wildfire, Greece): 53 features from 2 product package(s), AOI 01 Kamares. Rows by `notation`: Burnt area (52), Active Flames (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR910](https://mapping.emergency.copernicus.eu/activations/EMSR910/), Wildfire in Achaia, Greece (Wildfire, Greece; event 2026-07-31, activated 2026-08-01): 53 features from 2 product package(s), AOI 01 Kamares. Rows by `notation`: Burnt area (52), Active Flames (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR768 Flood in Croatia and Slovenia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR768](https://mapping.emergency.copernicus.eu/activations/EMSR768/), Flood in Croatia and Slovenia (Flood, Slovenia, Croatia): 5,366 features from 7 product package(s), AOI 01 Petrinja, 02 Karlovac. Rows by `source_layer`: floodDepthA (2,754), maximumFloodExtentA (1,615), observedEventA (997). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR768](https://mapping.emergency.copernicus.eu/activations/EMSR768/), Flood in Croatia and Slovenia (Flood, Slovenia, Croatia; event 2024-10-04, activated 2024-10-04): 5,366 features from 7 product package(s), AOI 01 Petrinja, 02 Karlovac. Rows by `source_layer`: floodDepthA (2,754), maximumFloodExtentA (1,615), observedEventA (997). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

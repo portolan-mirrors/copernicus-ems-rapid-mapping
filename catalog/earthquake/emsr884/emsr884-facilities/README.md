@@ -1,6 +1,6 @@
 # EMSR884 Earthquake in Venezuela: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela): 12 features from 2 product package(s), AOI 12 Caraballeda. Rows by `damage_gra`: Damaged (8), Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela; event 2026-06-24, activated 2026-06-25): 12 features from 2 product package(s), AOI 12 Caraballeda. Rows by `damage_gra`: Damaged (8), Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

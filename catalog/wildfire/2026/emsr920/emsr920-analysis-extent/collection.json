@@ -9,7 +9,7 @@
  ],
  "id": "emsr920-analysis-extent",
  "title": "EMSR920 Wildfire in Huertgen Forest, Germany and Belgium: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR920](https://mapping.emergency.copernicus.eu/activations/EMSR920/), Wildfire in Huertgen Forest, Germany and Belgium (Wildfire, Germany, Belgium): 300 features from 11 product package(s), AOI 01 Huertgen Forest, 02 Langenfeld, 03 Hautes - Fagnes. Rows by `source_layer`: notAnalysedA (263), imageFootprintA (26), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR920](https://mapping.emergency.copernicus.eu/activations/EMSR920/), Wildfire in Huertgen Forest, Germany and Belgium (Wildfire, Germany, Belgium; event 2026-08-13, activated 2026-08-14): 300 features from 11 product package(s), AOI 01 Huertgen Forest, 02 Langenfeld, 03 Hautes - Fagnes. Rows by `source_layer`: notAnalysedA (263), imageFootprintA (26), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

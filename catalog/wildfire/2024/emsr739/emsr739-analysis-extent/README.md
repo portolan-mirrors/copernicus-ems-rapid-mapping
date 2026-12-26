@@ -1,6 +1,6 @@
 # EMSR739 Wildfires in Slovenia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR739](https://mapping.emergency.copernicus.eu/activations/EMSR739/), Wildfires in Slovenia (Wildfire, Slovenia): 12 features from 3 product package(s), AOI 01 Lipa. Rows by `source_layer`: imageFootprintA (9), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR739](https://mapping.emergency.copernicus.eu/activations/EMSR739/), Wildfires in Slovenia (Wildfire, Slovenia; event 2024-07-18, activated 2024-07-18): 12 features from 3 product package(s), AOI 01 Lipa. Rows by `source_layer`: imageFootprintA (9), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

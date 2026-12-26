@@ -1,6 +1,6 @@
 # EMSR923 Wildfire In Skyros, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR923](https://mapping.emergency.copernicus.eu/activations/EMSR923/), Wildfire In Skyros, Greece (Wildfire, Greece): 317 features from 3 product package(s), AOI 01 Atsitsa. Rows by `notation`: Burnt area (294), Active Flames (23). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR923](https://mapping.emergency.copernicus.eu/activations/EMSR923/), Wildfire In Skyros, Greece (Wildfire, Greece; event 2026-08-15, activated 2026-08-15): 317 features from 3 product package(s), AOI 01 Atsitsa. Rows by `notation`: Burnt area (294), Active Flames (23). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

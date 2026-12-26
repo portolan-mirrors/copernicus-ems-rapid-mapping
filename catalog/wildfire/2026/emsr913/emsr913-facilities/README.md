@@ -1,6 +1,6 @@
 # EMSR913 Wildfire in Huelva, Spain: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain): 22 features from 1 product package(s), AOI 01 Niebla. Rows by `damage_gra`: Possibly damaged (22). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain; event 2026-08-06, activated 2026-08-07): 22 features from 1 product package(s), AOI 01 Niebla. Rows by `damage_gra`: Possibly damaged (22). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR790 Storm in La Reunion, France: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France): 110 features from 2 product package(s), AOI 02 Saint Denis, 03 Saint Benoit. Rows by `source_layer`: imageFootprintA (108), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France; event 2025-02-27, activated 2025-02-27): 110 features from 2 product package(s), AOI 02 Saint Denis, 03 Saint Benoit. Rows by `source_layer`: imageFootprintA (108), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

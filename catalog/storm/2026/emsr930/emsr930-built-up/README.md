@@ -1,6 +1,6 @@
 # EMSR930 Storm in Basilicata, Italy.: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy): 404 features from 3 product package(s), AOI 01 Policoro, 02 Scanzano Jonico. Rows by `damage_gra`: Damaged (352), Possibly damaged (37), Destroyed (15). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy; event 2026-09-02, activated 2026-09-07): 404 features from 3 product package(s), AOI 01 Policoro, 02 Scanzano Jonico. Rows by `damage_gra`: Damaged (352), Possibly damaged (37), Destroyed (15). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

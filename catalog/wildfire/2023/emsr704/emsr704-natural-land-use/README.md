@@ -1,6 +1,6 @@
 # EMSR704 Wildfire in Valencia region, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR704](https://mapping.emergency.copernicus.eu/activations/EMSR704/), Wildfire in Valencia region, Spain (Wildfire, Spain): 240 features from 1 product package(s), AOI 01 Villalonga. Rows by `damage_gra`: Affected (240). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR704](https://mapping.emergency.copernicus.eu/activations/EMSR704/), Wildfire in Valencia region, Spain (Wildfire, Spain; event 2023-11-02, activated 2023-11-02): 240 features from 1 product package(s), AOI 01 Villalonga. Rows by `damage_gra`: Affected (240). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

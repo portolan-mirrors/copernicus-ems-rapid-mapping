@@ -1,6 +1,6 @@
 # EMSR739 Wildfires in Slovenia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR739](https://mapping.emergency.copernicus.eu/activations/EMSR739/), Wildfires in Slovenia (Wildfire, Slovenia): 18 features from 3 product package(s), AOI 01 Lipa. Rows by `notation`: Burnt area (7), Active Flames (7), Fire Fronts (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR739](https://mapping.emergency.copernicus.eu/activations/EMSR739/), Wildfires in Slovenia (Wildfire, Slovenia; event 2024-07-18, activated 2024-07-18): 18 features from 3 product package(s), AOI 01 Lipa. Rows by `notation`: Burnt area (7), Active Flames (7), Fire Fronts (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

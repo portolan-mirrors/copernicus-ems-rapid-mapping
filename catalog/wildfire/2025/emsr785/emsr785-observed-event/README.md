@@ -1,6 +1,6 @@
 # EMSR785 Wildfire in Amsterdam Island, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR785](https://mapping.emergency.copernicus.eu/activations/EMSR785/), Wildfire in Amsterdam Island, France (Wildfire, France): 916 features from 9 product package(s), AOI 01 Amsterdam Island. Rows by `notation`: Burnt area (765), Active Flames (139), Fire Fronts (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR785](https://mapping.emergency.copernicus.eu/activations/EMSR785/), Wildfire in Amsterdam Island, France (Wildfire, France; event 2025-01-16, activated 2025-01-16): 916 features from 9 product package(s), AOI 01 Amsterdam Island. Rows by `notation`: Burnt area (765), Active Flames (139), Fire Fronts (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

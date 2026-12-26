@@ -1,6 +1,6 @@
 # EMSR699 Industrial accident in Osijek, Croatia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR699](https://mapping.emergency.copernicus.eu/activations/EMSR699/), Industrial accident in Osijek, Croatia (Industrial accident, Croatia): 3 features from 1 product package(s), AOI 01 Brijest. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR699](https://mapping.emergency.copernicus.eu/activations/EMSR699/), Industrial accident in Osijek, Croatia (Industrial accident, Croatia; event 2023-10-04, activated 2023-10-09): 3 features from 1 product package(s), AOI 01 Brijest. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

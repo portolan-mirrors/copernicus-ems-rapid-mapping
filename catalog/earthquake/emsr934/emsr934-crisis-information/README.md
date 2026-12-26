@@ -1,6 +1,6 @@
 # EMSR934 Earthquake in Los Santos, Panama: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR934](https://mapping.emergency.copernicus.eu/activations/EMSR934/), Earthquake in Los Santos, Panama (Earthquake, Panama): 1 features from 1 product package(s), AOI 03 Santiago de Veraguas. Rows by `obj_desc`: Food Security (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR934](https://mapping.emergency.copernicus.eu/activations/EMSR934/), Earthquake in Los Santos, Panama (Earthquake, Panama; event 2026-10-09, activated 2026-10-09): 1 features from 1 product package(s), AOI 03 Santiago de Veraguas. Rows by `obj_desc`: Food Security (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

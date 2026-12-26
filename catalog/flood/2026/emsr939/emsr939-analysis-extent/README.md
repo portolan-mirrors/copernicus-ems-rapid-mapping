@@ -1,6 +1,6 @@
 # EMSR939 Flood in Manabi, Ecuador: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador): 128 features from 3 product package(s), AOI 01 San Vicente. Rows by `source_layer`: notAnalysedA (119), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador; event 2026-12-04, activated 2026-12-07): 128 features from 3 product package(s), AOI 01 San Vicente. Rows by `source_layer`: notAnalysedA (119), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

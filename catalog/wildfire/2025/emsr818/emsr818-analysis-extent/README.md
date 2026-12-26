@@ -1,6 +1,6 @@
 # EMSR818 Wildfire in Kythira Island, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR818](https://mapping.emergency.copernicus.eu/activations/EMSR818/), Wildfire in Kythira Island, Greece (Wildfire, Greece): 19 features from 3 product package(s), AOI 01 Kythira. Rows by `source_layer`: notAnalysedA (10), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR818](https://mapping.emergency.copernicus.eu/activations/EMSR818/), Wildfire in Kythira Island, Greece (Wildfire, Greece; event 2025-07-26, activated 2025-07-26): 19 features from 3 product package(s), AOI 01 Kythira. Rows by `source_layer`: notAnalysedA (10), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

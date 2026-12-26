@@ -1,6 +1,6 @@
 # EMSR680 Flood in Slovenia: facilities
 
-The facilities layers (`facilitiesP`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia): 8 features from 4 product package(s), AOI 06 Luce, 07 Ljubno, 14 Podvolovljek, 15 Prevalje. Rows by `damage_gra`: Damaged (4), Possibly damaged (3), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesP`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia; event 2023-08-04, activated 2023-08-04): 8 features from 4 product package(s), AOI 06 Luce, 07 Ljubno, 14 Podvolovljek, 15 Prevalje. Rows by `damage_gra`: Damaged (4), Possibly damaged (3), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

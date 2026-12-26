@@ -9,7 +9,7 @@
  ],
  "id": "emsr861-transportation",
  "title": "EMSR861 Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain: transportation",
- "description": "The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal): 681 features from 4 product package(s), AOI 22 Cartajima, 23 Grazalema, 24 Jimera de Libar, 25 Alcala del Valle. Rows by `damage_gra`: No visible damage (630), Possibly damaged (33), Damaged (15), and 2 more values (3 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal; event 2026-01-28, activated 2026-01-28): 681 features from 4 product package(s), AOI 22 Cartajima, 23 Grazalema, 24 Jimera de Libar, 25 Alcala del Valle. Rows by `damage_gra`: No visible damage (630), Possibly damaged (33), Damaged (15), and 2 more values (3 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

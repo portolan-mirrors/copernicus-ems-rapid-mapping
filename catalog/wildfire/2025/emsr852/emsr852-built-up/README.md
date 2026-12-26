@@ -1,6 +1,6 @@
 # EMSR852 Wildfire in New Caledonia: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR852](https://mapping.emergency.copernicus.eu/activations/EMSR852/), Wildfire in New Caledonia (Wildfire, France, New Caledonia): 49 features from 1 product package(s), AOI 01 Isle of Pines. Rows by `damage_gra`: Possibly damaged (46), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR852](https://mapping.emergency.copernicus.eu/activations/EMSR852/), Wildfire in New Caledonia (Wildfire, France, New Caledonia; event 2025-11-30, activated 2025-12-07): 49 features from 1 product package(s), AOI 01 Isle of Pines. Rows by `damage_gra`: Possibly damaged (46), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

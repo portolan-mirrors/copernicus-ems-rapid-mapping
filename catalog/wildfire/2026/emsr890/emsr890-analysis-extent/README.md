@@ -1,6 +1,6 @@
 # EMSR890 Wildfire in Diois, France: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR890](https://mapping.emergency.copernicus.eu/activations/EMSR890/), Wildfire in Diois, France (Wildfire, France): 678 features from 6 product package(s), AOI 01 Die. Rows by `source_layer`: notAnalysedA (661), imageFootprintA (11), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR890](https://mapping.emergency.copernicus.eu/activations/EMSR890/), Wildfire in Diois, France (Wildfire, France; event 2026-07-07, activated 2026-07-07): 678 features from 6 product package(s), AOI 01 Die. Rows by `source_layer`: notAnalysedA (661), imageFootprintA (11), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

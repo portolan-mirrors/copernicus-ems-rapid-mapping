@@ -1,6 +1,6 @@
 # EMSR660 Forest fire in Ulricehamn region, Sweden: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR660](https://mapping.emergency.copernicus.eu/activations/EMSR660/), Forest fire in Ulricehamn region, Sweden (Wildfire, Sweden): 30 features from 1 product package(s), AOI 01 Nitta. Rows by `source_layer`: imageFootprintA (29), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR660](https://mapping.emergency.copernicus.eu/activations/EMSR660/), Forest fire in Ulricehamn region, Sweden (Wildfire, Sweden; event 2023-05-10, activated 2023-05-10): 30 features from 1 product package(s), AOI 01 Nitta. Rows by `source_layer`: imageFootprintA (29), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR750 Flood in Sudan: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan): 2,362 features from 5 product package(s), AOI 01 Arbaat Dam, 02 Khor Maluqirm, 03 Eshnik District, 05 Port Sudan. Rows by `damage_gra`: Possibly damaged (1,498), Destroyed (508), Damaged (356). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan; event 2024-08-25, activated 2024-08-27): 2,362 features from 5 product package(s), AOI 01 Arbaat Dam, 02 Khor Maluqirm, 03 Eshnik District, 05 Port Sudan. Rows by `damage_gra`: Possibly damaged (1,498), Destroyed (508), Damaged (356). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

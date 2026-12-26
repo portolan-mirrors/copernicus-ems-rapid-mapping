@@ -1,6 +1,6 @@
 # EMSR720 Flood in Rio Grande Do Sul State, Brazil: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR720](https://mapping.emergency.copernicus.eu/activations/EMSR720/), Flood in Rio Grande Do Sul State, Brazil (Flood, Brazil): 20 features from 8 product package(s), AOI 01 Guapore, 02 Encantado, 03 Roca Sales, 04 Das Antas Dam, 05 Santa Tereza. Rows by `damage_gra`: Possibly damaged (14), Damaged (4), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR720](https://mapping.emergency.copernicus.eu/activations/EMSR720/), Flood in Rio Grande Do Sul State, Brazil (Flood, Brazil; event 2024-05-02, activated 2024-05-03): 20 features from 8 product package(s), AOI 01 Guapore, 02 Encantado, 03 Roca Sales, 04 Das Antas Dam, 05 Santa Tereza. Rows by `damage_gra`: Possibly damaged (14), Damaged (4), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

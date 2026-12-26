@@ -1,6 +1,6 @@
 # EMSR842 Wildfire in Spain and Portugal: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR842](https://mapping.emergency.copernicus.eu/activations/EMSR842/), Wildfire in Spain and Portugal (Wildfire, Spain): 397 features from 2 product package(s), AOI 01 Zamora, 02 Pendilla de Arbas. Rows by `damage_gra`: Affected (397). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR842](https://mapping.emergency.copernicus.eu/activations/EMSR842/), Wildfire in Spain and Portugal (Wildfire, Spain; event 2025-09-08, activated 2025-09-19): 397 features from 2 product package(s), AOI 01 Zamora, 02 Pendilla de Arbas. Rows by `damage_gra`: Affected (397). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

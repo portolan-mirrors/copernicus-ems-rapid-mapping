@@ -1,6 +1,6 @@
 # EMSR734 Tropical Cyclone BERYL-24, Caribbean and Central America.: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica): 6,957 features from 8 product package(s), AOI 02 Carriacou, 03 Petite Martinique, 04 Union Island, 06 Mayreau, 07 Canouan, 08 Mustique, 09 Bequia, 12 Salt Savannah. Rows by `damage_gra`: Destroyed (2,358), Damaged (2,358), Possibly damaged (2,241). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica; event 2024-07-01, activated 2024-07-01): 6,957 features from 8 product package(s), AOI 02 Carriacou, 03 Petite Martinique, 04 Union Island, 06 Mayreau, 07 Canouan, 08 Mustique, 09 Bequia, 12 Salt Savannah. Rows by `damage_gra`: Destroyed (2,358), Damaged (2,358), Possibly damaged (2,241). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

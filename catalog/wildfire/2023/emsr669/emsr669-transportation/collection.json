@@ -9,7 +9,7 @@
  ],
  "id": "emsr669-transportation",
  "title": "EMSR669 Wildfire in Germany: transportation",
- "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany): 19 features from 1 product package(s), AOI 01 Vielank. Rows by `damage_gra`: Possibly damaged (19). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany; event 2023-06-12, activated 2023-06-12): 19 features from 1 product package(s), AOI 01 Vielank. Rows by `damage_gra`: Possibly damaged (19). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

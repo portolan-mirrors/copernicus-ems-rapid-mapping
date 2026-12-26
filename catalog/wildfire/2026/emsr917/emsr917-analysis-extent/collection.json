@@ -9,7 +9,7 @@
  ],
  "id": "emsr917-analysis-extent",
  "title": "EMSR917 Wildfire in Lura National Park, Albania: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR917](https://mapping.emergency.copernicus.eu/activations/EMSR917/), Wildfire in Lura National Park, Albania (Wildfire, Albania): 359 features from 9 product package(s), AOI 01 Lura National Park, 02 Kruje. Rows by `source_layer`: notAnalysedA (332), imageFootprintA (18), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR917](https://mapping.emergency.copernicus.eu/activations/EMSR917/), Wildfire in Lura National Park, Albania (Wildfire, Albania; event 2026-08-11, activated 2026-08-12): 359 features from 9 product package(s), AOI 01 Lura National Park, 02 Kruje. Rows by `source_layer`: notAnalysedA (332), imageFootprintA (18), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

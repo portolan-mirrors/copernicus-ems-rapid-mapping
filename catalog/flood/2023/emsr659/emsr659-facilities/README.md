@@ -1,6 +1,6 @@
 # EMSR659 Flood in Emilia-Romagna, Italy: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR659](https://mapping.emergency.copernicus.eu/activations/EMSR659/), Flood in Emilia-Romagna, Italy (Flood, Italy): 14 features from 4 product package(s), AOI 01 Spazzate-Sassatelli, 02 Lamone-Faenza, 03 Bagnacavallo, 04 Idice-Molinella. Rows by `damage_gra`: Possibly damaged (8), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR659](https://mapping.emergency.copernicus.eu/activations/EMSR659/), Flood in Emilia-Romagna, Italy (Flood, Italy; event 2023-05-02, activated 2023-05-03): 14 features from 4 product package(s), AOI 01 Spazzate-Sassatelli, 02 Lamone-Faenza, 03 Bagnacavallo, 04 Idice-Molinella. Rows by `damage_gra`: Possibly damaged (8), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

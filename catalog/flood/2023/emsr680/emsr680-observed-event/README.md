@@ -1,6 +1,6 @@
 # EMSR680 Flood in Slovenia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia): 1,815 features from 14 product package(s), AOI 01 Kranj, 03 Zalec, 04 Murska, 05 Solcava, 06 Luce, 07 Ljubno, 09 Gornji Grad, 10 Vucja, 11 Verzej, 12 Krapje, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `notation`: Flooded area (878), Flood trace (620), Not Applicable (317). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia; event 2023-08-04, activated 2023-08-04): 1,815 features from 14 product package(s), AOI 01 Kranj, 03 Zalec, 04 Murska, 05 Solcava, 06 Luce, 07 Ljubno, 09 Gornji Grad, 10 Vucja, 11 Verzej, 12 Krapje, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `notation`: Flooded area (878), Flood trace (620), Not Applicable (317). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

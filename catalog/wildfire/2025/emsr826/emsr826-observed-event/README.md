@@ -1,6 +1,6 @@
 # EMSR826 Wildfire in Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR826](https://mapping.emergency.copernicus.eu/activations/EMSR826/), Wildfire in Spain (Wildfire, Spain): 338 features from 1 product package(s), AOI 01 El Arenal. Rows by `notation`: Burnt area (338). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR826](https://mapping.emergency.copernicus.eu/activations/EMSR826/), Wildfire in Spain (Wildfire, Spain; event 2025-07-28, activated 2025-08-08): 338 features from 1 product package(s), AOI 01 El Arenal. Rows by `notation`: Burnt area (338). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

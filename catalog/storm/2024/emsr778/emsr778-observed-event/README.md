@@ -1,6 +1,6 @@
 # EMSR778 Tropical Storm Sara in Honduras: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`) of the Copernicus EMS Rapid Mapping activation [EMSR778](https://mapping.emergency.copernicus.eu/activations/EMSR778/), Tropical Storm Sara in Honduras (Storm, Honduras): 9,738 features from 9 product package(s), AOI 01 Gracias a Dios, 02 Trujillo, 03 Atlantida, 05 San Pedro Sula, 06 Yoro, 09 Choluteca, 10 Choloma, 11 San Esteban, 12 Lepaguare. Rows by `notation`: null on 3,964; Flooded area (5,774). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`) of the Copernicus EMS Rapid Mapping activation [EMSR778](https://mapping.emergency.copernicus.eu/activations/EMSR778/), Tropical Storm Sara in Honduras (Storm, Honduras; event 2024-11-16, activated 2024-11-16): 9,738 features from 9 product package(s), AOI 01 Gracias a Dios, 02 Trujillo, 03 Atlantida, 05 San Pedro Sula, 06 Yoro, 09 Choluteca, 10 Choloma, 11 San Esteban, 12 Lepaguare. Rows by `notation`: null on 3,964; Flooded area (5,774). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR909 Wildfires in Viotia, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece): 1,092 features from 1 product package(s), AOI 01 Vilia. Rows by `damage_gra`: Possibly damaged (1,047), Damaged (45). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece; event 2026-07-31, activated 2026-07-31): 1,092 features from 1 product package(s), AOI 01 Vilia. Rows by `damage_gra`: Possibly damaged (1,047), Damaged (45). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

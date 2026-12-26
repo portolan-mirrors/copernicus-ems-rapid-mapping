@@ -1,6 +1,6 @@
 # EMSR856 Flood in  Albania and Montenegro: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR856](https://mapping.emergency.copernicus.eu/activations/EMSR856/), Flood in  Albania and Montenegro (Flood, Albania, Montenegro): 8 features from 3 product package(s), AOI 11 Buna River South, 12 Buna River North, 13 Golubovci. Rows by `damage_gra`: Possibly damaged (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR856](https://mapping.emergency.copernicus.eu/activations/EMSR856/), Flood in  Albania and Montenegro (Flood, Albania, Montenegro; event 2026-01-06, activated 2026-01-09): 8 features from 3 product package(s), AOI 11 Buna River South, 12 Buna River North, 13 Golubovci. Rows by `damage_gra`: Possibly damaged (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

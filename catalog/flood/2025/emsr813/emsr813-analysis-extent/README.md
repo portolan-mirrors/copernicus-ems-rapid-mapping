@@ -1,6 +1,6 @@
 # EMSR813 Flood in Ecuador: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR813](https://mapping.emergency.copernicus.eu/activations/EMSR813/), Flood in Ecuador (Flood, Ecuador): 11 features from 1 product package(s), AOI 01 Cumbaratza. Rows by `source_layer`: notAnalysedA (8), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR813](https://mapping.emergency.copernicus.eu/activations/EMSR813/), Flood in Ecuador (Flood, Ecuador; event 2025-07-03, activated 2025-07-08): 11 features from 1 product package(s), AOI 01 Cumbaratza. Rows by `source_layer`: notAnalysedA (8), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

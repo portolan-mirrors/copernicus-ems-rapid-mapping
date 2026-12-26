@@ -1,6 +1,6 @@
 # EMSR656 Fire in Castellon and Teruel provinces, Spain: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR656](https://mapping.emergency.copernicus.eu/activations/EMSR656/), Fire in Castellon and Teruel provinces, Spain (Wildfire, Spain): 63 features from 1 product package(s), AOI 01 Villanueva de Viver. Rows by `damage_gra`: Possibly damaged (63). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR656](https://mapping.emergency.copernicus.eu/activations/EMSR656/), Fire in Castellon and Teruel provinces, Spain (Wildfire, Spain; event 2023-03-23, activated 2023-03-24): 63 features from 1 product package(s), AOI 01 Villanueva de Viver. Rows by `damage_gra`: Possibly damaged (63). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

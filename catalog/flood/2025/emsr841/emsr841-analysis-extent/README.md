@@ -1,6 +1,6 @@
 # EMSR841 Flood in Vasternorrland County, Sweden: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR841](https://mapping.emergency.copernicus.eu/activations/EMSR841/), Flood in Vasternorrland County, Sweden (Flood, Sweden): 13 features from 4 product package(s), AOI 01 Gottne. Rows by `source_layer`: imageFootprintA (9), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR841](https://mapping.emergency.copernicus.eu/activations/EMSR841/), Flood in Vasternorrland County, Sweden (Flood, Sweden; event 2025-09-06, activated 2025-09-11): 13 features from 4 product package(s), AOI 01 Gottne. Rows by `source_layer`: imageFootprintA (9), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

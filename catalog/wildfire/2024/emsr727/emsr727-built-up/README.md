@@ -1,6 +1,6 @@
 # EMSR727 Wildfires in Guatemala: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala): 7 features from 1 product package(s), AOI 04 El Peru. Rows by `damage_gra`: Possibly damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala; event 2024-05-24, activated 2024-05-24): 7 features from 1 product package(s), AOI 04 El Peru. Rows by `damage_gra`: Possibly damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

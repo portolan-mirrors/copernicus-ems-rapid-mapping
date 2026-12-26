@@ -1,6 +1,6 @@
 # EMSR825 Wildfire in Central Macedonia, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR825](https://mapping.emergency.copernicus.eu/activations/EMSR825/), Wildfire in Central Macedonia, Greece (Wildfire, Greece): 260 features from 1 product package(s), AOI 01 Assiros. Rows by `source_layer`: notAnalysedA (257), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR825](https://mapping.emergency.copernicus.eu/activations/EMSR825/), Wildfire in Central Macedonia, Greece (Wildfire, Greece; event 2025-07-29, activated 2025-07-30): 260 features from 1 product package(s), AOI 01 Assiros. Rows by `source_layer`: notAnalysedA (257), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

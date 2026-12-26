@@ -1,6 +1,6 @@
 # EMSR791 Snowfall impact in Guria, Georgia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR791](https://mapping.emergency.copernicus.eu/activations/EMSR791/), Snowfall impact in Guria, Georgia (Other, Georgia): 20 features from 6 product package(s), AOI 01 Sakavia, 02 Dzimiti, 03 Okroskedi, 04 Ozurgeti, 05 Lanchkhuti, 06 Chokhatauri. Rows by `source_layer`: imageFootprintA (14), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR791](https://mapping.emergency.copernicus.eu/activations/EMSR791/), Snowfall impact in Guria, Georgia (Other, Georgia; event 2025-02-20, activated 2025-02-27): 20 features from 6 product package(s), AOI 01 Sakavia, 02 Dzimiti, 03 Okroskedi, 04 Ozurgeti, 05 Lanchkhuti, 06 Chokhatauri. Rows by `source_layer`: imageFootprintA (14), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

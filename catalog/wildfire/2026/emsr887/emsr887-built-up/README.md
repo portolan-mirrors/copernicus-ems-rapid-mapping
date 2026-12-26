@@ -1,6 +1,6 @@
 # EMSR887 Wildfire in Congosto, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR887](https://mapping.emergency.copernicus.eu/activations/EMSR887/), Wildfire in Congosto, Spain (Wildfire, Spain): 1 features from 1 product package(s), AOI 01 Congosto. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR887](https://mapping.emergency.copernicus.eu/activations/EMSR887/), Wildfire in Congosto, Spain (Wildfire, Spain; event 2026-06-24, activated 2026-07-03): 1 features from 1 product package(s), AOI 01 Congosto. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

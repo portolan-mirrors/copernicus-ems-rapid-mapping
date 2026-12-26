@@ -1,6 +1,6 @@
 # EMSR937 Mass Movement in Manteigas, Portugal: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR937](https://mapping.emergency.copernicus.eu/activations/EMSR937/), Mass Movement in Manteigas, Portugal (Mass movement, Portugal): 10 features from 1 product package(s), AOI 01 Manteigas. Rows by `notation`: Not Applicable (7), Flood trace (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR937](https://mapping.emergency.copernicus.eu/activations/EMSR937/), Mass Movement in Manteigas, Portugal (Mass movement, Portugal; event 2026-11-18, activated 2026-11-20): 10 features from 1 product package(s), AOI 01 Manteigas. Rows by `notation`: Not Applicable (7), Flood trace (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

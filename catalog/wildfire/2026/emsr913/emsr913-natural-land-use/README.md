@@ -1,6 +1,6 @@
 # EMSR913 Wildfire in Huelva, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain): 9,952 features from 1 product package(s), AOI 01 Niebla. Rows by `damage_gra`: Affected (9,952). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain; event 2026-08-06, activated 2026-08-07): 9,952 features from 1 product package(s), AOI 01 Niebla. Rows by `damage_gra`: Affected (9,952). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

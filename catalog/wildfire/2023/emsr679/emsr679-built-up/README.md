@@ -1,6 +1,6 @@
 # EMSR679 Wildfire in Thessaly region, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR679](https://mapping.emergency.copernicus.eu/activations/EMSR679/), Wildfire in Thessaly region, Greece (Wildfire, Greece): 299 features from 1 product package(s), AOI 01 Agios Georgios Feron. Rows by `damage_gra`: Possibly damaged (278), Damaged (18), Destroyed (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR679](https://mapping.emergency.copernicus.eu/activations/EMSR679/), Wildfire in Thessaly region, Greece (Wildfire, Greece; event 2023-07-26, activated 2023-07-27): 299 features from 1 product package(s), AOI 01 Agios Georgios Feron. Rows by `damage_gra`: Possibly damaged (278), Damaged (18), Destroyed (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

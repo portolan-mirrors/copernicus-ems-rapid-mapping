@@ -1,6 +1,6 @@
 # EMSR909 Wildfires in Viotia, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece): 2,962 features from 1 product package(s), AOI 01 Vilia. Rows by `damage_gra`: Affected (2,962). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR909](https://mapping.emergency.copernicus.eu/activations/EMSR909/), Wildfires in Viotia, Greece (Wildfire, Greece; event 2026-07-31, activated 2026-07-31): 2,962 features from 1 product package(s), AOI 01 Vilia. Rows by `damage_gra`: Affected (2,962). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

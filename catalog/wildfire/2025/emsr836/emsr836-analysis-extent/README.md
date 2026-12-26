@@ -1,6 +1,6 @@
 # EMSR836 Wildfires in Montenegro: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR836](https://mapping.emergency.copernicus.eu/activations/EMSR836/), Wildfires in Montenegro (Wildfire, Montenegro): 277 features from 19 product package(s), AOI 01 Podgorica Region, 02 Korita, 03 Dresaj, 04 Danilovgrad North, 05 Rastovac, 06 Canj Kufin. Rows by `source_layer`: notAnalysedA (221), imageFootprintA (37), areaOfInterestA (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR836](https://mapping.emergency.copernicus.eu/activations/EMSR836/), Wildfires in Montenegro (Wildfire, Montenegro; event 2025-08-10, activated 2025-08-15): 277 features from 19 product package(s), AOI 01 Podgorica Region, 02 Korita, 03 Dresaj, 04 Danilovgrad North, 05 Rastovac, 06 Canj Kufin. Rows by `source_layer`: notAnalysedA (221), imageFootprintA (37), areaOfInterestA (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

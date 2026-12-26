@@ -9,7 +9,7 @@
  ],
  "id": "emsr923-analysis-extent",
  "title": "EMSR923 Wildfire In Skyros, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR923](https://mapping.emergency.copernicus.eu/activations/EMSR923/), Wildfire In Skyros, Greece (Wildfire, Greece): 40 features from 3 product package(s), AOI 01 Atsitsa. Rows by `source_layer`: notAnalysedA (30), imageFootprintA (7), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR923](https://mapping.emergency.copernicus.eu/activations/EMSR923/), Wildfire In Skyros, Greece (Wildfire, Greece; event 2026-08-15, activated 2026-08-15): 40 features from 3 product package(s), AOI 01 Atsitsa. Rows by `source_layer`: notAnalysedA (30), imageFootprintA (7), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR790 Storm in La Reunion, France: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France): 1,377 features from 2 product package(s), AOI 02 Saint Denis, 03 Saint Benoit. Rows by `damage_gra`: Possibly damaged (1,196), Damaged (165), Destroyed (16). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France; event 2025-02-27, activated 2025-02-27): 1,377 features from 2 product package(s), AOI 02 Saint Denis, 03 Saint Benoit. Rows by `damage_gra`: Possibly damaged (1,196), Damaged (165), Destroyed (16). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

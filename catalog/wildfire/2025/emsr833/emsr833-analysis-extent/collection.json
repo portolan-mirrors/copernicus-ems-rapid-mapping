@@ -9,7 +9,7 @@
  ],
  "id": "emsr833-analysis-extent",
  "title": "EMSR833 Wildfires in Western Greece region, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR833](https://mapping.emergency.copernicus.eu/activations/EMSR833/), Wildfires in Western Greece region, Greece (Wildfire, Greece): 6 features from 2 product package(s), AOI 01 Agios Stefanos, 02 Sichaina. Rows by `source_layer`: imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR833](https://mapping.emergency.copernicus.eu/activations/EMSR833/), Wildfires in Western Greece region, Greece (Wildfire, Greece; event 2025-08-12, activated 2025-08-12): 6 features from 2 product package(s), AOI 01 Agios Stefanos, 02 Sichaina. Rows by `source_layer`: imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

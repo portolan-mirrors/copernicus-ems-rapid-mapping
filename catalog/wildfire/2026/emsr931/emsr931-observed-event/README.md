@@ -1,6 +1,6 @@
 # EMSR931 Wildfire in Island of Brac, Croatia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia): 1,177 features from 3 product package(s), AOI 01 Podhume. Rows by `notation`: Burnt area (1,086), Active Flames (75), Fire Fronts (16). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia; event 2026-09-10, activated 2026-09-12): 1,177 features from 3 product package(s), AOI 01 Podhume. Rows by `notation`: Burnt area (1,086), Active Flames (75), Fire Fronts (16). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

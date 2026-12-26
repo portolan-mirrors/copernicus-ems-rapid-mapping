@@ -1,6 +1,6 @@
 # EMSR900 Wildfire in Central Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR900](https://mapping.emergency.copernicus.eu/activations/EMSR900/), Wildfire in Central Spain (Wildfire, Spain): 50,010 features from 18 product package(s), AOI 01 Brieva, 02 Villa del Prado, 03 La Atalaya, 04 Piedralaves, 05 San Martin de Valdeiglesias, 06 Navas del Rey, 07 La Rinconada. Rows by `notation`: Burnt area (49,951), Active Flames (43), Fire Fronts (16). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR900](https://mapping.emergency.copernicus.eu/activations/EMSR900/), Wildfire in Central Spain (Wildfire, Spain; event 2026-07-20, activated 2026-07-23): 50,010 features from 18 product package(s), AOI 01 Brieva, 02 Villa del Prado, 03 La Atalaya, 04 Piedralaves, 05 San Martin de Valdeiglesias, 06 Navas del Rey, 07 La Rinconada. Rows by `notation`: Burnt area (49,951), Active Flames (43), Fire Fronts (16). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

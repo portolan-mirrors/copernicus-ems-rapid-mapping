@@ -9,7 +9,7 @@
  ],
  "id": "emsr791-crisis-information",
  "title": "EMSR791 Snowfall impact in Guria, Georgia: ancillary crisis information",
- "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR791](https://mapping.emergency.copernicus.eu/activations/EMSR791/), Snowfall impact in Guria, Georgia (Other, Georgia): 291 features from 1 product package(s), AOI 04 Ozurgeti. Rows by `obj_desc`: Blocked road / interruption (291). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR791](https://mapping.emergency.copernicus.eu/activations/EMSR791/), Snowfall impact in Guria, Georgia (Other, Georgia; event 2025-02-20, activated 2025-02-27): 291 features from 1 product package(s), AOI 04 Ozurgeti. Rows by `obj_desc`: Blocked road / interruption (291). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

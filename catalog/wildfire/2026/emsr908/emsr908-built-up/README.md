@@ -1,6 +1,6 @@
 # EMSR908 Wildfires in Castilla y Leon, Spain and Norte, Portugal: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR908](https://mapping.emergency.copernicus.eu/activations/EMSR908/), Wildfires in Castilla y Leon, Spain and Norte, Portugal (Wildfire, Spain, Portugal): 169 features from 1 product package(s), AOI 01 Fermoselle. Rows by `damage_gra`: Possibly damaged (80), Damaged (76), Destroyed (13). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR908](https://mapping.emergency.copernicus.eu/activations/EMSR908/), Wildfires in Castilla y Leon, Spain and Norte, Portugal (Wildfire, Spain, Portugal; event 2026-07-28, activated 2026-07-30): 169 features from 1 product package(s), AOI 01 Fermoselle. Rows by `damage_gra`: Possibly damaged (80), Damaged (76), Destroyed (13). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

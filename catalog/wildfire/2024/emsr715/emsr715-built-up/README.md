@@ -1,6 +1,6 @@
 # EMSR715 Wildfire in Valparaiso region, Chile: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile): 413 features from 2 product package(s), AOI 01 Valparaiso, 02 Santa Cruz. Rows by `damage_gra`: Possibly damaged (230), Damaged (182), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile; event 2024-02-03, activated 2024-02-04): 413 features from 2 product package(s), AOI 01 Valparaiso, 02 Santa Cruz. Rows by `damage_gra`: Possibly damaged (230), Damaged (182), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR734 Tropical Cyclone BERYL-24, Caribbean and Central America.: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica): 5 features from 1 product package(s), AOI 07 Canouan. Rows by `obj_desc`: Blocked road / interruption (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica; event 2024-07-01, activated 2024-07-01): 5 features from 1 product package(s), AOI 07 Canouan. Rows by `obj_desc`: Blocked road / interruption (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

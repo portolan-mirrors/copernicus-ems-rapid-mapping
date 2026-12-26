@@ -1,6 +1,6 @@
 # EMSR798 Earthquakes in Myanmar: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar): 19 features from 4 product package(s), AOI 04 Lamaing, 13 Thazi, 15 Pyinmana, 43 Thaeinn. Rows by `obj_desc`: Blocked road / interruption (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar; event 2025-03-28, activated 2025-03-28): 19 features from 4 product package(s), AOI 04 Lamaing, 13 Thazi, 15 Pyinmana, 43 Thaeinn. Rows by `obj_desc`: Blocked road / interruption (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

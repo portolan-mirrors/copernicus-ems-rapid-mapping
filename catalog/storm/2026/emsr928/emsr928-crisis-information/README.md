@@ -1,6 +1,6 @@
 # EMSR928 Storm in Lombardy, Italy: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy): 43 features from 4 product package(s), AOI 01 Spino d'Adda, 02 Cremona, 03 Sospiro, 04 Piadena. Rows by `obj_desc`: Blocked road / interruption (43). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy; event 2026-08-28, activated 2026-09-02): 43 features from 4 product package(s), AOI 01 Spino d'Adda, 02 Cremona, 03 Sospiro, 04 Piadena. Rows by `obj_desc`: Blocked road / interruption (43). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

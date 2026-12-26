@@ -1,6 +1,6 @@
 # EMSR892 Wildfire in Andalusia, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR892](https://mapping.emergency.copernicus.eu/activations/EMSR892/), Wildfire in Andalusia, Spain (Wildfire, Spain): 209 features from 1 product package(s), AOI 01 Los Gallardos. Rows by `damage_gra`: Possibly damaged (183), Damaged (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR892](https://mapping.emergency.copernicus.eu/activations/EMSR892/), Wildfire in Andalusia, Spain (Wildfire, Spain; event 2026-07-09, activated 2026-07-10): 209 features from 1 product package(s), AOI 01 Los Gallardos. Rows by `damage_gra`: Possibly damaged (183), Damaged (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

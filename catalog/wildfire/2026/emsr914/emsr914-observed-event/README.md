@@ -1,6 +1,6 @@
 # EMSR914 Wildfire in Serbia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/), Wildfire in Serbia (Wildfire, Serbia): 23,840 features from 40 product package(s), AOI 01 Kraljevo-Maglic-Stolovi Mountain, 02 Kovin-Deliblato Sands, 03 Zajecar-Gabrovnica, 04 Lukovo. Rows by `notation`: Burnt area (23,154), Active Flames (646), Fire Fronts (40). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/), Wildfire in Serbia (Wildfire, Serbia; event 2026-08-02, activated 2026-08-08): 23,840 features from 40 product package(s), AOI 01 Kraljevo-Maglic-Stolovi Mountain, 02 Kovin-Deliblato Sands, 03 Zajecar-Gabrovnica, 04 Lukovo. Rows by `notation`: Burnt area (23,154), Active Flames (646), Fire Fronts (40). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

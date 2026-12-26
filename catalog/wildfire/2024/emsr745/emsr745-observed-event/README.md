@@ -1,6 +1,6 @@
 # EMSR745 Wildfire in Crete, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR745](https://mapping.emergency.copernicus.eu/activations/EMSR745/), Wildfire in Crete, Greece (Wildfire, Greece): 19 features from 1 product package(s), AOI 01 Agia Paraskevi. Rows by `notation`: Burnt area (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR745](https://mapping.emergency.copernicus.eu/activations/EMSR745/), Wildfire in Crete, Greece (Wildfire, Greece; event 2024-08-07, activated 2024-08-08): 19 features from 1 product package(s), AOI 01 Agia Paraskevi. Rows by `notation`: Burnt area (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

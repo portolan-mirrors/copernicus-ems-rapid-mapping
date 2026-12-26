@@ -1,6 +1,6 @@
 # EMSR789 Flood in Ecuador: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador): 11 features from 1 product package(s), AOI 06 Pinas. Rows by `obj_desc`: Blocked road / interruption (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador; event 2025-02-26, activated 2025-02-26): 11 features from 1 product package(s), AOI 06 Pinas. Rows by `obj_desc`: Blocked road / interruption (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

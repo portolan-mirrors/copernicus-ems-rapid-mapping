@@ -1,6 +1,6 @@
 # EMSR706 Flood in northern France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR706](https://mapping.emergency.copernicus.eu/activations/EMSR706/), Flood in northern France (Flood, France): 27,473 features from 16 product package(s), AOI 01 Calais, 02 Desvres, 03 Lumbres, 04 Nordausques, 05 Wormhout, 07 Montreuil-sur-Mer. Rows by `notation`: null on 13,299; Not Applicable (8,131), Flooded area (6,003), 997 (40). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR706](https://mapping.emergency.copernicus.eu/activations/EMSR706/), Flood in northern France (Flood, France; event 2023-11-07, activated 2023-11-07): 27,473 features from 16 product package(s), AOI 01 Calais, 02 Desvres, 03 Lumbres, 04 Nordausques, 05 Wormhout, 07 Montreuil-sur-Mer. Rows by `notation`: null on 13,299; Not Applicable (8,131), Flooded area (6,003), 997 (40). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

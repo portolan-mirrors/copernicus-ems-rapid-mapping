@@ -1,6 +1,6 @@
 # EMSR669 Wildfire in Germany: physiography
 
-The physiography layers (`physiographyL`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany): 29 features from 1 product package(s), AOI 01 Vielank. Rows by `source_layer`: physiographyL (29). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The physiography layers (`physiographyL`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany; event 2023-06-12, activated 2023-06-12): 29 features from 1 product package(s), AOI 01 Vielank. Rows by `source_layer`: physiographyL (29). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR740 Wildfire in the Slavyanka Mountain, Bulgaria and Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria): 122 features from 1 product package(s), AOI 02 Karpelevo. Rows by `damage_gra`: Affected (122). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria; event 2024-07-24, activated 2024-07-24): 122 features from 1 product package(s), AOI 02 Karpelevo. Rows by `damage_gra`: Affected (122). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

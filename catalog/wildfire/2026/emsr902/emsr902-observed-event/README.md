@@ -1,6 +1,6 @@
 # EMSR902 Wildfire in Biscarrosse, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR902](https://mapping.emergency.copernicus.eu/activations/EMSR902/), Wildfire in Biscarrosse, France (Wildfire, France): 2,471 features from 3 product package(s), AOI 01 Biscarrosse. Rows by `notation`: Burnt area (2,410), Active Flames (51), Fire Fronts (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR902](https://mapping.emergency.copernicus.eu/activations/EMSR902/), Wildfire in Biscarrosse, France (Wildfire, France; event 2026-07-23, activated 2026-07-24): 2,471 features from 3 product package(s), AOI 01 Biscarrosse. Rows by `notation`: Burnt area (2,410), Active Flames (51), Fire Fronts (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR898 Wildfire in La Mierla, Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain): 96 features from 8 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `source_layer`: notAnalysedA (68), imageFootprintA (20), areaOfInterestA (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain; event 2026-07-19, activated 2026-07-20): 96 features from 8 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `source_layer`: notAnalysedA (68), imageFootprintA (20), areaOfInterestA (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

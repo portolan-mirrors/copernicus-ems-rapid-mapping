@@ -1,6 +1,6 @@
 # EMSR788 Flood in Ille-et-Vilaine, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR788](https://mapping.emergency.copernicus.eu/activations/EMSR788/), Flood in Ille-et-Vilaine, France (Flood, France): 123,226 features from 24 product package(s), AOI 01 Ille-et-vilaine, 02 Rennes, 03 Bruz, 04 Guichen, 05 Guipry-messac, 06 Redon. Rows by `source_layer`: floodDepthA (94,611), maximumFloodExtentA (15,231), observedEventA (13,384). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR788](https://mapping.emergency.copernicus.eu/activations/EMSR788/), Flood in Ille-et-Vilaine, France (Flood, France; event 2025-01-30, activated 2025-01-29): 123,226 features from 24 product package(s), AOI 01 Ille-et-vilaine, 02 Rennes, 03 Bruz, 04 Guichen, 05 Guipry-messac, 06 Redon. Rows by `source_layer`: floodDepthA (94,611), maximumFloodExtentA (15,231), observedEventA (13,384). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

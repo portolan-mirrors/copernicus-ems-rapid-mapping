@@ -1,6 +1,6 @@
 # EMSR896 Wildfire in Aragon, Spain: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR896](https://mapping.emergency.copernicus.eu/activations/EMSR896/), Wildfire in Aragon, Spain (Wildfire, Spain): 742 features from 1 product package(s), AOI 01 Asin. Rows by `damage_gra`: No visible damage (742). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR896](https://mapping.emergency.copernicus.eu/activations/EMSR896/), Wildfire in Aragon, Spain (Wildfire, Spain; event 2026-07-15, activated 2026-07-16): 742 features from 1 product package(s), AOI 01 Asin. Rows by `damage_gra`: No visible damage (742). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

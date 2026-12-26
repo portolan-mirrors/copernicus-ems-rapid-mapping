@@ -1,6 +1,6 @@
 # EMSR675 Wildfire on Rhodes island, Greece: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece): 19 features from 1 product package(s), AOI 01 Salakos. Rows by `damage_gra`: Possibly damaged (14), Destroyed (3), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece; event 2023-07-18, activated 2023-07-19): 19 features from 1 product package(s), AOI 01 Salakos. Rows by `damage_gra`: Possibly damaged (14), Destroyed (3), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

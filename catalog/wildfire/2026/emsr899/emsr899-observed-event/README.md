@@ -1,6 +1,6 @@
 # EMSR899 Wildfire in Saumos, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France): 20,673 features from 5 product package(s), AOI 01 Le Porge. Rows by `notation`: Burnt area (20,083), Active Flames (471), Fire Fronts (119). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France; event 2026-07-22, activated 2026-07-22): 20,673 features from 5 product package(s), AOI 01 Le Porge. Rows by `notation`: Burnt area (20,083), Active Flames (471), Fire Fronts (119). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -9,7 +9,7 @@
  ],
  "id": "emsr775-observed-event",
  "title": "EMSR775 Flood in Norway: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR775](https://mapping.emergency.copernicus.eu/activations/EMSR775/), Flood in Norway (Flood, Norway): 1 features from 1 product package(s), AOI 11 Viksdalen. Rows by `notation`: Not Applicable (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR775](https://mapping.emergency.copernicus.eu/activations/EMSR775/), Flood in Norway (Flood, Norway; event 2024-10-31, activated 2024-10-30): 1 features from 1 product package(s), AOI 11 Viksdalen. Rows by `notation`: Not Applicable (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

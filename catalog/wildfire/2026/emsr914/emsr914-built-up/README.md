@@ -1,6 +1,6 @@
 # EMSR914 Wildfire in Serbia: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/), Wildfire in Serbia (Wildfire, Serbia): 12 features from 2 product package(s), AOI 02 Kovin-Deliblato Sands, 04 Lukovo. Rows by `damage_gra`: Possibly damaged (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/), Wildfire in Serbia (Wildfire, Serbia; event 2026-08-02, activated 2026-08-08): 12 features from 2 product package(s), AOI 02 Kovin-Deliblato Sands, 04 Lukovo. Rows by `damage_gra`: Possibly damaged (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

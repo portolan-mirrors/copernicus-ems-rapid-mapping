@@ -1,6 +1,6 @@
 # EMSR907 Wildfires in Crete Island, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR907](https://mapping.emergency.copernicus.eu/activations/EMSR907/), Wildfires in Crete Island, Greece (Wildfire, Greece): 1,253 features from 1 product package(s), AOI 01 Agia Galini. Rows by `damage_gra`: Affected (1,253). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR907](https://mapping.emergency.copernicus.eu/activations/EMSR907/), Wildfires in Crete Island, Greece (Wildfire, Greece; event 2026-07-29, activated 2026-07-30): 1,253 features from 1 product package(s), AOI 01 Agia Galini. Rows by `damage_gra`: Affected (1,253). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

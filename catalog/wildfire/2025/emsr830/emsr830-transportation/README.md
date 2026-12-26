@@ -1,6 +1,6 @@
 # EMSR830 Wildfire in Campania, Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR830](https://mapping.emergency.copernicus.eu/activations/EMSR830/), Wildfire in Campania, Italy (Wildfire, Italy): 943 features from 1 product package(s), AOI 01 Terzigno. Rows by `damage_gra`: Not Analysed (943). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR830](https://mapping.emergency.copernicus.eu/activations/EMSR830/), Wildfire in Campania, Italy (Wildfire, Italy; event 2025-08-09, activated 2025-08-09): 943 features from 1 product package(s), AOI 01 Terzigno. Rows by `damage_gra`: Not Analysed (943). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

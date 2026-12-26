@@ -1,6 +1,6 @@
 # EMSR862 Olympic Winter Games in Italy: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR862](https://mapping.emergency.copernicus.eu/activations/EMSR862/), Olympic Winter Games in Italy (Other, Italy): 21 features from 4 product package(s), AOI 01 Bormio, 02 Tirano, 03 Lecco, 04 Santa Giulia. Rows by `source_layer`: facilitiesA (20), facilitiesP (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR862](https://mapping.emergency.copernicus.eu/activations/EMSR862/), Olympic Winter Games in Italy (Other, Italy; event 2026-02-06, activated 2026-01-29): 21 features from 4 product package(s), AOI 01 Bormio, 02 Tirano, 03 Lecco, 04 Santa Giulia. Rows by `source_layer`: facilitiesA (20), facilitiesP (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

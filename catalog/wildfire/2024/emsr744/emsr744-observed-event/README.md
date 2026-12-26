@@ -1,6 +1,6 @@
 # EMSR744 Wildfire in Evia Island, Central Greece, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR744](https://mapping.emergency.copernicus.eu/activations/EMSR744/), Wildfire in Evia Island, Central Greece, Greece (Wildfire, Greece): 15 features from 1 product package(s), AOI 01 Pissonas. Rows by `notation`: Burnt area (14), Previous burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR744](https://mapping.emergency.copernicus.eu/activations/EMSR744/), Wildfire in Evia Island, Central Greece, Greece (Wildfire, Greece; event 2024-07-31, activated 2024-08-01): 15 features from 1 product package(s), AOI 01 Pissonas. Rows by `notation`: Burnt area (14), Previous burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

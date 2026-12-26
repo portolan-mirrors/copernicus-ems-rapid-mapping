@@ -1,6 +1,6 @@
 # EMSR817 Wildfires in Castilla y Leon Spain: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain): 425 features from 1 product package(s), AOI 01 Navaluenga. Rows by `damage_gra`: No visible damage (425). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain; event 2025-07-18, activated 2025-07-24): 425 features from 1 product package(s), AOI 01 Navaluenga. Rows by `damage_gra`: No visible damage (425). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

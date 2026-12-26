@@ -1,6 +1,6 @@
 # EMSR705 Flood in Tuscany region, Italy: transportation
 
-The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR705](https://mapping.emergency.copernicus.eu/activations/EMSR705/), Flood in Tuscany region, Italy (Flood, Italy): 184 features from 2 product package(s), AOI 04 Quarrata, 06 Montemurlo. Rows by `damage_gra`: Possibly damaged (139), Damaged (37), Destroyed (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR705](https://mapping.emergency.copernicus.eu/activations/EMSR705/), Flood in Tuscany region, Italy (Flood, Italy; event 2023-11-02, activated 2023-11-03): 184 features from 2 product package(s), AOI 04 Quarrata, 06 Montemurlo. Rows by `damage_gra`: Possibly damaged (139), Damaged (37), Destroyed (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

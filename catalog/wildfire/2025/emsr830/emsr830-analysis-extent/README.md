@@ -1,6 +1,6 @@
 # EMSR830 Wildfire in Campania, Italy: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`, `notAnalysedA`) of the Copernicus EMS Rapid Mapping activation [EMSR830](https://mapping.emergency.copernicus.eu/activations/EMSR830/), Wildfire in Campania, Italy (Wildfire, Italy): 18 features from 5 product package(s), AOI 01 Terzigno. Rows by `source_layer`: imageFootprintA (9), areaOfInterestA (5), notAnalysedA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`, `notAnalysedA`) of the Copernicus EMS Rapid Mapping activation [EMSR830](https://mapping.emergency.copernicus.eu/activations/EMSR830/), Wildfire in Campania, Italy (Wildfire, Italy; event 2025-08-09, activated 2025-08-09): 18 features from 5 product package(s), AOI 01 Terzigno. Rows by `source_layer`: imageFootprintA (9), areaOfInterestA (5), notAnalysedA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

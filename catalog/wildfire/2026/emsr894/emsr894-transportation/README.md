@@ -1,6 +1,6 @@
 # EMSR894 Wildfire in Fontainebleau, France: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR894](https://mapping.emergency.copernicus.eu/activations/EMSR894/), Wildfire in Fontainebleau, France (Wildfire, France): 7,302 features from 2 product package(s), AOI 01 Fontainebleau. Rows by `damage_gra`: No visible damage (5,905), Possibly damaged (837), Not Analysed (560). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR894](https://mapping.emergency.copernicus.eu/activations/EMSR894/), Wildfire in Fontainebleau, France (Wildfire, France; event 2026-07-12, activated 2026-07-13): 7,302 features from 2 product package(s), AOI 01 Fontainebleau. Rows by `damage_gra`: No visible damage (5,905), Possibly damaged (837), Not Analysed (560). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

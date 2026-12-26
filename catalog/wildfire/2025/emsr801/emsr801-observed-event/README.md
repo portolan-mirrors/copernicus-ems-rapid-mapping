@@ -1,6 +1,6 @@
 # EMSR801 Wildfire in Poland: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR801](https://mapping.emergency.copernicus.eu/activations/EMSR801/), Wildfire in Poland (Wildfire, Poland): 32 features from 3 product package(s), AOI 01 Biebrza National Park. Rows by `notation`: Burnt area (21), Active Flames (10), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR801](https://mapping.emergency.copernicus.eu/activations/EMSR801/), Wildfire in Poland (Wildfire, Poland; event 2025-04-20, activated 2025-04-20): 32 features from 3 product package(s), AOI 01 Biebrza National Park. Rows by `notation`: Burnt area (21), Active Flames (10), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

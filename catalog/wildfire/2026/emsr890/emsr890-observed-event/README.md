@@ -1,6 +1,6 @@
 # EMSR890 Wildfire in Diois, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR890](https://mapping.emergency.copernicus.eu/activations/EMSR890/), Wildfire in Diois, France (Wildfire, France): 714 features from 6 product package(s), AOI 01 Die. Rows by `notation`: Burnt area (608), Active Flames (87), Fire Fronts (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR890](https://mapping.emergency.copernicus.eu/activations/EMSR890/), Wildfire in Diois, France (Wildfire, France; event 2026-07-07, activated 2026-07-07): 714 features from 6 product package(s), AOI 01 Die. Rows by `notation`: Burnt area (608), Active Flames (87), Fire Fronts (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

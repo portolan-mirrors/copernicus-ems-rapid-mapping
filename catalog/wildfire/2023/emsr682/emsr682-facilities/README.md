@@ -1,6 +1,6 @@
 # EMSR682 Wildfire in Portbou, Spain: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR682](https://mapping.emergency.copernicus.eu/activations/EMSR682/), Wildfire in Portbou, Spain (Wildfire, Spain): 12 features from 1 product package(s), AOI 01 Portbou. Rows by `damage_gra`: Possibly damaged (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR682](https://mapping.emergency.copernicus.eu/activations/EMSR682/), Wildfire in Portbou, Spain (Wildfire, Spain; event 2023-08-04, activated 2023-08-05): 12 features from 1 product package(s), AOI 01 Portbou. Rows by `damage_gra`: Possibly damaged (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

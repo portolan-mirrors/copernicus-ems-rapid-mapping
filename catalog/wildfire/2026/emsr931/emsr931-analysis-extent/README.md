@@ -1,6 +1,6 @@
 # EMSR931 Wildfire in Island of Brac, Croatia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia): 107 features from 3 product package(s), AOI 01 Podhume. Rows by `source_layer`: notAnalysedA (94), imageFootprintA (10), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia; event 2026-09-10, activated 2026-09-12): 107 features from 3 product package(s), AOI 01 Podhume. Rows by `source_layer`: notAnalysedA (94), imageFootprintA (10), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

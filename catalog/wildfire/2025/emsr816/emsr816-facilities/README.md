@@ -1,6 +1,6 @@
 # EMSR816 Wildfire in Albania: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania): 4 features from 1 product package(s), AOI 02 Dukat. Rows by `damage_gra`: Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania; event 2025-07-23, activated 2025-07-23): 4 features from 1 product package(s), AOI 02 Dukat. Rows by `damage_gra`: Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

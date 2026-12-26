@@ -1,6 +1,6 @@
 # EMSR657 Flood in Daugava River valley, Latvia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR657](https://mapping.emergency.copernicus.eu/activations/EMSR657/), Flood in Daugava River valley, Latvia (Flood, Latvia): 27 features from 7 product package(s), AOI 01 DaugavaRiver. Rows by `source_layer`: imageFootprintA (20), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR657](https://mapping.emergency.copernicus.eu/activations/EMSR657/), Flood in Daugava River valley, Latvia (Flood, Latvia; event 2023-03-30, activated 2023-03-31): 27 features from 7 product package(s), AOI 01 DaugavaRiver. Rows by `source_layer`: imageFootprintA (20), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

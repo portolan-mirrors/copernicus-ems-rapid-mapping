@@ -1,6 +1,6 @@
 # EMSR717 Wildfires in Mexico: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR717](https://mapping.emergency.copernicus.eu/activations/EMSR717/), Wildfires in Mexico (Wildfire, Mexico): 10 features from 2 product package(s), AOI 01 Benito Juarez, 02 La Ciruela. Rows by `damage_gra`: Possibly damaged (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR717](https://mapping.emergency.copernicus.eu/activations/EMSR717/), Wildfires in Mexico (Wildfire, Mexico; event 2024-03-28, activated 2024-04-06): 10 features from 2 product package(s), AOI 01 Benito Juarez, 02 La Ciruela. Rows by `damage_gra`: Possibly damaged (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

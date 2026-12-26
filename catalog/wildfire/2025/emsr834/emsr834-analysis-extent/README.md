@@ -1,6 +1,6 @@
 # EMSR834 Wildfire in Chios, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR834](https://mapping.emergency.copernicus.eu/activations/EMSR834/), Wildfire in Chios, Greece (Wildfire, Greece): 13 features from 3 product package(s), AOI 01 Volissos. Rows by `source_layer`: imageFootprintA (7), notAnalysedA (3), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR834](https://mapping.emergency.copernicus.eu/activations/EMSR834/), Wildfire in Chios, Greece (Wildfire, Greece; event 2025-08-12, activated 2025-08-12): 13 features from 3 product package(s), AOI 01 Volissos. Rows by `source_layer`: imageFootprintA (7), notAnalysedA (3), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

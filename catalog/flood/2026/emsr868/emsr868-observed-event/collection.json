@@ -9,7 +9,7 @@
  ],
  "id": "emsr868-observed-event",
  "title": "EMSR868 Flood in Evros River basin, Greece: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR868](https://mapping.emergency.copernicus.eu/activations/EMSR868/), Flood in Evros River basin, Greece (Flood, Greece): 19,621 features from 8 product package(s), AOI 01 Orestiada, 02 Feres. Rows by `source_layer`: floodDepthA (9,916), modelledEventA (4,122), maximumFloodExtentA (3,664), and 1 more value (1,919 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR868](https://mapping.emergency.copernicus.eu/activations/EMSR868/), Flood in Evros River basin, Greece (Flood, Greece; event 2026-02-18, activated 2026-02-20): 19,621 features from 8 product package(s), AOI 01 Orestiada, 02 Feres. Rows by `source_layer`: floodDepthA (9,916), modelledEventA (4,122), maximumFloodExtentA (3,664), and 1 more value (1,919 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -9,7 +9,7 @@
  ],
  "id": "emsr793-observed-event",
  "title": "EMSR793 Tropical Cyclone JUDE in Mozambique: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR793](https://mapping.emergency.copernicus.eu/activations/EMSR793/), Tropical Cyclone JUDE in Mozambique (Storm, Mozambique): 11,909 features from 4 product package(s), AOI 01 Monapo, 02 Mogincual. Rows by `source_layer`: floodDepthA (10,017), observedEventA (1,207), maximumFloodExtentA (685). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR793](https://mapping.emergency.copernicus.eu/activations/EMSR793/), Tropical Cyclone JUDE in Mozambique (Storm, Mozambique; event 2025-03-10, activated 2025-03-10): 11,909 features from 4 product package(s), AOI 01 Monapo, 02 Mogincual. Rows by `source_layer`: floodDepthA (10,017), observedEventA (1,207), maximumFloodExtentA (685). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR667 Wildfire in Caceres, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR667](https://mapping.emergency.copernicus.eu/activations/EMSR667/), Wildfire in Caceres, Spain (Wildfire, Spain): 96 features from 2 product package(s), AOI 01 Pinofranqueado. Rows by `notation`: Burnt area (45), Active Flames (33), Fire Fronts (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR667](https://mapping.emergency.copernicus.eu/activations/EMSR667/), Wildfire in Caceres, Spain (Wildfire, Spain; event 2023-05-17, activated 2023-05-19): 96 features from 2 product package(s), AOI 01 Pinofranqueado. Rows by `notation`: Burnt area (45), Active Flames (33), Fire Fronts (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

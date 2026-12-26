@@ -1,6 +1,6 @@
 # EMSR740 Wildfire in the Slavyanka Mountain, Bulgaria and Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria): 210 features from 21 product package(s), AOI 01 Slavyanka Mountain, 02 Karpelevo. Rows by `source_layer`: imageFootprintA (189), areaOfInterestA (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria; event 2024-07-24, activated 2024-07-24): 210 features from 21 product package(s), AOI 01 Slavyanka Mountain, 02 Karpelevo. Rows by `source_layer`: imageFootprintA (189), areaOfInterestA (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

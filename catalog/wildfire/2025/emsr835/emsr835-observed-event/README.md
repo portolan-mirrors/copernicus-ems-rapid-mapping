@@ -1,6 +1,6 @@
 # EMSR835 Wildfire in Ipeiros, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR835](https://mapping.emergency.copernicus.eu/activations/EMSR835/), Wildfire in Ipeiros, Greece (Wildfire, Greece): 2,353 features from 4 product package(s), AOI 01 Gymnotopos. Rows by `notation`: Burnt area (2,264), Active Flames (51), Fire Fronts (38). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR835](https://mapping.emergency.copernicus.eu/activations/EMSR835/), Wildfire in Ipeiros, Greece (Wildfire, Greece; event 2025-08-12, activated 2025-08-12): 2,353 features from 4 product package(s), AOI 01 Gymnotopos. Rows by `notation`: Burnt area (2,264), Active Flames (51), Fire Fronts (38). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

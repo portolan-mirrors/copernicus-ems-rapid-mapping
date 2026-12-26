@@ -1,6 +1,6 @@
 # EMSR905 Wildfires in Plana Baixa, Spain: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR905](https://mapping.emergency.copernicus.eu/activations/EMSR905/), Wildfires in Plana Baixa, Spain (Wildfire, Spain): 5,310 features from 1 product package(s), AOI 01 Artana. Rows by `damage_gra`: No visible damage (5,310). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR905](https://mapping.emergency.copernicus.eu/activations/EMSR905/), Wildfires in Plana Baixa, Spain (Wildfire, Spain; event 2026-07-25, activated 2026-07-26): 5,310 features from 1 product package(s), AOI 01 Artana. Rows by `damage_gra`: No visible damage (5,310). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

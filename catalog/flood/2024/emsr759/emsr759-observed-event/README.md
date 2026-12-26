@@ -1,6 +1,6 @@
 # EMSR759 Flood on the Danube in Hungary, Austria, and Slovakia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR759](https://mapping.emergency.copernicus.eu/activations/EMSR759/), Flood on the Danube in Hungary, Austria, and Slovakia (Flood, Hungary, Austria, Slovakia): 8,775 features from 4 product package(s), AOI 01 Esztergom, 02 Komarno. Rows by `source_layer`: floodDepthA (7,191), observedEventA (952), maximumFloodExtentA (632). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR759](https://mapping.emergency.copernicus.eu/activations/EMSR759/), Flood on the Danube in Hungary, Austria, and Slovakia (Flood, Hungary, Austria, Slovakia; event 2024-09-13, activated 2024-09-14): 8,775 features from 4 product package(s), AOI 01 Esztergom, 02 Komarno. Rows by `source_layer`: floodDepthA (7,191), observedEventA (952), maximumFloodExtentA (632). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

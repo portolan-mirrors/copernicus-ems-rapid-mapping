@@ -1,6 +1,6 @@
 # EMSR845 Flood in Mexico: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR845](https://mapping.emergency.copernicus.eu/activations/EMSR845/), Flood in Mexico (Flood, Mexico): 2,114 features from 3 product package(s), AOI 02 Cazones de Herrera, 03 Poza Rica, 05 Nuevo Necaxa. Rows by `damage_gra`: Possibly damaged (1,947), Damaged (145), Destroyed (22). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR845](https://mapping.emergency.copernicus.eu/activations/EMSR845/), Flood in Mexico (Flood, Mexico; event 2025-10-12, activated 2025-10-13): 2,114 features from 3 product package(s), AOI 02 Cazones de Herrera, 03 Poza Rica, 05 Nuevo Necaxa. Rows by `damage_gra`: Possibly damaged (1,947), Damaged (145), Destroyed (22). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

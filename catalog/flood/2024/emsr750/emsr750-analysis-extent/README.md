@@ -1,6 +1,6 @@
 # EMSR750 Flood in Sudan: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan): 86 features from 5 product package(s), AOI 01 Arbaat Dam, 02 Khor Maluqirm, 03 Eshnik District, 05 Port Sudan. Rows by `source_layer`: imageFootprintA (81), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan; event 2024-08-25, activated 2024-08-27): 86 features from 5 product package(s), AOI 01 Arbaat Dam, 02 Khor Maluqirm, 03 Eshnik District, 05 Port Sudan. Rows by `source_layer`: imageFootprintA (81), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

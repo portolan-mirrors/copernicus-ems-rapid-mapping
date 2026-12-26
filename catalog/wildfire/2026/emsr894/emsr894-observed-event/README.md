@@ -1,6 +1,6 @@
 # EMSR894 Wildfire in Fontainebleau, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR894](https://mapping.emergency.copernicus.eu/activations/EMSR894/), Wildfire in Fontainebleau, France (Wildfire, France): 5,682 features from 5 product package(s), AOI 01 Fontainebleau. Rows by `notation`: Burnt area (5,612), Active Flames (56), Fire Fronts (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR894](https://mapping.emergency.copernicus.eu/activations/EMSR894/), Wildfire in Fontainebleau, France (Wildfire, France; event 2026-07-12, activated 2026-07-13): 5,682 features from 5 product package(s), AOI 01 Fontainebleau. Rows by `notation`: Burnt area (5,612), Active Flames (56), Fire Fronts (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

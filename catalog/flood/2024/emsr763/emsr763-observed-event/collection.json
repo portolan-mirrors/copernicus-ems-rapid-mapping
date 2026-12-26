@@ -9,7 +9,7 @@
  ],
  "id": "emsr763-observed-event",
  "title": "EMSR763 Flood in Germany: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR763](https://mapping.emergency.copernicus.eu/activations/EMSR763/), Flood in Germany (Flood, Germany): 25,329 features from 8 product package(s), AOI 01 BRANDENBURG. Rows by `source_layer`: floodDepthA (20,889), observedEventA (2,575), maximumFloodExtentA (1,865). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR763](https://mapping.emergency.copernicus.eu/activations/EMSR763/), Flood in Germany (Flood, Germany; event 2024-09-22, activated 2024-09-20): 25,329 features from 8 product package(s), AOI 01 BRANDENBURG. Rows by `source_layer`: floodDepthA (20,889), observedEventA (2,575), maximumFloodExtentA (1,865). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

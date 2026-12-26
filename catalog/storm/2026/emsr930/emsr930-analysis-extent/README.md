@@ -1,6 +1,6 @@
 # EMSR930 Storm in Basilicata, Italy.: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy): 25 features from 3 product package(s), AOI 01 Policoro, 02 Scanzano Jonico. Rows by `source_layer`: imageFootprintA (13), notAnalysedA (9), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy; event 2026-09-02, activated 2026-09-07): 25 features from 3 product package(s), AOI 01 Policoro, 02 Scanzano Jonico. Rows by `source_layer`: imageFootprintA (13), notAnalysedA (9), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

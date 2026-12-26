@@ -1,6 +1,6 @@
 # EMSR676 Wildfire in Aigio, Peloponnese, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR676](https://mapping.emergency.copernicus.eu/activations/EMSR676/), Wildfire in Aigio, Peloponnese, Greece (Wildfire, Greece): 11 features from 4 product package(s), AOI 01 Aigio. Rows by `source_layer`: imageFootprintA (7), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR676](https://mapping.emergency.copernicus.eu/activations/EMSR676/), Wildfire in Aigio, Peloponnese, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 11 features from 4 product package(s), AOI 01 Aigio. Rows by `source_layer`: imageFootprintA (7), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

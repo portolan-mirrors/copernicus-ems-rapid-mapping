@@ -1,6 +1,6 @@
 # EMSR739 Wildfires in Slovenia: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR739](https://mapping.emergency.copernicus.eu/activations/EMSR739/), Wildfires in Slovenia (Wildfire, Slovenia): 3 features from 1 product package(s), AOI 01 Lipa. Rows by `damage_gra`: Possibly damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR739](https://mapping.emergency.copernicus.eu/activations/EMSR739/), Wildfires in Slovenia (Wildfire, Slovenia; event 2024-07-18, activated 2024-07-18): 3 features from 1 product package(s), AOI 01 Lipa. Rows by `damage_gra`: Possibly damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

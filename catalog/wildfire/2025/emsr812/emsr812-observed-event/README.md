@@ -1,6 +1,6 @@
 # EMSR812 Wildfire in Pauls, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain): 434 features from 1 product package(s), AOI 01 Pauls. Rows by `notation`: Burnt area (434). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain; event 2025-07-07, activated 2025-07-08): 434 features from 1 product package(s), AOI 01 Pauls. Rows by `notation`: Burnt area (434). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

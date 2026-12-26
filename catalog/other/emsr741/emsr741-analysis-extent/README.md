@@ -1,6 +1,6 @@
 # EMSR741 Oil Spill in Manila Bay, Philippines: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR741](https://mapping.emergency.copernicus.eu/activations/EMSR741/), Oil Spill in Manila Bay, Philippines (Other, Philippines): 16 features from 4 product package(s), AOI 01 Manila Bay. Rows by `source_layer`: imageFootprintA (12), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR741](https://mapping.emergency.copernicus.eu/activations/EMSR741/), Oil Spill in Manila Bay, Philippines (Other, Philippines; event 2024-07-25, activated 2024-07-25): 16 features from 4 product package(s), AOI 01 Manila Bay. Rows by `source_layer`: imageFootprintA (12), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

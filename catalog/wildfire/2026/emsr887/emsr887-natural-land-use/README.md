@@ -1,6 +1,6 @@
 # EMSR887 Wildfire in Congosto, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR887](https://mapping.emergency.copernicus.eu/activations/EMSR887/), Wildfire in Congosto, Spain (Wildfire, Spain): 287 features from 1 product package(s), AOI 01 Congosto. Rows by `damage_gra`: Affected (287). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR887](https://mapping.emergency.copernicus.eu/activations/EMSR887/), Wildfire in Congosto, Spain (Wildfire, Spain; event 2026-06-24, activated 2026-07-03): 287 features from 1 product package(s), AOI 01 Congosto. Rows by `damage_gra`: Affected (287). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

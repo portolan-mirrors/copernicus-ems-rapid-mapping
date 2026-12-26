@@ -1,6 +1,6 @@
 # EMSR851 Flood in  Sri Lanka: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR851](https://mapping.emergency.copernicus.eu/activations/EMSR851/), Flood in  Sri Lanka (Flood, Sri Lanka): 1 features from 1 product package(s), AOI 03 Mahaveli Ganga River. Rows by `obj_desc`: Blocked road / interruption (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR851](https://mapping.emergency.copernicus.eu/activations/EMSR851/), Flood in  Sri Lanka (Flood, Sri Lanka; event 2025-11-30, activated 2025-12-01): 1 features from 1 product package(s), AOI 03 Mahaveli Ganga River. Rows by `obj_desc`: Blocked road / interruption (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

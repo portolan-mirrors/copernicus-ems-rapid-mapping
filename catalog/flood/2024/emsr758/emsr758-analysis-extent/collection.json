@@ -9,7 +9,7 @@
  ],
  "id": "emsr758-analysis-extent",
  "title": "EMSR758 Flood in Galati and Vaslui counties, Romania: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR758](https://mapping.emergency.copernicus.eu/activations/EMSR758/), Flood in Galati and Vaslui counties, Romania (Flood, Romania): 8 features from 3 product package(s), AOI 03 Pechea. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR758](https://mapping.emergency.copernicus.eu/activations/EMSR758/), Flood in Galati and Vaslui counties, Romania (Flood, Romania; event 2024-09-14, activated 2024-09-14): 8 features from 3 product package(s), AOI 03 Pechea. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

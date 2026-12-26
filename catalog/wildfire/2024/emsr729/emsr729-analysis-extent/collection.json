@@ -9,7 +9,7 @@
  ],
  "id": "emsr729-analysis-extent",
  "title": "EMSR729 Wildfire in Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR729](https://mapping.emergency.copernicus.eu/activations/EMSR729/), Wildfire in Greece (Wildfire, Greece): 3 features from 1 product package(s), AOI 01 Koropi. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR729](https://mapping.emergency.copernicus.eu/activations/EMSR729/), Wildfire in Greece (Wildfire, Greece; event 2024-06-19, activated 2024-06-19): 3 features from 1 product package(s), AOI 01 Koropi. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

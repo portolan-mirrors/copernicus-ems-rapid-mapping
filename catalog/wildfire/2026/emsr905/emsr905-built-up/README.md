@@ -1,6 +1,6 @@
 # EMSR905 Wildfires in Plana Baixa, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR905](https://mapping.emergency.copernicus.eu/activations/EMSR905/), Wildfires in Plana Baixa, Spain (Wildfire, Spain): 80 features from 1 product package(s), AOI 01 Artana. Rows by `damage_gra`: Possibly damaged (80). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR905](https://mapping.emergency.copernicus.eu/activations/EMSR905/), Wildfires in Plana Baixa, Spain (Wildfire, Spain; event 2026-07-25, activated 2026-07-26): 80 features from 1 product package(s), AOI 01 Artana. Rows by `damage_gra`: Possibly damaged (80). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

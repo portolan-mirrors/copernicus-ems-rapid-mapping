@@ -9,7 +9,7 @@
  ],
  "id": "emsr922-observed-event",
  "title": "EMSR922 Wildfire in Montenegro and Bosnia and Herzegovina: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR922](https://mapping.emergency.copernicus.eu/activations/EMSR922/), Wildfire in Montenegro and Bosnia and Herzegovina (Wildfire, Bosnia and Herzegovina, Montenegro): 51,134 features from 64 product package(s), AOI 01 Strasevina, 02 Gjerana, 03 Maganik i Velje duboko, 04 Klopot Momce i Krzanja, 05 Krstac. Rows by `notation`: Burnt area (50,123), Active Flames (905), Fire Fronts (82), and 1 more value (24 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR922](https://mapping.emergency.copernicus.eu/activations/EMSR922/), Wildfire in Montenegro and Bosnia and Herzegovina (Wildfire, Bosnia and Herzegovina, Montenegro; event 2026-08-14, activated 2026-08-15): 51,134 features from 64 product package(s), AOI 01 Strasevina, 02 Gjerana, 03 Maganik i Velje duboko, 04 Klopot Momce i Krzanja, 05 Krstac. Rows by `notation`: Burnt area (50,123), Active Flames (905), Fire Fronts (82), and 1 more value (24 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

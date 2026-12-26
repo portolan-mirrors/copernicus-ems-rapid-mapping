@@ -1,6 +1,6 @@
 # EMSR930 Storm in Basilicata, Italy.: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy): 5 features from 2 product package(s), AOI 01 Policoro. Rows by `damage_gra`: Possibly damaged (3), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy; event 2026-09-02, activated 2026-09-07): 5 features from 2 product package(s), AOI 01 Policoro. Rows by `damage_gra`: Possibly damaged (3), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

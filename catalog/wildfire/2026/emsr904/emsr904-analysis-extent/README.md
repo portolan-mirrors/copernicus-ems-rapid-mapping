@@ -1,6 +1,6 @@
 # EMSR904 Wildfire in Aviemore, United Kingdom: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR904](https://mapping.emergency.copernicus.eu/activations/EMSR904/), Wildfire in Aviemore, United Kingdom (Wildfire, United Kingdom): 823 features from 3 product package(s), AOI 01 Aviemore. Rows by `source_layer`: notAnalysedA (814), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR904](https://mapping.emergency.copernicus.eu/activations/EMSR904/), Wildfire in Aviemore, United Kingdom (Wildfire, United Kingdom; event 2026-07-24, activated 2026-07-24): 823 features from 3 product package(s), AOI 01 Aviemore. Rows by `source_layer`: notAnalysedA (814), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

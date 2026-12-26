@@ -1,6 +1,6 @@
 # EMSR852 Wildfire in New Caledonia: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR852](https://mapping.emergency.copernicus.eu/activations/EMSR852/), Wildfire in New Caledonia (Wildfire, France, New Caledonia): 251 features from 1 product package(s), AOI 01 Isle of Pines. Rows by `damage_gra`: No visible damage (249), Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR852](https://mapping.emergency.copernicus.eu/activations/EMSR852/), Wildfire in New Caledonia (Wildfire, France, New Caledonia; event 2025-11-30, activated 2025-12-07): 251 features from 1 product package(s), AOI 01 Isle of Pines. Rows by `damage_gra`: No visible damage (249), Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

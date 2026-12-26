@@ -1,6 +1,6 @@
 # EMSR861 Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal): 9 features from 1 product package(s), AOI 25 Alcala del Valle. Rows by `obj_desc`: Blocked road / interruption (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal; event 2026-01-28, activated 2026-01-28): 9 features from 1 product package(s), AOI 25 Alcala del Valle. Rows by `obj_desc`: Blocked road / interruption (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

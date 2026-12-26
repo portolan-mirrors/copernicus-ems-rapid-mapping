@@ -1,6 +1,6 @@
 # EMSR688 Wildfire in Euboea Island, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR688](https://mapping.emergency.copernicus.eu/activations/EMSR688/), Wildfire in Euboea Island, Greece (Wildfire, Greece): 3 features from 1 product package(s), AOI 01 Pissonas. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR688](https://mapping.emergency.copernicus.eu/activations/EMSR688/), Wildfire in Euboea Island, Greece (Wildfire, Greece; event 2023-08-21, activated 2023-08-22): 3 features from 1 product package(s), AOI 01 Pissonas. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

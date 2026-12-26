@@ -9,7 +9,7 @@
  ],
  "id": "emsr850-transportation",
  "title": "EMSR850 Flood in  Albania: transportation",
- "description": "The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR850](https://mapping.emergency.copernicus.eu/activations/EMSR850/), Flood in  Albania (Flood, Albania): 2,166 features from 2 product package(s), AOI 03 Mamurras, 05 Novosele. Rows by `damage_gra`: No visible damage (2,127), Possibly damaged (38), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR850](https://mapping.emergency.copernicus.eu/activations/EMSR850/), Flood in  Albania (Flood, Albania; event 2025-11-18, activated 2025-11-19): 2,166 features from 2 product package(s), AOI 03 Mamurras, 05 Novosele. Rows by `damage_gra`: No visible damage (2,127), Possibly damaged (38), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

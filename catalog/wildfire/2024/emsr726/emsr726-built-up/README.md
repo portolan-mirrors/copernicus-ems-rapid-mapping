@@ -1,6 +1,6 @@
 # EMSR726 Forest Fires in Toledo District, Belize: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR726](https://mapping.emergency.copernicus.eu/activations/EMSR726/), Forest Fires in Toledo District, Belize (Wildfire, Belize): 97 features from 2 product package(s), AOI 02 San Pedro Columbia, 04 Otoxha. Rows by `damage_gra`: Possibly damaged (92), Damaged (4), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR726](https://mapping.emergency.copernicus.eu/activations/EMSR726/), Forest Fires in Toledo District, Belize (Wildfire, Belize; event 2024-05-23, activated 2024-05-23): 97 features from 2 product package(s), AOI 02 San Pedro Columbia, 04 Otoxha. Rows by `damage_gra`: Possibly damaged (92), Damaged (4), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

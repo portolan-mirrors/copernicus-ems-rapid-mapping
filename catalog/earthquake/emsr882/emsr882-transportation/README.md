@@ -1,6 +1,6 @@
 # EMSR882 Earthquake in the southern Philippines: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR882](https://mapping.emergency.copernicus.eu/activations/EMSR882/), Earthquake in the southern Philippines (Earthquake, Philippines): 3,068 features from 3 product package(s), AOI 01 Maasim, 02 Kiamba, 03 Calumpang. Rows by `damage_gra`: No visible damage (3,003), Not Analysed (65). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR882](https://mapping.emergency.copernicus.eu/activations/EMSR882/), Earthquake in the southern Philippines (Earthquake, Philippines; event 2026-06-06, activated 2026-06-11): 3,068 features from 3 product package(s), AOI 01 Maasim, 02 Kiamba, 03 Calumpang. Rows by `damage_gra`: No visible damage (3,003), Not Analysed (65). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

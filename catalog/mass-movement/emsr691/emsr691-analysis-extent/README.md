@@ -1,6 +1,6 @@
 # EMSR691 Landslide in western Slovenia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR691](https://mapping.emergency.copernicus.eu/activations/EMSR691/), Landslide in western Slovenia (Mass movement, Slovenia): 24 features from 2 product package(s), AOI 01 Pasja Ravan. Rows by `source_layer`: imageFootprintA (22), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR691](https://mapping.emergency.copernicus.eu/activations/EMSR691/), Landslide in western Slovenia (Mass movement, Slovenia; event 2023-08-06, activated 2023-08-31): 24 features from 2 product package(s), AOI 01 Pasja Ravan. Rows by `source_layer`: imageFootprintA (22), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

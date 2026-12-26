@@ -1,6 +1,6 @@
 # EMSR810 Wildfire in Saxony, Germany: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR810](https://mapping.emergency.copernicus.eu/activations/EMSR810/), Wildfire in Saxony, Germany (Wildfire, Germany): 82 features from 4 product package(s), AOI 01 Zeithain. Rows by `source_layer`: notAnalysedA (66), imageFootprintA (12), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR810](https://mapping.emergency.copernicus.eu/activations/EMSR810/), Wildfire in Saxony, Germany (Wildfire, Germany; event 2025-07-02, activated 2025-07-03): 82 features from 4 product package(s), AOI 01 Zeithain. Rows by `source_layer`: notAnalysedA (66), imageFootprintA (12), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

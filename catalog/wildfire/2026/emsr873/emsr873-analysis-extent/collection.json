@@ -9,7 +9,7 @@
  ],
  "id": "emsr873-analysis-extent",
  "title": "EMSR873 Wildfire in Tuscany, Italy: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy): 10 features from 2 product package(s), AOI 01 Pisa. Rows by `source_layer`: imageFootprintA (6), notAnalysedA (2), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy; event 2026-04-28, activated 2026-05-01): 10 features from 2 product package(s), AOI 01 Pisa. Rows by `source_layer`: imageFootprintA (6), notAnalysedA (2), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

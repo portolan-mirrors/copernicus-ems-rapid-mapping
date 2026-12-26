@@ -1,6 +1,6 @@
 # EMSR717 Wildfires in Mexico: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR717](https://mapping.emergency.copernicus.eu/activations/EMSR717/), Wildfires in Mexico (Wildfire, Mexico): 1,710 features from 24 product package(s), AOI 01 Benito Juarez, 02 La Ciruela. Rows by `source_layer`: imageFootprintA (1,686), areaOfInterestA (24). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR717](https://mapping.emergency.copernicus.eu/activations/EMSR717/), Wildfires in Mexico (Wildfire, Mexico; event 2024-03-28, activated 2024-04-06): 1,710 features from 24 product package(s), AOI 01 Benito Juarez, 02 La Ciruela. Rows by `source_layer`: imageFootprintA (1,686), areaOfInterestA (24). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

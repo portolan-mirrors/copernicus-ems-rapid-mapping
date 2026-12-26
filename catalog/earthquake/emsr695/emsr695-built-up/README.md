@@ -1,6 +1,6 @@
 # EMSR695 Earthquake in Marrakesh-Safi Region, Morocco: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR695](https://mapping.emergency.copernicus.eu/activations/EMSR695/), Earthquake in Marrakesh-Safi Region, Morocco (Earthquake, Morocco): 1,663 features from 8 product package(s), AOI 01 Tamarirt, 02 Amizmiz, 03 Asni, 04 Assakoui-Ighil, 05 Aourir, 06 Imzilene, 07 Talat-NYaaqoub, 08 Tahnaout. Rows by `damage_gra`: Destroyed (668), Damaged (578), Possibly damaged (417). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR695](https://mapping.emergency.copernicus.eu/activations/EMSR695/), Earthquake in Marrakesh-Safi Region, Morocco (Earthquake, Morocco; event 2023-09-08, activated 2023-09-09): 1,663 features from 8 product package(s), AOI 01 Tamarirt, 02 Amizmiz, 03 Asni, 04 Assakoui-Ighil, 05 Aourir, 06 Imzilene, 07 Talat-NYaaqoub, 08 Tahnaout. Rows by `damage_gra`: Destroyed (668), Damaged (578), Possibly damaged (417). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

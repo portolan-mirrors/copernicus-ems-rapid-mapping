@@ -1,6 +1,6 @@
 # EMSR764 Flood in Lower Austria, Austria: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR764](https://mapping.emergency.copernicus.eu/activations/EMSR764/), Flood in Lower Austria, Austria (Flood, Austria): 909 features from 5 product package(s), AOI 01 Mank, 02 Lilienfeld, 03 Gaming, 04 Frankenfels. Rows by `notation`: Flood trace (730), Not Applicable (96), Flooded area (83). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR764](https://mapping.emergency.copernicus.eu/activations/EMSR764/), Flood in Lower Austria, Austria (Flood, Austria; event 2024-09-14, activated 2024-09-22): 909 features from 5 product package(s), AOI 01 Mank, 02 Lilienfeld, 03 Gaming, 04 Frankenfels. Rows by `notation`: Flood trace (730), Not Applicable (96), Flooded area (83). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

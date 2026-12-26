@@ -1,6 +1,6 @@
 # EMSR674 Wildfire in Eastern Peloponnese Region, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece): 157 features from 1 product package(s), AOI 01 Isthmia. Rows by `damage_gra`: Possibly damaged (155), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-18): 157 features from 1 product package(s), AOI 01 Isthmia. Rows by `damage_gra`: Possibly damaged (155), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

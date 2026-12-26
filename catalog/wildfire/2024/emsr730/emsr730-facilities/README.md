@@ -1,6 +1,6 @@
 # EMSR730 Wildfire in Latas, Greece: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR730](https://mapping.emergency.copernicus.eu/activations/EMSR730/), Wildfire in Latas, Greece (Wildfire, Greece): 1 features from 1 product package(s), AOI 01 Latas. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR730](https://mapping.emergency.copernicus.eu/activations/EMSR730/), Wildfire in Latas, Greece (Wildfire, Greece; event 2024-06-21, activated 2024-06-22): 1 features from 1 product package(s), AOI 01 Latas. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

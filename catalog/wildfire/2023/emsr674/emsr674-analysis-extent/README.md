@@ -1,6 +1,6 @@
 # EMSR674 Wildfire in Eastern Peloponnese Region, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece): 9 features from 3 product package(s), AOI 01 Isthmia. Rows by `source_layer`: imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-18): 9 features from 3 product package(s), AOI 01 Isthmia. Rows by `source_layer`: imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

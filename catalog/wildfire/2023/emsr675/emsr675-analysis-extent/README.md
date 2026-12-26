@@ -1,6 +1,6 @@
 # EMSR675 Wildfire on Rhodes island, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece): 37 features from 11 product package(s), AOI 01 Salakos. Rows by `source_layer`: imageFootprintA (26), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece; event 2023-07-18, activated 2023-07-19): 37 features from 11 product package(s), AOI 01 Salakos. Rows by `source_layer`: imageFootprintA (26), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

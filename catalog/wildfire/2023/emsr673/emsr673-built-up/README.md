@@ -1,6 +1,6 @@
 # EMSR673 Wildfire in western Attica, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR673](https://mapping.emergency.copernicus.eu/activations/EMSR673/), Wildfire in western Attica, Greece (Wildfire, Greece): 319 features from 1 product package(s), AOI 01 Panakto. Rows by `damage_gra`: Possibly damaged (284), Damaged (29), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR673](https://mapping.emergency.copernicus.eu/activations/EMSR673/), Wildfire in western Attica, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-18): 319 features from 1 product package(s), AOI 01 Panakto. Rows by `damage_gra`: Possibly damaged (284), Damaged (29), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

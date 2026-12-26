@@ -1,6 +1,6 @@
 # EMSR828 Wildfire in Attica, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR828](https://mapping.emergency.copernicus.eu/activations/EMSR828/), Wildfire in Attica, Greece (Wildfire, Greece): 573 features from 2 product package(s), AOI 01 Keratea. Rows by `notation`: Burnt area (544), Previous burnt area (28), Active Flames (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR828](https://mapping.emergency.copernicus.eu/activations/EMSR828/), Wildfire in Attica, Greece (Wildfire, Greece; event 2025-08-08, activated 2025-08-08): 573 features from 2 product package(s), AOI 01 Keratea. Rows by `notation`: Burnt area (544), Previous burnt area (28), Active Flames (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

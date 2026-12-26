@@ -1,6 +1,6 @@
 # EMSR871 Flood in Abruzzo, Molise and Basilicata regions, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy): 2,796 features from 11 product package(s), AOI 01 Romualdi, 02 Montero di Bisaccia, 03 San Paolo di Civitate, 04 Pisticci. Rows by `notation`: null on 1,188; Flooded area (1,281), Maximum flood extent (225), Flood trace (102). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy; event 2026-03-31, activated 2026-04-01): 2,796 features from 11 product package(s), AOI 01 Romualdi, 02 Montero di Bisaccia, 03 San Paolo di Civitate, 04 Pisticci. Rows by `notation`: null on 1,188; Flooded area (1,281), Maximum flood extent (225), Flood trace (102). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR757 Flood in March, Morava Basins, Slovakia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR757](https://mapping.emergency.copernicus.eu/activations/EMSR757/), Flood in March, Morava Basins, Slovakia (Flood, Slovakia): 30,085 features from 5 product package(s), AOI 01 Morava, 02 Myjava. Rows by `source_layer`: floodDepthA (21,360), maximumFloodExtentA (4,644), observedEventA (4,081). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR757](https://mapping.emergency.copernicus.eu/activations/EMSR757/), Flood in March, Morava Basins, Slovakia (Flood, Slovakia; event 2024-09-13, activated 2024-09-13): 30,085 features from 5 product package(s), AOI 01 Morava, 02 Myjava. Rows by `source_layer`: floodDepthA (21,360), maximumFloodExtentA (4,644), observedEventA (4,081). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR845 Flood in Mexico: transportation
 
-The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR845](https://mapping.emergency.copernicus.eu/activations/EMSR845/), Flood in Mexico (Flood, Mexico): 11,444 features from 3 product package(s), AOI 02 Cazones de Herrera, 03 Poza Rica, 05 Nuevo Necaxa. Rows by `damage_gra`: No visible damage (9,451), Not Analysed (1,772), Possibly damaged (204), and 2 more values (17 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR845](https://mapping.emergency.copernicus.eu/activations/EMSR845/), Flood in Mexico (Flood, Mexico; event 2025-10-12, activated 2025-10-13): 11,444 features from 3 product package(s), AOI 02 Cazones de Herrera, 03 Poza Rica, 05 Nuevo Necaxa. Rows by `damage_gra`: No visible damage (9,451), Not Analysed (1,772), Possibly damaged (204), and 2 more values (17 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

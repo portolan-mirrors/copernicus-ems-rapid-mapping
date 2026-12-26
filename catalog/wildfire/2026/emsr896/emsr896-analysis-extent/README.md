@@ -1,6 +1,6 @@
 # EMSR896 Wildfire in Aragon, Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR896](https://mapping.emergency.copernicus.eu/activations/EMSR896/), Wildfire in Aragon, Spain (Wildfire, Spain): 826 features from 5 product package(s), AOI 01 Asin. Rows by `source_layer`: notAnalysedA (809), imageFootprintA (12), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR896](https://mapping.emergency.copernicus.eu/activations/EMSR896/), Wildfire in Aragon, Spain (Wildfire, Spain; event 2026-07-15, activated 2026-07-16): 826 features from 5 product package(s), AOI 01 Asin. Rows by `source_layer`: notAnalysedA (809), imageFootprintA (12), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR743 Wildfire in Central Greece, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR743](https://mapping.emergency.copernicus.eu/activations/EMSR743/), Wildfire in Central Greece, Greece (Wildfire, Greece): 55 features from 1 product package(s), AOI 01 Petries. Rows by `damage_gra`: Possibly damaged (55). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR743](https://mapping.emergency.copernicus.eu/activations/EMSR743/), Wildfire in Central Greece, Greece (Wildfire, Greece; event 2024-07-29, activated 2024-07-30): 55 features from 1 product package(s), AOI 01 Petries. Rows by `damage_gra`: Possibly damaged (55). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR771 Flood in Emilia- Romagna, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR771](https://mapping.emergency.copernicus.eu/activations/EMSR771/), Flood in Emilia- Romagna, Italy (Flood, Italy): 21,400 features from 15 product package(s), AOI 01 Budrio-Molinella, 04 Idice, 05 Cento, 06 Reggio Emilia, 07 Modena, 08 Colorno. Rows by `source_layer`: floodDepthA (14,656), maximumFloodExtentA (3,567), observedEventA (3,177). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR771](https://mapping.emergency.copernicus.eu/activations/EMSR771/), Flood in Emilia- Romagna, Italy (Flood, Italy; event 2024-10-20, activated 2024-10-20): 21,400 features from 15 product package(s), AOI 01 Budrio-Molinella, 04 Idice, 05 Cento, 06 Reggio Emilia, 07 Modena, 08 Colorno. Rows by `source_layer`: floodDepthA (14,656), maximumFloodExtentA (3,567), observedEventA (3,177). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

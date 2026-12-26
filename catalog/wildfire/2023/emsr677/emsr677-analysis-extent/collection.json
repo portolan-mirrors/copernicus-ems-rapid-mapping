@@ -9,7 +9,7 @@
  ],
  "id": "emsr677-analysis-extent",
  "title": "EMSR677 Wildfire in Corfu, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR677](https://mapping.emergency.copernicus.eu/activations/EMSR677/), Wildfire in Corfu, Greece (Wildfire, Greece): 18 features from 6 product package(s), AOI 01 Kerkira. Rows by `source_layer`: imageFootprintA (12), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR677](https://mapping.emergency.copernicus.eu/activations/EMSR677/), Wildfire in Corfu, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 18 features from 6 product package(s), AOI 01 Kerkira. Rows by `source_layer`: imageFootprintA (12), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

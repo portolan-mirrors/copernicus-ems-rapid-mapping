@@ -1,6 +1,6 @@
 # EMSR904 Wildfire in Aviemore, United Kingdom: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR904](https://mapping.emergency.copernicus.eu/activations/EMSR904/), Wildfire in Aviemore, United Kingdom (Wildfire, United Kingdom): 220 features from 3 product package(s), AOI 01 Aviemore. Rows by `notation`: Burnt area (218), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR904](https://mapping.emergency.copernicus.eu/activations/EMSR904/), Wildfire in Aviemore, United Kingdom (Wildfire, United Kingdom; event 2026-07-24, activated 2026-07-24): 220 features from 3 product package(s), AOI 01 Aviemore. Rows by `notation`: Burnt area (218), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

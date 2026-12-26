@@ -1,6 +1,6 @@
 # EMSR871 Flood in Abruzzo, Molise and Basilicata regions, Italy: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy): 27 features from 1 product package(s), AOI 01 Romualdi. Rows by `damage_gra`: Damaged (14), Possibly damaged (13). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy; event 2026-03-31, activated 2026-04-01): 27 features from 1 product package(s), AOI 01 Romualdi. Rows by `damage_gra`: Damaged (14), Possibly damaged (13). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

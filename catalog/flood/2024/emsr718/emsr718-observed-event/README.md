@@ -1,6 +1,6 @@
 # EMSR718 Flood in Ireland: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR718](https://mapping.emergency.copernicus.eu/activations/EMSR718/), Flood in Ireland (Flood, Ireland): 1,805 features from 2 product package(s), AOI 02 Lough Funshinagh. Rows by `source_layer`: waterDepthA (1,224), waterExtentA (308), observedEventA (195), and 1 more value (78 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR718](https://mapping.emergency.copernicus.eu/activations/EMSR718/), Flood in Ireland (Flood, Ireland; event 2024-04-11, activated 2024-04-12): 1,805 features from 2 product package(s), AOI 02 Lough Funshinagh. Rows by `source_layer`: waterDepthA (1,224), waterExtentA (308), observedEventA (195), and 1 more value (78 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR888 Wildfires in Les Gavarres, Spain: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR888](https://mapping.emergency.copernicus.eu/activations/EMSR888/), Wildfires in Les Gavarres, Spain (Wildfire, Spain): 1,810 features from 1 product package(s), AOI 01 Santa Cristina d'Aro. Rows by `damage_gra`: No visible damage (1,810). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR888](https://mapping.emergency.copernicus.eu/activations/EMSR888/), Wildfires in Les Gavarres, Spain (Wildfire, Spain; event 2026-07-03, activated 2026-07-03): 1,810 features from 1 product package(s), AOI 01 Santa Cristina d'Aro. Rows by `damage_gra`: No visible damage (1,810). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

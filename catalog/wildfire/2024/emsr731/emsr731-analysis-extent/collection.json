@@ -9,7 +9,7 @@
  ],
  "id": "emsr731-analysis-extent",
  "title": "EMSR731 Wildfire in Alpochori, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR731](https://mapping.emergency.copernicus.eu/activations/EMSR731/), Wildfire in Alpochori, Greece (Wildfire, Greece): 7 features from 2 product package(s), AOI 01 Alpochori. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR731](https://mapping.emergency.copernicus.eu/activations/EMSR731/), Wildfire in Alpochori, Greece (Wildfire, Greece; event 2024-06-21, activated 2024-06-23): 7 features from 2 product package(s), AOI 01 Alpochori. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

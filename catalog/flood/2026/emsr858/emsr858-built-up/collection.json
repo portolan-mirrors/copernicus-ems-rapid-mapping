@@ -9,7 +9,7 @@
  ],
  "id": "emsr858-built-up",
  "title": "EMSR858 Flood in  Southern Italy: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR858](https://mapping.emergency.copernicus.eu/activations/EMSR858/), Flood in  Southern Italy (Flood, Italy): 9 features from 1 product package(s), AOI 12 Capo Comino. Rows by `damage_gra`: Possibly damaged (6), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR858](https://mapping.emergency.copernicus.eu/activations/EMSR858/), Flood in  Southern Italy (Flood, Italy; event 2026-01-20, activated 2026-01-19): 9 features from 1 product package(s), AOI 12 Capo Comino. Rows by `damage_gra`: Possibly damaged (6), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

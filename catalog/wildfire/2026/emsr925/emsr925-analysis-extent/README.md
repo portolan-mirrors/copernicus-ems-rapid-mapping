@@ -1,6 +1,6 @@
 # EMSR925 Wildfire in Segorbe, Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR925](https://mapping.emergency.copernicus.eu/activations/EMSR925/), Wildfire in Segorbe, Spain (Wildfire, Spain): 19 features from 1 product package(s), AOI 01 Gátova. Rows by `source_layer`: notAnalysedA (15), imageFootprintA (3), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR925](https://mapping.emergency.copernicus.eu/activations/EMSR925/), Wildfire in Segorbe, Spain (Wildfire, Spain; event 2026-08-20, activated 2026-08-21): 19 features from 1 product package(s), AOI 01 Gátova. Rows by `source_layer`: notAnalysedA (15), imageFootprintA (3), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

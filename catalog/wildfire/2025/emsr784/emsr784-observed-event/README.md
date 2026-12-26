@@ -1,6 +1,6 @@
 # EMSR784 Wildfire in New Caledonia, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR784](https://mapping.emergency.copernicus.eu/activations/EMSR784/), Wildfire in New Caledonia, France (Wildfire, France): 134 features from 3 product package(s), AOI 01 Prony. Rows by `notation`: Burnt area (122), Previous burnt area (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR784](https://mapping.emergency.copernicus.eu/activations/EMSR784/), Wildfire in New Caledonia, France (Wildfire, France; event 2025-01-08, activated 2025-01-08): 134 features from 3 product package(s), AOI 01 Prony. Rows by `notation`: Burnt area (122), Previous burnt area (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

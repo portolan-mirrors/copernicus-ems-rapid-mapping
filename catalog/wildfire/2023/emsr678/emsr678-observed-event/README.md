@@ -1,6 +1,6 @@
 # EMSR678 Wildfire in Euboea Prefecture, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR678](https://mapping.emergency.copernicus.eu/activations/EMSR678/), Wildfire in Euboea Prefecture, Greece (Wildfire, Greece): 18 features from 4 product package(s), AOI 01 Karistos. Rows by `notation`: Burnt area (15), Active Flames (2), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR678](https://mapping.emergency.copernicus.eu/activations/EMSR678/), Wildfire in Euboea Prefecture, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 18 features from 4 product package(s), AOI 01 Karistos. Rows by `notation`: Burnt area (15), Active Flames (2), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

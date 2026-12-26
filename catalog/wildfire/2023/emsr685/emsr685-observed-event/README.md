@@ -1,6 +1,6 @@
 # EMSR685 Fire in Tenerife, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain): 296 features from 4 product package(s), AOI 01 Candelaria. Rows by `notation`: Burnt area (142), Active Flames (140), Fire Fronts (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain; event 2023-08-15, activated 2023-08-16): 296 features from 4 product package(s), AOI 01 Candelaria. Rows by `notation`: Burnt area (142), Active Flames (140), Fire Fronts (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

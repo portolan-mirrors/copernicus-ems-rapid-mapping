@@ -1,6 +1,6 @@
 # EMSR838 Flood in Pakistan: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR838](https://mapping.emergency.copernicus.eu/activations/EMSR838/), Flood in Pakistan (Flood, Pakistan): 696 features from 2 product package(s), AOI 10 Daggar, 11 Wakeel Abad. Rows by `damage_gra`: No visible damage (448), Not Analysed (133), Possibly damaged (115). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR838](https://mapping.emergency.copernicus.eu/activations/EMSR838/), Flood in Pakistan (Flood, Pakistan; event 2025-08-29, activated 2025-08-29): 696 features from 2 product package(s), AOI 10 Daggar, 11 Wakeel Abad. Rows by `damage_gra`: No visible damage (448), Not Analysed (133), Possibly damaged (115). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

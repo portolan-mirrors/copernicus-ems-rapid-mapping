@@ -1,6 +1,6 @@
 # EMSR738 Wildfire in Bulgaria: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR738](https://mapping.emergency.copernicus.eu/activations/EMSR738/), Wildfire in Bulgaria (Wildfire, Bulgaria): 241 features from 4 product package(s), AOI 01 Gorska Polyana. Rows by `notation`: Burnt area (117), Active Flames (94), Fire Fronts (30). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR738](https://mapping.emergency.copernicus.eu/activations/EMSR738/), Wildfire in Bulgaria (Wildfire, Bulgaria; event 2024-07-18, activated 2024-07-18): 241 features from 4 product package(s), AOI 01 Gorska Polyana. Rows by `notation`: Burnt area (117), Active Flames (94), Fire Fronts (30). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

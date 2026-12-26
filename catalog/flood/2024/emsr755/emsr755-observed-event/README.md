@@ -1,6 +1,6 @@
 # EMSR755 Flood in Brandenbourg, Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR755](https://mapping.emergency.copernicus.eu/activations/EMSR755/), Flood in Brandenbourg, Germany (Flood, Germany): 238 features from 1 product package(s), AOI 01 Guben. Rows by `source_layer`: floodDepthA (209), observedEventA (29). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR755](https://mapping.emergency.copernicus.eu/activations/EMSR755/), Flood in Brandenbourg, Germany (Flood, Germany; event 2024-09-14, activated 2024-09-13): 238 features from 1 product package(s), AOI 01 Guben. Rows by `source_layer`: floodDepthA (209), observedEventA (29). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

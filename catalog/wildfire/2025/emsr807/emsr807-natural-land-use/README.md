@@ -1,6 +1,6 @@
 # EMSR807 Wildfire in Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR807](https://mapping.emergency.copernicus.eu/activations/EMSR807/), Wildfire in Greece (Wildfire, Greece): 101 features from 2 product package(s), AOI 01 Thymari. Rows by `damage_gra`: Affected (101). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR807](https://mapping.emergency.copernicus.eu/activations/EMSR807/), Wildfire in Greece (Wildfire, Greece; event 2025-06-26, activated 2025-06-26): 101 features from 2 product package(s), AOI 01 Thymari. Rows by `damage_gra`: Affected (101). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

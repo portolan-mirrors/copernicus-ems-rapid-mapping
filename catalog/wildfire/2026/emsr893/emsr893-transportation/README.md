@@ -1,6 +1,6 @@
 # EMSR893 Wildfire in Island of Korcula, Croatia: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR893](https://mapping.emergency.copernicus.eu/activations/EMSR893/), Wildfire in Island of Korcula, Croatia (Wildfire, Croatia): 839 features from 1 product package(s), AOI 01 Korcula. Rows by `damage_gra`: No visible damage (839). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR893](https://mapping.emergency.copernicus.eu/activations/EMSR893/), Wildfire in Island of Korcula, Croatia (Wildfire, Croatia; event 2026-07-11, activated 2026-07-11): 839 features from 1 product package(s), AOI 01 Korcula. Rows by `damage_gra`: No visible damage (839). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

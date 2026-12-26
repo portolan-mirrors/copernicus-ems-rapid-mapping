@@ -1,6 +1,6 @@
 # EMSR791 Snowfall impact in Guria, Georgia: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR791](https://mapping.emergency.copernicus.eu/activations/EMSR791/), Snowfall impact in Guria, Georgia (Other, Georgia): 17 features from 1 product package(s), AOI 04 Ozurgeti. Rows by `damage_gra`: Possibly damaged (9), Destroyed (5), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR791](https://mapping.emergency.copernicus.eu/activations/EMSR791/), Snowfall impact in Guria, Georgia (Other, Georgia; event 2025-02-20, activated 2025-02-27): 17 features from 1 product package(s), AOI 04 Ozurgeti. Rows by `damage_gra`: Possibly damaged (9), Destroyed (5), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

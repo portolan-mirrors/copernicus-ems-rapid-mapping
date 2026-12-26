@@ -9,7 +9,7 @@
  ],
  "id": "emsr935-facilities",
  "title": "EMSR935 Flood in Alicante-Valencia Regions, Spain: facilities",
- "description": "The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR935](https://mapping.emergency.copernicus.eu/activations/EMSR935/), Flood in Alicante-Valencia Regions, Spain (Flood, Spain): 7 features from 1 product package(s), AOI 02 Gandia. Rows by `damage_gra`: Possibly damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR935](https://mapping.emergency.copernicus.eu/activations/EMSR935/), Flood in Alicante-Valencia Regions, Spain (Flood, Spain; event 2026-10-19, activated 2026-10-19): 7 features from 1 product package(s), AOI 02 Gandia. Rows by `damage_gra`: Possibly damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

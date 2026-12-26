@@ -1,6 +1,6 @@
 # EMSR736 Wildfire in Gjirokastra and Vlora, Albania: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR736](https://mapping.emergency.copernicus.eu/activations/EMSR736/), Wildfire in Gjirokastra and Vlora, Albania (Wildfire, Albania): 317 features from 1 product package(s), AOI 01 Frashtan. Rows by `damage_gra`: Affected (317). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR736](https://mapping.emergency.copernicus.eu/activations/EMSR736/), Wildfire in Gjirokastra and Vlora, Albania (Wildfire, Albania; event 2024-07-09, activated 2024-07-10): 317 features from 1 product package(s), AOI 01 Frashtan. Rows by `damage_gra`: Affected (317). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

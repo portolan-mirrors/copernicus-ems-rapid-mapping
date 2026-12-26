@@ -1,6 +1,6 @@
 # EMSR843 Flood in Italy: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy): 88 features from 3 product package(s), AOI 01 Seveso, 02 Blevio. Rows by `source_layer`: notAnalysedA (79), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy; event 2025-09-22, activated 2025-09-22): 88 features from 3 product package(s), AOI 01 Seveso, 02 Blevio. Rows by `source_layer`: notAnalysedA (79), imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

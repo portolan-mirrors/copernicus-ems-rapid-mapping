@@ -1,6 +1,6 @@
 # EMSR678 Wildfire in Euboea Prefecture, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR678](https://mapping.emergency.copernicus.eu/activations/EMSR678/), Wildfire in Euboea Prefecture, Greece (Wildfire, Greece): 116 features from 2 product package(s), AOI 01 Karistos. Rows by `damage_gra`: Affected (116). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR678](https://mapping.emergency.copernicus.eu/activations/EMSR678/), Wildfire in Euboea Prefecture, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 116 features from 2 product package(s), AOI 01 Karistos. Rows by `damage_gra`: Affected (116). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR769 Wildfire in Geraki, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR769](https://mapping.emergency.copernicus.eu/activations/EMSR769/), Wildfire in Geraki, Greece (Wildfire, Greece): 212 features from 2 product package(s), AOI 01 Geraki. Rows by `source_layer`: imageFootprintA (210), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR769](https://mapping.emergency.copernicus.eu/activations/EMSR769/), Wildfire in Geraki, Greece (Wildfire, Greece; event 2024-10-04, activated 2024-10-04): 212 features from 2 product package(s), AOI 01 Geraki. Rows by `source_layer`: imageFootprintA (210), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

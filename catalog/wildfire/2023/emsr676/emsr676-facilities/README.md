@@ -1,6 +1,6 @@
 # EMSR676 Wildfire in Aigio, Peloponnese, Greece: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR676](https://mapping.emergency.copernicus.eu/activations/EMSR676/), Wildfire in Aigio, Peloponnese, Greece (Wildfire, Greece): 6 features from 2 product package(s), AOI 01 Aigio. Rows by `damage_gra`: Possibly damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR676](https://mapping.emergency.copernicus.eu/activations/EMSR676/), Wildfire in Aigio, Peloponnese, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 6 features from 2 product package(s), AOI 01 Aigio. Rows by `damage_gra`: Possibly damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

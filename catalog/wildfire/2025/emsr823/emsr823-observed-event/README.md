@@ -1,6 +1,6 @@
 # EMSR823 Wildfire in Crete Island, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR823](https://mapping.emergency.copernicus.eu/activations/EMSR823/), Wildfire in Crete Island, Greece (Wildfire, Greece): 10 features from 1 product package(s), AOI 01 Strati. Rows by `notation`: Burnt area (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR823](https://mapping.emergency.copernicus.eu/activations/EMSR823/), Wildfire in Crete Island, Greece (Wildfire, Greece; event 2025-07-26, activated 2025-07-27): 10 features from 1 product package(s), AOI 01 Strati. Rows by `notation`: Burnt area (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

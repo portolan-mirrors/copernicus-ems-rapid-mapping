@@ -1,6 +1,6 @@
 # EMSR872 Tropical Cyclone Sinlaku in Micronesia: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR872](https://mapping.emergency.copernicus.eu/activations/EMSR872/), Tropical Cyclone Sinlaku in Micronesia (Storm, Micronesia): 1 features from 1 product package(s), AOI 08 Tonowas. Rows by `obj_desc`: Blocked road / interruption (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR872](https://mapping.emergency.copernicus.eu/activations/EMSR872/), Tropical Cyclone Sinlaku in Micronesia (Storm, Micronesia; event 2026-04-08, activated 2026-04-21): 1 features from 1 product package(s), AOI 08 Tonowas. Rows by `obj_desc`: Blocked road / interruption (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

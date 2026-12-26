@@ -1,6 +1,6 @@
 # EMSR827 Public Event in Bavaria, Germany: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoA`, `ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR827](https://mapping.emergency.copernicus.eu/activations/EMSR827/), Public Event in Bavaria, Germany (Other, Germany): 6,491 features from 6 product package(s), AOI 01 Sinbronn. Rows by `obj_desc`: Shelter (4,626), Temporary camp (1,835), Physical closure (30). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoA`, `ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR827](https://mapping.emergency.copernicus.eu/activations/EMSR827/), Public Event in Bavaria, Germany (Other, Germany; event 2025-08-11, activated 2025-08-08): 6,491 features from 6 product package(s), AOI 01 Sinbronn. Rows by `obj_desc`: Shelter (4,626), Temporary camp (1,835), Physical closure (30). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

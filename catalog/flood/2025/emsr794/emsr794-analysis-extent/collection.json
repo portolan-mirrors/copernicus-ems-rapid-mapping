@@ -9,7 +9,7 @@
  ],
  "id": "emsr794-analysis-extent",
  "title": "EMSR794 Flood in Madrid, Toledo and Guadalajara Provinces, Spain: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR794](https://mapping.emergency.copernicus.eu/activations/EMSR794/), Flood in Madrid, Toledo and Guadalajara Provinces, Spain (Flood, Spain): 22 features from 5 product package(s), AOI 01 Talavera de la Reina, 02 Guadalajara. Rows by `source_layer`: imageFootprintA (17), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR794](https://mapping.emergency.copernicus.eu/activations/EMSR794/), Flood in Madrid, Toledo and Guadalajara Provinces, Spain (Flood, Spain; event 2025-03-08, activated 2025-03-12): 22 features from 5 product package(s), AOI 01 Talavera de la Reina, 02 Guadalajara. Rows by `source_layer`: imageFootprintA (17), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

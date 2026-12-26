@@ -1,6 +1,6 @@
 # EMSR734 Tropical Cyclone BERYL-24, Caribbean and Central America.: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica): 41 features from 2 product package(s), AOI 09 Bequia, 17 Campeche. Rows by `notation`: Flooded area (35), Flood trace (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica; event 2024-07-01, activated 2024-07-01): 41 features from 2 product package(s), AOI 09 Bequia, 17 Campeche. Rows by `notation`: Flooded area (35), Flood trace (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -9,7 +9,7 @@
  ],
  "id": "emsr838-built-up",
  "title": "EMSR838 Flood in Pakistan: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR838](https://mapping.emergency.copernicus.eu/activations/EMSR838/), Flood in Pakistan (Flood, Pakistan): 2,699 features from 2 product package(s), AOI 10 Daggar, 11 Wakeel Abad. Rows by `damage_gra`: Possibly damaged (2,658), Damaged (28), Destroyed (13). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR838](https://mapping.emergency.copernicus.eu/activations/EMSR838/), Flood in Pakistan (Flood, Pakistan; event 2025-08-29, activated 2025-08-29): 2,699 features from 2 product package(s), AOI 10 Daggar, 11 Wakeel Abad. Rows by `damage_gra`: Possibly damaged (2,658), Damaged (28), Destroyed (13). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

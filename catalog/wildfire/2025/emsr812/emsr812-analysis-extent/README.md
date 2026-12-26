@@ -1,6 +1,6 @@
 # EMSR812 Wildfire in Pauls, Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain): 3 features from 1 product package(s), AOI 01 Pauls. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain; event 2025-07-07, activated 2025-07-08): 3 features from 1 product package(s), AOI 01 Pauls. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

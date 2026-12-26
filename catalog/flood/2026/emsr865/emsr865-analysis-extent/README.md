@@ -1,6 +1,6 @@
 # EMSR865 Flood in Cordoba, Colombia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR865](https://mapping.emergency.copernicus.eu/activations/EMSR865/), Flood in Cordoba, Colombia (Flood, Colombia): 9 features from 3 product package(s), AOI 01 Monterìa. Rows by `source_layer`: imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR865](https://mapping.emergency.copernicus.eu/activations/EMSR865/), Flood in Cordoba, Colombia (Flood, Colombia; event 2026-01-26, activated 2026-02-11): 9 features from 3 product package(s), AOI 01 Monterìa. Rows by `source_layer`: imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

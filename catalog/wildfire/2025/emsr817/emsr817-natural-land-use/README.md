@@ -1,6 +1,6 @@
 # EMSR817 Wildfires in Castilla y Leon Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain): 632 features from 1 product package(s), AOI 01 Navaluenga. Rows by `damage_gra`: Affected (632). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain; event 2025-07-18, activated 2025-07-24): 632 features from 1 product package(s), AOI 01 Navaluenga. Rows by `damage_gra`: Affected (632). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

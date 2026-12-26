@@ -1,6 +1,6 @@
 # EMSR753 Flood in Borno, Nigeria: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria): 86 features from 2 product package(s), AOI 01 Maiduguri. Rows by `source_layer`: imageFootprintA (84), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria; event 2024-09-10, activated 2024-09-10): 86 features from 2 product package(s), AOI 01 Maiduguri. Rows by `source_layer`: imageFootprintA (84), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

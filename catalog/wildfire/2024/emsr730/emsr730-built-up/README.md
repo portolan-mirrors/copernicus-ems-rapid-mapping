@@ -1,6 +1,6 @@
 # EMSR730 Wildfire in Latas, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR730](https://mapping.emergency.copernicus.eu/activations/EMSR730/), Wildfire in Latas, Greece (Wildfire, Greece): 123 features from 1 product package(s), AOI 01 Latas. Rows by `damage_gra`: Possibly damaged (120), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR730](https://mapping.emergency.copernicus.eu/activations/EMSR730/), Wildfire in Latas, Greece (Wildfire, Greece; event 2024-06-21, activated 2024-06-22): 123 features from 1 product package(s), AOI 01 Latas. Rows by `damage_gra`: Possibly damaged (120), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

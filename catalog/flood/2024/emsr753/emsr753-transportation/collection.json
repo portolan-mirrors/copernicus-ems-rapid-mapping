@@ -9,7 +9,7 @@
  ],
  "id": "emsr753-transportation",
  "title": "EMSR753 Flood in Borno, Nigeria: transportation",
- "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria): 3,505 features from 2 product package(s), AOI 01 Maiduguri. Rows by `damage_gra`: Possibly damaged (3,499), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria; event 2024-09-10, activated 2024-09-10): 3,505 features from 2 product package(s), AOI 01 Maiduguri. Rows by `damage_gra`: Possibly damaged (3,499), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

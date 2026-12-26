@@ -1,6 +1,6 @@
 # EMSR814 Earthquake in Guatemala: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR814](https://mapping.emergency.copernicus.eu/activations/EMSR814/), Earthquake in Guatemala (Earthquake, Guatemala): 73 features from 7 product package(s), AOI 03 Santa maria de Jesus, 11 Amatitlan, 12 Palin, 14 Volcan de Agua, 15 Santa maria de Jesus East. Rows by `source_layer`: notAnalysedA (41), imageFootprintA (25), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR814](https://mapping.emergency.copernicus.eu/activations/EMSR814/), Earthquake in Guatemala (Earthquake, Guatemala; event 2025-07-08, activated 2025-07-09): 73 features from 7 product package(s), AOI 03 Santa maria de Jesus, 11 Amatitlan, 12 Palin, 14 Volcan de Agua, 15 Santa maria de Jesus East. Rows by `source_layer`: notAnalysedA (41), imageFootprintA (25), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

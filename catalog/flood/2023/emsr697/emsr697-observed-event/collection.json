@@ -9,7 +9,7 @@
  ],
  "id": "emsr697-observed-event",
  "title": "EMSR697 Flood in Thessaly and Sterea Ellada regions, Greece: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR697](https://mapping.emergency.copernicus.eu/activations/EMSR697/), Flood in Thessaly and Sterea Ellada regions, Greece (Flood, Greece): 6,618 features from 2 product package(s), AOI 01 Lamia, 04 Istiaia. Rows by `source_layer`: waterDepthA (6,232), waterExtentA (210), observedEventA (176). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR697](https://mapping.emergency.copernicus.eu/activations/EMSR697/), Flood in Thessaly and Sterea Ellada regions, Greece (Flood, Greece; event 2023-09-27, activated 2023-09-26): 6,618 features from 2 product package(s), AOI 01 Lamia, 04 Istiaia. Rows by `source_layer`: waterDepthA (6,232), waterExtentA (210), observedEventA (176). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR673 Wildfire in western Attica, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventP`, `observedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR673](https://mapping.emergency.copernicus.eu/activations/EMSR673/), Wildfire in western Attica, Greece (Wildfire, Greece): 85 features from 4 product package(s), AOI 01 Panakto. Rows by `notation`: Active Flames (64), Burnt area (15), Fire Fronts (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventP`, `observedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR673](https://mapping.emergency.copernicus.eu/activations/EMSR673/), Wildfire in western Attica, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-18): 85 features from 4 product package(s), AOI 01 Panakto. Rows by `notation`: Active Flames (64), Burnt area (15), Fire Fronts (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

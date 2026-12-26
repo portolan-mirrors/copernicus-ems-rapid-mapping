@@ -1,6 +1,6 @@
 # EMSR913 Wildfire in Huelva, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain): 11,519 features from 9 product package(s), AOI 01 Niebla. Rows by `notation`: Burnt area (10,530), Active Flames (682), Fire Fronts (307). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain; event 2026-08-06, activated 2026-08-07): 11,519 features from 9 product package(s), AOI 01 Niebla. Rows by `notation`: Burnt area (10,530), Active Flames (682), Fire Fronts (307). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

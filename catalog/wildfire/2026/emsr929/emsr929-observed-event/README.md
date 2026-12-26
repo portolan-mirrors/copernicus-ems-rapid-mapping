@@ -1,6 +1,6 @@
 # EMSR929 Wildfire in Trapezitsa Mountain, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR929](https://mapping.emergency.copernicus.eu/activations/EMSR929/), Wildfire in Trapezitsa Mountain, Greece (Wildfire, Greece): 952 features from 8 product package(s), AOI 01 Konitsa. Rows by `notation`: Burnt area (901), Active Flames (50), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR929](https://mapping.emergency.copernicus.eu/activations/EMSR929/), Wildfire in Trapezitsa Mountain, Greece (Wildfire, Greece; event 2026-08-31, activated 2026-09-06): 952 features from 8 product package(s), AOI 01 Konitsa. Rows by `notation`: Burnt area (901), Active Flames (50), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

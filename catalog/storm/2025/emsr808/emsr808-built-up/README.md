@@ -1,6 +1,6 @@
 # EMSR808 Storm in Gironde Coast, France: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR808](https://mapping.emergency.copernicus.eu/activations/EMSR808/), Storm in Gironde Coast, France (Storm, France): 3 features from 1 product package(s), AOI 07 Gujan Mestras. Rows by `damage_gra`: Destroyed (2), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR808](https://mapping.emergency.copernicus.eu/activations/EMSR808/), Storm in Gironde Coast, France (Storm, France; event 2025-06-24, activated 2025-06-27): 3 features from 1 product package(s), AOI 07 Gujan Mestras. Rows by `damage_gra`: Destroyed (2), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

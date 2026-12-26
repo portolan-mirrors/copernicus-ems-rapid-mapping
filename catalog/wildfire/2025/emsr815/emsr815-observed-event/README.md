@@ -1,6 +1,6 @@
 # EMSR815 Wildfire in Peloponnese, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR815](https://mapping.emergency.copernicus.eu/activations/EMSR815/), Wildfire in Peloponnese, Greece (Wildfire, Greece): 200 features from 3 product package(s), AOI 01 Kastania. Rows by `notation`: Burnt area (196), Active Flames (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR815](https://mapping.emergency.copernicus.eu/activations/EMSR815/), Wildfire in Peloponnese, Greece (Wildfire, Greece; event 2025-07-22, activated 2025-07-22): 200 features from 3 product package(s), AOI 01 Kastania. Rows by `notation`: Burnt area (196), Active Flames (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

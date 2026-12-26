@@ -1,6 +1,6 @@
 # EMSR858 Flood in  Southern Italy: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR858](https://mapping.emergency.copernicus.eu/activations/EMSR858/), Flood in  Southern Italy (Flood, Italy): 44 features from 7 product package(s), AOI 08 Muravera, 10 Orosei, 12 Capo Comino, 13 Quirra, 14 Capoterra. Rows by `source_layer`: notAnalysedA (22), imageFootprintA (15), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR858](https://mapping.emergency.copernicus.eu/activations/EMSR858/), Flood in  Southern Italy (Flood, Italy; event 2026-01-20, activated 2026-01-19): 44 features from 7 product package(s), AOI 08 Muravera, 10 Orosei, 12 Capo Comino, 13 Quirra, 14 Capoterra. Rows by `source_layer`: notAnalysedA (22), imageFootprintA (15), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

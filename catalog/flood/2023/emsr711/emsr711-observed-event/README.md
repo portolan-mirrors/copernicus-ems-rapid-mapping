@@ -1,6 +1,6 @@
 # EMSR711 Flood in southwestern France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `waterExtentA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR711](https://mapping.emergency.copernicus.eu/activations/EMSR711/), Flood in southwestern France (Flood, France): 8,663 features from 6 product package(s), AOI 01 Rochefort, 02 Saintes, 03 Angouleme. Rows by `notation`: Flooded area (4,519), 997 (3,282), Not Applicable (862). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `waterExtentA`, `maximumWaterExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR711](https://mapping.emergency.copernicus.eu/activations/EMSR711/), Flood in southwestern France (Flood, France; event 2023-12-14, activated 2023-12-14): 8,663 features from 6 product package(s), AOI 01 Rochefort, 02 Saintes, 03 Angouleme. Rows by `notation`: Flooded area (4,519), 997 (3,282), Not Applicable (862). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

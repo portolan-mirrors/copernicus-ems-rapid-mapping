@@ -1,6 +1,6 @@
 # EMSR750 Flood in Sudan: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan): 26 features from 2 product package(s), AOI 02 Khor Maluqirm. Rows by `obj_desc`: Blocked road / interruption (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan; event 2024-08-25, activated 2024-08-27): 26 features from 2 product package(s), AOI 02 Khor Maluqirm. Rows by `obj_desc`: Blocked road / interruption (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR921 Wildfire in Aragon, Spain: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR921](https://mapping.emergency.copernicus.eu/activations/EMSR921/), Wildfire in Aragon, Spain (Wildfire, Spain): 3,699 features from 1 product package(s), AOI 01 Santa Cruz del la Seros. Rows by `damage_gra`: No visible damage (3,699). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR921](https://mapping.emergency.copernicus.eu/activations/EMSR921/), Wildfire in Aragon, Spain (Wildfire, Spain; event 2026-08-10, activated 2026-08-15): 3,699 features from 1 product package(s), AOI 01 Santa Cruz del la Seros. Rows by `damage_gra`: No visible damage (3,699). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

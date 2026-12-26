@@ -1,6 +1,6 @@
 # EMSR806 Wildfires on Chios Island Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR806](https://mapping.emergency.copernicus.eu/activations/EMSR806/), Wildfires on Chios Island Greece (Wildfire, Greece): 1,318 features from 6 product package(s), AOI 01 Chios, 02 Leptopoda. Rows by `notation`: Burnt area (1,234), Active Flames (65), Fire Fronts (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR806](https://mapping.emergency.copernicus.eu/activations/EMSR806/), Wildfires on Chios Island Greece (Wildfire, Greece; event 2025-06-22, activated 2025-06-22): 1,318 features from 6 product package(s), AOI 01 Chios, 02 Leptopoda. Rows by `notation`: Burnt area (1,234), Active Flames (65), Fire Fronts (19). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

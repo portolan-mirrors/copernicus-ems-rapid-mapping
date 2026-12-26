@@ -9,7 +9,7 @@
  ],
  "id": "emsr770-built-up",
  "title": "EMSR770 Flood in Bosnia and Herzegovina: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina): 895 features from 5 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `damage_gra`: Possibly damaged (548), Damaged (193), Destroyed (154). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina; event 2024-10-04, activated 2024-10-04): 895 features from 5 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `damage_gra`: Possibly damaged (548), Damaged (193), Destroyed (154). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

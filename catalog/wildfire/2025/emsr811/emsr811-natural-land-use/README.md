@@ -1,6 +1,6 @@
 # EMSR811 Wildfire in Latakia, Syria: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria): 7,462 features from 1 product package(s), AOI 01 Turkmen Mountain. Rows by `damage_gra`: Affected (7,462). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria; event 2025-07-03, activated 2025-07-07): 7,462 features from 1 product package(s), AOI 01 Turkmen Mountain. Rows by `damage_gra`: Affected (7,462). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

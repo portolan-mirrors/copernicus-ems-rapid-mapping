@@ -1,6 +1,6 @@
 # EMSR899 Wildfire in Saumos, France: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France): 2,497 features from 2 product package(s), AOI 01 Le Porge. Rows by `damage_gra`: Possibly damaged (1,519), Destroyed (788), Damaged (190). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France; event 2026-07-22, activated 2026-07-22): 2,497 features from 2 product package(s), AOI 01 Le Porge. Rows by `damage_gra`: Possibly damaged (1,519), Destroyed (788), Damaged (190). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

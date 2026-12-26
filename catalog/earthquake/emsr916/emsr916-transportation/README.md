@@ -1,6 +1,6 @@
 # EMSR916 Earthquake in Colombia: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR916](https://mapping.emergency.copernicus.eu/activations/EMSR916/), Earthquake in Colombia (Earthquake, Colombia): 13,299 features from 7 product package(s), AOI 01 Northern Cali, 02 Pereira, 03 Cali Center, 04 Quibdo Centre, 05 Istmina, 06 Buenaventura. Rows by `damage_gra`: No visible damage (11,589), Not Analysed (1,684), Damaged (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR916](https://mapping.emergency.copernicus.eu/activations/EMSR916/), Earthquake in Colombia (Earthquake, Colombia; event 2026-08-10, activated 2026-08-10): 13,299 features from 7 product package(s), AOI 01 Northern Cali, 02 Pereira, 03 Cali Center, 04 Quibdo Centre, 05 Istmina, 06 Buenaventura. Rows by `damage_gra`: No visible damage (11,589), Not Analysed (1,684), Damaged (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

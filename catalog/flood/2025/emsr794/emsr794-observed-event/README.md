@@ -1,6 +1,6 @@
 # EMSR794 Flood in Madrid, Toledo and Guadalajara Provinces, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR794](https://mapping.emergency.copernicus.eu/activations/EMSR794/), Flood in Madrid, Toledo and Guadalajara Provinces, Spain (Flood, Spain): 9,452 features from 5 product package(s), AOI 01 Talavera de la Reina, 02 Guadalajara. Rows by `source_layer`: floodDepthA (8,092), observedEventA (1,231), maximumFloodExtentA (129). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR794](https://mapping.emergency.copernicus.eu/activations/EMSR794/), Flood in Madrid, Toledo and Guadalajara Provinces, Spain (Flood, Spain; event 2025-03-08, activated 2025-03-12): 9,452 features from 5 product package(s), AOI 01 Talavera de la Reina, 02 Guadalajara. Rows by `source_layer`: floodDepthA (8,092), observedEventA (1,231), maximumFloodExtentA (129). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

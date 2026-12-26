@@ -1,6 +1,6 @@
 # EMSR834 Wildfire in Chios, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR834](https://mapping.emergency.copernicus.eu/activations/EMSR834/), Wildfire in Chios, Greece (Wildfire, Greece): 1,387 features from 3 product package(s), AOI 01 Volissos. Rows by `notation`: Burnt area (1,310), Active Flames (42), Fire Fronts (27), and 1 more value (8 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR834](https://mapping.emergency.copernicus.eu/activations/EMSR834/), Wildfire in Chios, Greece (Wildfire, Greece; event 2025-08-12, activated 2025-08-12): 1,387 features from 3 product package(s), AOI 01 Volissos. Rows by `notation`: Burnt area (1,310), Active Flames (42), Fire Fronts (27), and 1 more value (8 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

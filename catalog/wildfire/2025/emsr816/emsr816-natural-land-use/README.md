@@ -1,6 +1,6 @@
 # EMSR816 Wildfire in Albania: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania): 1,365 features from 2 product package(s), AOI 01 Gure Lure, 02 Dukat. Rows by `damage_gra`: Affected (1,365). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania; event 2025-07-23, activated 2025-07-23): 1,365 features from 2 product package(s), AOI 01 Gure Lure, 02 Dukat. Rows by `damage_gra`: Affected (1,365). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

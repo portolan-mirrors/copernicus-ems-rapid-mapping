@@ -1,6 +1,6 @@
 # EMSR662 Flood in Uganda: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR662](https://mapping.emergency.copernicus.eu/activations/EMSR662/), Flood in Uganda (Flood, Uganda): 3 features from 1 product package(s), AOI 01 Nkozi. Rows by `notation`: Flooded area (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR662](https://mapping.emergency.copernicus.eu/activations/EMSR662/), Flood in Uganda (Flood, Uganda; event 2023-05-11, activated 2023-05-15): 3 features from 1 product package(s), AOI 01 Nkozi. Rows by `notation`: Flooded area (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

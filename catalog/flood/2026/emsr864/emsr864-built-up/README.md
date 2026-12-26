@@ -1,6 +1,6 @@
 # EMSR864 Flood in Portugal and Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal): 5,176 features from 7 product package(s), AOI 19 Marinha Grande North, 20 Marinha Grande South, 21 Leiria West, 22 Leiria East, 23 Cavalinhos, 24 Porto Do Carro, 25 Barreira. Rows by `damage_gra`: Damaged (3,069), Possibly damaged (1,842), Destroyed (265). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal; event 2026-02-03, activated 2026-02-03): 5,176 features from 7 product package(s), AOI 19 Marinha Grande North, 20 Marinha Grande South, 21 Leiria West, 22 Leiria East, 23 Cavalinhos, 24 Porto Do Carro, 25 Barreira. Rows by `damage_gra`: Damaged (3,069), Possibly damaged (1,842), Destroyed (265). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

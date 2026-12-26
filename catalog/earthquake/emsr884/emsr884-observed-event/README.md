@@ -1,6 +1,6 @@
 # EMSR884 Earthquake in Venezuela: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`groundMovementA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela): 615 features from 1 product package(s), AOI 00 Central Coastal Venezuela. Rows by `source_layer`: groundMovementA (615). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`groundMovementA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela; event 2026-06-24, activated 2026-06-25): 615 features from 1 product package(s), AOI 00 Central Coastal Venezuela. Rows by `source_layer`: groundMovementA (615). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

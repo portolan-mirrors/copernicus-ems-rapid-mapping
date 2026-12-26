@@ -1,6 +1,6 @@
 # EMSR663 Flood in Mozambique: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique): 355 features from 1 product package(s), AOI 01 Burnett. Rows by `notation`: Flooded area (261), Flood trace (94). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique; event 2023-03-12, activated 2023-05-15): 355 features from 1 product package(s), AOI 01 Burnett. Rows by `notation`: Flooded area (261), Flood trace (94). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

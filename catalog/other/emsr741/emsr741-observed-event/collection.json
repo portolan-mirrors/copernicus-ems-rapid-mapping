@@ -9,7 +9,7 @@
  ],
  "id": "emsr741-observed-event",
  "title": "EMSR741 Oil Spill in Manila Bay, Philippines: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR741](https://mapping.emergency.copernicus.eu/activations/EMSR741/), Oil Spill in Manila Bay, Philippines (Other, Philippines): 72 features from 4 product package(s), AOI 01 Manila Bay. Rows by `notation`: Oil Spill (72). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR741](https://mapping.emergency.copernicus.eu/activations/EMSR741/), Oil Spill in Manila Bay, Philippines (Other, Philippines; event 2024-07-25, activated 2024-07-25): 72 features from 4 product package(s), AOI 01 Manila Bay. Rows by `notation`: Oil Spill (72). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

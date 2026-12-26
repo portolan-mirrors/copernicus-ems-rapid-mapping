@@ -1,6 +1,6 @@
 # EMSR795 Flood in Italy: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy): 51 features from 1 product package(s), AOI 02 Sesto Fiorentino. Rows by `damage_gra`: Possibly damaged (45), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy; event 2025-03-14, activated 2025-03-14): 51 features from 1 product package(s), AOI 02 Sesto Fiorentino. Rows by `damage_gra`: Possibly damaged (45), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

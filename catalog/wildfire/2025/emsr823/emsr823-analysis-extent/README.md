@@ -1,6 +1,6 @@
 # EMSR823 Wildfire in Crete Island, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR823](https://mapping.emergency.copernicus.eu/activations/EMSR823/), Wildfire in Crete Island, Greece (Wildfire, Greece): 3 features from 1 product package(s), AOI 01 Strati. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR823](https://mapping.emergency.copernicus.eu/activations/EMSR823/), Wildfire in Crete Island, Greece (Wildfire, Greece; event 2025-07-26, activated 2025-07-27): 3 features from 1 product package(s), AOI 01 Strati. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR767 Wildfire in Corinthia, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR767](https://mapping.emergency.copernicus.eu/activations/EMSR767/), Wildfire in Corinthia, Greece (Wildfire, Greece): 95 features from 5 product package(s), AOI 01 Rozena. Rows by `source_layer`: imageFootprintA (90), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR767](https://mapping.emergency.copernicus.eu/activations/EMSR767/), Wildfire in Corinthia, Greece (Wildfire, Greece; event 2024-09-29, activated 2024-09-29): 95 features from 5 product package(s), AOI 01 Rozena. Rows by `source_layer`: imageFootprintA (90), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

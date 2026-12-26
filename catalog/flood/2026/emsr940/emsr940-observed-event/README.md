@@ -1,6 +1,6 @@
 # EMSR940 Flood in Maldives: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`, `modelledEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR940](https://mapping.emergency.copernicus.eu/activations/EMSR940/), Flood in Maldives (Flood, Maldives): 40 features from 1 product package(s), AOI 02 Fonadhoo. Rows by `notation`: null on 4; Flood trace (26), Flooded area (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`, `modelledEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR940](https://mapping.emergency.copernicus.eu/activations/EMSR940/), Flood in Maldives (Flood, Maldives; event 2026-12-10, activated 2026-12-12): 40 features from 1 product package(s), AOI 02 Fonadhoo. Rows by `notation`: null on 4; Flood trace (26), Flooded area (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

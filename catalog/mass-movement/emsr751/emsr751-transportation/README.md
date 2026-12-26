@@ -1,6 +1,6 @@
 # EMSR751 Mass movement in Campania Region, Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR751](https://mapping.emergency.copernicus.eu/activations/EMSR751/), Mass movement in Campania Region, Italy (Mass movement, Italy): 172 features from 2 product package(s), AOI 01 San Felice a Cancello. Rows by `source_layer`: transportationL (172). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR751](https://mapping.emergency.copernicus.eu/activations/EMSR751/), Mass movement in Campania Region, Italy (Mass movement, Italy; event 2024-08-27, activated 2024-09-01): 172 features from 2 product package(s), AOI 01 San Felice a Cancello. Rows by `source_layer`: transportationL (172). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

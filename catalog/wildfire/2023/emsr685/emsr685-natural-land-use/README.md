@@ -1,6 +1,6 @@
 # EMSR685 Fire in Tenerife, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain): 354 features from 1 product package(s), AOI 01 Candelaria. Rows by `damage_gra`: Affected (354). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/), Fire in Tenerife, Spain (Wildfire, Spain; event 2023-08-15, activated 2023-08-16): 354 features from 1 product package(s), AOI 01 Candelaria. Rows by `damage_gra`: Affected (354). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

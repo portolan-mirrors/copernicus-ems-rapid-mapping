@@ -1,6 +1,6 @@
 # EMSR680 Flood in Slovenia: transportation
 
-The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia): 447 features from 9 product package(s), AOI 05 Solcava, 06 Luce, 07 Ljubno, 09 Gornji Grad, 10 Vucja, 11 Verzej, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `damage_gra`: Possibly damaged (260), Damaged (101), Destroyed (86). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia; event 2023-08-04, activated 2023-08-04): 447 features from 9 product package(s), AOI 05 Solcava, 06 Luce, 07 Ljubno, 09 Gornji Grad, 10 Vucja, 11 Verzej, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `damage_gra`: Possibly damaged (260), Damaged (101), Destroyed (86). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -9,7 +9,7 @@
  ],
  "id": "emsr897-observed-event",
  "title": "EMSR897 Wildfire in Tintwistle, United Kingdom: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR897](https://mapping.emergency.copernicus.eu/activations/EMSR897/), Wildfire in Tintwistle, United Kingdom (Wildfire, United Kingdom): 54 features from 2 product package(s), AOI 01 Tintwistle Moor. Rows by `notation`: Burnt area (37), Previous burnt area (12), Active Flames (5). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR897](https://mapping.emergency.copernicus.eu/activations/EMSR897/), Wildfire in Tintwistle, United Kingdom (Wildfire, United Kingdom; event 2026-07-16, activated 2026-07-17): 54 features from 2 product package(s), AOI 01 Tintwistle Moor. Rows by `notation`: Burnt area (37), Previous burnt area (12), Active Flames (5). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

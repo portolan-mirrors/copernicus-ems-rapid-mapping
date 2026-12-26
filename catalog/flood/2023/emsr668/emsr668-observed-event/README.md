@@ -1,6 +1,6 @@
 # EMSR668 Flood in Norway: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR668](https://mapping.emergency.copernicus.eu/activations/EMSR668/), Flood in Norway (Flood, Norway): 801 features from 7 product package(s), AOI 01 Drammen, 02 Amot, 03 Honefoss, 04 Jordet, 05 Alta. Rows by `notation`: Flooded area (642), Previous flooded area (159). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR668](https://mapping.emergency.copernicus.eu/activations/EMSR668/), Flood in Norway (Flood, Norway; event 2023-05-22, activated 2023-05-22): 801 features from 7 product package(s), AOI 01 Drammen, 02 Amot, 03 Honefoss, 04 Jordet, 05 Alta. Rows by `notation`: Flooded area (642), Previous flooded area (159). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

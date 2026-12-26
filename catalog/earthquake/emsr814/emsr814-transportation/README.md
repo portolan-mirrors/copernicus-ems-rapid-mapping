@@ -1,6 +1,6 @@
 # EMSR814 Earthquake in Guatemala: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR814](https://mapping.emergency.copernicus.eu/activations/EMSR814/), Earthquake in Guatemala (Earthquake, Guatemala): 5,544 features from 7 product package(s), AOI 03 Santa maria de Jesus, 11 Amatitlan, 12 Palin, 14 Volcan de Agua, 15 Santa maria de Jesus East. Rows by `damage_gra`: No visible damage (5,161), Not Analysed (284), Damaged (87), and 1 more value (12 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR814](https://mapping.emergency.copernicus.eu/activations/EMSR814/), Earthquake in Guatemala (Earthquake, Guatemala; event 2025-07-08, activated 2025-07-09): 5,544 features from 7 product package(s), AOI 03 Santa maria de Jesus, 11 Amatitlan, 12 Palin, 14 Volcan de Agua, 15 Santa maria de Jesus East. Rows by `damage_gra`: No visible damage (5,161), Not Analysed (284), Damaged (87), and 1 more value (12 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

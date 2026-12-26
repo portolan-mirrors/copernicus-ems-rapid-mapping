@@ -1,6 +1,6 @@
 # EMSR702 Tropical Cyclone LOLA in Vanuatu and Solomon Islands: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR702](https://mapping.emergency.copernicus.eu/activations/EMSR702/), Tropical Cyclone LOLA in Vanuatu and Solomon Islands (Storm, Vanuatu): 9,484 features from 12 product package(s), AOI 02 Walarano, 03 Tikopia, 04 Utupua, 05 Nendo, 08 Maewo, 10 Leviamp, 12 Lakatori, 13 Pentecoste, 14 Ambrym. Rows by `damage_gra`: Possibly damaged (4,572), Destroyed (3,015), Damaged (1,897). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR702](https://mapping.emergency.copernicus.eu/activations/EMSR702/), Tropical Cyclone LOLA in Vanuatu and Solomon Islands (Storm, Vanuatu; event 2023-10-24, activated 2023-10-24): 9,484 features from 12 product package(s), AOI 02 Walarano, 03 Tikopia, 04 Utupua, 05 Nendo, 08 Maewo, 10 Leviamp, 12 Lakatori, 13 Pentecoste, 14 Ambrym. Rows by `damage_gra`: Possibly damaged (4,572), Destroyed (3,015), Damaged (1,897). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

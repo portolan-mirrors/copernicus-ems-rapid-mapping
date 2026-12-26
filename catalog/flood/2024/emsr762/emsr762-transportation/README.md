@@ -1,6 +1,6 @@
 # EMSR762 Flood in Emilia-Romagna, Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR762](https://mapping.emergency.copernicus.eu/activations/EMSR762/), Flood in Emilia-Romagna, Italy (Flood, Italy): 139 features from 4 product package(s), AOI 04 Molinella, 06 Bagnacavallo, 07 Forli. Rows by `damage_gra`: Destroyed (67), Possibly damaged (51), Damaged (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR762](https://mapping.emergency.copernicus.eu/activations/EMSR762/), Flood in Emilia-Romagna, Italy (Flood, Italy; event 2024-09-18, activated 2024-09-18): 139 features from 4 product package(s), AOI 04 Molinella, 06 Bagnacavallo, 07 Forli. Rows by `damage_gra`: Destroyed (67), Possibly damaged (51), Damaged (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

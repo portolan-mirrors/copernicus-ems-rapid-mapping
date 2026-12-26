@@ -1,6 +1,6 @@
 # EMSR937 Mass Movement in Manteigas, Portugal: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR937](https://mapping.emergency.copernicus.eu/activations/EMSR937/), Mass Movement in Manteigas, Portugal (Mass movement, Portugal): 347 features from 1 product package(s), AOI 01 Manteigas. Rows by `damage_gra`: No visible damage (336), Possibly damaged (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR937](https://mapping.emergency.copernicus.eu/activations/EMSR937/), Mass Movement in Manteigas, Portugal (Mass movement, Portugal; event 2026-11-18, activated 2026-11-20): 347 features from 1 product package(s), AOI 01 Manteigas. Rows by `damage_gra`: No visible damage (336), Possibly damaged (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

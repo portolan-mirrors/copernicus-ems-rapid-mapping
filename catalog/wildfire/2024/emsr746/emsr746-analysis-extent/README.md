@@ -1,6 +1,6 @@
 # EMSR746 Wildfire in Attica region, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece): 14 features from 4 product package(s), AOI 01 Varnavas. Rows by `source_layer`: imageFootprintA (10), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece; event 2024-08-11, activated 2024-08-12): 14 features from 4 product package(s), AOI 01 Varnavas. Rows by `source_layer`: imageFootprintA (10), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR726 Forest Fires in Toledo District, Belize: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR726](https://mapping.emergency.copernicus.eu/activations/EMSR726/), Forest Fires in Toledo District, Belize (Wildfire, Belize): 5,459 features from 2 product package(s), AOI 02 San Pedro Columbia, 04 Otoxha. Rows by `damage_gra`: Affected (5,459). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR726](https://mapping.emergency.copernicus.eu/activations/EMSR726/), Forest Fires in Toledo District, Belize (Wildfire, Belize; event 2024-05-23, activated 2024-05-23): 5,459 features from 2 product package(s), AOI 02 San Pedro Columbia, 04 Otoxha. Rows by `damage_gra`: Affected (5,459). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

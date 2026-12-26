@@ -1,6 +1,6 @@
 # EMSR715 Wildfire in Valparaiso region, Chile: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile): 306 features from 2 product package(s), AOI 01 Valparaiso, 02 Santa Cruz. Rows by `damage_gra`: Possibly damaged (261), Damaged (45). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile; event 2024-02-03, activated 2024-02-04): 306 features from 2 product package(s), AOI 01 Valparaiso, 02 Santa Cruz. Rows by `damage_gra`: Possibly damaged (261), Damaged (45). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR853 Flood in  Bolivia: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`, `builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR853](https://mapping.emergency.copernicus.eu/activations/EMSR853/), Flood in  Bolivia (Flood, Bolivia): 506 features from 4 product package(s), AOI 04 El Torno, 06 Montero. Rows by `damage_gra`: Possibly damaged (469), Damaged (37). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`, `builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR853](https://mapping.emergency.copernicus.eu/activations/EMSR853/), Flood in  Bolivia (Flood, Bolivia; event 2025-12-13, activated 2025-12-16): 506 features from 4 product package(s), AOI 04 El Torno, 06 Montero. Rows by `damage_gra`: Possibly damaged (469), Damaged (37). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

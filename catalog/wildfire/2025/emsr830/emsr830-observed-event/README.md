@@ -1,6 +1,6 @@
 # EMSR830 Wildfire in Campania, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`previousObservedEventA`, `observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR830](https://mapping.emergency.copernicus.eu/activations/EMSR830/), Wildfire in Campania, Italy (Wildfire, Italy): 1,327 features from 5 product package(s), AOI 01 Terzigno. Rows by `notation`: Previous burnt area (777), Burnt area (464), Active Flames (74), and 1 more value (12 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`previousObservedEventA`, `observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR830](https://mapping.emergency.copernicus.eu/activations/EMSR830/), Wildfire in Campania, Italy (Wildfire, Italy; event 2025-08-09, activated 2025-08-09): 1,327 features from 5 product package(s), AOI 01 Terzigno. Rows by `notation`: Previous burnt area (777), Burnt area (464), Active Flames (74), and 1 more value (12 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

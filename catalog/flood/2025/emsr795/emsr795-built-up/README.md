@@ -1,6 +1,6 @@
 # EMSR795 Flood in Italy: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy): 56 features from 1 product package(s), AOI 02 Sesto Fiorentino. Rows by `damage_gra`: Possibly damaged (46), Damaged (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy; event 2025-03-14, activated 2025-03-14): 56 features from 1 product package(s), AOI 02 Sesto Fiorentino. Rows by `damage_gra`: Possibly damaged (46), Damaged (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

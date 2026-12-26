@@ -1,6 +1,6 @@
 # EMSR852 Wildfire in New Caledonia: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR852](https://mapping.emergency.copernicus.eu/activations/EMSR852/), Wildfire in New Caledonia (Wildfire, France, New Caledonia): 80 features from 1 product package(s), AOI 01 Isle of Pines. Rows by `damage_gra`: Affected (80). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR852](https://mapping.emergency.copernicus.eu/activations/EMSR852/), Wildfire in New Caledonia (Wildfire, France, New Caledonia; event 2025-11-30, activated 2025-12-07): 80 features from 1 product package(s), AOI 01 Isle of Pines. Rows by `damage_gra`: Affected (80). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

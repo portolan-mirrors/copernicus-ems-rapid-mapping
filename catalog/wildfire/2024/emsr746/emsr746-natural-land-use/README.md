@@ -1,6 +1,6 @@
 # EMSR746 Wildfire in Attica region, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece): 404 features from 1 product package(s), AOI 01 Varnavas. Rows by `damage_gra`: Affected (404). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece; event 2024-08-11, activated 2024-08-12): 404 features from 1 product package(s), AOI 01 Varnavas. Rows by `damage_gra`: Affected (404). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

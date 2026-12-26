@@ -1,6 +1,6 @@
 # EMSR929 Wildfire in Trapezitsa Mountain, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR929](https://mapping.emergency.copernicus.eu/activations/EMSR929/), Wildfire in Trapezitsa Mountain, Greece (Wildfire, Greece): 146 features from 1 product package(s), AOI 01 Konitsa. Rows by `damage_gra`: Affected (146). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR929](https://mapping.emergency.copernicus.eu/activations/EMSR929/), Wildfire in Trapezitsa Mountain, Greece (Wildfire, Greece; event 2026-08-31, activated 2026-09-06): 146 features from 1 product package(s), AOI 01 Konitsa. Rows by `damage_gra`: Affected (146). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

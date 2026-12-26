@@ -9,7 +9,7 @@
  ],
  "id": "emsr659-transportation",
  "title": "EMSR659 Flood in Emilia-Romagna, Italy: transportation",
- "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR659](https://mapping.emergency.copernicus.eu/activations/EMSR659/), Flood in Emilia-Romagna, Italy (Flood, Italy): 272 features from 7 product package(s), AOI 01 Spazzate-Sassatelli, 02 Lamone-Faenza, 03 Bagnacavallo, 04 Idice-Molinella, 05 Modigliana, 06 Fontanelice, 07 Pianoro. Rows by `damage_gra`: Possibly damaged (220), Damaged (46), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR659](https://mapping.emergency.copernicus.eu/activations/EMSR659/), Flood in Emilia-Romagna, Italy (Flood, Italy; event 2023-05-02, activated 2023-05-03): 272 features from 7 product package(s), AOI 01 Spazzate-Sassatelli, 02 Lamone-Faenza, 03 Bagnacavallo, 04 Idice-Molinella, 05 Modigliana, 06 Fontanelice, 07 Pianoro. Rows by `damage_gra`: Possibly damaged (220), Damaged (46), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

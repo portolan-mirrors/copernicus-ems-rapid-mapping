@@ -9,7 +9,7 @@
  ],
  "id": "emsr795-observed-event",
  "title": "EMSR795 Flood in Italy: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy): 1,671 features from 3 product package(s), AOI 02 Sesto Fiorentino, 06 Montelupo. Rows by `source_layer`: floodDepthA (1,111), observedEventA (560). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy; event 2025-03-14, activated 2025-03-14): 1,671 features from 3 product package(s), AOI 02 Sesto Fiorentino, 06 Montelupo. Rows by `source_layer`: floodDepthA (1,111), observedEventA (560). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

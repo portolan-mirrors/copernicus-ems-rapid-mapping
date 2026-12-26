@@ -9,7 +9,7 @@
  ],
  "id": "emsr728-observed-event",
  "title": "EMSR728 Flood in Germany: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR728](https://mapping.emergency.copernicus.eu/activations/EMSR728/), Flood in Germany (Flood, Germany): 100,135 features from 24 product package(s), AOI 01 Stuttgart, 03 Regensburg, 04 Donauwoerth, 05 Landshut, 06 Landsberg am Lech, 07 Weiden in der Oberpfalz, 08 Cham, 09 Bogen. Rows by `source_layer`: floodDepthA (85,586), maximumFloodExtentA (8,049), observedEventA (6,500). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR728](https://mapping.emergency.copernicus.eu/activations/EMSR728/), Flood in Germany (Flood, Germany; event 2024-05-31, activated 2024-05-30): 100,135 features from 24 product package(s), AOI 01 Stuttgart, 03 Regensburg, 04 Donauwoerth, 05 Landshut, 06 Landsberg am Lech, 07 Weiden in der Oberpfalz, 08 Cham, 09 Bogen. Rows by `source_layer`: floodDepthA (85,586), maximumFloodExtentA (8,049), observedEventA (6,500). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

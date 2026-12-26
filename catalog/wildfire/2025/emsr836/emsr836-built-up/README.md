@@ -1,6 +1,6 @@
 # EMSR836 Wildfires in Montenegro: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR836](https://mapping.emergency.copernicus.eu/activations/EMSR836/), Wildfires in Montenegro (Wildfire, Montenegro): 349 features from 2 product package(s), AOI 01 Podgorica Region, 04 Danilovgrad North. Rows by `damage_gra`: Possibly damaged (151), Damaged (105), Destroyed (93). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR836](https://mapping.emergency.copernicus.eu/activations/EMSR836/), Wildfires in Montenegro (Wildfire, Montenegro; event 2025-08-10, activated 2025-08-15): 349 features from 2 product package(s), AOI 01 Podgorica Region, 04 Danilovgrad North. Rows by `damage_gra`: Possibly damaged (151), Damaged (105), Destroyed (93). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR856 Flood in  Albania and Montenegro: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR856](https://mapping.emergency.copernicus.eu/activations/EMSR856/), Flood in  Albania and Montenegro (Flood, Albania, Montenegro): 2,153 features from 7 product package(s), AOI 03 Balldren, 04 Fusje-Mamurrass, 06 Bishan, 09 Durres City, 10 Sukth, 11 Buna River South, 12 Buna River North. Rows by `damage_gra`: Possibly damaged (2,022), Damaged (131). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR856](https://mapping.emergency.copernicus.eu/activations/EMSR856/), Flood in  Albania and Montenegro (Flood, Albania, Montenegro; event 2026-01-06, activated 2026-01-09): 2,153 features from 7 product package(s), AOI 03 Balldren, 04 Fusje-Mamurrass, 06 Bishan, 09 Durres City, 10 Sukth, 11 Buna River South, 12 Buna River North. Rows by `damage_gra`: Possibly damaged (2,022), Damaged (131). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

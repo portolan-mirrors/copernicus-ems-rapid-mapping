@@ -1,6 +1,6 @@
 # EMSR864 Flood in Portugal and Spain: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal): 558 features from 6 product package(s), AOI 19 Marinha Grande North, 20 Marinha Grande South, 22 Leiria East, 23 Cavalinhos, 24 Porto Do Carro, 25 Barreira. Rows by `obj_desc`: Blocked road / interruption (558). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal; event 2026-02-03, activated 2026-02-03): 558 features from 6 product package(s), AOI 19 Marinha Grande North, 20 Marinha Grande South, 22 Leiria East, 23 Cavalinhos, 24 Porto Do Carro, 25 Barreira. Rows by `obj_desc`: Blocked road / interruption (558). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

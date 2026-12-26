@@ -1,6 +1,6 @@
 # EMSR675 Wildfire on Rhodes island, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventP`, `observedEventL`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece): 307 features from 11 product package(s), AOI 01 Salakos. Rows by `notation`: Active Flames (218), Fire Fronts (46), Burnt area (43). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventP`, `observedEventL`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR675](https://mapping.emergency.copernicus.eu/activations/EMSR675/), Wildfire on Rhodes island, Greece (Wildfire, Greece; event 2023-07-18, activated 2023-07-19): 307 features from 11 product package(s), AOI 01 Salakos. Rows by `notation`: Active Flames (218), Fire Fronts (46), Burnt area (43). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR782 Earthquake in Vanuatu: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu): 634 features from 3 product package(s), AOI 01 Port Vila, 03 Rentapao, 05 Eton. Rows by `damage_gra`: Possibly damaged (346), Damaged (237), Destroyed (51). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu; event 2024-12-17, activated 2024-12-17): 634 features from 3 product package(s), AOI 01 Port Vila, 03 Rentapao, 05 Eton. Rows by `damage_gra`: Possibly damaged (346), Damaged (237), Destroyed (51). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

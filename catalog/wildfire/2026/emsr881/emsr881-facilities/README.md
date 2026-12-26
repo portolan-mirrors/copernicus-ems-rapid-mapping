@@ -1,6 +1,6 @@
 # EMSR881 Forest fire in Huelva, Spain: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR881](https://mapping.emergency.copernicus.eu/activations/EMSR881/), Forest fire in Huelva, Spain (Wildfire, Spain): 2 features from 1 product package(s), AOI 01 Gibraleon. Rows by `damage_gra`: Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR881](https://mapping.emergency.copernicus.eu/activations/EMSR881/), Forest fire in Huelva, Spain (Wildfire, Spain; event 2026-06-08, activated 2026-06-10): 2 features from 1 product package(s), AOI 01 Gibraleon. Rows by `damage_gra`: Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

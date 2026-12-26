@@ -9,7 +9,7 @@
  ],
  "id": "emsr742-observed-event",
  "title": "EMSR742 Storm in Latvia: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `maximumFloodExtentA`, `floodDepthA`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia): 1,893 features from 4 product package(s), AOI 01 Jelgava, 03 Bauska. Rows by `notation`: null on 503; Maximum flood extent (595), Flooded area (524), Flood trace (271). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `maximumFloodExtentA`, `floodDepthA`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia; event 2024-07-28, activated 2024-07-29): 1,893 features from 4 product package(s), AOI 01 Jelgava, 03 Bauska. Rows by `notation`: null on 503; Maximum flood extent (595), Flooded area (524), Flood trace (271). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

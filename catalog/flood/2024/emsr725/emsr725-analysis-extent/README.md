@@ -1,6 +1,6 @@
 # EMSR725 Flood in Sweden: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR725](https://mapping.emergency.copernicus.eu/activations/EMSR725/), Flood in Sweden (Flood, Sweden): 13 features from 5 product package(s), AOI 03 Overtornea, 04 Overkalix. Rows by `source_layer`: imageFootprintA (8), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR725](https://mapping.emergency.copernicus.eu/activations/EMSR725/), Flood in Sweden (Flood, Sweden; event 2024-05-20, activated 2024-05-20): 13 features from 5 product package(s), AOI 03 Overtornea, 04 Overkalix. Rows by `source_layer`: imageFootprintA (8), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

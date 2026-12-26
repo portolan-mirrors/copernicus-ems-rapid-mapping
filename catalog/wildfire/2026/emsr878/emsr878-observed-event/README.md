@@ -1,6 +1,6 @@
 # EMSR878 Wildfire in Mazovia, Poland: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR878](https://mapping.emergency.copernicus.eu/activations/EMSR878/), Wildfire in Mazovia, Poland (Wildfire, Poland): 8 features from 1 product package(s), AOI 01 Miedzyles. Rows by `notation`: Burnt area (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR878](https://mapping.emergency.copernicus.eu/activations/EMSR878/), Wildfire in Mazovia, Poland (Wildfire, Poland; event 2026-05-27, activated 2026-05-28): 8 features from 1 product package(s), AOI 01 Miedzyles. Rows by `notation`: Burnt area (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

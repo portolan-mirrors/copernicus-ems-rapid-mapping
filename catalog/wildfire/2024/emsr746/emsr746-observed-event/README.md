@@ -1,6 +1,6 @@
 # EMSR746 Wildfire in Attica region, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventP`, `observedEventA`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece): 361 features from 4 product package(s), AOI 01 Varnavas. Rows by `notation`: Active Flames (173), Burnt area (163), Fire Fronts (21), and 1 more value (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventP`, `observedEventA`, `observedEventL`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece; event 2024-08-11, activated 2024-08-12): 361 features from 4 product package(s), AOI 01 Varnavas. Rows by `notation`: Active Flames (173), Burnt area (163), Fire Fronts (21), and 1 more value (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

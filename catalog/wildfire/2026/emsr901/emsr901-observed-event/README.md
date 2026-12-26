@@ -1,6 +1,6 @@
 # EMSR901 Wildfire in Primstal, Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR901](https://mapping.emergency.copernicus.eu/activations/EMSR901/), Wildfire in Primstal, Germany (Wildfire, Germany): 1 features from 1 product package(s), AOI 01 Primstal. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR901](https://mapping.emergency.copernicus.eu/activations/EMSR901/), Wildfire in Primstal, Germany (Wildfire, Germany; event 2026-07-23, activated 2026-07-23): 1 features from 1 product package(s), AOI 01 Primstal. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

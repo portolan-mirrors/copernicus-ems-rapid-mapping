@@ -9,7 +9,7 @@
  ],
  "id": "emsr822-analysis-extent",
  "title": "EMSR822 Wildfire in Bulgaria and Republic of Serbia: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR822](https://mapping.emergency.copernicus.eu/activations/EMSR822/), Wildfire in Bulgaria and Republic of Serbia (Wildfire, Bulgaria): 386 features from 10 product package(s), AOI 01 Rani lug, 02 Strumiany, 03 Lesovo. Rows by `source_layer`: notAnalysedA (356), imageFootprintA (20), areaOfInterestA (10). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR822](https://mapping.emergency.copernicus.eu/activations/EMSR822/), Wildfire in Bulgaria and Republic of Serbia (Wildfire, Bulgaria; event 2025-07-26, activated 2025-07-26): 386 features from 10 product package(s), AOI 01 Rani lug, 02 Strumiany, 03 Lesovo. Rows by `source_layer`: notAnalysedA (356), imageFootprintA (20), areaOfInterestA (10). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

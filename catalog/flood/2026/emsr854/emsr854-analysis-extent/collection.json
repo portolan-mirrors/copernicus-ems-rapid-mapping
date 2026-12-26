@@ -9,7 +9,7 @@
  ],
  "id": "emsr854-analysis-extent",
  "title": "EMSR854 Flood in Bosnia and Herzegovina: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR854](https://mapping.emergency.copernicus.eu/activations/EMSR854/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina): 3 features from 1 product package(s), AOI 02 Capljina. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR854](https://mapping.emergency.copernicus.eu/activations/EMSR854/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina; event 2026-01-06, activated 2026-01-05): 3 features from 1 product package(s), AOI 02 Capljina. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

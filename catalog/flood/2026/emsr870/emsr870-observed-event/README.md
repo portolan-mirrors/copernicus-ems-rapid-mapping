@@ -1,6 +1,6 @@
 # EMSR870 Flood in Ecuador: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador): 3,989 features from 7 product package(s), AOI 05 La Selva, 08 Montalvo, 10 Pedro Carbo, 13 Babahoyo. Rows by `notation`: null on 1,441; Flooded area (2,006), Maximum flood extent (542). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador; event 2026-03-02, activated 2026-03-11): 3,989 features from 7 product package(s), AOI 05 La Selva, 08 Montalvo, 10 Pedro Carbo, 13 Babahoyo. Rows by `notation`: null on 1,441; Flooded area (2,006), Maximum flood extent (542). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

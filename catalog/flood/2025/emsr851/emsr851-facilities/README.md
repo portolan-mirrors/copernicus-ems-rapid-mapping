@@ -1,6 +1,6 @@
 # EMSR851 Flood in  Sri Lanka: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR851](https://mapping.emergency.copernicus.eu/activations/EMSR851/), Flood in  Sri Lanka (Flood, Sri Lanka): 7 features from 2 product package(s), AOI 07 Malwana, 09 Gampola. Rows by `damage_gra`: Possibly damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR851](https://mapping.emergency.copernicus.eu/activations/EMSR851/), Flood in  Sri Lanka (Flood, Sri Lanka; event 2025-11-30, activated 2025-12-01): 7 features from 2 product package(s), AOI 07 Malwana, 09 Gampola. Rows by `damage_gra`: Possibly damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

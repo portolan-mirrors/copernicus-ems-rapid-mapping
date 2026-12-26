@@ -1,6 +1,6 @@
 # EMSR672 Wildfire in Attica, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR672](https://mapping.emergency.copernicus.eu/activations/EMSR672/), Wildfire in Attica, Greece (Wildfire, Greece): 112 features from 1 product package(s), AOI 01 Kouvaras. Rows by `damage_gra`: Affected (112). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR672](https://mapping.emergency.copernicus.eu/activations/EMSR672/), Wildfire in Attica, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-17): 112 features from 1 product package(s), AOI 01 Kouvaras. Rows by `damage_gra`: Affected (112). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

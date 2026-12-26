@@ -1,6 +1,6 @@
 # EMSR780 Tropical Cyclone CHIDO in Mayotte, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France): 247 features from 1 product package(s), AOI 08 Dembeni. Rows by `notation`: Flood trace (247). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France; event 2024-12-14, activated 2024-12-13): 247 features from 1 product package(s), AOI 08 Dembeni. Rows by `notation`: Flood trace (247). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR929 Wildfire in Trapezitsa Mountain, Greece: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR929](https://mapping.emergency.copernicus.eu/activations/EMSR929/), Wildfire in Trapezitsa Mountain, Greece (Wildfire, Greece): 327 features from 1 product package(s), AOI 01 Konitsa. Rows by `damage_gra`: No visible damage (327). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR929](https://mapping.emergency.copernicus.eu/activations/EMSR929/), Wildfire in Trapezitsa Mountain, Greece (Wildfire, Greece; event 2026-08-31, activated 2026-09-06): 327 features from 1 product package(s), AOI 01 Konitsa. Rows by `damage_gra`: No visible damage (327). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

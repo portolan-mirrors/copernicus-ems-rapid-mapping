@@ -1,6 +1,6 @@
 # EMSR835 Wildfire in Ipeiros, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR835](https://mapping.emergency.copernicus.eu/activations/EMSR835/), Wildfire in Ipeiros, Greece (Wildfire, Greece): 103 features from 4 product package(s), AOI 01 Gymnotopos. Rows by `source_layer`: notAnalysedA (89), imageFootprintA (10), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR835](https://mapping.emergency.copernicus.eu/activations/EMSR835/), Wildfire in Ipeiros, Greece (Wildfire, Greece; event 2025-08-12, activated 2025-08-12): 103 features from 4 product package(s), AOI 01 Gymnotopos. Rows by `source_layer`: notAnalysedA (89), imageFootprintA (10), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

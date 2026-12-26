@@ -1,6 +1,6 @@
 # EMSR925 Wildfire in Segorbe, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR925](https://mapping.emergency.copernicus.eu/activations/EMSR925/), Wildfire in Segorbe, Spain (Wildfire, Spain): 5 features from 1 product package(s), AOI 01 Gátova. Rows by `notation`: Burnt area (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR925](https://mapping.emergency.copernicus.eu/activations/EMSR925/), Wildfire in Segorbe, Spain (Wildfire, Spain; event 2026-08-20, activated 2026-08-21): 5 features from 1 product package(s), AOI 01 Gátova. Rows by `notation`: Burnt area (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -9,7 +9,7 @@
  ],
  "id": "emsr812-natural-land-use",
  "title": "EMSR812 Wildfire in Pauls, Spain: natural land use",
- "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain): 2,441 features from 1 product package(s), AOI 01 Pauls. Rows by `damage_gra`: Affected (2,441). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain; event 2025-07-07, activated 2025-07-08): 2,441 features from 1 product package(s), AOI 01 Pauls. Rows by `damage_gra`: Affected (2,441). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

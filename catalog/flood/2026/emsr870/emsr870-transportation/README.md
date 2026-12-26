@@ -1,6 +1,6 @@
 # EMSR870 Flood in Ecuador: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador): 1,086 features from 1 product package(s), AOI 13 Babahoyo. Rows by `damage_gra`: No visible damage (1,027), Damaged (35), Possibly damaged (24). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador; event 2026-03-02, activated 2026-03-11): 1,086 features from 1 product package(s), AOI 13 Babahoyo. Rows by `damage_gra`: No visible damage (1,027), Damaged (35), Possibly damaged (24). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

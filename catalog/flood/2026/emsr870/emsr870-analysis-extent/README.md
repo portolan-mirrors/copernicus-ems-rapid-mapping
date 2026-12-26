@@ -1,6 +1,6 @@
 # EMSR870 Flood in Ecuador: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador): 22 features from 7 product package(s), AOI 05 La Selva, 08 Montalvo, 10 Pedro Carbo, 13 Babahoyo. Rows by `source_layer`: imageFootprintA (15), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador; event 2026-03-02, activated 2026-03-11): 22 features from 7 product package(s), AOI 05 La Selva, 08 Montalvo, 10 Pedro Carbo, 13 Babahoyo. Rows by `source_layer`: imageFootprintA (15), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

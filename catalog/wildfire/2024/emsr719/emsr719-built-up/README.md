@@ -1,6 +1,6 @@
 # EMSR719 Wildfire in Tàrbena, Alicante, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR719](https://mapping.emergency.copernicus.eu/activations/EMSR719/), Wildfire in Tàrbena, Alicante, Spain (Wildfire, Spain): 30 features from 1 product package(s), AOI 01 Tàrbena. Rows by `damage_gra`: Damaged (22), Possibly damaged (7), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR719](https://mapping.emergency.copernicus.eu/activations/EMSR719/), Wildfire in Tàrbena, Alicante, Spain (Wildfire, Spain; event 2024-04-14, activated 2024-04-16): 30 features from 1 product package(s), AOI 01 Tàrbena. Rows by `damage_gra`: Damaged (22), Possibly damaged (7), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

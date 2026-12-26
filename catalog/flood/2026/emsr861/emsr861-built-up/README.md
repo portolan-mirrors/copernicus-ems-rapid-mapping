@@ -1,6 +1,6 @@
 # EMSR861 Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal): 12 features from 3 product package(s), AOI 22 Cartajima, 24 Jimera de Libar, 25 Alcala del Valle. Rows by `damage_gra`: Possibly damaged (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal; event 2026-01-28, activated 2026-01-28): 12 features from 3 product package(s), AOI 22 Cartajima, 24 Jimera de Libar, 25 Alcala del Valle. Rows by `damage_gra`: Possibly damaged (12). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

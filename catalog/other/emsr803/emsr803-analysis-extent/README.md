@@ -1,6 +1,6 @@
 # EMSR803 Public event in Austria: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR803](https://mapping.emergency.copernicus.eu/activations/EMSR803/), Public event in Austria (Other, Austria): 12 features from 4 product package(s), AOI 01 Pannonia Fields II. Rows by `source_layer`: imageFootprintA (8), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR803](https://mapping.emergency.copernicus.eu/activations/EMSR803/), Public event in Austria (Other, Austria; event 2025-06-11, activated 2025-06-06): 12 features from 4 product package(s), AOI 01 Pannonia Fields II. Rows by `source_layer`: imageFootprintA (8), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

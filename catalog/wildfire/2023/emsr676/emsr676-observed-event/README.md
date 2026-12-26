@@ -1,6 +1,6 @@
 # EMSR676 Wildfire in Aigio, Peloponnese, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR676](https://mapping.emergency.copernicus.eu/activations/EMSR676/), Wildfire in Aigio, Peloponnese, Greece (Wildfire, Greece): 16 features from 4 product package(s), AOI 01 Aigio. Rows by `notation`: Burnt area (15), Active Flames (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR676](https://mapping.emergency.copernicus.eu/activations/EMSR676/), Wildfire in Aigio, Peloponnese, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 16 features from 4 product package(s), AOI 01 Aigio. Rows by `notation`: Burnt area (15), Active Flames (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

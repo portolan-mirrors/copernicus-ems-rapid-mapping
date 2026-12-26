@@ -1,6 +1,6 @@
 # EMSR752 Wildfires in Saxony-Anhalt, Germany: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany): 24 features from 2 product package(s), AOI 01 Wernigerode, 02 Oranienbaum. Rows by `damage_gra`: Possibly damaged (24). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany; event 2024-09-06, activated 2024-09-07): 24 features from 2 product package(s), AOI 01 Wernigerode, 02 Oranienbaum. Rows by `damage_gra`: Possibly damaged (24). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

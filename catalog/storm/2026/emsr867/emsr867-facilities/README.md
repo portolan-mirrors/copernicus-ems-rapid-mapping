@@ -1,6 +1,6 @@
 # EMSR867 Tropical Cyclone GEZANI-26 in Madagascar: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR867](https://mapping.emergency.copernicus.eu/activations/EMSR867/), Tropical Cyclone GEZANI-26 in Madagascar (Storm, Madagascar): 4 features from 1 product package(s), AOI 01 Toamasina. Rows by `damage_gra`: Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR867](https://mapping.emergency.copernicus.eu/activations/EMSR867/), Tropical Cyclone GEZANI-26 in Madagascar (Storm, Madagascar; event 2026-02-10, activated 2026-02-11): 4 features from 1 product package(s), AOI 01 Toamasina. Rows by `damage_gra`: Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

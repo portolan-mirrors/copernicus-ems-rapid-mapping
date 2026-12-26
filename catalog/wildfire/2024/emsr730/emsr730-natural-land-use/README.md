@@ -1,6 +1,6 @@
 # EMSR730 Wildfire in Latas, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR730](https://mapping.emergency.copernicus.eu/activations/EMSR730/), Wildfire in Latas, Greece (Wildfire, Greece): 256 features from 1 product package(s), AOI 01 Latas. Rows by `damage_gra`: Affected (256). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR730](https://mapping.emergency.copernicus.eu/activations/EMSR730/), Wildfire in Latas, Greece (Wildfire, Greece; event 2024-06-21, activated 2024-06-22): 256 features from 1 product package(s), AOI 01 Latas. Rows by `damage_gra`: Affected (256). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

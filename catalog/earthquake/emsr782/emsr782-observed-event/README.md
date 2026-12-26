@@ -1,6 +1,6 @@
 # EMSR782 Earthquake in Vanuatu: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu): 26 features from 2 product package(s), AOI 01 Port Vila, 03 Rentapao. Rows by `notation`: Not Applicable (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu; event 2024-12-17, activated 2024-12-17): 26 features from 2 product package(s), AOI 01 Port Vila, 03 Rentapao. Rows by `notation`: Not Applicable (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

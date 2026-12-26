@@ -9,7 +9,7 @@
  ],
  "id": "emsr782-transportation",
  "title": "EMSR782 Earthquake in Vanuatu: transportation",
- "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu): 2,132 features from 3 product package(s), AOI 01 Port Vila, 03 Rentapao, 05 Eton. Rows by `damage_gra`: No visible damage (1,804), Not Analysed (319), Damaged (5), and 2 more values (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR782](https://mapping.emergency.copernicus.eu/activations/EMSR782/), Earthquake in Vanuatu (Earthquake, Vanuatu; event 2024-12-17, activated 2024-12-17): 2,132 features from 3 product package(s), AOI 01 Port Vila, 03 Rentapao, 05 Eton. Rows by `damage_gra`: No visible damage (1,804), Not Analysed (319), Damaged (5), and 2 more values (4 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR924 Wildfire in Friuli, Italy: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR924](https://mapping.emergency.copernicus.eu/activations/EMSR924/), Wildfire in Friuli, Italy (Wildfire, Italy): 72 features from 4 product package(s), AOI 01 Tolmezzo. Rows by `source_layer`: notAnalysedA (60), imageFootprintA (8), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR924](https://mapping.emergency.copernicus.eu/activations/EMSR924/), Wildfire in Friuli, Italy (Wildfire, Italy; event 2026-08-13, activated 2026-08-16): 72 features from 4 product package(s), AOI 01 Tolmezzo. Rows by `source_layer`: notAnalysedA (60), imageFootprintA (8), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

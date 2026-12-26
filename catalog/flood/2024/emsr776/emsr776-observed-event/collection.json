@@ -9,7 +9,7 @@
  ],
  "id": "emsr776-observed-event",
  "title": "EMSR776 Flood in Panama: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR776](https://mapping.emergency.copernicus.eu/activations/EMSR776/), Flood in Panama (Flood, Panama): 684 features from 2 product package(s), AOI 01 Tonosi. Rows by `source_layer`: floodDepthA (345), observedEventA (227), maximumFloodExtentA (112). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR776](https://mapping.emergency.copernicus.eu/activations/EMSR776/), Flood in Panama (Flood, Panama; event 2024-11-04, activated 2024-11-05): 684 features from 2 product package(s), AOI 01 Tonosi. Rows by `source_layer`: floodDepthA (345), observedEventA (227), maximumFloodExtentA (112). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR831 Wildfire in Beiras e Serra da Estrela, Portugal: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR831](https://mapping.emergency.copernicus.eu/activations/EMSR831/), Wildfire in Beiras e Serra da Estrela, Portugal (Wildfire, Portugal): 15,397 features from 20 product package(s), AOI 01 Trancoso, 02 Barroca Grande. Rows by `notation`: Burnt area (14,344), Active Flames (761), Fire Fronts (292). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR831](https://mapping.emergency.copernicus.eu/activations/EMSR831/), Wildfire in Beiras e Serra da Estrela, Portugal (Wildfire, Portugal; event 2025-08-09, activated 2025-08-11): 15,397 features from 20 product package(s), AOI 01 Trancoso, 02 Barroca Grande. Rows by `notation`: Burnt area (14,344), Active Flames (761), Fire Fronts (292). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

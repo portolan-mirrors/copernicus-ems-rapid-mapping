@@ -1,6 +1,6 @@
 # EMSR874 Wildfire in Rhineland-Palatinate, Germany: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR874](https://mapping.emergency.copernicus.eu/activations/EMSR874/), Wildfire in Rhineland-Palatinate, Germany (Wildfire, Germany): 7 features from 1 product package(s), AOI 01 Friesenhagen. Rows by `source_layer`: notAnalysedA (4), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR874](https://mapping.emergency.copernicus.eu/activations/EMSR874/), Wildfire in Rhineland-Palatinate, Germany (Wildfire, Germany; event 2026-05-01, activated 2026-05-02): 7 features from 1 product package(s), AOI 01 Friesenhagen. Rows by `source_layer`: notAnalysedA (4), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

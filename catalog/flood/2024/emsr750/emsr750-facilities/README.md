@@ -1,6 +1,6 @@
 # EMSR750 Flood in Sudan: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan): 3 features from 1 product package(s), AOI 01 Arbaat Dam. Rows by `damage_gra`: Destroyed (2), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR750](https://mapping.emergency.copernicus.eu/activations/EMSR750/), Flood in Sudan (Flood, Sudan; event 2024-08-25, activated 2024-08-27): 3 features from 1 product package(s), AOI 01 Arbaat Dam. Rows by `damage_gra`: Destroyed (2), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

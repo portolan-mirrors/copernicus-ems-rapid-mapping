@@ -1,6 +1,6 @@
 # EMSR745 Wildfire in Crete, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR745](https://mapping.emergency.copernicus.eu/activations/EMSR745/), Wildfire in Crete, Greece (Wildfire, Greece): 3 features from 1 product package(s), AOI 01 Agia Paraskevi. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR745](https://mapping.emergency.copernicus.eu/activations/EMSR745/), Wildfire in Crete, Greece (Wildfire, Greece; event 2024-08-07, activated 2024-08-08): 3 features from 1 product package(s), AOI 01 Agia Paraskevi. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

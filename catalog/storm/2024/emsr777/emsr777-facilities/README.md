@@ -1,6 +1,6 @@
 # EMSR777 Tropical Storm Sara in Belize: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR777](https://mapping.emergency.copernicus.eu/activations/EMSR777/), Tropical Storm Sara in Belize (Storm, Belize): 5 features from 1 product package(s), AOI 02 San Ignacio. Rows by `damage_gra`: Possibly damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR777](https://mapping.emergency.copernicus.eu/activations/EMSR777/), Tropical Storm Sara in Belize (Storm, Belize; event 2024-11-15, activated 2024-11-15): 5 features from 1 product package(s), AOI 02 San Ignacio. Rows by `damage_gra`: Possibly damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR773 Flood in Valencia Region, Spain: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR773](https://mapping.emergency.copernicus.eu/activations/EMSR773/), Flood in Valencia Region, Spain (Flood, Spain): 4 features from 1 product package(s), AOI 27 Requena. Rows by `obj_desc`: Blocked road / interruption (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR773](https://mapping.emergency.copernicus.eu/activations/EMSR773/), Flood in Valencia Region, Spain (Flood, Spain; event 2024-10-29, activated 2024-10-29): 4 features from 1 product package(s), AOI 27 Requena. Rows by `obj_desc`: Blocked road / interruption (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

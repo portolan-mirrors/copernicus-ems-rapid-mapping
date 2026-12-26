@@ -1,6 +1,6 @@
 # EMSR859 Wildfires in the Biobio and Nuble Regions, Chile: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR859](https://mapping.emergency.copernicus.eu/activations/EMSR859/), Wildfires in the Biobio and Nuble Regions, Chile (Wildfire, Chile): 103,320 features from 14 product package(s), AOI 01 San Rosendo, 02 Chiguaihue, 03 Santa Barbara, 04 Conception. Rows by `notation`: Burnt area (103,171), Previous burnt area (78), Active Flames (65), and 1 more value (6 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR859](https://mapping.emergency.copernicus.eu/activations/EMSR859/), Wildfires in the Biobio and Nuble Regions, Chile (Wildfire, Chile; event 2026-01-16, activated 2026-01-21): 103,320 features from 14 product package(s), AOI 01 San Rosendo, 02 Chiguaihue, 03 Santa Barbara, 04 Conception. Rows by `notation`: Burnt area (103,171), Previous burnt area (78), Active Flames (65), and 1 more value (6 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR895 Wildfire in Glenmore, United Kingdom: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR895](https://mapping.emergency.copernicus.eu/activations/EMSR895/), Wildfire in Glenmore, United Kingdom (Wildfire, United Kingdom): 299 features from 1 product package(s), AOI 01 Glenmore. Rows by `source_layer`: notAnalysedA (296), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR895](https://mapping.emergency.copernicus.eu/activations/EMSR895/), Wildfire in Glenmore, United Kingdom (Wildfire, United Kingdom; event 2026-07-15, activated 2026-07-15): 299 features from 1 product package(s), AOI 01 Glenmore. Rows by `source_layer`: notAnalysedA (296), imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

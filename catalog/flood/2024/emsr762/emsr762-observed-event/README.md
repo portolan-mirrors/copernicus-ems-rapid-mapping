@@ -1,6 +1,6 @@
 # EMSR762 Flood in Emilia-Romagna, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR762](https://mapping.emergency.copernicus.eu/activations/EMSR762/), Flood in Emilia-Romagna, Italy (Flood, Italy): 2,584 features from 9 product package(s), AOI 01 Brisighella, 02 Idice, 03 Castel Bolognese, 04 Molinella, 06 Bagnacavallo, 07 Forli. Rows by `notation`: null on 1,215; Flooded area (788), Maximum flood extent (380), Flood trace (200), and 1 more value (1 row). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR762](https://mapping.emergency.copernicus.eu/activations/EMSR762/), Flood in Emilia-Romagna, Italy (Flood, Italy; event 2024-09-18, activated 2024-09-18): 2,584 features from 9 product package(s), AOI 01 Brisighella, 02 Idice, 03 Castel Bolognese, 04 Molinella, 06 Bagnacavallo, 07 Forli. Rows by `notation`: null on 1,215; Flooded area (788), Maximum flood extent (380), Flood trace (200), and 1 more value (1 row). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

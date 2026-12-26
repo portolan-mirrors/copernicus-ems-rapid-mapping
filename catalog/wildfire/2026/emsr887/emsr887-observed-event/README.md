@@ -1,6 +1,6 @@
 # EMSR887 Wildfire in Congosto, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR887](https://mapping.emergency.copernicus.eu/activations/EMSR887/), Wildfire in Congosto, Spain (Wildfire, Spain): 145 features from 2 product package(s), AOI 01 Congosto. Rows by `notation`: Burnt area (145). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR887](https://mapping.emergency.copernicus.eu/activations/EMSR887/), Wildfire in Congosto, Spain (Wildfire, Spain; event 2026-06-24, activated 2026-07-03): 145 features from 2 product package(s), AOI 01 Congosto. Rows by `notation`: Burnt area (145). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

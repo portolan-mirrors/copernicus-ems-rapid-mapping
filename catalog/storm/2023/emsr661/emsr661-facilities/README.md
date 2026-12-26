@@ -1,6 +1,6 @@
 # EMSR661 Storm in Myanmar: facilities
 
-The facilities layers (`facilitiesP`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/), Storm in Myanmar (Storm, Myanmar): 8 features from 3 product package(s), AOI 01 Sittwe City, 03 Ponnagyun, 07 Myebon. Rows by `damage_gra`: Damaged (7), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesP`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/), Storm in Myanmar (Storm, Myanmar; activated 2023-05-12): 8 features from 3 product package(s), AOI 01 Sittwe City, 03 Ponnagyun, 07 Myebon. Rows by `damage_gra`: Damaged (7), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

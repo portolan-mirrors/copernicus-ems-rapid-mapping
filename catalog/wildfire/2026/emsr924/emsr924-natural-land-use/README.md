@@ -1,6 +1,6 @@
 # EMSR924 Wildfire in Friuli, Italy: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR924](https://mapping.emergency.copernicus.eu/activations/EMSR924/), Wildfire in Friuli, Italy (Wildfire, Italy): 513 features from 1 product package(s), AOI 01 Tolmezzo. Rows by `damage_gra`: Affected (513). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR924](https://mapping.emergency.copernicus.eu/activations/EMSR924/), Wildfire in Friuli, Italy (Wildfire, Italy; event 2026-08-13, activated 2026-08-16): 513 features from 1 product package(s), AOI 01 Tolmezzo. Rows by `damage_gra`: Affected (513). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

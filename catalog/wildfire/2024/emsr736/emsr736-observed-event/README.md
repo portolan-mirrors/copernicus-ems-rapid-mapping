@@ -1,6 +1,6 @@
 # EMSR736 Wildfire in Gjirokastra and Vlora, Albania: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR736](https://mapping.emergency.copernicus.eu/activations/EMSR736/), Wildfire in Gjirokastra and Vlora, Albania (Wildfire, Albania): 260 features from 4 product package(s), AOI 01 Frashtan. Rows by `notation`: Burnt area (137), Active Flames (92), Fire Fronts (31). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR736](https://mapping.emergency.copernicus.eu/activations/EMSR736/), Wildfire in Gjirokastra and Vlora, Albania (Wildfire, Albania; event 2024-07-09, activated 2024-07-10): 260 features from 4 product package(s), AOI 01 Frashtan. Rows by `notation`: Burnt area (137), Active Flames (92), Fire Fronts (31). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

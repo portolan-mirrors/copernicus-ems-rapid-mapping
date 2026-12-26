@@ -1,6 +1,6 @@
 # EMSR757 Flood in March, Morava Basins, Slovakia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR757](https://mapping.emergency.copernicus.eu/activations/EMSR757/), Flood in March, Morava Basins, Slovakia (Flood, Slovakia): 19 features from 5 product package(s), AOI 01 Morava, 02 Myjava. Rows by `source_layer`: imageFootprintA (14), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR757](https://mapping.emergency.copernicus.eu/activations/EMSR757/), Flood in March, Morava Basins, Slovakia (Flood, Slovakia; event 2024-09-13, activated 2024-09-13): 19 features from 5 product package(s), AOI 01 Morava, 02 Myjava. Rows by `source_layer`: imageFootprintA (14), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

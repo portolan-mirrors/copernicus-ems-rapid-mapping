@@ -1,6 +1,6 @@
 # EMSR864 Flood in Portugal and Spain: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal): 312 features from 6 product package(s), AOI 19 Marinha Grande North, 21 Leiria West, 22 Leiria East, 23 Cavalinhos, 24 Porto Do Carro, 25 Barreira. Rows by `damage_gra`: Damaged (290), Possibly damaged (21), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal; event 2026-02-03, activated 2026-02-03): 312 features from 6 product package(s), AOI 19 Marinha Grande North, 21 Leiria West, 22 Leiria East, 23 Cavalinhos, 24 Porto Do Carro, 25 Barreira. Rows by `damage_gra`: Damaged (290), Possibly damaged (21), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

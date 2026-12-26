@@ -1,6 +1,6 @@
 # EMSR722 Flood in Saarland region, Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR722](https://mapping.emergency.copernicus.eu/activations/EMSR722/), Flood in Saarland region, Germany (Flood, Germany): 5,979 features from 7 product package(s), AOI 01 Blies, 02 Saar. Rows by `source_layer`: floodDepthA (3,635), maximumFloodExtentA (1,578), observedEventA (766). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR722](https://mapping.emergency.copernicus.eu/activations/EMSR722/), Flood in Saarland region, Germany (Flood, Germany; event 2024-05-17, activated 2024-05-17): 5,979 features from 7 product package(s), AOI 01 Blies, 02 Saar. Rows by `source_layer`: floodDepthA (3,635), maximumFloodExtentA (1,578), observedEventA (766). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR719 Wildfire in Tàrbena, Alicante, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR719](https://mapping.emergency.copernicus.eu/activations/EMSR719/), Wildfire in Tàrbena, Alicante, Spain (Wildfire, Spain): 70 features from 1 product package(s), AOI 01 Tàrbena. Rows by `damage_gra`: Affected (70). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR719](https://mapping.emergency.copernicus.eu/activations/EMSR719/), Wildfire in Tàrbena, Alicante, Spain (Wildfire, Spain; event 2024-04-14, activated 2024-04-16): 70 features from 1 product package(s), AOI 01 Tàrbena. Rows by `damage_gra`: Affected (70). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

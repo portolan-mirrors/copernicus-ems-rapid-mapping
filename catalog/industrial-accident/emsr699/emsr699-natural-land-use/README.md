@@ -1,6 +1,6 @@
 # EMSR699 Industrial accident in Osijek, Croatia: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR699](https://mapping.emergency.copernicus.eu/activations/EMSR699/), Industrial accident in Osijek, Croatia (Industrial accident, Croatia): 3 features from 1 product package(s), AOI 01 Brijest. Rows by `damage_gra`: Affected (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR699](https://mapping.emergency.copernicus.eu/activations/EMSR699/), Industrial accident in Osijek, Croatia (Industrial accident, Croatia; event 2023-10-04, activated 2023-10-09): 3 features from 1 product package(s), AOI 01 Brijest. Rows by `damage_gra`: Affected (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

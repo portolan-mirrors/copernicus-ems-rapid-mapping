@@ -1,6 +1,6 @@
 # EMSR704 Wildfire in Valencia region, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR704](https://mapping.emergency.copernicus.eu/activations/EMSR704/), Wildfire in Valencia region, Spain (Wildfire, Spain): 29 features from 1 product package(s), AOI 01 Villalonga. Rows by `damage_gra`: Possibly damaged (29). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR704](https://mapping.emergency.copernicus.eu/activations/EMSR704/), Wildfire in Valencia region, Spain (Wildfire, Spain; event 2023-11-02, activated 2023-11-02): 29 features from 1 product package(s), AOI 01 Villalonga. Rows by `damage_gra`: Possibly damaged (29). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

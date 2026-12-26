@@ -1,6 +1,6 @@
 # EMSR671 Wildfire in La Palma, Spain: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR671](https://mapping.emergency.copernicus.eu/activations/EMSR671/), Wildfire in La Palma, Spain (Wildfire, Spain): 1 features from 1 product package(s), AOI 01 Puntagorda. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR671](https://mapping.emergency.copernicus.eu/activations/EMSR671/), Wildfire in La Palma, Spain (Wildfire, Spain; event 2023-07-15, activated 2023-07-15): 1 features from 1 product package(s), AOI 01 Puntagorda. Rows by `damage_gra`: Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

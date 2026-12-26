@@ -1,6 +1,6 @@
 # EMSR899 Wildfire in Saumos, France: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France): 26 features from 2 product package(s), AOI 01 Le Porge. Rows by `damage_gra`: Possibly damaged (19), Damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France; event 2026-07-22, activated 2026-07-22): 26 features from 2 product package(s), AOI 01 Le Porge. Rows by `damage_gra`: Possibly damaged (19), Damaged (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

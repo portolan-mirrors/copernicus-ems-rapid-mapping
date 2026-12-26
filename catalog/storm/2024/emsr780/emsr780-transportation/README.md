@@ -1,6 +1,6 @@
 # EMSR780 Tropical Cyclone CHIDO in Mayotte, France: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France): 4,126 features from 7 product package(s), AOI 02 Koungou, 03 Kaweni, 04 Mamoudzou, 05 La Vigie, 06 Majicavo-Koropa, 07 Bandrele, 08 Dembeni. Rows by `damage_gra`: No visible damage (2,595), Possibly damaged (1,215), Damaged (199), and 2 more values (117 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France; event 2024-12-14, activated 2024-12-13): 4,126 features from 7 product package(s), AOI 02 Koungou, 03 Kaweni, 04 Mamoudzou, 05 La Vigie, 06 Majicavo-Koropa, 07 Bandrele, 08 Dembeni. Rows by `damage_gra`: No visible damage (2,595), Possibly damaged (1,215), Damaged (199), and 2 more values (117 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

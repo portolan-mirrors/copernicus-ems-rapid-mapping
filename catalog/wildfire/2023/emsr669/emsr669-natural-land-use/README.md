@@ -1,6 +1,6 @@
 # EMSR669 Wildfire in Germany: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany): 1 features from 1 product package(s), AOI 01 Vielank. Rows by `damage_gra`: Affected (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany; event 2023-06-12, activated 2023-06-12): 1 features from 1 product package(s), AOI 01 Vielank. Rows by `damage_gra`: Affected (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

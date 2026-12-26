@@ -1,6 +1,6 @@
 # EMSR817 Wildfires in Castilla y Leon Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain): 3 features from 1 product package(s), AOI 01 Navaluenga. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain; event 2025-07-18, activated 2025-07-24): 3 features from 1 product package(s), AOI 01 Navaluenga. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

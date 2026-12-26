@@ -1,6 +1,6 @@
 # EMSR679 Wildfire in Thessaly region, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR679](https://mapping.emergency.copernicus.eu/activations/EMSR679/), Wildfire in Thessaly region, Greece (Wildfire, Greece): 10 features from 3 product package(s), AOI 01 Agios Georgios Feron. Rows by `notation`: Burnt area (6), Active Flames (3), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR679](https://mapping.emergency.copernicus.eu/activations/EMSR679/), Wildfire in Thessaly region, Greece (Wildfire, Greece; event 2023-07-26, activated 2023-07-27): 10 features from 3 product package(s), AOI 01 Agios Georgios Feron. Rows by `notation`: Burnt area (6), Active Flames (3), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

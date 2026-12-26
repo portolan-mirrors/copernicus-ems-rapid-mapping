@@ -1,6 +1,6 @@
 # EMSR920 Wildfire in Huertgen Forest, Germany and Belgium: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR920](https://mapping.emergency.copernicus.eu/activations/EMSR920/), Wildfire in Huertgen Forest, Germany and Belgium (Wildfire, Germany, Belgium): 4,153 features from 2 product package(s), AOI 01 Huertgen Forest, 03 Hautes - Fagnes. Rows by `damage_gra`: No visible damage (4,153). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR920](https://mapping.emergency.copernicus.eu/activations/EMSR920/), Wildfire in Huertgen Forest, Germany and Belgium (Wildfire, Germany, Belgium; event 2026-08-13, activated 2026-08-14): 4,153 features from 2 product package(s), AOI 01 Huertgen Forest, 03 Hautes - Fagnes. Rows by `damage_gra`: No visible damage (4,153). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

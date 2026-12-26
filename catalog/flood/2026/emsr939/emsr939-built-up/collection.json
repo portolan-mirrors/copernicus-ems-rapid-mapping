@@ -9,7 +9,7 @@
  ],
  "id": "emsr939-built-up",
  "title": "EMSR939 Flood in Manabi, Ecuador: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador): 377 features from 2 product package(s), AOI 01 San Vicente. Rows by `damage_gra`: Possibly damaged (230), Damaged (99), Destroyed (48). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador; event 2026-12-04, activated 2026-12-07): 377 features from 2 product package(s), AOI 01 San Vicente. Rows by `damage_gra`: Possibly damaged (230), Damaged (99), Destroyed (48). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

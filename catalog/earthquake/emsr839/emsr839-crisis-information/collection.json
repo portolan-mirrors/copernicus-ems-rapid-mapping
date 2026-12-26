@@ -9,7 +9,7 @@
  ],
  "id": "emsr839-crisis-information",
  "title": "EMSR839 Earthquake in Afghanistan: ancillary crisis information",
- "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan): 1,846 features from 6 product package(s), AOI 07 Bamba Kot, 09 Garangal, 10 Asadabad, 11 Chapa Dara, 12 Surdan park. Rows by `obj_desc`: Temporary camp (1,846). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan; event 2025-08-31, activated 2025-09-01): 1,846 features from 6 product package(s), AOI 07 Bamba Kot, 09 Garangal, 10 Asadabad, 11 Chapa Dara, 12 Surdan park. Rows by `obj_desc`: Temporary camp (1,846). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

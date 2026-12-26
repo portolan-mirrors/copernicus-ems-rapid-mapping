@@ -9,7 +9,7 @@
  ],
  "id": "emsr902-transportation",
  "title": "EMSR902 Wildfire in Biscarrosse, France: transportation",
- "description": "The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR902](https://mapping.emergency.copernicus.eu/activations/EMSR902/), Wildfire in Biscarrosse, France (Wildfire, France): 2,147 features from 1 product package(s), AOI 01 Biscarrosse. Rows by `damage_gra`: No visible damage (2,146), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR902](https://mapping.emergency.copernicus.eu/activations/EMSR902/), Wildfire in Biscarrosse, France (Wildfire, France; event 2026-07-23, activated 2026-07-24): 2,147 features from 1 product package(s), AOI 01 Biscarrosse. Rows by `damage_gra`: No visible damage (2,146), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

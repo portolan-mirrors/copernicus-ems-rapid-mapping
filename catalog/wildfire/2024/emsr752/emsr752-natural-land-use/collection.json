@@ -9,7 +9,7 @@
  ],
  "id": "emsr752-natural-land-use",
  "title": "EMSR752 Wildfires in Saxony-Anhalt, Germany: natural land use",
- "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany): 122 features from 2 product package(s), AOI 01 Wernigerode, 02 Oranienbaum. Rows by `damage_gra`: Affected (122). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany; event 2024-09-06, activated 2024-09-07): 122 features from 2 product package(s), AOI 01 Wernigerode, 02 Oranienbaum. Rows by `damage_gra`: Affected (122). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

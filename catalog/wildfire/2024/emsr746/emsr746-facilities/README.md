@@ -1,6 +1,6 @@
 # EMSR746 Wildfire in Attica region, Greece: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece): 68 features from 1 product package(s), AOI 01 Varnavas. Rows by `damage_gra`: Possibly damaged (63), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR746](https://mapping.emergency.copernicus.eu/activations/EMSR746/), Wildfire in Attica region, Greece (Wildfire, Greece; event 2024-08-11, activated 2024-08-12): 68 features from 1 product package(s), AOI 01 Varnavas. Rows by `damage_gra`: Possibly damaged (63), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

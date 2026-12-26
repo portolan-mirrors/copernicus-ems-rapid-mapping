@@ -1,6 +1,6 @@
 # EMSR839 Earthquake in Afghanistan: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan): 104 features from 1 product package(s), AOI 12 Surdan park. Rows by `notation`: Not Applicable (104). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan; event 2025-08-31, activated 2025-09-01): 104 features from 1 product package(s), AOI 12 Surdan park. Rows by `notation`: Not Applicable (104). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

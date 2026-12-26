@@ -1,6 +1,6 @@
 # EMSR935 Flood in Alicante-Valencia Regions, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR935](https://mapping.emergency.copernicus.eu/activations/EMSR935/), Flood in Alicante-Valencia Regions, Spain (Flood, Spain): 919 features from 1 product package(s), AOI 02 Gandia. Rows by `damage_gra`: Possibly damaged (873), Damaged (46). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR935](https://mapping.emergency.copernicus.eu/activations/EMSR935/), Flood in Alicante-Valencia Regions, Spain (Flood, Spain; event 2026-10-19, activated 2026-10-19): 919 features from 1 product package(s), AOI 02 Gandia. Rows by `damage_gra`: Possibly damaged (873), Damaged (46). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

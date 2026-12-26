@@ -1,6 +1,6 @@
 # EMSR785 Wildfire in Amsterdam Island, France: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR785](https://mapping.emergency.copernicus.eu/activations/EMSR785/), Wildfire in Amsterdam Island, France (Wildfire, France): 3,249 features from 9 product package(s), AOI 01 Amsterdam Island. Rows by `source_layer`: imageFootprintA (3,240), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR785](https://mapping.emergency.copernicus.eu/activations/EMSR785/), Wildfire in Amsterdam Island, France (Wildfire, France; event 2025-01-16, activated 2025-01-16): 3,249 features from 9 product package(s), AOI 01 Amsterdam Island. Rows by `source_layer`: imageFootprintA (3,240), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

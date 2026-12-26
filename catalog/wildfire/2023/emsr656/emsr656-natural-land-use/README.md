@@ -1,6 +1,6 @@
 # EMSR656 Fire in Castellon and Teruel provinces, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR656](https://mapping.emergency.copernicus.eu/activations/EMSR656/), Fire in Castellon and Teruel provinces, Spain (Wildfire, Spain): 7,002 features from 1 product package(s), AOI 01 Villanueva de Viver. Rows by `damage_gra`: Moderate damage (4,736), Negligible to slight damage (1,593), High damage (673). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR656](https://mapping.emergency.copernicus.eu/activations/EMSR656/), Fire in Castellon and Teruel provinces, Spain (Wildfire, Spain; event 2023-03-23, activated 2023-03-24): 7,002 features from 1 product package(s), AOI 01 Villanueva de Viver. Rows by `damage_gra`: Moderate damage (4,736), Negligible to slight damage (1,593), High damage (673). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

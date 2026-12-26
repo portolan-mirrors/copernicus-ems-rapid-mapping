@@ -1,6 +1,6 @@
 # EMSR854 Flood in Bosnia and Herzegovina: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR854](https://mapping.emergency.copernicus.eu/activations/EMSR854/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina): 1,844 features from 1 product package(s), AOI 02 Capljina. Rows by `source_layer`: floodDepthA (1,337), modelledEventA (447), observedEventA (60). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR854](https://mapping.emergency.copernicus.eu/activations/EMSR854/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina; event 2026-01-06, activated 2026-01-05): 1,844 features from 1 product package(s), AOI 02 Capljina. Rows by `source_layer`: floodDepthA (1,337), modelledEventA (447), observedEventA (60). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR740 Wildfire in the Slavyanka Mountain, Bulgaria and Greece: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria): 2 features from 1 product package(s), AOI 02 Karpelevo. Rows by `damage_gra`: Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria; event 2024-07-24, activated 2024-07-24): 2 features from 1 product package(s), AOI 02 Karpelevo. Rows by `damage_gra`: Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

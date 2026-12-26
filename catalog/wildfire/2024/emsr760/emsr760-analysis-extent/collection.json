@@ -9,7 +9,7 @@
  ],
  "id": "emsr760-analysis-extent",
  "title": "EMSR760 Wildfire in Portugal: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR760](https://mapping.emergency.copernicus.eu/activations/EMSR760/), Wildfire in Portugal (Wildfire, Portugal): 1,657 features from 11 product package(s), AOI 01 Sever do Vouga, 02 Regiao Norte e Centro, 03 Regiao Centro, 04 Regiao Norte. Rows by `source_layer`: imageFootprintA (1,646), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR760](https://mapping.emergency.copernicus.eu/activations/EMSR760/), Wildfire in Portugal (Wildfire, Portugal; event 2024-09-15, activated 2024-09-16): 1,657 features from 11 product package(s), AOI 01 Sever do Vouga, 02 Regiao Norte e Centro, 03 Regiao Centro, 04 Regiao Norte. Rows by `source_layer`: imageFootprintA (1,646), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR715 Wildfire in Valparaiso region, Chile: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile): 2,141 features from 8 product package(s), AOI 01 Valparaiso, 02 Santa Cruz, 03 Malalcahuello. Rows by `notation`: Burnt area (2,081), Previous burnt area (57), Fire Fronts (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile; event 2024-02-03, activated 2024-02-04): 2,141 features from 8 product package(s), AOI 01 Valparaiso, 02 Santa Cruz, 03 Malalcahuello. Rows by `notation`: Burnt area (2,081), Previous burnt area (57), Fire Fronts (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

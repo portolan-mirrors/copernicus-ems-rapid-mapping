@@ -1,6 +1,6 @@
 # EMSR875 Wildfire in Bavaria, Germany: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR875](https://mapping.emergency.copernicus.eu/activations/EMSR875/), Wildfire in Bavaria, Germany (Wildfire, Germany): 21 features from 1 product package(s), AOI 01 Sauruesselkopf. Rows by `damage_gra`: Affected (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR875](https://mapping.emergency.copernicus.eu/activations/EMSR875/), Wildfire in Bavaria, Germany (Wildfire, Germany; event 2026-05-03, activated 2026-05-05): 21 features from 1 product package(s), AOI 01 Sauruesselkopf. Rows by `damage_gra`: Affected (21). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

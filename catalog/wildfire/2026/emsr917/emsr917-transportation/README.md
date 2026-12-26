@@ -1,6 +1,6 @@
 # EMSR917 Wildfire in Lura National Park, Albania: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR917](https://mapping.emergency.copernicus.eu/activations/EMSR917/), Wildfire in Lura National Park, Albania (Wildfire, Albania): 1,110 features from 1 product package(s), AOI 02 Kruje. Rows by `damage_gra`: No visible damage (1,110). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR917](https://mapping.emergency.copernicus.eu/activations/EMSR917/), Wildfire in Lura National Park, Albania (Wildfire, Albania; event 2026-08-11, activated 2026-08-12): 1,110 features from 1 product package(s), AOI 02 Kruje. Rows by `damage_gra`: No visible damage (1,110). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

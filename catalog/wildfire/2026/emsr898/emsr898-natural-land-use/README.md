@@ -1,6 +1,6 @@
 # EMSR898 Wildfire in La Mierla, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain): 30,581 features from 2 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `damage_gra`: Affected (30,581). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain; event 2026-07-19, activated 2026-07-20): 30,581 features from 2 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `damage_gra`: Affected (30,581). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

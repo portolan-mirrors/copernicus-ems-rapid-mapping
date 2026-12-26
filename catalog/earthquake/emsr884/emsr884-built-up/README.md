@@ -1,6 +1,6 @@
 # EMSR884 Earthquake in Venezuela: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`, `builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela): 6,061 features from 9 product package(s), AOI 02 Caracas, 05 Santa Cruz, 06 Moron, 08 San Felipe, 12 Caraballeda. Rows by `damage_gra`: Possibly damaged (2,899), Damaged (1,771), Destroyed (1,391). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`, `builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela; event 2026-06-24, activated 2026-06-25): 6,061 features from 9 product package(s), AOI 02 Caracas, 05 Santa Cruz, 06 Moron, 08 San Felipe, 12 Caraballeda. Rows by `damage_gra`: Possibly damaged (2,899), Damaged (1,771), Destroyed (1,391). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

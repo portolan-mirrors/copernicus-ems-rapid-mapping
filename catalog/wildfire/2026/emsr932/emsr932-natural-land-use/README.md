@@ -1,6 +1,6 @@
 # EMSR932 Wildfire in Huelva Province, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR932](https://mapping.emergency.copernicus.eu/activations/EMSR932/), Wildfire in Huelva Province, Spain (Wildfire, Spain): 36 features from 1 product package(s), AOI 01 Santa Barbara de Casa. Rows by `damage_gra`: Affected (36). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR932](https://mapping.emergency.copernicus.eu/activations/EMSR932/), Wildfire in Huelva Province, Spain (Wildfire, Spain; event 2026-09-15, activated 2026-09-15): 36 features from 1 product package(s), AOI 01 Santa Barbara de Casa. Rows by `damage_gra`: Affected (36). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR769 Wildfire in Geraki, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR769](https://mapping.emergency.copernicus.eu/activations/EMSR769/), Wildfire in Geraki, Greece (Wildfire, Greece): 221 features from 2 product package(s), AOI 01 Geraki. Rows by `damage_gra`: Affected (221). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR769](https://mapping.emergency.copernicus.eu/activations/EMSR769/), Wildfire in Geraki, Greece (Wildfire, Greece; event 2024-10-04, activated 2024-10-04): 221 features from 2 product package(s), AOI 01 Geraki. Rows by `damage_gra`: Affected (221). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR889 Wildfire in Pyrenees Regional Park, France: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR889](https://mapping.emergency.copernicus.eu/activations/EMSR889/), Wildfire in Pyrenees Regional Park, France (Wildfire, France): 1,871 features from 1 product package(s), AOI 01 Trevillach. Rows by `damage_gra`: Affected (1,871). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR889](https://mapping.emergency.copernicus.eu/activations/EMSR889/), Wildfire in Pyrenees Regional Park, France (Wildfire, France; event 2026-07-05, activated 2026-07-07): 1,871 features from 1 product package(s), AOI 01 Trevillach. Rows by `damage_gra`: Affected (1,871). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

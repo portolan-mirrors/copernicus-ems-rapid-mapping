@@ -1,6 +1,6 @@
 # EMSR933 Flood in Crete, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR933](https://mapping.emergency.copernicus.eu/activations/EMSR933/), Flood in Crete, Greece (Flood, Greece): 393 features from 7 product package(s), AOI 01 Kastelli, 03 Tzermiado, 04 Agios Ioannis, 06 Agios Nikolaos, 07 Omalos. Rows by `source_layer`: notAnalysedA (370), imageFootprintA (16), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR933](https://mapping.emergency.copernicus.eu/activations/EMSR933/), Flood in Crete, Greece (Flood, Greece; event 2026-10-01, activated 2026-10-04): 393 features from 7 product package(s), AOI 01 Kastelli, 03 Tzermiado, 04 Agios Ioannis, 06 Agios Nikolaos, 07 Omalos. Rows by `source_layer`: notAnalysedA (370), imageFootprintA (16), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

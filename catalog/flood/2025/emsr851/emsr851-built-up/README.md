@@ -1,6 +1,6 @@
 # EMSR851 Flood in  Sri Lanka: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR851](https://mapping.emergency.copernicus.eu/activations/EMSR851/), Flood in  Sri Lanka (Flood, Sri Lanka): 21,068 features from 16 product package(s), AOI 01 Colombo, 04 Hakgala, 05 Pulmoddai, 06 Angoda, 07 Malwana, 08 Pugoda, 09 Gampola, 10 Pottuvil, 11 Nainakadu, 15 Moragahakanda, 17 Saliyawewa, 19 Chemmalai, 20 Kaluwa Vaadi. Rows by `damage_gra`: Possibly damaged (20,408), Damaged (418), Destroyed (242). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR851](https://mapping.emergency.copernicus.eu/activations/EMSR851/), Flood in  Sri Lanka (Flood, Sri Lanka; event 2025-11-30, activated 2025-12-01): 21,068 features from 16 product package(s), AOI 01 Colombo, 04 Hakgala, 05 Pulmoddai, 06 Angoda, 07 Malwana, 08 Pugoda, 09 Gampola, 10 Pottuvil, 11 Nainakadu, 15 Moragahakanda, 17 Saliyawewa, 19 Chemmalai, 20 Kaluwa Vaadi. Rows by `damage_gra`: Possibly damaged (20,408), Damaged (418), Destroyed (242). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

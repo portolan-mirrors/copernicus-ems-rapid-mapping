@@ -1,6 +1,6 @@
 # EMSR682 Wildfire in Portbou, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR682](https://mapping.emergency.copernicus.eu/activations/EMSR682/), Wildfire in Portbou, Spain (Wildfire, Spain): 10 features from 2 product package(s), AOI 01 Portbou. Rows by `notation`: Burnt area (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR682](https://mapping.emergency.copernicus.eu/activations/EMSR682/), Wildfire in Portbou, Spain (Wildfire, Spain; event 2023-08-04, activated 2023-08-05): 10 features from 2 product package(s), AOI 01 Portbou. Rows by `notation`: Burnt area (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

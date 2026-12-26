@@ -1,6 +1,6 @@
 # EMSR753 Flood in Borno, Nigeria: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria): 2,417 features from 2 product package(s), AOI 01 Maiduguri. Rows by `damage_gra`: Possibly damaged (2,411), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria; event 2024-09-10, activated 2024-09-10): 2,417 features from 2 product package(s), AOI 01 Maiduguri. Rows by `damage_gra`: Possibly damaged (2,411), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

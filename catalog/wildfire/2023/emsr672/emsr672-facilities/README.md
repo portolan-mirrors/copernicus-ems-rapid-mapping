@@ -1,6 +1,6 @@
 # EMSR672 Wildfire in Attica, Greece: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR672](https://mapping.emergency.copernicus.eu/activations/EMSR672/), Wildfire in Attica, Greece (Wildfire, Greece): 11 features from 1 product package(s), AOI 01 Kouvaras. Rows by `damage_gra`: Possibly damaged (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR672](https://mapping.emergency.copernicus.eu/activations/EMSR672/), Wildfire in Attica, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-17): 11 features from 1 product package(s), AOI 01 Kouvaras. Rows by `damage_gra`: Possibly damaged (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

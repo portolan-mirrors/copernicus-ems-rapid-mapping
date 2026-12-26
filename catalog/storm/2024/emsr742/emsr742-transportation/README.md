@@ -1,6 +1,6 @@
 # EMSR742 Storm in Latvia: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia): 54 features from 1 product package(s), AOI 01 Jelgava. Rows by `damage_gra`: Possibly damaged (49), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia; event 2024-07-28, activated 2024-07-29): 54 features from 1 product package(s), AOI 01 Jelgava. Rows by `damage_gra`: Possibly damaged (49), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -9,7 +9,7 @@
  ],
  "id": "emsr749-analysis-extent",
  "title": "EMSR749 Wildfire in Kavala, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR749](https://mapping.emergency.copernicus.eu/activations/EMSR749/), Wildfire in Kavala, Greece (Wildfire, Greece): 148 features from 4 product package(s), AOI 01 Paggaio. Rows by `source_layer`: imageFootprintA (144), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR749](https://mapping.emergency.copernicus.eu/activations/EMSR749/), Wildfire in Kavala, Greece (Wildfire, Greece; event 2024-08-22, activated 2024-08-24): 148 features from 4 product package(s), AOI 01 Paggaio. Rows by `source_layer`: imageFootprintA (144), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

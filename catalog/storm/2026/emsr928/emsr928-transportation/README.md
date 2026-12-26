@@ -1,6 +1,6 @@
 # EMSR928 Storm in Lombardy, Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy): 10,696 features from 7 product package(s), AOI 01 Spino d'Adda, 02 Cremona, 03 Sospiro, 04 Piadena. Rows by `damage_gra`: No visible damage (10,696). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy; event 2026-08-28, activated 2026-09-02): 10,696 features from 7 product package(s), AOI 01 Spino d'Adda, 02 Cremona, 03 Sospiro, 04 Piadena. Rows by `damage_gra`: No visible damage (10,696). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

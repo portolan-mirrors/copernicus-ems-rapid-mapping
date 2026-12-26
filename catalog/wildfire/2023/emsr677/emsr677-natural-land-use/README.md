@@ -1,6 +1,6 @@
 # EMSR677 Wildfire in Corfu, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR677](https://mapping.emergency.copernicus.eu/activations/EMSR677/), Wildfire in Corfu, Greece (Wildfire, Greece): 137 features from 1 product package(s), AOI 01 Kerkira. Rows by `damage_gra`: Affected (137). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR677](https://mapping.emergency.copernicus.eu/activations/EMSR677/), Wildfire in Corfu, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 137 features from 1 product package(s), AOI 01 Kerkira. Rows by `damage_gra`: Affected (137). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

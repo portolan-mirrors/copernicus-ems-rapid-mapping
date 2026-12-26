@@ -1,6 +1,6 @@
 # EMSR873 Wildfire in Tuscany, Italy: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy): 65 features from 1 product package(s), AOI 01 Pisa. Rows by `damage_gra`: Possibly damaged (65). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy; event 2026-04-28, activated 2026-05-01): 65 features from 1 product package(s), AOI 01 Pisa. Rows by `damage_gra`: Possibly damaged (65). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

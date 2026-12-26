@@ -9,7 +9,7 @@
  ],
  "id": "emsr826-natural-land-use",
  "title": "EMSR826 Wildfire in Spain: natural land use",
- "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR826](https://mapping.emergency.copernicus.eu/activations/EMSR826/), Wildfire in Spain (Wildfire, Spain): 1,190 features from 1 product package(s), AOI 01 El Arenal. Rows by `damage_gra`: Affected (1,190). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR826](https://mapping.emergency.copernicus.eu/activations/EMSR826/), Wildfire in Spain (Wildfire, Spain; event 2025-07-28, activated 2025-08-08): 1,190 features from 1 product package(s), AOI 01 El Arenal. Rows by `damage_gra`: Affected (1,190). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR933 Flood in Crete, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR933](https://mapping.emergency.copernicus.eu/activations/EMSR933/), Flood in Crete, Greece (Flood, Greece): 7,393 features from 7 product package(s), AOI 01 Kastelli, 03 Tzermiado, 04 Agios Ioannis, 06 Agios Nikolaos, 07 Omalos. Rows by `notation`: null on 281; Flood trace (6,211), Flooded area (888), Maximum flood extent (12), and 1 more value (1 row). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR933](https://mapping.emergency.copernicus.eu/activations/EMSR933/), Flood in Crete, Greece (Flood, Greece; event 2026-10-01, activated 2026-10-04): 7,393 features from 7 product package(s), AOI 01 Kastelli, 03 Tzermiado, 04 Agios Ioannis, 06 Agios Nikolaos, 07 Omalos. Rows by `notation`: null on 281; Flood trace (6,211), Flooded area (888), Maximum flood extent (12), and 1 more value (1 row). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

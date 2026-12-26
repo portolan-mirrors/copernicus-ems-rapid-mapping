@@ -1,6 +1,6 @@
 # EMSR924 Wildfire in Friuli, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR924](https://mapping.emergency.copernicus.eu/activations/EMSR924/), Wildfire in Friuli, Italy (Wildfire, Italy): 283 features from 4 product package(s), AOI 01 Tolmezzo. Rows by `notation`: Burnt area (278), Active Flames (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR924](https://mapping.emergency.copernicus.eu/activations/EMSR924/), Wildfire in Friuli, Italy (Wildfire, Italy; event 2026-08-13, activated 2026-08-16): 283 features from 4 product package(s), AOI 01 Tolmezzo. Rows by `notation`: Burnt area (278), Active Flames (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

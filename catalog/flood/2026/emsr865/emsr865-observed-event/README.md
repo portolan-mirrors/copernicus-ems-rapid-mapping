@@ -1,6 +1,6 @@
 # EMSR865 Flood in Cordoba, Colombia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR865](https://mapping.emergency.copernicus.eu/activations/EMSR865/), Flood in Cordoba, Colombia (Flood, Colombia): 90,758 features from 3 product package(s), AOI 01 Monterìa. Rows by `source_layer`: floodDepthA (49,786), modelledEventA (18,517), maximumFloodExtentA (11,506), and 1 more value (10,949 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR865](https://mapping.emergency.copernicus.eu/activations/EMSR865/), Flood in Cordoba, Colombia (Flood, Colombia; event 2026-01-26, activated 2026-02-11): 90,758 features from 3 product package(s), AOI 01 Monterìa. Rows by `source_layer`: floodDepthA (49,786), modelledEventA (18,517), maximumFloodExtentA (11,506), and 1 more value (10,949 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

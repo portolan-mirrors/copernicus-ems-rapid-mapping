@@ -1,6 +1,6 @@
 # EMSR738 Wildfire in Bulgaria: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR738](https://mapping.emergency.copernicus.eu/activations/EMSR738/), Wildfire in Bulgaria (Wildfire, Bulgaria): 164 features from 1 product package(s), AOI 01 Gorska Polyana. Rows by `damage_gra`: Possibly damaged (164). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR738](https://mapping.emergency.copernicus.eu/activations/EMSR738/), Wildfire in Bulgaria (Wildfire, Bulgaria; event 2024-07-18, activated 2024-07-18): 164 features from 1 product package(s), AOI 01 Gorska Polyana. Rows by `damage_gra`: Possibly damaged (164). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

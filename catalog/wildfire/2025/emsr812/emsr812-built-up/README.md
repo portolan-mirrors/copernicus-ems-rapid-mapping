@@ -1,6 +1,6 @@
 # EMSR812 Wildfire in Pauls, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain): 36 features from 1 product package(s), AOI 01 Pauls. Rows by `damage_gra`: Possibly damaged (31), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR812](https://mapping.emergency.copernicus.eu/activations/EMSR812/), Wildfire in Pauls, Spain (Wildfire, Spain; event 2025-07-07, activated 2025-07-08): 36 features from 1 product package(s), AOI 01 Pauls. Rows by `damage_gra`: Possibly damaged (31), Damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

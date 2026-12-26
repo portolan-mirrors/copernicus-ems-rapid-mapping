@@ -1,6 +1,6 @@
 # EMSR807 Wildfire in Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR807](https://mapping.emergency.copernicus.eu/activations/EMSR807/), Wildfire in Greece (Wildfire, Greece): 5 features from 2 product package(s), AOI 01 Thymari. Rows by `notation`: Burnt area (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR807](https://mapping.emergency.copernicus.eu/activations/EMSR807/), Wildfire in Greece (Wildfire, Greece; event 2025-06-26, activated 2025-06-26): 5 features from 2 product package(s), AOI 01 Thymari. Rows by `notation`: Burnt area (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

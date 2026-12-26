@@ -1,6 +1,6 @@
 # EMSR801 Wildfire in Poland: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR801](https://mapping.emergency.copernicus.eu/activations/EMSR801/), Wildfire in Poland (Wildfire, Poland): 182 features from 3 product package(s), AOI 01 Biebrza National Park. Rows by `source_layer`: notAnalysedA (171), imageFootprintA (8), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR801](https://mapping.emergency.copernicus.eu/activations/EMSR801/), Wildfire in Poland (Wildfire, Poland; event 2025-04-20, activated 2025-04-20): 182 features from 3 product package(s), AOI 01 Biebrza National Park. Rows by `source_layer`: notAnalysedA (171), imageFootprintA (8), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

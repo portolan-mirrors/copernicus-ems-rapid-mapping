@@ -9,7 +9,7 @@
  ],
  "id": "emsr808-transportation",
  "title": "EMSR808 Storm in Gironde Coast, France: transportation",
- "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR808](https://mapping.emergency.copernicus.eu/activations/EMSR808/), Storm in Gironde Coast, France (Storm, France): 14,930 features from 4 product package(s), AOI 03 Carcans, 04 Sainte Helene, 05 Le Porge, 07 Gujan Mestras. Rows by `damage_gra`: Not Analysed (13,235), No visible damage (1,695). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR808](https://mapping.emergency.copernicus.eu/activations/EMSR808/), Storm in Gironde Coast, France (Storm, France; event 2025-06-24, activated 2025-06-27): 14,930 features from 4 product package(s), AOI 03 Carcans, 04 Sainte Helene, 05 Le Porge, 07 Gujan Mestras. Rows by `damage_gra`: Not Analysed (13,235), No visible damage (1,695). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

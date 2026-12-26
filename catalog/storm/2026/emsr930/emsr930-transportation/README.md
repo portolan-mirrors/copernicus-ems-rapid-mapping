@@ -1,6 +1,6 @@
 # EMSR930 Storm in Basilicata, Italy.: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy): 4,213 features from 3 product package(s), AOI 01 Policoro, 02 Scanzano Jonico. Rows by `damage_gra`: No visible damage (3,613), Not Analysed (600). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR930](https://mapping.emergency.copernicus.eu/activations/EMSR930/), Storm in Basilicata, Italy. (Storm, Italy; event 2026-09-02, activated 2026-09-07): 4,213 features from 3 product package(s), AOI 01 Policoro, 02 Scanzano Jonico. Rows by `damage_gra`: No visible damage (3,613), Not Analysed (600). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

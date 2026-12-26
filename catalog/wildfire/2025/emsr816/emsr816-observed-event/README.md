@@ -1,6 +1,6 @@
 # EMSR816 Wildfire in Albania: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania): 2,190 features from 11 product package(s), AOI 01 Gure Lure, 02 Dukat. Rows by `notation`: Burnt area (2,089), Active Flames (80), Previous burnt area (12), and 1 more value (9 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `previousObservedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania; event 2025-07-23, activated 2025-07-23): 2,190 features from 11 product package(s), AOI 01 Gure Lure, 02 Dukat. Rows by `notation`: Burnt area (2,089), Active Flames (80), Previous burnt area (12), and 1 more value (9 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

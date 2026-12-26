@@ -1,6 +1,6 @@
 # EMSR674 Wildfire in Eastern Peloponnese Region, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece): 117 features from 1 product package(s), AOI 01 Isthmia. Rows by `damage_gra`: Affected (117). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-18): 117 features from 1 product package(s), AOI 01 Isthmia. Rows by `damage_gra`: Affected (117). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

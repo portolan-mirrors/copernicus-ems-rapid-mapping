@@ -1,6 +1,6 @@
 # EMSR731 Wildfire in Alpochori, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR731](https://mapping.emergency.copernicus.eu/activations/EMSR731/), Wildfire in Alpochori, Greece (Wildfire, Greece): 34 features from 1 product package(s), AOI 01 Alpochori. Rows by `damage_gra`: Possibly damaged (19), Damaged (13), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR731](https://mapping.emergency.copernicus.eu/activations/EMSR731/), Wildfire in Alpochori, Greece (Wildfire, Greece; event 2024-06-21, activated 2024-06-23): 34 features from 1 product package(s), AOI 01 Alpochori. Rows by `damage_gra`: Possibly damaged (19), Damaged (13), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

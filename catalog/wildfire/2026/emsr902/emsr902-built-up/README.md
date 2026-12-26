@@ -1,6 +1,6 @@
 # EMSR902 Wildfire in Biscarrosse, France: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR902](https://mapping.emergency.copernicus.eu/activations/EMSR902/), Wildfire in Biscarrosse, France (Wildfire, France): 1,059 features from 1 product package(s), AOI 01 Biscarrosse. Rows by `damage_gra`: Possibly damaged (488), Destroyed (418), Damaged (153). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR902](https://mapping.emergency.copernicus.eu/activations/EMSR902/), Wildfire in Biscarrosse, France (Wildfire, France; event 2026-07-23, activated 2026-07-24): 1,059 features from 1 product package(s), AOI 01 Biscarrosse. Rows by `damage_gra`: Possibly damaged (488), Destroyed (418), Damaged (153). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

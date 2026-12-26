@@ -1,6 +1,6 @@
 # EMSR817 Wildfires in Castilla y Leon Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain): 133 features from 1 product package(s), AOI 01 Navaluenga. Rows by `damage_gra`: Possibly damaged (101), Damaged (26), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR817](https://mapping.emergency.copernicus.eu/activations/EMSR817/), Wildfires in Castilla y Leon Spain (Wildfire, Spain; event 2025-07-18, activated 2025-07-24): 133 features from 1 product package(s), AOI 01 Navaluenga. Rows by `damage_gra`: Possibly damaged (101), Damaged (26), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

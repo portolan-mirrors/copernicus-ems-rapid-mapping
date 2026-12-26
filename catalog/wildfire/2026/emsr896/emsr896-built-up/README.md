@@ -1,6 +1,6 @@
 # EMSR896 Wildfire in Aragon, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR896](https://mapping.emergency.copernicus.eu/activations/EMSR896/), Wildfire in Aragon, Spain (Wildfire, Spain): 357 features from 1 product package(s), AOI 01 Asin. Rows by `damage_gra`: Possibly damaged (357). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR896](https://mapping.emergency.copernicus.eu/activations/EMSR896/), Wildfire in Aragon, Spain (Wildfire, Spain; event 2026-07-15, activated 2026-07-16): 357 features from 1 product package(s), AOI 01 Asin. Rows by `damage_gra`: Possibly damaged (357). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR878 Wildfire in Mazovia, Poland: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR878](https://mapping.emergency.copernicus.eu/activations/EMSR878/), Wildfire in Mazovia, Poland (Wildfire, Poland): 6 features from 1 product package(s), AOI 01 Miedzyles. Rows by `source_layer`: imageFootprintA (4), notAnalysedA (1), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `notAnalysedA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR878](https://mapping.emergency.copernicus.eu/activations/EMSR878/), Wildfire in Mazovia, Poland (Wildfire, Poland; event 2026-05-27, activated 2026-05-28): 6 features from 1 product package(s), AOI 01 Miedzyles. Rows by `source_layer`: imageFootprintA (4), notAnalysedA (1), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

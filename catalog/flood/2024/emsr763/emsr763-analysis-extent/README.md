@@ -1,6 +1,6 @@
 # EMSR763 Flood in Germany: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR763](https://mapping.emergency.copernicus.eu/activations/EMSR763/), Flood in Germany (Flood, Germany): 27 features from 8 product package(s), AOI 01 BRANDENBURG. Rows by `source_layer`: imageFootprintA (19), areaOfInterestA (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR763](https://mapping.emergency.copernicus.eu/activations/EMSR763/), Flood in Germany (Flood, Germany; event 2024-09-22, activated 2024-09-20): 27 features from 8 product package(s), AOI 01 BRANDENBURG. Rows by `source_layer`: imageFootprintA (19), areaOfInterestA (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

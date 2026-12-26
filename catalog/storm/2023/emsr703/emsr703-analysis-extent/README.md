@@ -1,6 +1,6 @@
 # EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR703](https://mapping.emergency.copernicus.eu/activations/EMSR703/), Tropical cyclone OTIS-23 in Acapulco, Mexico (Storm, Mexico): 46 features from 4 product package(s), AOI 01 Acapulco Coast, 02 Acapulco Inland. Rows by `source_layer`: imageFootprintA (42), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR703](https://mapping.emergency.copernicus.eu/activations/EMSR703/), Tropical cyclone OTIS-23 in Acapulco, Mexico (Storm, Mexico; event 2023-10-25, activated 2023-10-26): 46 features from 4 product package(s), AOI 01 Acapulco Coast, 02 Acapulco Inland. Rows by `source_layer`: imageFootprintA (42), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

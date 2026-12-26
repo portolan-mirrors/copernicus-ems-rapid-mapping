@@ -1,6 +1,6 @@
 # EMSR921 Wildfire in Aragon, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR921](https://mapping.emergency.copernicus.eu/activations/EMSR921/), Wildfire in Aragon, Spain (Wildfire, Spain): 5,891 features from 1 product package(s), AOI 01 Santa Cruz del la Seros. Rows by `damage_gra`: Affected (5,891). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR921](https://mapping.emergency.copernicus.eu/activations/EMSR921/), Wildfire in Aragon, Spain (Wildfire, Spain; event 2026-08-10, activated 2026-08-15): 5,891 features from 1 product package(s), AOI 01 Santa Cruz del la Seros. Rows by `damage_gra`: Affected (5,891). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR773 Flood in Valencia Region, Spain: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR773](https://mapping.emergency.copernicus.eu/activations/EMSR773/), Flood in Valencia Region, Spain (Flood, Spain): 415 features from 18 product package(s), AOI 03 Horta Sud, 05 Letur, 09 Chera, 10 Cheste, 13 Monserrat, 14 Alcudia, 15 Alhaurin de la Torre, 17 Alzira, 18 Alginet, 19 Llombai, 22 Bunol, 26 Siete Aguas, 27 Requena, 28 Pedralba, 29 El Mas del Moro, 33 Sot de Chera, 36 Paterna. Rows by `damage_gra`: Possibly damaged (282), Damaged (123), Destroyed (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR773](https://mapping.emergency.copernicus.eu/activations/EMSR773/), Flood in Valencia Region, Spain (Flood, Spain; event 2024-10-29, activated 2024-10-29): 415 features from 18 product package(s), AOI 03 Horta Sud, 05 Letur, 09 Chera, 10 Cheste, 13 Monserrat, 14 Alcudia, 15 Alhaurin de la Torre, 17 Alzira, 18 Alginet, 19 Llombai, 22 Bunol, 26 Siete Aguas, 27 Requena, 28 Pedralba, 29 El Mas del Moro, 33 Sot de Chera, 36 Paterna. Rows by `damage_gra`: Possibly damaged (282), Damaged (123), Destroyed (10). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

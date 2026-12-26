@@ -1,6 +1,6 @@
 # EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR703](https://mapping.emergency.copernicus.eu/activations/EMSR703/), Tropical cyclone OTIS-23 in Acapulco, Mexico (Storm, Mexico): 64 features from 2 product package(s), AOI 02 Acapulco Inland. Rows by `damage_gra`: Possibly damaged (41), Damaged (12), Destroyed (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR703](https://mapping.emergency.copernicus.eu/activations/EMSR703/), Tropical cyclone OTIS-23 in Acapulco, Mexico (Storm, Mexico; event 2023-10-25, activated 2023-10-26): 64 features from 2 product package(s), AOI 02 Acapulco Inland. Rows by `damage_gra`: Possibly damaged (41), Damaged (12), Destroyed (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR735 Wildfire in Kos, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR735](https://mapping.emergency.copernicus.eu/activations/EMSR735/), Wildfire in Kos, Greece (Wildfire, Greece): 26 features from 1 product package(s), AOI 01 Kos. Rows by `notation`: Burnt area (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR735](https://mapping.emergency.copernicus.eu/activations/EMSR735/), Wildfire in Kos, Greece (Wildfire, Greece; event 2024-07-01, activated 2024-07-02): 26 features from 1 product package(s), AOI 01 Kos. Rows by `notation`: Burnt area (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

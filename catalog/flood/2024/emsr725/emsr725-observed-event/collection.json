@@ -9,7 +9,7 @@
  ],
  "id": "emsr725-observed-event",
  "title": "EMSR725 Flood in Sweden: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR725](https://mapping.emergency.copernicus.eu/activations/EMSR725/), Flood in Sweden (Flood, Sweden): 9,933 features from 5 product package(s), AOI 03 Overtornea, 04 Overkalix. Rows by `source_layer`: floodDepthA (9,583), observedEventA (305), maximumFloodExtentA (45). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR725](https://mapping.emergency.copernicus.eu/activations/EMSR725/), Flood in Sweden (Flood, Sweden; event 2024-05-20, activated 2024-05-20): 9,933 features from 5 product package(s), AOI 03 Overtornea, 04 Overkalix. Rows by `source_layer`: floodDepthA (9,583), observedEventA (305), maximumFloodExtentA (45). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

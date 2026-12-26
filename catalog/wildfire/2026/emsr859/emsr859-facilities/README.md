@@ -1,6 +1,6 @@
 # EMSR859 Wildfires in the Biobio and Nuble Regions, Chile: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR859](https://mapping.emergency.copernicus.eu/activations/EMSR859/), Wildfires in the Biobio and Nuble Regions, Chile (Wildfire, Chile): 26 features from 3 product package(s), AOI 02 Chiguaihue, 03 Santa Barbara, 04 Conception. Rows by `damage_gra`: Possibly damaged (23), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR859](https://mapping.emergency.copernicus.eu/activations/EMSR859/), Wildfires in the Biobio and Nuble Regions, Chile (Wildfire, Chile; event 2026-01-16, activated 2026-01-21): 26 features from 3 product package(s), AOI 02 Chiguaihue, 03 Santa Barbara, 04 Conception. Rows by `damage_gra`: Possibly damaged (23), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

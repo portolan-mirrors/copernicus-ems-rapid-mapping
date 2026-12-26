@@ -1,6 +1,6 @@
 # EMSR663 Flood in Mozambique: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique): 193 features from 1 product package(s), AOI 01 Burnett. Rows by `damage_gra`: Damaged (146), Possibly damaged (39), Destroyed (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique; event 2023-03-12, activated 2023-05-15): 193 features from 1 product package(s), AOI 01 Burnett. Rows by `damage_gra`: Damaged (146), Possibly damaged (39), Destroyed (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

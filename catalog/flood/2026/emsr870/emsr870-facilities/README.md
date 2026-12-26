@@ -1,6 +1,6 @@
 # EMSR870 Flood in Ecuador: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador): 20 features from 1 product package(s), AOI 13 Babahoyo. Rows by `damage_gra`: Possibly damaged (14), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR870](https://mapping.emergency.copernicus.eu/activations/EMSR870/), Flood in Ecuador (Flood, Ecuador; event 2026-03-02, activated 2026-03-11): 20 features from 1 product package(s), AOI 13 Babahoyo. Rows by `damage_gra`: Possibly damaged (14), Damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

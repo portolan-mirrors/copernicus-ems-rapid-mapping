@@ -1,6 +1,6 @@
 # EMSR781 Tropical Cyclone CHIDO in Mozambique: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique): 5,515 features from 3 product package(s), AOI 01 Pemba, 05 Mecufi, 08 Lurio. Rows by `source_layer`: floodDepthA (3,463), observedEventA (2,052). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique; event 2024-12-15, activated 2024-12-15): 5,515 features from 3 product package(s), AOI 01 Pemba, 05 Mecufi, 08 Lurio. Rows by `source_layer`: floodDepthA (3,463), observedEventA (2,052). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

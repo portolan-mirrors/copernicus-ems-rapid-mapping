@@ -9,7 +9,7 @@
  ],
  "id": "emsr696-built-up",
  "title": "EMSR696 Flood in Libya: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR696](https://mapping.emergency.copernicus.eu/activations/EMSR696/), Flood in Libya (Flood, Libya): 30,842 features from 6 product package(s), AOI 01 Derna, 02 Benghazi, 03 Al Marj, 04 Al Bayda, 05 Shahat, 07 Susah. Rows by `damage_gra`: Possibly damaged (20,082), Damaged (9,722), Destroyed (1,038). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR696](https://mapping.emergency.copernicus.eu/activations/EMSR696/), Flood in Libya (Flood, Libya; event 2023-09-11, activated 2023-09-12): 30,842 features from 6 product package(s), AOI 01 Derna, 02 Benghazi, 03 Al Marj, 04 Al Bayda, 05 Shahat, 07 Susah. Rows by `damage_gra`: Possibly damaged (20,082), Damaged (9,722), Destroyed (1,038). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

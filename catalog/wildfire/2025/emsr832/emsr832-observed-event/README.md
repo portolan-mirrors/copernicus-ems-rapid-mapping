@@ -1,6 +1,6 @@
 # EMSR832 Wildfires in Zakynthos island, Greece.: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR832](https://mapping.emergency.copernicus.eu/activations/EMSR832/), Wildfires in Zakynthos island, Greece. (Wildfire, Greece): 39 features from 2 product package(s), AOI 01 Zakynthos Island. Rows by `notation`: Burnt area (22), Active Flames (15), Fire Fronts (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR832](https://mapping.emergency.copernicus.eu/activations/EMSR832/), Wildfires in Zakynthos island, Greece. (Wildfire, Greece; event 2025-08-12, activated 2025-08-12): 39 features from 2 product package(s), AOI 01 Zakynthos Island. Rows by `notation`: Burnt area (22), Active Flames (15), Fire Fronts (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

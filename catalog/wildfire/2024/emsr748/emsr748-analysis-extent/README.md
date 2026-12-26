@@ -1,6 +1,6 @@
 # EMSR748 Wildfire in Central Madeira, Portugal: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR748](https://mapping.emergency.copernicus.eu/activations/EMSR748/), Wildfire in Central Madeira, Portugal (Wildfire, Portugal): 154 features from 6 product package(s), AOI 01 Central Madeira. Rows by `source_layer`: imageFootprintA (148), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR748](https://mapping.emergency.copernicus.eu/activations/EMSR748/), Wildfire in Central Madeira, Portugal (Wildfire, Portugal; event 2024-08-14, activated 2024-08-18): 154 features from 6 product package(s), AOI 01 Central Madeira. Rows by `source_layer`: imageFootprintA (148), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

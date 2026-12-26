@@ -1,6 +1,6 @@
 # EMSR798 Earthquakes in Myanmar: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar): 37 features from 1 product package(s), AOI 28 Sinthay River Overview. Rows by `notation`: Flood trace (37). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar; event 2025-03-28, activated 2025-03-28): 37 features from 1 product package(s), AOI 28 Sinthay River Overview. Rows by `notation`: Flood trace (37). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

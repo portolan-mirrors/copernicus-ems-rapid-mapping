@@ -1,6 +1,6 @@
 # EMSR751 Mass movement in Campania Region, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR751](https://mapping.emergency.copernicus.eu/activations/EMSR751/), Mass movement in Campania Region, Italy (Mass movement, Italy): 26 features from 1 product package(s), AOI 01 San Felice a Cancello. Rows by `notation`: Not Applicable (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR751](https://mapping.emergency.copernicus.eu/activations/EMSR751/), Mass movement in Campania Region, Italy (Mass movement, Italy; event 2024-08-27, activated 2024-09-01): 26 features from 1 product package(s), AOI 01 San Felice a Cancello. Rows by `notation`: Not Applicable (26). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

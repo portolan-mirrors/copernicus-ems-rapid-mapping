@@ -1,6 +1,6 @@
 # EMSR659 Flood in Emilia-Romagna, Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR659](https://mapping.emergency.copernicus.eu/activations/EMSR659/), Flood in Emilia-Romagna, Italy (Flood, Italy): 1,209 features from 12 product package(s), AOI 01 Spazzate-Sassatelli, 02 Lamone-Faenza, 03 Bagnacavallo, 04 Idice-Molinella, 05 Modigliana, 06 Fontanelice, 07 Pianoro. Rows by `notation`: null on 15; Flooded area (898), Flood trace (282), Not Applicable (12), and 1 more value (2 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR659](https://mapping.emergency.copernicus.eu/activations/EMSR659/), Flood in Emilia-Romagna, Italy (Flood, Italy; event 2023-05-02, activated 2023-05-03): 1,209 features from 12 product package(s), AOI 01 Spazzate-Sassatelli, 02 Lamone-Faenza, 03 Bagnacavallo, 04 Idice-Molinella, 05 Modigliana, 06 Fontanelice, 07 Pianoro. Rows by `notation`: null on 15; Flooded area (898), Flood trace (282), Not Applicable (12), and 1 more value (2 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

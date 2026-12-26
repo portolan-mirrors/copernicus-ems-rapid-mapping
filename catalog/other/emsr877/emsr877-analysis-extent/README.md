@@ -1,6 +1,6 @@
 # EMSR877 Public Event in Burgenland, Austria: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR877](https://mapping.emergency.copernicus.eu/activations/EMSR877/), Public Event in Burgenland, Austria (Other, Austria): 44 features from 6 product package(s), AOI 01 Pannonia Fields II. Rows by `source_layer`: notAnalysedA (25), imageFootprintA (13), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR877](https://mapping.emergency.copernicus.eu/activations/EMSR877/), Public Event in Burgenland, Austria (Other, Austria; event 2026-06-11, activated 2026-05-26): 44 features from 6 product package(s), AOI 01 Pannonia Fields II. Rows by `source_layer`: notAnalysedA (25), imageFootprintA (13), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

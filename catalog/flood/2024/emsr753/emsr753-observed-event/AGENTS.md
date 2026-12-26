@@ -79,4 +79,10 @@ FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapi
 GROUP BY ALL ORDER BY n DESC;
 ```
 
+## Related
+
+- The other layer families of EMSR753: the [activation README](../README.md).
+- `aoi_number` joins this file to the area of interest outlines in [emsr753-analysis-extent](../emsr753-analysis-extent/README.md) (`source_layer` = 'areaOfInterestA'). Each product package delivers its own outline, so keep one row per `aoi_number` there before you join.
+- Every activation's rows of this family: [combined/observed-events](../../../../combined/observed-events/README.md), where `activation` = 'EMSR753' selects these rows.
+
 Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR753.

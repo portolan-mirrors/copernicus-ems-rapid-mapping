@@ -73,4 +73,9 @@ FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapi
 GROUP BY ALL ORDER BY n DESC;
 ```
 
+## Related
+
+- The other layer families of EMSR742: the [activation README](../README.md).
+- Every activation's rows of this family: [combined/areas-of-interest](../../../../combined/areas-of-interest/README.md), where `activation` = 'EMSR742' selects these rows.
+
 Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR742.

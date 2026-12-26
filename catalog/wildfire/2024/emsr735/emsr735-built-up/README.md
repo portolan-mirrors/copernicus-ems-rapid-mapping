@@ -1,6 +1,6 @@
 # EMSR735 Wildfire in Kos, Greece: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR735](https://mapping.emergency.copernicus.eu/activations/EMSR735/), Wildfire in Kos, Greece (Wildfire, Greece): 5 features from 1 product package(s), AOI 01 Kos. Rows by `damage_gra`: Possibly damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR735](https://mapping.emergency.copernicus.eu/activations/EMSR735/), Wildfire in Kos, Greece (Wildfire, Greece; event 2024-07-01, activated 2024-07-02): 5 features from 1 product package(s), AOI 01 Kos. Rows by `damage_gra`: Possibly damaged (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

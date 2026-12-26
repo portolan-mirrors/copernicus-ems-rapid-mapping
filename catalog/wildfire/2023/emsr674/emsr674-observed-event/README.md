@@ -1,6 +1,6 @@
 # EMSR674 Wildfire in Eastern Peloponnese Region, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece): 20 features from 3 product package(s), AOI 01 Isthmia. Rows by `notation`: Burnt area (17), Active Flames (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece; event 2023-07-17, activated 2023-07-18): 20 features from 3 product package(s), AOI 01 Isthmia. Rows by `notation`: Burnt area (17), Active Flames (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

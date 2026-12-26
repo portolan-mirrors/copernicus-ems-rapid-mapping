@@ -1,6 +1,6 @@
 # EMSR752 Wildfires in Saxony-Anhalt, Germany: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany): 39 features from 4 product package(s), AOI 01 Wernigerode, 02 Oranienbaum. Rows by `source_layer`: imageFootprintA (35), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany; event 2024-09-06, activated 2024-09-07): 39 features from 4 product package(s), AOI 01 Wernigerode, 02 Oranienbaum. Rows by `source_layer`: imageFootprintA (35), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

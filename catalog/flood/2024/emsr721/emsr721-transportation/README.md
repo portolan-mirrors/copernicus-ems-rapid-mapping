@@ -1,6 +1,6 @@
 # EMSR721 Flood in Lombardy, Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR721](https://mapping.emergency.copernicus.eu/activations/EMSR721/), Flood in Lombardy, Italy (Flood, Italy): 134 features from 1 product package(s), AOI 01 Gorgonzola. Rows by `damage_gra`: Possibly damaged (134). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR721](https://mapping.emergency.copernicus.eu/activations/EMSR721/), Flood in Lombardy, Italy (Flood, Italy; event 2024-05-14, activated 2024-05-16): 134 features from 1 product package(s), AOI 01 Gorgonzola. Rows by `damage_gra`: Possibly damaged (134). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR713 Flood in Saarland region,  Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR713](https://mapping.emergency.copernicus.eu/activations/EMSR713/), Flood in Saarland region,  Germany (Flood, Germany): 556 features from 1 product package(s), AOI 01 Prims River. Rows by `source_layer`: waterDepthA (417), waterExtentA (84), observedEventA (55). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`waterDepthA`, `waterExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR713](https://mapping.emergency.copernicus.eu/activations/EMSR713/), Flood in Saarland region,  Germany (Flood, Germany; event 2024-01-02, activated 2024-01-03): 556 features from 1 product package(s), AOI 01 Prims River. Rows by `source_layer`: waterDepthA (417), waterExtentA (84), observedEventA (55). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

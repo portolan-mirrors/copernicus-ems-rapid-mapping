@@ -1,6 +1,6 @@
 # EMSR682 Wildfire in Portbou, Spain: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR682](https://mapping.emergency.copernicus.eu/activations/EMSR682/), Wildfire in Portbou, Spain (Wildfire, Spain): 38 features from 1 product package(s), AOI 01 Portbou. Rows by `damage_gra`: Affected (38). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR682](https://mapping.emergency.copernicus.eu/activations/EMSR682/), Wildfire in Portbou, Spain (Wildfire, Spain; event 2023-08-04, activated 2023-08-05): 38 features from 1 product package(s), AOI 01 Portbou. Rows by `damage_gra`: Affected (38). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

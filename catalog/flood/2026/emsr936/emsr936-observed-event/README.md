@@ -1,6 +1,6 @@
 # EMSR936 Flood in Ecuador: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR936](https://mapping.emergency.copernicus.eu/activations/EMSR936/), Flood in Ecuador (Flood, Ecuador): 1,164 features from 3 product package(s), AOI 01 Milagro. Rows by `notation`: null on 335; Flooded area (697), Maximum flood extent (132). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`, `modelledEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR936](https://mapping.emergency.copernicus.eu/activations/EMSR936/), Flood in Ecuador (Flood, Ecuador; event 2026-11-12, activated 2026-11-16): 1,164 features from 3 product package(s), AOI 01 Milagro. Rows by `notation`: null on 335; Flooded area (697), Maximum flood extent (132). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

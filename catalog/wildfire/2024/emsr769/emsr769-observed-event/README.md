@@ -1,6 +1,6 @@
 # EMSR769 Wildfire in Geraki, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR769](https://mapping.emergency.copernicus.eu/activations/EMSR769/), Wildfire in Geraki, Greece (Wildfire, Greece): 42 features from 2 product package(s), AOI 01 Geraki. Rows by `notation`: Burnt area (40), Previous burnt area (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR769](https://mapping.emergency.copernicus.eu/activations/EMSR769/), Wildfire in Geraki, Greece (Wildfire, Greece; event 2024-10-04, activated 2024-10-04): 42 features from 2 product package(s), AOI 01 Geraki. Rows by `notation`: Burnt area (40), Previous burnt area (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

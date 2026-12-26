@@ -9,7 +9,7 @@
  ],
  "id": "emsr893-observed-event",
  "title": "EMSR893 Wildfire in Island of Korcula, Croatia: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR893](https://mapping.emergency.copernicus.eu/activations/EMSR893/), Wildfire in Island of Korcula, Croatia (Wildfire, Croatia): 126 features from 1 product package(s), AOI 01 Korcula. Rows by `notation`: Burnt area (126). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR893](https://mapping.emergency.copernicus.eu/activations/EMSR893/), Wildfire in Island of Korcula, Croatia (Wildfire, Croatia; event 2026-07-11, activated 2026-07-11): 126 features from 1 product package(s), AOI 01 Korcula. Rows by `notation`: Burnt area (126). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

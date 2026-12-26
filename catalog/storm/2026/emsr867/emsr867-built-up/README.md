@@ -1,6 +1,6 @@
 # EMSR867 Tropical Cyclone GEZANI-26 in Madagascar: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR867](https://mapping.emergency.copernicus.eu/activations/EMSR867/), Tropical Cyclone GEZANI-26 in Madagascar (Storm, Madagascar): 44,019 features from 9 product package(s), AOI 01 Toamasina, 02 Mahavelona, 03 Ambatondrazaka, 04 Antananarivo, 07 Toamasina North West, 08 Toamasina South West. Rows by `damage_gra`: Possibly damaged (17,717), Damaged (14,326), Destroyed (11,976). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR867](https://mapping.emergency.copernicus.eu/activations/EMSR867/), Tropical Cyclone GEZANI-26 in Madagascar (Storm, Madagascar; event 2026-02-10, activated 2026-02-11): 44,019 features from 9 product package(s), AOI 01 Toamasina, 02 Mahavelona, 03 Ambatondrazaka, 04 Antananarivo, 07 Toamasina North West, 08 Toamasina South West. Rows by `damage_gra`: Possibly damaged (17,717), Damaged (14,326), Destroyed (11,976). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR657 Flood in Daugava River valley, Latvia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR657](https://mapping.emergency.copernicus.eu/activations/EMSR657/), Flood in Daugava River valley, Latvia (Flood, Latvia): 1,881 features from 7 product package(s), AOI 01 DaugavaRiver. Rows by `notation`: Flooded area (989), Previous flooded area (892). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR657](https://mapping.emergency.copernicus.eu/activations/EMSR657/), Flood in Daugava River valley, Latvia (Flood, Latvia; event 2023-03-30, activated 2023-03-31): 1,881 features from 7 product package(s), AOI 01 DaugavaRiver. Rows by `notation`: Flooded area (989), Previous flooded area (892). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

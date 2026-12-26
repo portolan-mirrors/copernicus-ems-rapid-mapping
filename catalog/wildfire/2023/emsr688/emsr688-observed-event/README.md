@@ -1,6 +1,6 @@
 # EMSR688 Wildfire in Euboea Island, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR688](https://mapping.emergency.copernicus.eu/activations/EMSR688/), Wildfire in Euboea Island, Greece (Wildfire, Greece): 2 features from 1 product package(s), AOI 01 Pissonas. Rows by `notation`: Burnt area (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR688](https://mapping.emergency.copernicus.eu/activations/EMSR688/), Wildfire in Euboea Island, Greece (Wildfire, Greece; event 2023-08-21, activated 2023-08-22): 2 features from 1 product package(s), AOI 01 Pissonas. Rows by `notation`: Burnt area (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

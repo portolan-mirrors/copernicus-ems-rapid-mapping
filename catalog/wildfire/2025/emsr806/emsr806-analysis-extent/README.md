@@ -1,6 +1,6 @@
 # EMSR806 Wildfires on Chios Island Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR806](https://mapping.emergency.copernicus.eu/activations/EMSR806/), Wildfires on Chios Island Greece (Wildfire, Greece): 67 features from 6 product package(s), AOI 01 Chios, 02 Leptopoda. Rows by `source_layer`: notAnalysedA (50), imageFootprintA (11), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR806](https://mapping.emergency.copernicus.eu/activations/EMSR806/), Wildfires on Chios Island Greece (Wildfire, Greece; event 2025-06-22, activated 2025-06-22): 67 features from 6 product package(s), AOI 01 Chios, 02 Leptopoda. Rows by `source_layer`: notAnalysedA (50), imageFootprintA (11), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

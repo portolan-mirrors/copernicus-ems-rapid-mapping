@@ -1,6 +1,6 @@
 # EMSR753 Flood in Borno, Nigeria: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria): 3 features from 2 product package(s), AOI 01 Maiduguri. Rows by `damage_gra`: Destroyed (2), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria; event 2024-09-10, activated 2024-09-10): 3 features from 2 product package(s), AOI 01 Maiduguri. Rows by `damage_gra`: Destroyed (2), Possibly damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR808 Storm in Gironde Coast, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR808](https://mapping.emergency.copernicus.eu/activations/EMSR808/), Storm in Gironde Coast, France (Storm, France): 243 features from 5 product package(s), AOI 01 Lacanau, 03 Carcans, 04 Sainte Helene, 05 Le Porge, 07 Gujan Mestras. Rows by `notation`: Loss of tree cover (243). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR808](https://mapping.emergency.copernicus.eu/activations/EMSR808/), Storm in Gironde Coast, France (Storm, France; event 2025-06-24, activated 2025-06-27): 243 features from 5 product package(s), AOI 01 Lacanau, 03 Carcans, 04 Sainte Helene, 05 Le Porge, 07 Gujan Mestras. Rows by `notation`: Loss of tree cover (243). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

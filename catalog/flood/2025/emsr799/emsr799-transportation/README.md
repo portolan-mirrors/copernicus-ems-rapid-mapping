@@ -1,6 +1,6 @@
 # EMSR799 Flood in Bolivia: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR799](https://mapping.emergency.copernicus.eu/activations/EMSR799/), Flood in Bolivia (Flood, Bolivia): 2,782 features from 1 product package(s), AOI 03 Rio Mamore. Rows by `damage_gra`: No visible damage (2,405), Not Analysed (221), Possibly damaged (156). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR799](https://mapping.emergency.copernicus.eu/activations/EMSR799/), Flood in Bolivia (Flood, Bolivia; event 2025-04-04, activated 2025-04-11): 2,782 features from 1 product package(s), AOI 03 Rio Mamore. Rows by `damage_gra`: No visible damage (2,405), Not Analysed (221), Possibly damaged (156). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR811 Wildfire in Latakia, Syria: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria): 9,836 features from 9 product package(s), AOI 01 Turkmen Mountain. Rows by `source_layer`: notAnalysedA (9,803), imageFootprintA (24), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria; event 2025-07-03, activated 2025-07-07): 9,836 features from 9 product package(s), AOI 01 Turkmen Mountain. Rows by `source_layer`: notAnalysedA (9,803), imageFootprintA (24), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

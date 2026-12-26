@@ -1,6 +1,6 @@
 # EMSR820 Wildfire in East Attica, Greece: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR820](https://mapping.emergency.copernicus.eu/activations/EMSR820/), Wildfire in East Attica, Greece (Wildfire, Greece): 3 features from 1 product package(s), AOI 01 Krioneri. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR820](https://mapping.emergency.copernicus.eu/activations/EMSR820/), Wildfire in East Attica, Greece (Wildfire, Greece; event 2025-07-26, activated 2025-07-26): 3 features from 1 product package(s), AOI 01 Krioneri. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

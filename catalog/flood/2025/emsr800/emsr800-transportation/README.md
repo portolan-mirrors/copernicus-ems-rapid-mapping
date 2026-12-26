@@ -1,6 +1,6 @@
 # EMSR800 Flood in Lombardy - Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR800](https://mapping.emergency.copernicus.eu/activations/EMSR800/), Flood in Lombardy - Italy (Flood, Italy): 131 features from 1 product package(s), AOI 01 San Sebastiano da Po. Rows by `damage_gra`: No visible damage (126), Possibly damaged (4), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR800](https://mapping.emergency.copernicus.eu/activations/EMSR800/), Flood in Lombardy - Italy (Flood, Italy; event 2025-04-17, activated 2025-04-18): 131 features from 1 product package(s), AOI 01 San Sebastiano da Po. Rows by `damage_gra`: No visible damage (126), Possibly damaged (4), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

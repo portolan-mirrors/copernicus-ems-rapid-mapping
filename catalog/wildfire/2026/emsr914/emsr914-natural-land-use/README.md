@@ -1,6 +1,6 @@
 # EMSR914 Wildfire in Serbia: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/), Wildfire in Serbia (Wildfire, Serbia): 4,115 features from 3 product package(s), AOI 02 Kovin-Deliblato Sands, 03 Zajecar-Gabrovnica, 04 Lukovo. Rows by `damage_gra`: Affected (4,115). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR914](https://mapping.emergency.copernicus.eu/activations/EMSR914/), Wildfire in Serbia (Wildfire, Serbia; event 2026-08-02, activated 2026-08-08): 4,115 features from 3 product package(s), AOI 02 Kovin-Deliblato Sands, 03 Zajecar-Gabrovnica, 04 Lukovo. Rows by `damage_gra`: Affected (4,115). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

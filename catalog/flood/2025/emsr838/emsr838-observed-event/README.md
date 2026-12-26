@@ -1,6 +1,6 @@
 # EMSR838 Flood in Pakistan: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR838](https://mapping.emergency.copernicus.eu/activations/EMSR838/), Flood in Pakistan (Flood, Pakistan): 140,185 features from 21 product package(s), AOI 01 Rasoo Nagar, 02 Sharaqpur, 03 Pir Khalis, 04 Najabat, 05 Trimmu, 07 Sahuka, 08 Vanike, 10 Daggar, 11 Wakeel Abad. Rows by `source_layer`: floodDepthA (88,158), observedEventA (31,545), maximumFloodExtentA (20,482). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR838](https://mapping.emergency.copernicus.eu/activations/EMSR838/), Flood in Pakistan (Flood, Pakistan; event 2025-08-29, activated 2025-08-29): 140,185 features from 21 product package(s), AOI 01 Rasoo Nagar, 02 Sharaqpur, 03 Pir Khalis, 04 Najabat, 05 Trimmu, 07 Sahuka, 08 Vanike, 10 Daggar, 11 Wakeel Abad. Rows by `source_layer`: floodDepthA (88,158), observedEventA (31,545), maximumFloodExtentA (20,482). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

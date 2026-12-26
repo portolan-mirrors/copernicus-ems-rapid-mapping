@@ -1,6 +1,6 @@
 # EMSR863 Tropical Cyclone FYTIA in  Madagascar: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR863](https://mapping.emergency.copernicus.eu/activations/EMSR863/), Tropical Cyclone FYTIA in  Madagascar (Storm, Madagascar): 67 features from 1 product package(s), AOI 20 Ambato Boeny. Rows by `damage_gra`: Possibly damaged (58), Damaged (8), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR863](https://mapping.emergency.copernicus.eu/activations/EMSR863/), Tropical Cyclone FYTIA in  Madagascar (Storm, Madagascar; event 2026-01-30, activated 2026-02-02): 67 features from 1 product package(s), AOI 20 Ambato Boeny. Rows by `damage_gra`: Possibly damaged (58), Damaged (8), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

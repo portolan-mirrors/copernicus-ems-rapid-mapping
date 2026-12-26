@@ -1,6 +1,6 @@
 # EMSR790 Storm in La Reunion, France: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France): 105 features from 1 product package(s), AOI 02 Saint Denis. Rows by `notation`: Flood trace (92), Not Applicable (13). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France; event 2025-02-27, activated 2025-02-27): 105 features from 1 product package(s), AOI 02 Saint Denis. Rows by `notation`: Flood trace (92), Not Applicable (13). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

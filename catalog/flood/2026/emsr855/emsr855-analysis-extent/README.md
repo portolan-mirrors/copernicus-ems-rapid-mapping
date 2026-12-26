@@ -1,6 +1,6 @@
 # EMSR855 Flood in  Italy: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR855](https://mapping.emergency.copernicus.eu/activations/EMSR855/), Flood in  Italy (Flood, Italy): 6 features from 2 product package(s), AOI 01 Aniene River. Rows by `source_layer`: imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR855](https://mapping.emergency.copernicus.eu/activations/EMSR855/), Flood in  Italy (Flood, Italy; event 2026-01-06, activated 2026-01-06): 6 features from 2 product package(s), AOI 01 Aniene River. Rows by `source_layer`: imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

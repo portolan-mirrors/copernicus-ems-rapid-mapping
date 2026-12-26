@@ -1,6 +1,6 @@
 # EMSR883 Wildfire in Greenland: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR883](https://mapping.emergency.copernicus.eu/activations/EMSR883/), Wildfire in Greenland (Wildfire, Greenland, Denmark): 1 features from 1 product package(s), AOI 01 Sisimiut. Rows by `damage_gra`: Affected (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR883](https://mapping.emergency.copernicus.eu/activations/EMSR883/), Wildfire in Greenland (Wildfire, Greenland, Denmark; event 2026-06-15, activated 2026-06-16): 1 features from 1 product package(s), AOI 01 Sisimiut. Rows by `damage_gra`: Affected (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

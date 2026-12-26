@@ -1,6 +1,6 @@
 # EMSR912 Volcano eruption in Guatemala: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR912](https://mapping.emergency.copernicus.eu/activations/EMSR912/), Volcano eruption in Guatemala (Volcanic activity, Guatemala): 8 features from 2 product package(s), AOI 01 El Fuego. Rows by `notation`: Not Applicable (7), Deposit (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR912](https://mapping.emergency.copernicus.eu/activations/EMSR912/), Volcano eruption in Guatemala (Volcanic activity, Guatemala; event 2026-08-02, activated 2026-08-05): 8 features from 2 product package(s), AOI 01 El Fuego. Rows by `notation`: Not Applicable (7), Deposit (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

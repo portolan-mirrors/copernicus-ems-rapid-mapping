@@ -1,6 +1,6 @@
 # EMSR729 Wildfire in Greece: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR729](https://mapping.emergency.copernicus.eu/activations/EMSR729/), Wildfire in Greece (Wildfire, Greece): 3 features from 1 product package(s), AOI 01 Koropi. Rows by `damage_gra`: Possibly damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR729](https://mapping.emergency.copernicus.eu/activations/EMSR729/), Wildfire in Greece (Wildfire, Greece; event 2024-06-19, activated 2024-06-19): 3 features from 1 product package(s), AOI 01 Koropi. Rows by `damage_gra`: Possibly damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

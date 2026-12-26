@@ -1,6 +1,6 @@
 # EMSR881 Forest fire in Huelva, Spain: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR881](https://mapping.emergency.copernicus.eu/activations/EMSR881/), Forest fire in Huelva, Spain (Wildfire, Spain): 1,016 features from 1 product package(s), AOI 01 Gibraleon. Rows by `damage_gra`: No visible damage (1,016). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR881](https://mapping.emergency.copernicus.eu/activations/EMSR881/), Forest fire in Huelva, Spain (Wildfire, Spain; event 2026-06-08, activated 2026-06-10): 1,016 features from 1 product package(s), AOI 01 Gibraleon. Rows by `damage_gra`: No visible damage (1,016). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

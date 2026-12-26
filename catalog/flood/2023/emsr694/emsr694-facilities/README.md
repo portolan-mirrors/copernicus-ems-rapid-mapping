@@ -1,6 +1,6 @@
 # EMSR694 Flood in Spain: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR694](https://mapping.emergency.copernicus.eu/activations/EMSR694/), Flood in Spain (Flood, Spain): 1 features from 1 product package(s), AOI 03 El Alamo. Rows by `damage_gra`: Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR694](https://mapping.emergency.copernicus.eu/activations/EMSR694/), Flood in Spain (Flood, Spain; event 2023-09-03, activated 2023-09-07): 1 features from 1 product package(s), AOI 03 El Alamo. Rows by `damage_gra`: Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR931 Wildfire in Island of Brac, Croatia: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia): 750 features from 1 product package(s), AOI 01 Podhume. Rows by `damage_gra`: No visible damage (750). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR931](https://mapping.emergency.copernicus.eu/activations/EMSR931/), Wildfire in Island of Brac, Croatia (Wildfire, Croatia; event 2026-09-10, activated 2026-09-12): 750 features from 1 product package(s), AOI 01 Podhume. Rows by `damage_gra`: No visible damage (750). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

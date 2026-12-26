@@ -9,7 +9,7 @@
  ],
  "id": "emsr742-built-up",
  "title": "EMSR742 Storm in Latvia: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia): 61 features from 1 product package(s), AOI 01 Jelgava. Rows by `damage_gra`: Damaged (42), Possibly damaged (19). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia; event 2024-07-28, activated 2024-07-29): 61 features from 1 product package(s), AOI 01 Jelgava. Rows by `damage_gra`: Damaged (42), Possibly damaged (19). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

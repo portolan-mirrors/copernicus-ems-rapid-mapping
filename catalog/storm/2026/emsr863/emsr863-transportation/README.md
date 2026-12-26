@@ -1,6 +1,6 @@
 # EMSR863 Tropical Cyclone FYTIA in  Madagascar: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR863](https://mapping.emergency.copernicus.eu/activations/EMSR863/), Tropical Cyclone FYTIA in  Madagascar (Storm, Madagascar): 255 features from 3 product package(s), AOI 02 Manakambahiny, 03 Amboditavolo, 20 Ambato Boeny. Rows by `damage_gra`: No visible damage (233), Possibly damaged (21), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR863](https://mapping.emergency.copernicus.eu/activations/EMSR863/), Tropical Cyclone FYTIA in  Madagascar (Storm, Madagascar; event 2026-01-30, activated 2026-02-02): 255 features from 3 product package(s), AOI 02 Manakambahiny, 03 Amboditavolo, 20 Ambato Boeny. Rows by `damage_gra`: No visible damage (233), Possibly damaged (21), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

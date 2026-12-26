@@ -1,6 +1,6 @@
 # EMSR885 Wildfire in Aragon, Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR885](https://mapping.emergency.copernicus.eu/activations/EMSR885/), Wildfire in Aragon, Spain (Wildfire, Spain): 3 features from 1 product package(s), AOI 01 San Esteban de Litera. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR885](https://mapping.emergency.copernicus.eu/activations/EMSR885/), Wildfire in Aragon, Spain (Wildfire, Spain; event 2026-06-25, activated 2026-06-25): 3 features from 1 product package(s), AOI 01 San Esteban de Litera. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

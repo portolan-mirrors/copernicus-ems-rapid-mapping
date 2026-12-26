@@ -9,7 +9,7 @@
  ],
  "id": "emsr842-analysis-extent",
  "title": "EMSR842 Wildfire in Spain and Portugal: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR842](https://mapping.emergency.copernicus.eu/activations/EMSR842/), Wildfire in Spain and Portugal (Wildfire, Spain): 10 features from 2 product package(s), AOI 01 Zamora, 02 Pendilla de Arbas. Rows by `source_layer`: notAnalysedA (4), imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR842](https://mapping.emergency.copernicus.eu/activations/EMSR842/), Wildfire in Spain and Portugal (Wildfire, Spain; event 2025-09-08, activated 2025-09-19): 10 features from 2 product package(s), AOI 01 Zamora, 02 Pendilla de Arbas. Rows by `source_layer`: notAnalysedA (4), imageFootprintA (4), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

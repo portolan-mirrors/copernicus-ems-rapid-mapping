@@ -1,6 +1,6 @@
 # EMSR913 Wildfire in Huelva, Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain): 265 features from 9 product package(s), AOI 01 Niebla. Rows by `source_layer`: notAnalysedA (235), imageFootprintA (21), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR913](https://mapping.emergency.copernicus.eu/activations/EMSR913/), Wildfire in Huelva, Spain (Wildfire, Spain; event 2026-08-06, activated 2026-08-07): 265 features from 9 product package(s), AOI 01 Niebla. Rows by `source_layer`: notAnalysedA (235), imageFootprintA (21), areaOfInterestA (9). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

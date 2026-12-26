@@ -9,7 +9,7 @@
  ],
  "id": "emsr734-transportation",
  "title": "EMSR734 Tropical Cyclone BERYL-24, Caribbean and Central America.: transportation",
- "description": "The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica): 180 features from 7 product package(s), AOI 03 Petite Martinique, 04 Union Island, 06 Mayreau, 08 Mustique, 09 Bequia, 12 Salt Savannah, 17 Campeche. Rows by `damage_gra`: Possibly damaged (112), Damaged (56), Destroyed (12). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR734](https://mapping.emergency.copernicus.eu/activations/EMSR734/), Tropical Cyclone BERYL-24, Caribbean and Central America. (Storm, Mexico, Saint Vincent and the Grenadines, Grenada, Barbados, Jamaica; event 2024-07-01, activated 2024-07-01): 180 features from 7 product package(s), AOI 03 Petite Martinique, 04 Union Island, 06 Mayreau, 08 Mustique, 09 Bequia, 12 Salt Savannah, 17 Campeche. Rows by `damage_gra`: Possibly damaged (112), Damaged (56), Destroyed (12). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR777 Tropical Storm Sara in Belize: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR777](https://mapping.emergency.copernicus.eu/activations/EMSR777/), Tropical Storm Sara in Belize (Storm, Belize): 8,043 features from 7 product package(s), AOI 01 Belize City, 02 San Ignacio, 03 Benque, 04 Maskall, 05 Crooked Tree. Rows by `source_layer`: floodDepthA (5,659), observedEventA (2,384). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR777](https://mapping.emergency.copernicus.eu/activations/EMSR777/), Tropical Storm Sara in Belize (Storm, Belize; event 2024-11-15, activated 2024-11-15): 8,043 features from 7 product package(s), AOI 01 Belize City, 02 San Ignacio, 03 Benque, 04 Maskall, 05 Crooked Tree. Rows by `source_layer`: floodDepthA (5,659), observedEventA (2,384). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

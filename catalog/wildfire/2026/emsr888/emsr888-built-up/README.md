@@ -1,6 +1,6 @@
 # EMSR888 Wildfires in Les Gavarres, Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR888](https://mapping.emergency.copernicus.eu/activations/EMSR888/), Wildfires in Les Gavarres, Spain (Wildfire, Spain): 20 features from 1 product package(s), AOI 01 Santa Cristina d'Aro. Rows by `damage_gra`: Possibly damaged (20). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR888](https://mapping.emergency.copernicus.eu/activations/EMSR888/), Wildfires in Les Gavarres, Spain (Wildfire, Spain; event 2026-07-03, activated 2026-07-03): 20 features from 1 product package(s), AOI 01 Santa Cristina d'Aro. Rows by `damage_gra`: Possibly damaged (20). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

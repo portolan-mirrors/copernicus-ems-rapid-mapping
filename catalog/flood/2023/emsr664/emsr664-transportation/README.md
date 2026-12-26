@@ -1,6 +1,6 @@
 # EMSR664 Flood in Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR664](https://mapping.emergency.copernicus.eu/activations/EMSR664/), Flood in Italy (Flood, Italy): 9,585 features from 8 product package(s), AOI 01 Forlì, 02 Lugo, 03 Castel Bolognese, 04 Faenza, 05 Cesena, 06 Budrio, 07 Ravenna, 08 Montalbano. Rows by `damage_gra`: Possibly damaged (8,040), Damaged (1,540), Destroyed (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR664](https://mapping.emergency.copernicus.eu/activations/EMSR664/), Flood in Italy (Flood, Italy; event 2023-05-16, activated 2023-05-16): 9,585 features from 8 product package(s), AOI 01 Forlì, 02 Lugo, 03 Castel Bolognese, 04 Faenza, 05 Cesena, 06 Budrio, 07 Ravenna, 08 Montalbano. Rows by `damage_gra`: Possibly damaged (8,040), Damaged (1,540), Destroyed (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

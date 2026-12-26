@@ -1,6 +1,6 @@
 # EMSR884 Earthquake in Venezuela: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`, `ancillaryCrisisInfoA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela): 159 features from 3 product package(s), AOI 02 Caracas, 12 Caraballeda. Rows by `obj_desc`: Blocked road / interruption (108), Temporary camp (51). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`, `ancillaryCrisisInfoA`) of the Copernicus EMS Rapid Mapping activation [EMSR884](https://mapping.emergency.copernicus.eu/activations/EMSR884/), Earthquake in Venezuela (Earthquake, Venezuela; event 2026-06-24, activated 2026-06-25): 159 features from 3 product package(s), AOI 02 Caracas, 12 Caraballeda. Rows by `obj_desc`: Blocked road / interruption (108), Temporary camp (51). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

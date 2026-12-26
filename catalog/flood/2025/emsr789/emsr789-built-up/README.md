@@ -1,6 +1,6 @@
 # EMSR789 Flood in Ecuador: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador): 207 features from 1 product package(s), AOI 06 Pinas. Rows by `damage_gra`: Possibly damaged (198), Destroyed (6), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR789](https://mapping.emergency.copernicus.eu/activations/EMSR789/), Flood in Ecuador (Flood, Ecuador; event 2025-02-26, activated 2025-02-26): 207 features from 1 product package(s), AOI 06 Pinas. Rows by `damage_gra`: Possibly damaged (198), Destroyed (6), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

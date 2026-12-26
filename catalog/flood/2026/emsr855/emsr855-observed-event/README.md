@@ -1,6 +1,6 @@
 # EMSR855 Flood in  Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR855](https://mapping.emergency.copernicus.eu/activations/EMSR855/), Flood in  Italy (Flood, Italy): 10,527 features from 2 product package(s), AOI 01 Aniene River. Rows by `source_layer`: floodDepthA (8,185), modelledEventA (1,337), maximumFloodExtentA (875), and 1 more value (130 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR855](https://mapping.emergency.copernicus.eu/activations/EMSR855/), Flood in  Italy (Flood, Italy; event 2026-01-06, activated 2026-01-06): 10,527 features from 2 product package(s), AOI 01 Aniene River. Rows by `source_layer`: floodDepthA (8,185), modelledEventA (1,337), maximumFloodExtentA (875), and 1 more value (130 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

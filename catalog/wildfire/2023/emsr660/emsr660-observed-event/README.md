@@ -1,6 +1,6 @@
 # EMSR660 Forest fire in Ulricehamn region, Sweden: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR660](https://mapping.emergency.copernicus.eu/activations/EMSR660/), Forest fire in Ulricehamn region, Sweden (Wildfire, Sweden): 1 features from 1 product package(s), AOI 01 Nitta. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR660](https://mapping.emergency.copernicus.eu/activations/EMSR660/), Forest fire in Ulricehamn region, Sweden (Wildfire, Sweden; event 2023-05-10, activated 2023-05-10): 1 features from 1 product package(s), AOI 01 Nitta. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -9,7 +9,7 @@
  ],
  "id": "emsr749-observed-event",
  "title": "EMSR749 Wildfire in Kavala, Greece: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventP`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR749](https://mapping.emergency.copernicus.eu/activations/EMSR749/), Wildfire in Kavala, Greece (Wildfire, Greece): 29 features from 4 product package(s), AOI 01 Paggaio. Rows by `notation`: Active Flames (18), Burnt area (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventP`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR749](https://mapping.emergency.copernicus.eu/activations/EMSR749/), Wildfire in Kavala, Greece (Wildfire, Greece; event 2024-08-22, activated 2024-08-24): 29 features from 4 product package(s), AOI 01 Paggaio. Rows by `notation`: Active Flames (18), Burnt area (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

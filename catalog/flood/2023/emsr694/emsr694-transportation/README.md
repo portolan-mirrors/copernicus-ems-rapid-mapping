@@ -1,6 +1,6 @@
 # EMSR694 Flood in Spain: transportation
 
-The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR694](https://mapping.emergency.copernicus.eu/activations/EMSR694/), Flood in Spain (Flood, Spain): 113 features from 2 product package(s), AOI 02 Calalberche, 03 El Alamo. Rows by `damage_gra`: Destroyed (45), Damaged (36), Possibly damaged (32). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR694](https://mapping.emergency.copernicus.eu/activations/EMSR694/), Flood in Spain (Flood, Spain; event 2023-09-03, activated 2023-09-07): 113 features from 2 product package(s), AOI 02 Calalberche, 03 El Alamo. Rows by `damage_gra`: Destroyed (45), Damaged (36), Possibly damaged (32). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

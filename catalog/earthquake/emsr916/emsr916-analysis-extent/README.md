@@ -1,6 +1,6 @@
 # EMSR916 Earthquake in Colombia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR916](https://mapping.emergency.copernicus.eu/activations/EMSR916/), Earthquake in Colombia (Earthquake, Colombia): 119 features from 7 product package(s), AOI 01 Northern Cali, 02 Pereira, 03 Cali Center, 04 Quibdo Centre, 05 Istmina, 06 Buenaventura. Rows by `source_layer`: notAnalysedA (92), imageFootprintA (20), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR916](https://mapping.emergency.copernicus.eu/activations/EMSR916/), Earthquake in Colombia (Earthquake, Colombia; event 2026-08-10, activated 2026-08-10): 119 features from 7 product package(s), AOI 01 Northern Cali, 02 Pereira, 03 Cali Center, 04 Quibdo Centre, 05 Istmina, 06 Buenaventura. Rows by `source_layer`: notAnalysedA (92), imageFootprintA (20), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

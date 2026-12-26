@@ -1,6 +1,6 @@
 # EMSR873 Wildfire in Tuscany, Italy: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy): 2 features from 1 product package(s), AOI 01 Pisa. Rows by `damage_gra`: Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy; event 2026-04-28, activated 2026-05-01): 2 features from 1 product package(s), AOI 01 Pisa. Rows by `damage_gra`: Possibly damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

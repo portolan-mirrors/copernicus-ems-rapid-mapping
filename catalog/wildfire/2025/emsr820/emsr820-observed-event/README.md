@@ -1,6 +1,6 @@
 # EMSR820 Wildfire in East Attica, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR820](https://mapping.emergency.copernicus.eu/activations/EMSR820/), Wildfire in East Attica, Greece (Wildfire, Greece): 133 features from 1 product package(s), AOI 01 Krioneri. Rows by `notation`: Burnt area (133). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR820](https://mapping.emergency.copernicus.eu/activations/EMSR820/), Wildfire in East Attica, Greece (Wildfire, Greece; event 2025-07-26, activated 2025-07-26): 133 features from 1 product package(s), AOI 01 Krioneri. Rows by `notation`: Burnt area (133). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

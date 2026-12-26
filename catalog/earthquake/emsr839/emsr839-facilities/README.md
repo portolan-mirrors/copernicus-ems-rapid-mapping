@@ -1,6 +1,6 @@
 # EMSR839 Earthquake in Afghanistan: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan): 34 features from 3 product package(s), AOI 02 Babur, 08 Daruntah Dam, 12 Surdan park. Rows by `source_layer`: facilitiesA (22), facilitiesL (8), facilitiesP (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan; event 2025-08-31, activated 2025-09-01): 34 features from 3 product package(s), AOI 02 Babur, 08 Daruntah Dam, 12 Surdan park. Rows by `source_layer`: facilitiesA (22), facilitiesL (8), facilitiesP (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

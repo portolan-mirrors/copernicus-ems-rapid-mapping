@@ -9,7 +9,7 @@
  ],
  "id": "emsr857-built-up",
  "title": "EMSR857 Flood in  Mozambique and South Africa: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR857](https://mapping.emergency.copernicus.eu/activations/EMSR857/), Flood in  Mozambique and South Africa (Flood, Mozambique, South Africa): 4,134 features from 5 product package(s), AOI 11 Barragem de Macarretane, 12 Massingir Dam, 13 Pequenos Libombos Dam, 14 Corumana Dam. Rows by `damage_gra`: Damaged (3,636), Possibly damaged (496), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR857](https://mapping.emergency.copernicus.eu/activations/EMSR857/), Flood in  Mozambique and South Africa (Flood, Mozambique, South Africa; event 2026-01-10, activated 2026-01-17): 4,134 features from 5 product package(s), AOI 11 Barragem de Macarretane, 12 Massingir Dam, 13 Pequenos Libombos Dam, 14 Corumana Dam. Rows by `damage_gra`: Damaged (3,636), Possibly damaged (496), Destroyed (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

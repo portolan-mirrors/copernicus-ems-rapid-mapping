@@ -1,6 +1,6 @@
 # EMSR684 Flood in Sweden: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR684](https://mapping.emergency.copernicus.eu/activations/EMSR684/), Flood in Sweden (Flood, Sweden): 18 features from 5 product package(s), AOI 01 Mora, 05 Marma, 06 Soderfors, 07 Tarnsjo, 08 Sundborn. Rows by `source_layer`: imageFootprintA (13), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR684](https://mapping.emergency.copernicus.eu/activations/EMSR684/), Flood in Sweden (Flood, Sweden; event 2023-08-15, activated 2023-08-15): 18 features from 5 product package(s), AOI 01 Mora, 05 Marma, 06 Soderfors, 07 Tarnsjo, 08 Sundborn. Rows by `source_layer`: imageFootprintA (13), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -9,7 +9,7 @@
  ],
  "id": "emsr927-facilities",
  "title": "EMSR927 Flood in Nepal: facilities",
- "description": "The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR927](https://mapping.emergency.copernicus.eu/activations/EMSR927/), Flood in Nepal (Flood, Nepal): 31 features from 4 product package(s), AOI 01 Syapru Besi, 02 Timure, 03 Bidur. Rows by `damage_gra`: Destroyed (27), Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR927](https://mapping.emergency.copernicus.eu/activations/EMSR927/), Flood in Nepal (Flood, Nepal; event 2026-08-25, activated 2026-08-26): 31 features from 4 product package(s), AOI 01 Syapru Besi, 02 Timure, 03 Bidur. Rows by `damage_gra`: Destroyed (27), Possibly damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

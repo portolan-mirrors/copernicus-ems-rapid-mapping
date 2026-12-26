@@ -1,6 +1,6 @@
 # EMSR663 Flood in Mozambique: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique): 1 features from 1 product package(s), AOI 01 Burnett. Rows by `obj_desc`: IDP/Refugee camp (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique; event 2023-03-12, activated 2023-05-15): 1 features from 1 product package(s), AOI 01 Burnett. Rows by `obj_desc`: IDP/Refugee camp (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

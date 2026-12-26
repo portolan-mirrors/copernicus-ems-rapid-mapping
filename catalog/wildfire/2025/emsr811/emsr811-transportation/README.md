@@ -1,6 +1,6 @@
 # EMSR811 Wildfire in Latakia, Syria: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria): 1,390 features from 1 product package(s), AOI 01 Turkmen Mountain. Rows by `damage_gra`: No visible damage (1,390). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria; event 2025-07-03, activated 2025-07-07): 1,390 features from 1 product package(s), AOI 01 Turkmen Mountain. Rows by `damage_gra`: No visible damage (1,390). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

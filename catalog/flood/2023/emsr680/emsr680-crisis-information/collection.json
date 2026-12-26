@@ -9,7 +9,7 @@
  ],
  "id": "emsr680-crisis-information",
  "title": "EMSR680 Flood in Slovenia: ancillary crisis information",
- "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia): 41 features from 4 product package(s), AOI 07 Ljubno, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `obj_desc`: Blocked road / interruption (30), Temporary camp (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia; event 2023-08-04, activated 2023-08-04): 41 features from 4 product package(s), AOI 07 Ljubno, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `obj_desc`: Blocked road / interruption (30), Temporary camp (11). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

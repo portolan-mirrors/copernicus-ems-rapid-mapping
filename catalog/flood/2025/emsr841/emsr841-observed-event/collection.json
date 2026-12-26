@@ -9,7 +9,7 @@
  ],
  "id": "emsr841-observed-event",
  "title": "EMSR841 Flood in Vasternorrland County, Sweden: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR841](https://mapping.emergency.copernicus.eu/activations/EMSR841/), Flood in Vasternorrland County, Sweden (Flood, Sweden): 3,254 features from 4 product package(s), AOI 01 Gottne. Rows by `source_layer`: floodDepthA (1,675), maximumFloodExtentA (862), observedEventA (717). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR841](https://mapping.emergency.copernicus.eu/activations/EMSR841/), Flood in Vasternorrland County, Sweden (Flood, Sweden; event 2025-09-06, activated 2025-09-11): 3,254 features from 4 product package(s), AOI 01 Gottne. Rows by `source_layer`: floodDepthA (1,675), maximumFloodExtentA (862), observedEventA (717). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

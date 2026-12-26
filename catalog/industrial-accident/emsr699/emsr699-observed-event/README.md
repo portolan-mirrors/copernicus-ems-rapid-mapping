@@ -1,6 +1,6 @@
 # EMSR699 Industrial accident in Osijek, Croatia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR699](https://mapping.emergency.copernicus.eu/activations/EMSR699/), Industrial accident in Osijek, Croatia (Industrial accident, Croatia): 1 features from 1 product package(s), AOI 01 Brijest. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR699](https://mapping.emergency.copernicus.eu/activations/EMSR699/), Industrial accident in Osijek, Croatia (Industrial accident, Croatia; event 2023-10-04, activated 2023-10-09): 1 features from 1 product package(s), AOI 01 Brijest. Rows by `notation`: Burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

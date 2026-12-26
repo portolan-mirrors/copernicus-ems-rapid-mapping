@@ -1,6 +1,6 @@
 # EMSR667 Wildfire in Caceres, Spain: facilities
 
-The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR667](https://mapping.emergency.copernicus.eu/activations/EMSR667/), Wildfire in Caceres, Spain (Wildfire, Spain): 9 features from 1 product package(s), AOI 01 Pinofranqueado. Rows by `damage_gra`: Possibly damaged (5), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR667](https://mapping.emergency.copernicus.eu/activations/EMSR667/), Wildfire in Caceres, Spain (Wildfire, Spain; event 2023-05-17, activated 2023-05-19): 9 features from 1 product package(s), AOI 01 Pinofranqueado. Rows by `damage_gra`: Possibly damaged (5), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

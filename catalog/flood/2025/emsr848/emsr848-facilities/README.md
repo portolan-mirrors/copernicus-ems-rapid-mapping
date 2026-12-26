@@ -1,6 +1,6 @@
 # EMSR848 Flood in central Viet Nam: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR848](https://mapping.emergency.copernicus.eu/activations/EMSR848/), Flood in central Viet Nam (Flood, Viet Nam): 240 features from 3 product package(s), AOI 05 West Hue, 06 East Hue, 13 Thuy Luong. Rows by `source_layer`: facilitiesA (160), facilitiesL (80). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR848](https://mapping.emergency.copernicus.eu/activations/EMSR848/), Flood in central Viet Nam (Flood, Viet Nam; event 2025-10-29, activated 2025-10-30): 240 features from 3 product package(s), AOI 05 West Hue, 06 East Hue, 13 Thuy Luong. Rows by `source_layer`: facilitiesA (160), facilitiesL (80). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

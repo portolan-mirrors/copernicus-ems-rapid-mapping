@@ -1,6 +1,6 @@
 # EMSR704 Wildfire in Valencia region, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR704](https://mapping.emergency.copernicus.eu/activations/EMSR704/), Wildfire in Valencia region, Spain (Wildfire, Spain): 58 features from 2 product package(s), AOI 01 Villalonga. Rows by `notation`: Burnt area (41), Active Flames (13), Fire Fronts (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR704](https://mapping.emergency.copernicus.eu/activations/EMSR704/), Wildfire in Valencia region, Spain (Wildfire, Spain; event 2023-11-02, activated 2023-11-02): 58 features from 2 product package(s), AOI 01 Villalonga. Rows by `notation`: Burnt area (41), Active Flames (13), Fire Fronts (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR756 Flood in South West Poland: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR756](https://mapping.emergency.copernicus.eu/activations/EMSR756/), Flood in South West Poland (Flood, Poland, Czechia): 2,972 features from 10 product package(s), AOI 13 Klodzko, 14 Bystrzyca Klodzca, 15 Paczkow, 16 Nysa city, 17 Kamieniec Zabkowicki, 18 Ladek Zdroj, 19 Stronie Slaskie, 20 Glucholazy. Rows by `damage_gra`: Possibly damaged (1,953), Damaged (923), Destroyed (96). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR756](https://mapping.emergency.copernicus.eu/activations/EMSR756/), Flood in South West Poland (Flood, Poland, Czechia; event 2024-09-14, activated 2024-09-13): 2,972 features from 10 product package(s), AOI 13 Klodzko, 14 Bystrzyca Klodzca, 15 Paczkow, 16 Nysa city, 17 Kamieniec Zabkowicki, 18 Ladek Zdroj, 19 Stronie Slaskie, 20 Glucholazy. Rows by `damage_gra`: Possibly damaged (1,953), Damaged (923), Destroyed (96). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

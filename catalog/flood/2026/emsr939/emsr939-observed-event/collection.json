@@ -9,7 +9,7 @@
  ],
  "id": "emsr939-observed-event",
  "title": "EMSR939 Flood in Manabi, Ecuador: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador): 2,215 features from 3 product package(s), AOI 01 San Vicente. Rows by `notation`: Not Applicable (1,891), Flood trace (324). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR939](https://mapping.emergency.copernicus.eu/activations/EMSR939/), Flood in Manabi, Ecuador (Flood, Ecuador; event 2026-12-04, activated 2026-12-07): 2,215 features from 3 product package(s), AOI 01 San Vicente. Rows by `notation`: Not Applicable (1,891), Flood trace (324). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -1,6 +1,6 @@
 # EMSR899 Wildfire in Saumos, France: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France): 2,379 features from 5 product package(s), AOI 01 Le Porge. Rows by `source_layer`: notAnalysedA (2,362), imageFootprintA (12), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR899](https://mapping.emergency.copernicus.eu/activations/EMSR899/), Wildfire in Saumos, France (Wildfire, France; event 2026-07-22, activated 2026-07-22): 2,379 features from 5 product package(s), AOI 01 Le Porge. Rows by `source_layer`: notAnalysedA (2,362), imageFootprintA (12), areaOfInterestA (5). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

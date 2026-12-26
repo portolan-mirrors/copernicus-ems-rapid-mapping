@@ -1,6 +1,6 @@
 # EMSR934 Earthquake in Los Santos, Panama: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR934](https://mapping.emergency.copernicus.eu/activations/EMSR934/), Earthquake in Los Santos, Panama (Earthquake, Panama): 26 features from 5 product package(s), AOI 03 Santiago de Veraguas, 05 Tonosí, 06 Penonomé, 08 Llano de Piedras. Rows by `damage_gra`: Possibly damaged (10), Damaged (10), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR934](https://mapping.emergency.copernicus.eu/activations/EMSR934/), Earthquake in Los Santos, Panama (Earthquake, Panama; event 2026-10-09, activated 2026-10-09): 26 features from 5 product package(s), AOI 03 Santiago de Veraguas, 05 Tonosí, 06 Penonomé, 08 Llano de Piedras. Rows by `damage_gra`: Possibly damaged (10), Damaged (10), Destroyed (6). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

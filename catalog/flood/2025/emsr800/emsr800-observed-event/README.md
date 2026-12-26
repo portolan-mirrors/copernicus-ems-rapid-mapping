@@ -1,6 +1,6 @@
 # EMSR800 Flood in Lombardy - Italy: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR800](https://mapping.emergency.copernicus.eu/activations/EMSR800/), Flood in Lombardy - Italy (Flood, Italy): 51 features from 1 product package(s), AOI 01 San Sebastiano da Po. Rows by `notation`: Flooded area (24), Flood trace (16), Not Applicable (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR800](https://mapping.emergency.copernicus.eu/activations/EMSR800/), Flood in Lombardy - Italy (Flood, Italy; event 2025-04-17, activated 2025-04-18): 51 features from 1 product package(s), AOI 01 San Sebastiano da Po. Rows by `notation`: Flooded area (24), Flood trace (16), Not Applicable (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

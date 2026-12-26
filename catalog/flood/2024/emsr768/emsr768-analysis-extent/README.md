@@ -1,6 +1,6 @@
 # EMSR768 Flood in Croatia and Slovenia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR768](https://mapping.emergency.copernicus.eu/activations/EMSR768/), Flood in Croatia and Slovenia (Flood, Slovenia, Croatia): 29 features from 7 product package(s), AOI 01 Petrinja, 02 Karlovac. Rows by `source_layer`: imageFootprintA (22), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR768](https://mapping.emergency.copernicus.eu/activations/EMSR768/), Flood in Croatia and Slovenia (Flood, Slovenia, Croatia; event 2024-10-04, activated 2024-10-04): 29 features from 7 product package(s), AOI 01 Petrinja, 02 Karlovac. Rows by `source_layer`: imageFootprintA (22), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

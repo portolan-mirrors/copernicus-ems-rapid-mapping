@@ -1,6 +1,6 @@
 # EMSR898 Wildfire in La Mierla, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain): 22,442 features from 8 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `notation`: Burnt area (22,176), Active Flames (233), Fire Fronts (33). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR898](https://mapping.emergency.copernicus.eu/activations/EMSR898/), Wildfire in La Mierla, Spain (Wildfire, Spain; event 2026-07-19, activated 2026-07-20): 22,442 features from 8 product package(s), AOI 01 La Mierla, 02 Selas. Rows by `notation`: Burnt area (22,176), Active Flames (233), Fire Fronts (33). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

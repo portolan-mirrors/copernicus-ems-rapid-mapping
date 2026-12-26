@@ -1,6 +1,6 @@
 # EMSR915 Wildfire in Mallakaster municipality, Albania: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR915](https://mapping.emergency.copernicus.eu/activations/EMSR915/), Wildfire in Mallakaster municipality, Albania (Wildfire, Albania): 943 features from 6 product package(s), AOI 01 Riban. Rows by `notation`: Burnt area (898), Previous burnt area (25), Active Flames (18), and 1 more value (2 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR915](https://mapping.emergency.copernicus.eu/activations/EMSR915/), Wildfire in Mallakaster municipality, Albania (Wildfire, Albania; event 2026-08-05, activated 2026-08-10): 943 features from 6 product package(s), AOI 01 Riban. Rows by `notation`: Burnt area (898), Previous burnt area (25), Active Flames (18), and 1 more value (2 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR677 Wildfire in Corfu, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR677](https://mapping.emergency.copernicus.eu/activations/EMSR677/), Wildfire in Corfu, Greece (Wildfire, Greece): 101 features from 6 product package(s), AOI 01 Kerkira. Rows by `notation`: Burnt area (69), Active Flames (24), Fire Fronts (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR677](https://mapping.emergency.copernicus.eu/activations/EMSR677/), Wildfire in Corfu, Greece (Wildfire, Greece; event 2023-07-23, activated 2023-07-24): 101 features from 6 product package(s), AOI 01 Kerkira. Rows by `notation`: Burnt area (69), Active Flames (24), Fire Fronts (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

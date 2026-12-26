@@ -1,6 +1,6 @@
 # EMSR790 Storm in La Reunion, France: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France): 4,067 features from 2 product package(s), AOI 02 Saint Denis, 03 Saint Benoit. Rows by `damage_gra`: No visible damage (4,063), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR790](https://mapping.emergency.copernicus.eu/activations/EMSR790/), Storm in La Reunion, France (Storm, France; event 2025-02-27, activated 2025-02-27): 4,067 features from 2 product package(s), AOI 02 Saint Denis, 03 Saint Benoit. Rows by `damage_gra`: No visible damage (4,063), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

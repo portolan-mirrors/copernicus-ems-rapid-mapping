@@ -1,6 +1,6 @@
 # EMSR695 Earthquake in Marrakesh-Safi Region, Morocco: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR695](https://mapping.emergency.copernicus.eu/activations/EMSR695/), Earthquake in Marrakesh-Safi Region, Morocco (Earthquake, Morocco): 70 features from 4 product package(s), AOI 02 Amizmiz, 03 Asni, 07 Talat-NYaaqoub, 08 Tahnaout. Rows by `obj_desc`: Temporary camp (67), Blocked road / interruption (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR695](https://mapping.emergency.copernicus.eu/activations/EMSR695/), Earthquake in Marrakesh-Safi Region, Morocco (Earthquake, Morocco; event 2023-09-08, activated 2023-09-09): 70 features from 4 product package(s), AOI 02 Amizmiz, 03 Asni, 07 Talat-NYaaqoub, 08 Tahnaout. Rows by `obj_desc`: Temporary camp (67), Blocked road / interruption (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

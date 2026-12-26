@@ -1,6 +1,6 @@
 # EMSR874 Wildfire in Rhineland-Palatinate, Germany: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR874](https://mapping.emergency.copernicus.eu/activations/EMSR874/), Wildfire in Rhineland-Palatinate, Germany (Wildfire, Germany): 2 features from 1 product package(s), AOI 01 Friesenhagen. Rows by `damage_gra`: Affected (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR874](https://mapping.emergency.copernicus.eu/activations/EMSR874/), Wildfire in Rhineland-Palatinate, Germany (Wildfire, Germany; event 2026-05-01, activated 2026-05-02): 2 features from 1 product package(s), AOI 01 Friesenhagen. Rows by `damage_gra`: Affected (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR719 Wildfire in Tàrbena, Alicante, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR719](https://mapping.emergency.copernicus.eu/activations/EMSR719/), Wildfire in Tàrbena, Alicante, Spain (Wildfire, Spain): 18 features from 2 product package(s), AOI 01 Tàrbena. Rows by `notation`: Burnt area (16), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR719](https://mapping.emergency.copernicus.eu/activations/EMSR719/), Wildfire in Tàrbena, Alicante, Spain (Wildfire, Spain; event 2024-04-14, activated 2024-04-16): 18 features from 2 product package(s), AOI 01 Tàrbena. Rows by `notation`: Burnt area (16), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

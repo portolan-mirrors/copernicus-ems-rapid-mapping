@@ -1,6 +1,6 @@
 # EMSR721 Flood in Lombardy, Italy: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR721](https://mapping.emergency.copernicus.eu/activations/EMSR721/), Flood in Lombardy, Italy (Flood, Italy): 27 features from 1 product package(s), AOI 01 Gorgonzola. Rows by `damage_gra`: Possibly damaged (27). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR721](https://mapping.emergency.copernicus.eu/activations/EMSR721/), Flood in Lombardy, Italy (Flood, Italy; event 2024-05-14, activated 2024-05-16): 27 features from 1 product package(s), AOI 01 Gorgonzola. Rows by `damage_gra`: Possibly damaged (27). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

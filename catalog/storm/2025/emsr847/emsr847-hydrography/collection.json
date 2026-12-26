@@ -9,7 +9,7 @@
  ],
  "id": "emsr847-hydrography",
  "title": "EMSR847 Tropical Cyclone Melissa in the Caribbean: hydrography",
- "description": "The hydrography layers (`hydrographyA`, `hydrographyL`) of the Copernicus EMS Rapid Mapping activation [EMSR847](https://mapping.emergency.copernicus.eu/activations/EMSR847/), Tropical Cyclone Melissa in the Caribbean (Storm, Haiti, Cuba, Jamaica): 207 features from 4 product package(s), AOI 01 Kingston, 02 Portmore, 03 Morant Bay, 04 Fairy Hills. Rows by `source_layer`: hydrographyA (112), hydrographyL (95). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The hydrography layers (`hydrographyA`, `hydrographyL`) of the Copernicus EMS Rapid Mapping activation [EMSR847](https://mapping.emergency.copernicus.eu/activations/EMSR847/), Tropical Cyclone Melissa in the Caribbean (Storm, Haiti, Cuba, Jamaica; event 2025-10-26, activated 2025-10-26): 207 features from 4 product package(s), AOI 01 Kingston, 02 Portmore, 03 Morant Bay, 04 Fairy Hills. Rows by `source_layer`: hydrographyA (112), hydrographyL (95). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

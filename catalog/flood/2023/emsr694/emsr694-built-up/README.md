@@ -1,6 +1,6 @@
 # EMSR694 Flood in Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR694](https://mapping.emergency.copernicus.eu/activations/EMSR694/), Flood in Spain (Flood, Spain): 158 features from 2 product package(s), AOI 02 Calalberche, 03 El Alamo. Rows by `damage_gra`: Possibly damaged (130), Damaged (25), Destroyed (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR694](https://mapping.emergency.copernicus.eu/activations/EMSR694/), Flood in Spain (Flood, Spain; event 2023-09-03, activated 2023-09-07): 158 features from 2 product package(s), AOI 02 Calalberche, 03 El Alamo. Rows by `damage_gra`: Possibly damaged (130), Damaged (25), Destroyed (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

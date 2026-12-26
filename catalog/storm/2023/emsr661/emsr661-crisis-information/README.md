@@ -1,6 +1,6 @@
 # EMSR661 Storm in Myanmar: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/), Storm in Myanmar (Storm, Myanmar): 1 features from 1 product package(s), AOI 06 Mrauk. Rows by `obj_desc`: Temporary camp (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/), Storm in Myanmar (Storm, Myanmar; activated 2023-05-12): 1 features from 1 product package(s), AOI 06 Mrauk. Rows by `obj_desc`: Temporary camp (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR765 Wildfire in Bolivia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR765](https://mapping.emergency.copernicus.eu/activations/EMSR765/), Wildfire in Bolivia (Wildfire, Bolivia): 17,437 features from 40 product package(s), AOI 01 El Macho, 02 El Presto, 03 El Peleador, 04 La Madre, 05 Perro Cansado, 06 Puente de San Pablo, 07 Baures, 08 El Carmen, 09 Loreto, 10 Ascensión de Guarayos, 11 Los Limos, 12 Masicuri, 13 San Matias, 14 San Rafael. Rows by `source_layer`: imageFootprintA (17,397), areaOfInterestA (40). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR765](https://mapping.emergency.copernicus.eu/activations/EMSR765/), Wildfire in Bolivia (Wildfire, Bolivia; event 2024-08-04, activated 2024-09-23): 17,437 features from 40 product package(s), AOI 01 El Macho, 02 El Presto, 03 El Peleador, 04 La Madre, 05 Perro Cansado, 06 Puente de San Pablo, 07 Baures, 08 El Carmen, 09 Loreto, 10 Ascensión de Guarayos, 11 Los Limos, 12 Masicuri, 13 San Matias, 14 San Rafael. Rows by `source_layer`: imageFootprintA (17,397), areaOfInterestA (40). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR848 Flood in central Viet Nam: transportation
 
-The transportation layers (`transportationL`, `transportationP`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR848](https://mapping.emergency.copernicus.eu/activations/EMSR848/), Flood in central Viet Nam (Flood, Viet Nam): 39,713 features from 12 product package(s), AOI 02 Tam Ky, 03 Da Nang, 05 West Hue, 06 East Hue, 08 Ap Phù Le, 09 Huong So, 10 Phu Ngan, 11 Quang Thai, 12 Duong No, 13 Thuy Luong, 14 Loc An, 15 Vinh Phu. Rows by `source_layer`: transportationL (39,704), transportationP (8), transportationA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationP`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR848](https://mapping.emergency.copernicus.eu/activations/EMSR848/), Flood in central Viet Nam (Flood, Viet Nam; event 2025-10-29, activated 2025-10-30): 39,713 features from 12 product package(s), AOI 02 Tam Ky, 03 Da Nang, 05 West Hue, 06 East Hue, 08 Ap Phù Le, 09 Huong So, 10 Phu Ngan, 11 Quang Thai, 12 Duong No, 13 Thuy Luong, 14 Loc An, 15 Vinh Phu. Rows by `source_layer`: transportationL (39,704), transportationP (8), transportationA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

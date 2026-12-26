@@ -1,6 +1,6 @@
 # EMSR816 Wildfire in Albania: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania): 233 features from 11 product package(s), AOI 01 Gure Lure, 02 Dukat. Rows by `source_layer`: notAnalysedA (202), imageFootprintA (20), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR816](https://mapping.emergency.copernicus.eu/activations/EMSR816/), Wildfire in Albania (Wildfire, Albania; event 2025-07-23, activated 2025-07-23): 233 features from 11 product package(s), AOI 01 Gure Lure, 02 Dukat. Rows by `source_layer`: notAnalysedA (202), imageFootprintA (20), areaOfInterestA (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

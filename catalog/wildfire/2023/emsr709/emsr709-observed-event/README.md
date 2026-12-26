@@ -1,6 +1,6 @@
 # EMSR709 Wildfires in Bolivia: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR709](https://mapping.emergency.copernicus.eu/activations/EMSR709/), Wildfires in Bolivia (Wildfire, Bolivia): 761 features from 1 product package(s), AOI 01 Pilón Lajas. Rows by `notation`: Burnt area (761). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR709](https://mapping.emergency.copernicus.eu/activations/EMSR709/), Wildfires in Bolivia (Wildfire, Bolivia; event 2023-11-20, activated 2023-11-21): 761 features from 1 product package(s), AOI 01 Pilón Lajas. Rows by `notation`: Burnt area (761). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

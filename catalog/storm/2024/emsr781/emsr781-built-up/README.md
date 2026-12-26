@@ -1,6 +1,6 @@
 # EMSR781 Tropical Cyclone CHIDO in Mozambique: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique): 31,054 features from 7 product package(s), AOI 03 Metuge, 04 Mieze, 05 Mecufi, 06 Chiure, 07 Namapa, 08 Lurio, 09 Odinepa. Rows by `damage_gra`: Destroyed (20,940), Possibly damaged (6,278), Damaged (3,836). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/), Tropical Cyclone CHIDO in Mozambique (Storm, Mozambique; event 2024-12-15, activated 2024-12-15): 31,054 features from 7 product package(s), AOI 03 Metuge, 04 Mieze, 05 Mecufi, 06 Chiure, 07 Namapa, 08 Lurio, 09 Odinepa. Rows by `damage_gra`: Destroyed (20,940), Possibly damaged (6,278), Damaged (3,836). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

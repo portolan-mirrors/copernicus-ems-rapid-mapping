@@ -9,7 +9,7 @@
  ],
  "id": "emsr770-observed-event",
  "title": "EMSR770 Flood in Bosnia and Herzegovina: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina): 376 features from 6 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `notation`: Not Applicable (268), Flood trace (96), Erosion (9), and 1 more value (3 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina; event 2024-10-04, activated 2024-10-04): 376 features from 6 product package(s), AOI 01 Konjic, 02 Jablanica, 03 Bakovici. Rows by `notation`: Not Applicable (268), Flood trace (96), Erosion (9), and 1 more value (3 rows). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

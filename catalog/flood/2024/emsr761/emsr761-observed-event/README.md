@@ -1,6 +1,6 @@
 # EMSR761 Flood in Dresden, Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR761](https://mapping.emergency.copernicus.eu/activations/EMSR761/), Flood in Dresden, Germany (Flood, Germany): 2,968 features from 3 product package(s), AOI 01 Dresden. Rows by `source_layer`: floodDepthA (2,475), observedEventA (315), maximumFloodExtentA (178). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR761](https://mapping.emergency.copernicus.eu/activations/EMSR761/), Flood in Dresden, Germany (Flood, Germany; event 2024-09-18, activated 2024-09-18): 2,968 features from 3 product package(s), AOI 01 Dresden. Rows by `source_layer`: floodDepthA (2,475), observedEventA (315), maximumFloodExtentA (178). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

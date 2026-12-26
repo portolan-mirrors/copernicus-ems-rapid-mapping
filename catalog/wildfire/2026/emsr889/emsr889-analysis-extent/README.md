@@ -1,6 +1,6 @@
 # EMSR889 Wildfire in Pyrenees Regional Park, France: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`, `notAnalysedA`) of the Copernicus EMS Rapid Mapping activation [EMSR889](https://mapping.emergency.copernicus.eu/activations/EMSR889/), Wildfire in Pyrenees Regional Park, France (Wildfire, France): 8 features from 2 product package(s), AOI 01 Trevillach. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (2), notAnalysedA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`, `notAnalysedA`) of the Copernicus EMS Rapid Mapping activation [EMSR889](https://mapping.emergency.copernicus.eu/activations/EMSR889/), Wildfire in Pyrenees Regional Park, France (Wildfire, France; event 2026-07-05, activated 2026-07-07): 8 features from 2 product package(s), AOI 01 Trevillach. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (2), notAnalysedA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR737 Wildfire in Korinthia, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR737](https://mapping.emergency.copernicus.eu/activations/EMSR737/), Wildfire in Korinthia, Greece (Wildfire, Greece): 11 features from 2 product package(s), AOI 01 Stimagka. Rows by `notation`: Burnt area (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR737](https://mapping.emergency.copernicus.eu/activations/EMSR737/), Wildfire in Korinthia, Greece (Wildfire, Greece; event 2024-07-11, activated 2024-07-13): 11 features from 2 product package(s), AOI 01 Stimagka. Rows by `notation`: Burnt area (11). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

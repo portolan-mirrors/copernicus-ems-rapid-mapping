@@ -1,6 +1,6 @@
 # EMSR935 Flood in Alicante-Valencia Regions, Spain: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`, `notAnalysedA`) of the Copernicus EMS Rapid Mapping activation [EMSR935](https://mapping.emergency.copernicus.eu/activations/EMSR935/), Flood in Alicante-Valencia Regions, Spain (Flood, Spain): 8 features from 2 product package(s), AOI 01 Moraira, 02 Gandia. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (2), notAnalysedA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`, `notAnalysedA`) of the Copernicus EMS Rapid Mapping activation [EMSR935](https://mapping.emergency.copernicus.eu/activations/EMSR935/), Flood in Alicante-Valencia Regions, Spain (Flood, Spain; event 2026-10-19, activated 2026-10-19): 8 features from 2 product package(s), AOI 01 Moraira, 02 Gandia. Rows by `source_layer`: imageFootprintA (5), areaOfInterestA (2), notAnalysedA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

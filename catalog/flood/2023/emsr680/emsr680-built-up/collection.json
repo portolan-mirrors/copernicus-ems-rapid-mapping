@@ -9,7 +9,7 @@
  ],
  "id": "emsr680-built-up",
  "title": "EMSR680 Flood in Slovenia: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia): 884 features from 8 product package(s), AOI 05 Solcava, 06 Luce, 07 Ljubno, 09 Gornji Grad, 12 Krapje, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `damage_gra`: Possibly damaged (646), Damaged (183), Destroyed (55). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR680](https://mapping.emergency.copernicus.eu/activations/EMSR680/), Flood in Slovenia (Flood, Slovenia; event 2023-08-04, activated 2023-08-04): 884 features from 8 product package(s), AOI 05 Solcava, 06 Luce, 07 Ljubno, 09 Gornji Grad, 12 Krapje, 13 Dolnja Bistrica, 14 Podvolovljek, 15 Prevalje. Rows by `damage_gra`: Possibly damaged (646), Damaged (183), Destroyed (55). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

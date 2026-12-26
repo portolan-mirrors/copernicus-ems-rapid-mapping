@@ -1,6 +1,6 @@
 # EMSR928 Storm in Lombardy, Italy: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy): 8 features from 2 product package(s), AOI 02 Cremona, 03 Sospiro. Rows by `damage_gra`: Damaged (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy; event 2026-08-28, activated 2026-09-02): 8 features from 2 product package(s), AOI 02 Cremona, 03 Sospiro. Rows by `damage_gra`: Damaged (8). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

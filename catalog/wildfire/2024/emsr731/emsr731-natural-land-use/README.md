@@ -1,6 +1,6 @@
 # EMSR731 Wildfire in Alpochori, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR731](https://mapping.emergency.copernicus.eu/activations/EMSR731/), Wildfire in Alpochori, Greece (Wildfire, Greece): 66 features from 1 product package(s), AOI 01 Alpochori. Rows by `damage_gra`: Affected (66). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR731](https://mapping.emergency.copernicus.eu/activations/EMSR731/), Wildfire in Alpochori, Greece (Wildfire, Greece; event 2024-06-21, activated 2024-06-23): 66 features from 1 product package(s), AOI 01 Alpochori. Rows by `damage_gra`: Affected (66). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR918 Wildfire in Central Macedonia, Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR918](https://mapping.emergency.copernicus.eu/activations/EMSR918/), Wildfire in Central Macedonia, Greece (Wildfire, Greece): 54 features from 1 product package(s), AOI 01 Siviri. Rows by `notation`: Burnt area (52), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR918](https://mapping.emergency.copernicus.eu/activations/EMSR918/), Wildfire in Central Macedonia, Greece (Wildfire, Greece; event 2026-08-13, activated 2026-08-13): 54 features from 1 product package(s), AOI 01 Siviri. Rows by `notation`: Burnt area (52), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR702 Tropical Cyclone LOLA in Vanuatu and Solomon Islands: transportation
 
-The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR702](https://mapping.emergency.copernicus.eu/activations/EMSR702/), Tropical Cyclone LOLA in Vanuatu and Solomon Islands (Storm, Vanuatu): 61 features from 3 product package(s), AOI 05 Nendo, 13 Pentecoste. Rows by `damage_gra`: Possibly damaged (59), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR702](https://mapping.emergency.copernicus.eu/activations/EMSR702/), Tropical Cyclone LOLA in Vanuatu and Solomon Islands (Storm, Vanuatu; event 2023-10-24, activated 2023-10-24): 61 features from 3 product package(s), AOI 05 Nendo, 13 Pentecoste. Rows by `damage_gra`: Possibly damaged (59), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

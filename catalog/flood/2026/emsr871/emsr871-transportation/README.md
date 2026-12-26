@@ -1,6 +1,6 @@
 # EMSR871 Flood in Abruzzo, Molise and Basilicata regions, Italy: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy): 1,129 features from 2 product package(s), AOI 01 Romualdi, 04 Pisticci. Rows by `damage_gra`: No visible damage (1,104), Possibly damaged (23), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR871](https://mapping.emergency.copernicus.eu/activations/EMSR871/), Flood in Abruzzo, Molise and Basilicata regions, Italy (Flood, Italy; event 2026-03-31, activated 2026-04-01): 1,129 features from 2 product package(s), AOI 01 Romualdi, 04 Pisticci. Rows by `damage_gra`: No visible damage (1,104), Possibly damaged (23), Damaged (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

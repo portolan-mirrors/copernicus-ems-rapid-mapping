@@ -1,6 +1,6 @@
 # EMSR740 Wildfire in the Slavyanka Mountain, Bulgaria and Greece: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria): 399 features from 21 product package(s), AOI 01 Slavyanka Mountain, 02 Karpelevo. Rows by `notation`: Burnt area (216), Active Flames (169), Fire Fronts (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR740](https://mapping.emergency.copernicus.eu/activations/EMSR740/), Wildfire in the Slavyanka Mountain, Bulgaria and Greece (Wildfire, Bulgaria; event 2024-07-24, activated 2024-07-24): 399 features from 21 product package(s), AOI 01 Slavyanka Mountain, 02 Karpelevo. Rows by `notation`: Burnt area (216), Active Flames (169), Fire Fronts (14). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR783 Flood in Scotland, United Kingdom: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR783](https://mapping.emergency.copernicus.eu/activations/EMSR783/), Flood in Scotland, United Kingdom (Flood, United Kingdom): 3,303 features from 5 product package(s), AOI 01 Aviemore, 03 Crieff, 04 Aberfoyle. Rows by `source_layer`: floodDepthA (2,267), observedEventA (626), maximumFloodExtentA (410). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR783](https://mapping.emergency.copernicus.eu/activations/EMSR783/), Flood in Scotland, United Kingdom (Flood, United Kingdom; event 2024-12-30, activated 2024-12-30): 3,303 features from 5 product package(s), AOI 01 Aviemore, 03 Crieff, 04 Aberfoyle. Rows by `source_layer`: floodDepthA (2,267), observedEventA (626), maximumFloodExtentA (410). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

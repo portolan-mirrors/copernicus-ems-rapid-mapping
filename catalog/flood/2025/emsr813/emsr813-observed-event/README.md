@@ -1,6 +1,6 @@
 # EMSR813 Flood in Ecuador: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR813](https://mapping.emergency.copernicus.eu/activations/EMSR813/), Flood in Ecuador (Flood, Ecuador): 193 features from 1 product package(s), AOI 01 Cumbaratza. Rows by `notation`: Flooded area (146), Flood trace (30), Not Applicable (17). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR813](https://mapping.emergency.copernicus.eu/activations/EMSR813/), Flood in Ecuador (Flood, Ecuador; event 2025-07-03, activated 2025-07-08): 193 features from 1 product package(s), AOI 01 Cumbaratza. Rows by `notation`: Flooded area (146), Flood trace (30), Not Applicable (17). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

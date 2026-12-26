@@ -1,6 +1,6 @@
 # EMSR921 Wildfire in Aragon, Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR921](https://mapping.emergency.copernicus.eu/activations/EMSR921/), Wildfire in Aragon, Spain (Wildfire, Spain): 4,583 features from 4 product package(s), AOI 01 Santa Cruz del la Seros. Rows by `notation`: Burnt area (4,565), Fire Fronts (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventA`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR921](https://mapping.emergency.copernicus.eu/activations/EMSR921/), Wildfire in Aragon, Spain (Wildfire, Spain; event 2026-08-10, activated 2026-08-15): 4,583 features from 4 product package(s), AOI 01 Santa Cruz del la Seros. Rows by `notation`: Burnt area (4,565), Fire Fronts (18). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

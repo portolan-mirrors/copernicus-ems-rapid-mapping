@@ -1,6 +1,6 @@
 # EMSR857 Flood in  Mozambique and South Africa: facilities
 
-The facilities layers (`facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR857](https://mapping.emergency.copernicus.eu/activations/EMSR857/), Flood in  Mozambique and South Africa (Flood, Mozambique, South Africa): 1 features from 1 product package(s), AOI 17 Senteeko Dam. Rows by `damage_gra`: Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR857](https://mapping.emergency.copernicus.eu/activations/EMSR857/), Flood in  Mozambique and South Africa (Flood, Mozambique, South Africa; event 2026-01-10, activated 2026-01-17): 1 features from 1 product package(s), AOI 17 Senteeko Dam. Rows by `damage_gra`: Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

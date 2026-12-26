@@ -1,6 +1,6 @@
 # EMSR669 Wildfire in Germany: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`observedEventP`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany): 7 features from 2 product package(s), AOI 01 Vielank. Rows by `notation`: Active Flames (5), Burnt area (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`observedEventP`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR669](https://mapping.emergency.copernicus.eu/activations/EMSR669/), Wildfire in Germany (Wildfire, Germany; event 2023-06-12, activated 2023-06-12): 7 features from 2 product package(s), AOI 01 Vielank. Rows by `notation`: Active Flames (5), Burnt area (2). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

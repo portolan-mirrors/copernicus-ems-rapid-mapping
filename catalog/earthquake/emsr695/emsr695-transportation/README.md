@@ -1,6 +1,6 @@
 # EMSR695 Earthquake in Marrakesh-Safi Region, Morocco: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR695](https://mapping.emergency.copernicus.eu/activations/EMSR695/), Earthquake in Marrakesh-Safi Region, Morocco (Earthquake, Morocco): 17 features from 4 product package(s), AOI 01 Tamarirt, 02 Amizmiz, 07 Talat-NYaaqoub, 08 Tahnaout. Rows by `damage_gra`: Damaged (14), Possibly damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR695](https://mapping.emergency.copernicus.eu/activations/EMSR695/), Earthquake in Marrakesh-Safi Region, Morocco (Earthquake, Morocco; event 2023-09-08, activated 2023-09-09): 17 features from 4 product package(s), AOI 01 Tamarirt, 02 Amizmiz, 07 Talat-NYaaqoub, 08 Tahnaout. Rows by `damage_gra`: Damaged (14), Possibly damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

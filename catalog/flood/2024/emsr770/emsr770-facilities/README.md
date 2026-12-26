@@ -1,6 +1,6 @@
 # EMSR770 Flood in Bosnia and Herzegovina: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina): 3 features from 2 product package(s), AOI 02 Jablanica, 03 Bakovici. Rows by `damage_gra`: Possibly damaged (2), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/), Flood in Bosnia and Herzegovina (Flood, Bosnia and Herzegovina; event 2024-10-04, activated 2024-10-04): 3 features from 2 product package(s), AOI 02 Jablanica, 03 Bakovici. Rows by `damage_gra`: Possibly damaged (2), Damaged (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

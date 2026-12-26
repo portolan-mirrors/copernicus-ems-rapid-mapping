@@ -1,6 +1,6 @@
 # EMSR826 Wildfire in Spain: built-up areas and damage
 
-The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR826](https://mapping.emergency.copernicus.eu/activations/EMSR826/), Wildfire in Spain (Wildfire, Spain): 34 features from 1 product package(s), AOI 01 El Arenal. Rows by `damage_gra`: Possibly damaged (26), Destroyed (5), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR826](https://mapping.emergency.copernicus.eu/activations/EMSR826/), Wildfire in Spain (Wildfire, Spain; event 2025-07-28, activated 2025-08-08): 34 features from 1 product package(s), AOI 01 El Arenal. Rows by `damage_gra`: Possibly damaged (26), Destroyed (5), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

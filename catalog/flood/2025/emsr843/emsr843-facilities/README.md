@@ -1,6 +1,6 @@
 # EMSR843 Flood in Italy: facilities
 
-The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy): 3 features from 1 product package(s), AOI 02 Blevio. Rows by `damage_gra`: Damaged (2), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR843](https://mapping.emergency.copernicus.eu/activations/EMSR843/), Flood in Italy (Flood, Italy; event 2025-09-22, activated 2025-09-22): 3 features from 1 product package(s), AOI 02 Blevio. Rows by `damage_gra`: Damaged (2), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

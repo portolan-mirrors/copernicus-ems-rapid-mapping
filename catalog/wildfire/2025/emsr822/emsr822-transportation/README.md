@@ -1,6 +1,6 @@
 # EMSR822 Wildfire in Bulgaria and Republic of Serbia: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR822](https://mapping.emergency.copernicus.eu/activations/EMSR822/), Wildfire in Bulgaria and Republic of Serbia (Wildfire, Bulgaria): 249 features from 1 product package(s), AOI 02 Strumiany. Rows by `damage_gra`: No visible damage (249). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR822](https://mapping.emergency.copernicus.eu/activations/EMSR822/), Wildfire in Bulgaria and Republic of Serbia (Wildfire, Bulgaria; event 2025-07-26, activated 2025-07-26): 249 features from 1 product package(s), AOI 02 Strumiany. Rows by `damage_gra`: No visible damage (249). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

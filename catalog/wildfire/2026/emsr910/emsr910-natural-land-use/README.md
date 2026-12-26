@@ -1,6 +1,6 @@
 # EMSR910 Wildfire in Achaia, Greece: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR910](https://mapping.emergency.copernicus.eu/activations/EMSR910/), Wildfire in Achaia, Greece (Wildfire, Greece): 231 features from 1 product package(s), AOI 01 Kamares. Rows by `damage_gra`: Affected (231). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR910](https://mapping.emergency.copernicus.eu/activations/EMSR910/), Wildfire in Achaia, Greece (Wildfire, Greece; event 2026-07-31, activated 2026-08-01): 231 features from 1 product package(s), AOI 01 Kamares. Rows by `damage_gra`: Affected (231). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

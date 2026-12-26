@@ -1,6 +1,6 @@
 # EMSR877 Public Event in Burgenland, Austria: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`, `ancillaryCrisisInfoA`) of the Copernicus EMS Rapid Mapping activation [EMSR877](https://mapping.emergency.copernicus.eu/activations/EMSR877/), Public Event in Burgenland, Austria (Other, Austria): 2,374 features from 6 product package(s), AOI 01 Pannonia Fields II. Rows by `obj_desc`: Shelter (2,103), Temporary camp (230), Physical closure (41). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`, `ancillaryCrisisInfoA`) of the Copernicus EMS Rapid Mapping activation [EMSR877](https://mapping.emergency.copernicus.eu/activations/EMSR877/), Public Event in Burgenland, Austria (Other, Austria; event 2026-06-11, activated 2026-05-26): 2,374 features from 6 product package(s), AOI 01 Pannonia Fields II. Rows by `obj_desc`: Shelter (2,103), Temporary camp (230), Physical closure (41). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

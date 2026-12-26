@@ -1,6 +1,6 @@
 # EMSR827 Public Event in Bavaria, Germany: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR827](https://mapping.emergency.copernicus.eu/activations/EMSR827/), Public Event in Bavaria, Germany (Other, Germany): 4,369 features from 6 product package(s), AOI 01 Sinbronn. Rows by `damage_gra`: No visible damage (4,369). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR827](https://mapping.emergency.copernicus.eu/activations/EMSR827/), Public Event in Bavaria, Germany (Other, Germany; event 2025-08-11, activated 2025-08-08): 4,369 features from 6 product package(s), AOI 01 Sinbronn. Rows by `damage_gra`: No visible damage (4,369). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

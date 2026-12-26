@@ -1,6 +1,6 @@
 # EMSR797 Flood in northern Bosnia-Herzegovina: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR797](https://mapping.emergency.copernicus.eu/activations/EMSR797/), Flood in northern Bosnia-Herzegovina (Flood, Bosnia and Herzegovina): 1,086 features from 6 product package(s), AOI 01 Kotor Varos, 02 Stanari, 03 Teslic. Rows by `source_layer`: floodDepthA (599), observedEventA (278), maximumFloodExtentA (209). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `maximumFloodExtentA`) of the Copernicus EMS Rapid Mapping activation [EMSR797](https://mapping.emergency.copernicus.eu/activations/EMSR797/), Flood in northern Bosnia-Herzegovina (Flood, Bosnia and Herzegovina; event 2025-03-27, activated 2025-03-27): 1,086 features from 6 product package(s), AOI 01 Kotor Varos, 02 Stanari, 03 Teslic. Rows by `source_layer`: floodDepthA (599), observedEventA (278), maximumFloodExtentA (209). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

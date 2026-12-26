@@ -1,6 +1,6 @@
 # EMSR764 Flood in Lower Austria, Austria: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR764](https://mapping.emergency.copernicus.eu/activations/EMSR764/), Flood in Lower Austria, Austria (Flood, Austria): 22 features from 2 product package(s), AOI 01 Mank, 02 Lilienfeld. Rows by `damage_gra`: Possibly damaged (11), Damaged (10), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR764](https://mapping.emergency.copernicus.eu/activations/EMSR764/), Flood in Lower Austria, Austria (Flood, Austria; event 2024-09-14, activated 2024-09-22): 22 features from 2 product package(s), AOI 01 Mank, 02 Lilienfeld. Rows by `damage_gra`: Possibly damaged (11), Damaged (10), Destroyed (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

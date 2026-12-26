@@ -1,6 +1,6 @@
 # EMSR837 Wildfires in West Spain: facilities
 
-The facilities layers (`facilitiesL`, `facilitiesP`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR837](https://mapping.emergency.copernicus.eu/activations/EMSR837/), Wildfires in West Spain (Wildfire, Spain): 303 features from 17 product package(s), AOI 01 Ourense Province, 02 Odollo, 04 Villablino, 05 Jimenez de Jamuz, 06 Ferreruela, 07 Plasencia, 08 Llerena, 10 San Bartolome de Pinares, 11 El Herradon, 12 A Gudina, 13 Verin, 14 Monforte De Lemos, 16 Canalejas, 17 San Cristobal de los Mochuelos. Rows by `damage_gra`: Possibly damaged (300), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesL`, `facilitiesP`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR837](https://mapping.emergency.copernicus.eu/activations/EMSR837/), Wildfires in West Spain (Wildfire, Spain; event 2025-08-15, activated 2025-08-15): 303 features from 17 product package(s), AOI 01 Ourense Province, 02 Odollo, 04 Villablino, 05 Jimenez de Jamuz, 06 Ferreruela, 07 Plasencia, 08 Llerena, 10 San Bartolome de Pinares, 11 El Herradon, 12 A Gudina, 13 Verin, 14 Monforte De Lemos, 16 Canalejas, 17 San Cristobal de los Mochuelos. Rows by `damage_gra`: Possibly damaged (300), Damaged (3). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

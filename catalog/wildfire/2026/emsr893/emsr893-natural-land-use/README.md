@@ -1,6 +1,6 @@
 # EMSR893 Wildfire in Island of Korcula, Croatia: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR893](https://mapping.emergency.copernicus.eu/activations/EMSR893/), Wildfire in Island of Korcula, Croatia (Wildfire, Croatia): 208 features from 1 product package(s), AOI 01 Korcula. Rows by `damage_gra`: Affected (208). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR893](https://mapping.emergency.copernicus.eu/activations/EMSR893/), Wildfire in Island of Korcula, Croatia (Wildfire, Croatia; event 2026-07-11, activated 2026-07-11): 208 features from 1 product package(s), AOI 01 Korcula. Rows by `damage_gra`: Affected (208). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR774 Floods in Veracruz, Mexico: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR774](https://mapping.emergency.copernicus.eu/activations/EMSR774/), Floods in Veracruz, Mexico (Flood, Mexico): 66,504 features from 9 product package(s), AOI 01 Tlacotalpan, 02 Minatitlan. Rows by `source_layer`: floodDepthA (36,544), maximumFloodExtentA (15,535), observedEventA (14,425). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR774](https://mapping.emergency.copernicus.eu/activations/EMSR774/), Floods in Veracruz, Mexico (Flood, Mexico; event 2024-10-28, activated 2024-10-29): 66,504 features from 9 product package(s), AOI 01 Tlacotalpan, 02 Minatitlan. Rows by `source_layer`: floodDepthA (36,544), maximumFloodExtentA (15,535), observedEventA (14,425). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

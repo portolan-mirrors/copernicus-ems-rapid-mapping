@@ -9,7 +9,7 @@
  ],
  "id": "emsr827-analysis-extent",
  "title": "EMSR827 Public Event in Bavaria, Germany: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR827](https://mapping.emergency.copernicus.eu/activations/EMSR827/), Public Event in Bavaria, Germany (Other, Germany): 34 features from 6 product package(s), AOI 01 Sinbronn. Rows by `source_layer`: notAnalysedA (16), imageFootprintA (12), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR827](https://mapping.emergency.copernicus.eu/activations/EMSR827/), Public Event in Bavaria, Germany (Other, Germany; event 2025-08-11, activated 2025-08-08): 34 features from 6 product package(s), AOI 01 Sinbronn. Rows by `source_layer`: notAnalysedA (16), imageFootprintA (12), areaOfInterestA (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

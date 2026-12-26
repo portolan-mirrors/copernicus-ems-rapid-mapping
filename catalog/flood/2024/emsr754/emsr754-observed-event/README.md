@@ -1,6 +1,6 @@
 # EMSR754 Flood in Viet Nam: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR754](https://mapping.emergency.copernicus.eu/activations/EMSR754/), Flood in Viet Nam (Flood, Viet Nam): 11,091 features from 11 product package(s), AOI 01 Co Tiet, 02 Nong Trang, 03 Hanoi, 04 Ha Long, 05 Hai Phong, 06 Thai Binh, 07 Nam Dinh, 08 Thanh Hoa, 09 Ninh Binh, 10 Hai Duong, 11 Chi Linh. Rows by `source_layer`: floodDepthA (8,945), observedEventA (2,146). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR754](https://mapping.emergency.copernicus.eu/activations/EMSR754/), Flood in Viet Nam (Flood, Viet Nam; event 2024-09-09, activated 2024-09-11): 11,091 features from 11 product package(s), AOI 01 Co Tiet, 02 Nong Trang, 03 Hanoi, 04 Ha Long, 05 Hai Phong, 06 Thai Binh, 07 Nam Dinh, 08 Thanh Hoa, 09 Ninh Binh, 10 Hai Duong, 11 Chi Linh. Rows by `source_layer`: floodDepthA (8,945), observedEventA (2,146). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

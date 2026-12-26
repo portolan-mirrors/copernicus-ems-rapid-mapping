@@ -1,6 +1,6 @@
 # EMSR940 Flood in Maldives: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR940](https://mapping.emergency.copernicus.eu/activations/EMSR940/), Flood in Maldives (Flood, Maldives): 3 features from 1 product package(s), AOI 02 Fonadhoo. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR940](https://mapping.emergency.copernicus.eu/activations/EMSR940/), Flood in Maldives (Flood, Maldives; event 2026-12-10, activated 2026-12-12): 3 features from 1 product package(s), AOI 02 Fonadhoo. Rows by `source_layer`: imageFootprintA (2), areaOfInterestA (1). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

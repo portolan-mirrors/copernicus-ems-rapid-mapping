@@ -1,6 +1,6 @@
 # EMSR894 Wildfire in Fontainebleau, France: natural land use
 
-The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR894](https://mapping.emergency.copernicus.eu/activations/EMSR894/), Wildfire in Fontainebleau, France (Wildfire, France): 343 features from 2 product package(s), AOI 01 Fontainebleau. Rows by `damage_gra`: Affected (343). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR894](https://mapping.emergency.copernicus.eu/activations/EMSR894/), Wildfire in Fontainebleau, France (Wildfire, France; event 2026-07-12, activated 2026-07-13): 343 features from 2 product package(s), AOI 01 Fontainebleau. Rows by `damage_gra`: Affected (343). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

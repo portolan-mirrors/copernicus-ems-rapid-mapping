@@ -1,6 +1,6 @@
 # EMSR742 Storm in Latvia: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia): 339 features from 4 product package(s), AOI 01 Jelgava, 03 Bauska. Rows by `source_layer`: imageFootprintA (335), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia; event 2024-07-28, activated 2024-07-29): 339 features from 4 product package(s), AOI 01 Jelgava, 03 Bauska. Rows by `source_layer`: imageFootprintA (335), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

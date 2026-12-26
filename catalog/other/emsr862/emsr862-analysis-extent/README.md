@@ -1,6 +1,6 @@
 # EMSR862 Olympic Winter Games in Italy: analysis extent (AOI, image footprints, not analysed)
 
-The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR862](https://mapping.emergency.copernicus.eu/activations/EMSR862/), Olympic Winter Games in Italy (Other, Italy): 12 features from 4 product package(s), AOI 01 Bormio, 02 Tirano, 03 Lecco, 04 Santa Giulia. Rows by `source_layer`: imageFootprintA (8), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR862](https://mapping.emergency.copernicus.eu/activations/EMSR862/), Olympic Winter Games in Italy (Other, Italy; event 2026-02-06, activated 2026-01-29): 12 features from 4 product package(s), AOI 01 Bormio, 02 Tirano, 03 Lecco, 04 Santa Giulia. Rows by `source_layer`: imageFootprintA (8), areaOfInterestA (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

@@ -1,6 +1,6 @@
 # EMSR756 Flood in South West Poland: facilities
 
-The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR756](https://mapping.emergency.copernicus.eu/activations/EMSR756/), Flood in South West Poland (Flood, Poland, Czechia): 42 features from 6 product package(s), AOI 13 Klodzko, 16 Nysa city, 17 Kamieniec Zabkowicki, 19 Stronie Slaskie, 20 Glucholazy. Rows by `damage_gra`: Possibly damaged (31), Destroyed (7), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The facilities layers (`facilitiesA`, `facilitiesL`) of the Copernicus EMS Rapid Mapping activation [EMSR756](https://mapping.emergency.copernicus.eu/activations/EMSR756/), Flood in South West Poland (Flood, Poland, Czechia; event 2024-09-14, activated 2024-09-13): 42 features from 6 product package(s), AOI 13 Klodzko, 16 Nysa city, 17 Kamieniec Zabkowicki, 19 Stronie Slaskie, 20 Glucholazy. Rows by `damage_gra`: Possibly damaged (31), Destroyed (7), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 

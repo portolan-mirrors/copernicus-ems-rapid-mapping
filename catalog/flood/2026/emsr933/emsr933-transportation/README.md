@@ -1,6 +1,6 @@
 # EMSR933 Flood in Crete, Greece: transportation
 
-The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR933](https://mapping.emergency.copernicus.eu/activations/EMSR933/), Flood in Crete, Greece (Flood, Greece): 1,801 features from 1 product package(s), AOI 03 Tzermiado. Rows by `damage_gra`: No visible damage (1,633), Possibly damaged (168). Read [AGENTS.md](AGENTS.md) for the values and a query.
+The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR933](https://mapping.emergency.copernicus.eu/activations/EMSR933/), Flood in Crete, Greece (Flood, Greece; event 2026-10-01, activated 2026-10-04): 1,801 features from 1 product package(s), AOI 03 Tzermiado. Rows by `damage_gra`: No visible damage (1,633), Possibly damaged (168). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 
