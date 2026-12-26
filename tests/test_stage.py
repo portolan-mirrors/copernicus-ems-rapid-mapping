@@ -64,6 +64,35 @@ f1 = frame(area=[1.0, 2.0])
 f2 = frame(area=[3.0, 4.0])
 check(str(merge([f1, f2])["area"].dtype) == "float64", "two float frames of whole numbers stay float64")
 
+# A shapefile packaged without its .shx index (as EMSR702 AOI03 GRA MONIT01 v3).
+import tempfile  # noqa: E402
+import zipfile  # noqa: E402
+
+import pyogrio  # noqa: E402
+from stage import package_layers  # noqa: E402
+
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = Path(tmp)
+    src = gpd.GeoDataFrame({"obj_desc": ["a", "b", "c"]},
+                           geometry=[Point(1, 2), Point(3, 4), Point(5, 6)], crs="EPSG:4326")
+    shp = tmp / "EMSR999_AOI01_GRA_PRODUCT_builtUpP_v1.shp"
+    pyogrio.write_dataframe(src, shp)
+    zdir = tmp / "zips" / "EMSR999"
+    zdir.mkdir(parents=True)
+    zpath = zdir / "EMSR999_AOI01_GRA_PRODUCT_v1.zip"
+    with zipfile.ZipFile(zpath, "w") as z:
+        for ext in ("shp", "dbf", "prj"):
+            z.write(shp.with_suffix("." + ext), "EMSR999_AOI01_GRA_PRODUCT_v1/" + shp.with_suffix("." + ext).name)
+    for attempt in (1, 2):
+        layers = package_layers(zpath)
+        check(len(layers) == 1 and layers[0][0] == "builtUpP_v1", f"run {attempt}: the layer is found ({layers})")
+        got = pyogrio.read_dataframe(layers[0][1])
+        check(got["obj_desc"].tolist() == ["a", "b", "c"]
+              and [(p.x, p.y) for p in got.geometry] == [(1, 2), (3, 4), (5, 6)],
+              f"run {attempt}: rows, attributes and geometry are those of the source")
+    check(pyogrio.get_gdal_config_option("SHAPE_RESTORE_SHX") is None,
+          "SHAPE_RESTORE_SHX is unset afterwards")
+
 if failures:
     raise SystemExit(1)
 print("merge type tests passed")
