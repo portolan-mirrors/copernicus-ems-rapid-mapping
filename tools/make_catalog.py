@@ -180,7 +180,8 @@ def event_note(rec: dict) -> str:
     if rec.get("eventTime") and event_time(rec) is None:
         return (f" The API gives the event time {rec['eventTime'][:16].replace('T', ' ')} UTC, more "
                 f"than a year before the activation; the temporal extent starts at the activation "
-                f"time instead. The `event_time` value is kept as delivered.")
+                f"time instead. The `event_time` column of the combined collections keeps the "
+                f"delivered value.")
     return ""
 
 
@@ -904,11 +905,7 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
             "description": "Render of the default style at the collection's extent, 3:2.",
             "roles": ["thumbnail"], **file_fields(old, "thumbnail", th)}
     w, s, e, n = crec["bbox"]
-    # Only the activations with rows here set the extent and the notes.
-    members = sorted({r["activation"] for p in layout.COLLECTIONS.glob(f"*-{fam}.json")
-                      for r in [json.loads(p.read_text())]
-                      if not keep or set(keep) & set(r["source_layers"])})
-    acts = [json.loads((layout.MANIFEST / f"{c}.json").read_text()) for c in members]
+    acts, inputs = combined_inputs(fam, keep)
     first = min(event_time(a) or a["activationTime"] for a in acts)
     last = max(a["lastUpdate"] for a in acts)
     built = crec["built"]
@@ -958,10 +955,7 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
                              "collection of the family (see each collection's processing notes), "
                              "with the activation fields of the API added; the row count must "
                              "equal the sum of its inputs."
-                             + (" Column names that differ only by case between packages "
-                                "(`Shape_Area` and `SHAPE_Area`) are one column."
-                                if len({c["name"].lower() for c in crec["columns"]})
-                                == len(crec["columns"]) else "")
+                             + case_note(inputs, crec)
                              + " PMTiles by tippecanoe." + missing_note(fam)
                              + combined_event_note(acts)),
         **header,
@@ -982,6 +976,34 @@ COMBINED_EXAMPLE = {
     "built-up": "the buildings graded destroyed in one country and year",
     "analysis-extent": "the areas mapped in one country and year",
 }
+
+
+def combined_inputs(fam: str, keep: tuple[str, ...] | None) -> tuple[list[dict], list[dict]]:
+    """The API records of the activations that have rows in a combined
+    collection, and their collection records. An activation whose collection
+    holds none of the KEEP layers, or that has no collection, is left out:
+    it sets neither the extent nor the notes."""
+    inputs = [r for p in sorted(layout.COLLECTIONS.glob(f"*-{fam}.json"))
+              for r in [json.loads(p.read_text())]
+              if not keep or set(keep) & set(r["source_layers"])]
+    codes = sorted({r["activation"] for r in inputs})
+    return [json.loads((layout.MANIFEST / f"{c}.json").read_text()) for c in codes], inputs
+
+
+def case_note(inputs: list[dict], crec: dict) -> str:
+    """A sentence naming the input column spellings that combine.py folded
+    into one column; empty when the inputs have none or the combined record
+    still holds two spellings."""
+    spell: dict[str, set[str]] = {}
+    for r in inputs:
+        for c in r["columns"]:
+            spell.setdefault(c["name"].lower(), set()).add(c["name"])
+    groups = [sorted(v) for v in spell.values() if len(v) > 1]
+    names = [c["name"].lower() for c in crec["columns"]]
+    if not groups or len(set(names)) != len(names):
+        return ""
+    return (" Column names that differ only by case between packages are one column: "
+            + "; ".join(" and ".join(f"`{n}`" for n in g) for g in sorted(groups)) + ".")
 
 
 def combined_event_note(acts: list[dict]) -> str:

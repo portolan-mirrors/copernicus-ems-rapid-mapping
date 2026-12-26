@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Unit tests of tools/make_catalog.py build_combined(): which activations set
+the extent and the notes of a combined collection.
+
+Dependency-free; runs offline against a temporary manifest and catalog.
+
+    python3 tests/test_make_catalog.py
+"""
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+
+import layout  # noqa: E402
+import make_catalog as mc  # noqa: E402
+
+failures = []
+
+
+def check(cond: bool, msg: str) -> None:
+    print(("ok    " if cond else "FAIL  ") + msg)
+    if not cond:
+        failures.append(msg)
+
+
+def act(code, event, activation, last):
+    return {"code": code, "eventTime": event, "activationTime": activation, "lastUpdate": last,
+            "name": code, "category": "Flood", "countries": ["Spain"], "aois": []}
+
+
+def coll(code, layers, columns):
+    return {"collection": f"{code.lower()}-analysis-extent", "activation": code,
+            "family": "analysis-extent", "source_layers": layers,
+            "columns": [{"name": c, "type": "double"} for c in columns]}
+
+
+with tempfile.TemporaryDirectory() as t:
+    t = Path(t)
+    (t / "acts").mkdir()
+    (t / "colls").mkdir()
+    acts = [act("EMSR1", "2003-05-14T06:00:00", "2023-05-12T10:00:00", "2023-06-01T00:00:00"),
+            act("EMSR2", "2020-01-01T00:00:00", "2020-01-02T00:00:00", "2026-12-25T00:00:00"),
+            act("EMSR3", "2019-01-01T00:00:00", "2019-01-02T00:00:00", "2026-12-26T00:00:00")]
+    for a in acts:
+        (t / "acts" / f"{a['code']}.json").write_text(json.dumps(a))
+    # EMSR1 contributes; EMSR2's collection holds no AOI layer; EMSR3 has none.
+    for c in [coll("EMSR1", ["areaOfInterestA"], ["AREA_KM2"]),
+              coll("EMSR2", ["imageFootprintA"], ["Area_km2"])]:
+        (t / "colls" / f"{c['collection']}.json").write_text(json.dumps(c))
+    layout.MANIFEST, layout.COLLECTIONS = t / "acts", t / "colls"
+    mc.CATALOG = t / "catalog"
+    data = t / "data"
+    (data / "combined" / "areas-of-interest").mkdir(parents=True)
+    (data / "combined" / "areas-of-interest" / "areas-of-interest.parquet").write_bytes(b"PAR1")
+    head = bytearray(b"PMTiles\x03" + bytes(119))
+    head[100], head[101], head[126] = 0, 10, 2
+    (data / "combined" / "areas-of-interest" / "areas-of-interest.pmtiles").write_bytes(bytes(head))
+    crec = {"collection": "areas-of-interest", "family": "analysis-extent",
+            "path": "combined/areas-of-interest", "rows": 1, "bbox": [0, 0, 1, 1],
+            "built": "2026-12-26T05:00:00Z", "geometry_types": ["Polygon"],
+            "columns": [{"name": "AREA_KM2", "type": "double"}],
+            "profiles": {"category": {"Flood": 1}}}
+    doc, _ = mc.build_combined(crec, "All areas of interest", data, ("areaOfInterestA",))
+    interval = doc["extent"]["temporal"]["interval"][0]
+    check(interval == ["2023-05-12T10:00:00Z", "2023-06-01T00:00:00Z"],
+          f"only contributing activations set the interval ({interval})")
+    check(doc["ems:source_updated"] == "2023-06-01T00:00:00Z", "and ems:source_updated")
+    check(doc["updated"] == crec["built"], "updated is the combined build time")
+    notes = doc["processing_notes"]
+    check("EMSR1 (2003-05-14)" in notes, "the implausible event time is named")
+    check("Column names that differ only by case" not in notes,
+          "no case note when the contributing inputs have one spelling")
+    (t / "colls" / "emsr3-analysis-extent.json").write_text(json.dumps(
+        coll("EMSR3", ["areaOfInterestA"], ["Area_km2"])))
+    doc, _ = mc.build_combined(crec, "All areas of interest", data, ("areaOfInterestA",))
+    check("`AREA_KM2` and `Area_km2`" in doc["processing_notes"],
+          "the case note names the folded spellings")
+
+if failures:
+    print(f"{len(failures)} failure(s)")
+    raise SystemExit(1)
+print("OK: combined metadata holds")
