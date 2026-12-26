@@ -91,10 +91,45 @@ def slim(detail: dict, info: dict) -> dict:
     }
 
 
+# Answers that mean "not for you", not "try later". Only these suppress a
+# retry until `lastUpdate` moves; a 429 or 5xx that outlived the backoff
+# leaves the activation due on the next run.
+REFUSALS = {401, 403, 404, 410}
+
+
 def skip_seen(skipped: dict, code: str, info: dict) -> bool:
-    """True when the activation was skipped at this same `lastUpdate`."""
+    """True when the activation was refused or restricted at this same
+    `lastUpdate`, and nothing of it is still mirrored that must be withdrawn."""
     entry = skipped.get(code)
-    return isinstance(entry, dict) and entry.get("lastUpdate") == info["lastUpdate"]
+    if not (isinstance(entry, dict) and entry.get("lastUpdate") == info["lastUpdate"]):
+        return False
+    return not (entry.get("sensitive") and (ems.MANIFEST / f"{code}.json").exists())
+
+
+def record_refusal(skipped: dict, code: str, info: dict, status: int) -> None:
+    entry = {"reason": f"detail request answered HTTP {status}"}
+    if status in REFUSALS:
+        entry["lastUpdate"] = info["lastUpdate"]
+    skipped[code] = entry
+
+
+def record_sensitive(skipped: dict, code: str, info: dict) -> None:
+    skipped[code] = {"reason": "the API marks the activation sensitive",
+                     "lastUpdate": info["lastUpdate"], "sensitive": True}
+
+
+def withdraw(code: str) -> list[str]:
+    """Drop a mirrored activation that EMS now restricts from the manifest.
+
+    Returns the catalog paths of its collections: the bucket prefixes that a
+    maintainer must delete by hand (publishing never deletes).
+    """
+    paths = []
+    for p in sorted((ems.ROOT / "manifest" / "collections").glob(f"{code.lower()}-*.json")):
+        paths.append(json.loads(p.read_text())["path"])
+        p.unlink()
+    (ems.MANIFEST / f"{code}.json").unlink(missing_ok=True)
+    return paths
 
 
 def delivered(rec: dict):
@@ -144,14 +179,15 @@ def main() -> int:
         try:
             detail = ems.get_json(ems.DETAIL_URL.format(code=code))["results"][0]
         except urllib.error.HTTPError as exc:
-            skipped[code] = {"reason": f"detail request answered HTTP {exc.code}",
-                             "lastUpdate": info["lastUpdate"]}
+            record_refusal(skipped, code, info, exc.code)
             continue
         rec = slim(detail, info)
         if rec["sensitive"]:
-            skipped[code] = {"reason": "the API marks the activation sensitive",
-                             "lastUpdate": info["lastUpdate"]}
+            record_sensitive(skipped, code, info)
+            for prefix in withdraw(code):
+                print(f"WITHDRAWN {code}: delete {ems.PUBLIC_BASE}/{prefix}/ by hand", flush=True)
             continue
+        skipped.pop(code, None)
         path.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
 
     if not args.dry_run and not args.no_download:

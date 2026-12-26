@@ -77,13 +77,6 @@ def row_fields(rec: dict) -> tuple:
     return tuple(json.dumps(rec.get(k), sort_keys=True) for k in ROW_FIELDS)
 
 
-def withdraw(code: str) -> None:
-    """Drop a mirrored activation that EMS now restricts from the manifest."""
-    (ems.MANIFEST / f"{code}.json").unlink(missing_ok=True)
-    for p in layout.COLLECTIONS.glob(f"{code.lower()}-*.json"):
-        p.unlink()
-
-
 def run(*args: str) -> None:
     print("+", " ".join(args), flush=True)
     subprocess.run(args, check=True, cwd=ROOT)
@@ -183,7 +176,9 @@ def main() -> int:
         emit("false")
         return 0
 
-    rebuild, meta_only, withdrawn = [], [], []
+    work.mkdir(parents=True, exist_ok=True)
+    skipped_before = json.dumps(skipped, sort_keys=True)
+    rebuild, meta_only, withdrawn = [], [], {}
     for info, old in due:
         code = info["code"]
         try:
@@ -192,17 +187,14 @@ def main() -> int:
             # A refusal keeps what is mirrored; the activation is tried again
             # when its lastUpdate moves.
             print(f"{code}: detail answered HTTP {exc.code}; skipped", flush=True)
-            skipped[code] = {"reason": f"detail request answered HTTP {exc.code}",
-                             "lastUpdate": info["lastUpdate"]}
+            fetch.record_refusal(skipped, code, info, exc.code)
             continue
         rec = fetch.slim(detail, info)
         if rec["sensitive"]:
             print(f"{code}: marked sensitive; skipped", flush=True)
-            skipped[code] = {"reason": "the API marks the activation sensitive",
-                             "lastUpdate": info["lastUpdate"]}
+            fetch.record_sensitive(skipped, code, info)
             if old is not None:
-                withdraw(code)
-                withdrawn.append(code)
+                withdrawn[code] = fetch.withdraw(code)
             continue
         skipped.pop(code, None)
         (ems.MANIFEST / f"{code}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
@@ -215,9 +207,11 @@ def main() -> int:
     fetch.SKIPPED.write_text(json.dumps(dict(sorted(skipped.items())), indent=1) + "\n")
     print(f"rebuild: {rebuild}; metadata only: {meta_only}; withdrawn: {withdrawn}", flush=True)
     if not rebuild and not withdrawn:
-        if not meta_only:
+        if not meta_only and json.dumps(skipped, sort_keys=True) == skipped_before:
             emit("false")
             return 0
+        # metadata only, or only manifest/skipped.json changed: the commit
+        # job must keep the new skip records.
         run(PY, "-I", "tools/make_catalog.py")
         emit("metadata", meta_only)
         return 0
@@ -270,10 +264,11 @@ def main() -> int:
                     "--only", ",".join([*ids, *COMBINED])], cwd=ROOT)
     run(PY, "-I", "tools/make_catalog.py", "--data-dir", str(publish),
         "--archives", str(work / "archives.json"))
-    for code in withdrawn:
+    for code, prefixes in withdrawn.items():
         print(f"WITHDRAWN {code}: EMS now marks it sensitive. Its collections left the catalog "
-              f"and the combined files; delete its objects under {ems.PUBLIC_BASE}/ by hand "
-              f"(publishing never deletes).", flush=True)
+              f"and the combined files. Delete by hand (publishing never deletes):", flush=True)
+        for prefix in prefixes:
+            print(f"  {ems.PUBLIC_BASE}/{prefix}/", flush=True)
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print(f"synced {len(rebuild)} activations at {stamp}", flush=True)
     emit("true", [*rebuild, *meta_only])

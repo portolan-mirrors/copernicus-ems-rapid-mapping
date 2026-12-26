@@ -60,6 +60,10 @@ check(g["mixed"].tolist() == ["1", "2", "Not Applicable", "x"],
 check(g["code"].tolist()[:3] == ["5-Flood", "5-Flood", "8-Wildfire"], "text stays text")
 check(len(g) == 4 and g.crs.to_epsg() == 4326, "rows and CRS are kept")
 
+f1 = frame(area=[1.0, 2.0])
+f2 = frame(area=[3.0, 4.0])
+check(str(merge([f1, f2])["area"].dtype) == "float64", "two float frames of whole numbers stay float64")
+
 if failures:
     raise SystemExit(1)
 print("merge type tests passed")

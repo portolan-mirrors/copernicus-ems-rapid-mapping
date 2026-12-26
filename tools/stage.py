@@ -194,7 +194,8 @@ def merge(frames):
     """One GeoDataFrame from frames whose column types may differ.
 
     Numbers stay numbers: int and float merge to a nullable integer when every
-    value is integral, else to float64. Datetimes merge in UTC. Only a column
+    value is integral, else to float64; a column that is float in every frame
+    stays float64 (except the ids in INT_COLUMNS). Datetimes merge in UTC. Only a column
     that mixes text with another kind becomes text, with integral floats
     written without `.0`.
     """
@@ -214,6 +215,8 @@ def merge(frames):
         if not ks:
             continue
         if ks <= {"int", "float", "bool"} and ks != {"bool"}:
+            if ks == {"float"} and c not in INT_COLUMNS:
+                continue  # a float column stays float, even with whole values
             vals = pd.concat([f[c] for f in frames if c in f.columns])
             target[c] = "Int64" if _integral(pd.to_numeric(vals, errors="coerce")) else "float64"
         elif ks == {"datetime"}:
