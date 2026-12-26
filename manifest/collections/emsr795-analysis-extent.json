@@ -133,10 +133,10 @@
    "<null>": 3,
    "Sentinel-1": 2,
    "ESRI World Imagery": 2,
-   "Sentinel-2": 1,
-   "Pleiades-1A-1B": 1
+   "Pleiades-1A-1B": 1,
+   "Sentinel-2": 1
   }
  },
  "missing_packages": [],
- "built": "2026-12-26T01:04:51Z"
+ "built": "2026-12-26T05:04:05Z"
 }

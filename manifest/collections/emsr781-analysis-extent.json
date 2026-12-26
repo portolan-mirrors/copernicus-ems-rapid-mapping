@@ -146,10 +146,10 @@
    "GeoEye-1": 3,
    "WorldView-2": 2,
    "Sentinel-2": 1,
-   "RADARSAT-2": 1,
-   "Pleiades Neo": 1
+   "Pleiades Neo": 1,
+   "RADARSAT-2": 1
   }
  },
  "missing_packages": [],
- "built": "2026-12-26T01:04:49Z"
+ "built": "2026-12-26T05:04:05Z"
 }

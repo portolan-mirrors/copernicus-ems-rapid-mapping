@@ -158,14 +158,14 @@
    "ESRI World Imagery": 10,
    "COSMO-SkyMed Second Generation": 8,
    "Sentinel-1": 7,
-   "TerraSAR-X": 4,
    "RADARSAT-2": 4,
-   "ICEYE": 3,
+   "TerraSAR-X": 4,
    "Pleiades-1A-1B": 3,
-   "COSMO-SkyMed": 2,
-   "Not Applicable": 2
+   "ICEYE": 3,
+   "Not Applicable": 2,
+   "COSMO-SkyMed": 2
   }
  },
  "missing_packages": [],
- "built": "2026-12-26T01:04:53Z"
+ "built": "2026-12-26T05:04:08Z"
 }

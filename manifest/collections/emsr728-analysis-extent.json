@@ -161,12 +161,12 @@
    "PAZ-1": 11,
    "COSMO-SkyMed Second Generation": 11,
    "Sentinel-1": 10,
-   "TerraSAR-X": 6,
    "Not Applicable": 6,
+   "TerraSAR-X": 6,
    "RADARSAT-2": 5,
    "WorldView-2": 3
   }
  },
  "missing_packages": [],
- "built": "2026-12-26T01:04:45Z"
+ "built": "2026-12-26T05:04:03Z"
 }

@@ -145,8 +145,16 @@
   "dmg_src_name": {
    "Not Applicable": 457,
    "COSMO-SkyMed Second Generation": 227
+  },
+  "value": {
+   "<null>": 339,
+   "Below 0.50": 270,
+   "0.50 - 1.00": 54,
+   "1.00 - 2.00": 12,
+   "2.00 - 4.00": 7,
+   "4.00 - 6.00": 2
   }
  },
  "missing_packages": [],
- "built": "2026-12-26T01:04:47Z"
+ "built": "2026-12-26T05:04:03Z"
 }

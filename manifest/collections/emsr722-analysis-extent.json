@@ -137,12 +137,12 @@
   "or_src_name": {
    "Sentinel-2": 7,
    "<null>": 7,
-   "TerraSAR-X": 4,
    "COSMO-SkyMed Second Generation": 4,
+   "TerraSAR-X": 4,
    "RADARSAT-2": 3,
    "Sentinel-1": 2
   }
  },
  "missing_packages": [],
- "built": "2026-12-26T01:04:42Z"
+ "built": "2026-12-26T05:04:01Z"
 }

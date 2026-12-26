@@ -133,10 +133,10 @@
    "<null>": 3,
    "Sentinel-2": 2,
    "Sentinel-1": 1,
-   "PAZ-1": 1,
-   "COSMO-SkyMed Second Generation": 1
+   "COSMO-SkyMed Second Generation": 1,
+   "PAZ-1": 1
   }
  },
  "missing_packages": [],
- "built": "2026-12-26T01:04:45Z"
+ "built": "2026-12-26T05:04:01Z"
 }
