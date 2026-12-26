@@ -32,8 +32,6 @@ Files: `emsr734-facilities.parquet` (GeoParquet), `emsr734-facilities.pmtiles` (
 
 From the EMS Rapid Mapping API record of EMSR734 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR734_AOI04_GRA_PRODUCT_v3.zip`: AOI 04, Grading, first product, version 3
-- `EMSR734_AOI09_GRA_PRODUCT_v2.zip`: AOI 09, Grading, first product, version 2
-- `EMSR734_AOI12_GRA_PRODUCT_v2.zip`: AOI 12, Grading, first product, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/emsr734/emsr734-facilities/collection.json).

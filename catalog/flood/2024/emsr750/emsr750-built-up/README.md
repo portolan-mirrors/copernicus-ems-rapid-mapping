@@ -32,10 +32,6 @@ Files: `emsr750-built-up.parquet` (GeoParquet), `emsr750-built-up.pmtiles` (tile
 
 From the EMS Rapid Mapping API record of EMSR750 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR750_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
-- `EMSR750_AOI02_GRA_MONIT01_v1.zip`: AOI 02, Grading, monitoring 1, version 1
-- `EMSR750_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR750_AOI03_GRA_PRODUCT_v1.zip`: AOI 03, Grading, first product, version 1
-- `EMSR750_AOI05_GRA_PRODUCT_v2.zip`: AOI 05, Grading, first product, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr750/emsr750-built-up/collection.json).

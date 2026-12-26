@@ -30,16 +30,6 @@ Files: `emsr872-observed-event.parquet` (GeoParquet), `emsr872-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR872 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR872_AOI01_GRA_PRODUCT_v2.zip`: AOI 01, Grading, first product, version 2
-- `EMSR872_AOI02_GRA_MONIT01_v1.zip`: AOI 02, Grading, monitoring 1, version 1
-- `EMSR872_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR872_AOI03_GRA_PRODUCT_v2.zip`: AOI 03, Grading, first product, version 2
-- `EMSR872_AOI04_GRA_PRODUCT_v1.zip`: AOI 04, Grading, first product, version 1
-- `EMSR872_AOI05_GRA_PRODUCT_v1.zip`: AOI 05, Grading, first product, version 1
-- `EMSR872_AOI06_GRA_PRODUCT_v2.zip`: AOI 06, Grading, first product, version 2
-- `EMSR872_AOI07_GRA_PRODUCT_v2.zip`: AOI 07, Grading, first product, version 2
-- `EMSR872_AOI08_GRA_PRODUCT_v3.zip`: AOI 08, Grading, first product, version 3
-- `EMSR872_AOI09_GRA_PRODUCT_v3.zip`: AOI 09, Grading, first product, version 3
-- `EMSR872_AOI15_GRA_PRODUCT_v1.zip`: AOI 15, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2026/emsr872/emsr872-observed-event/collection.json).

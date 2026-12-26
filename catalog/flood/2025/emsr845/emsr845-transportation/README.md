@@ -32,8 +32,6 @@ Files: `emsr845-transportation.parquet` (GeoParquet), `emsr845-transportation.pm
 
 From the EMS Rapid Mapping API record of EMSR845 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR845_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR845_AOI03_GRA_PRODUCT_v1.zip`: AOI 03, Grading, first product, version 1
-- `EMSR845_AOI05_GRA_PRODUCT_v1.zip`: AOI 05, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr845/emsr845-transportation/collection.json).

@@ -30,33 +30,6 @@ Files: `emsr683-observed-event.parquet` (GeoParquet), `emsr683-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR683 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR683_AOI01_DEL_MONIT01_v2.zip`: AOI 01, Delineation, monitoring 1, version 2
-- `EMSR683_AOI01_DEL_PRODUCT_v2.zip`: AOI 01, Delineation, first product, version 2
-- `EMSR683_AOI02_DEL_MONIT01_v2.zip`: AOI 02, Delineation, monitoring 1, version 2
-- `EMSR683_AOI02_DEL_PRODUCT_v1.zip`: AOI 02, Delineation, first product, version 1
-- `EMSR683_AOI03_DEL_MONIT01_v1.zip`: AOI 03, Delineation, monitoring 1, version 1
-- `EMSR683_AOI03_DEL_PRODUCT_v2.zip`: AOI 03, Delineation, first product, version 2
-- `EMSR683_AOI04_DEL_PRODUCT_v1.zip`: AOI 04, Delineation, first product, version 1
-- `EMSR683_AOI05_DEL_PRODUCT_v2.zip`: AOI 05, Delineation, first product, version 2
-- `EMSR683_AOI06_DEL_MONIT01_v2.zip`: AOI 06, Delineation, monitoring 1, version 2
-- `EMSR683_AOI06_DEL_PRODUCT_v1.zip`: AOI 06, Delineation, first product, version 1
-- `EMSR683_AOI07_DEL_PRODUCT_v1.zip`: AOI 07, Delineation, first product, version 1
-- `EMSR683_AOI08_DEL_MONIT01_v3.zip`: AOI 08, Delineation, monitoring 1, version 3
-- `EMSR683_AOI08_DEL_PRODUCT_v2.zip`: AOI 08, Delineation, first product, version 2
-- `EMSR683_AOI09_DEL_PRODUCT_v2.zip`: AOI 09, Delineation, first product, version 2
-- `EMSR683_AOI11_DEL_PRODUCT_v2.zip`: AOI 11, Delineation, first product, version 2
-- `EMSR683_AOI12_DEL_PRODUCT_v1.zip`: AOI 12, Delineation, first product, version 1
-- `EMSR683_AOI13_DEL_PRODUCT_v1.zip`: AOI 13, Delineation, first product, version 1
-- `EMSR683_AOI14_DEL_PRODUCT_v1.zip`: AOI 14, Delineation, first product, version 1
-- `EMSR683_AOI15_DEL_PRODUCT_v1.zip`: AOI 15, Delineation, first product, version 1
-- `EMSR683_AOI16_DEL_PRODUCT_v1.zip`: AOI 16, Delineation, first product, version 1
-- `EMSR683_AOI17_DEL_PRODUCT_v1.zip`: AOI 17, Delineation, first product, version 1
-- `EMSR683_AOI18_DEL_PRODUCT_v1.zip`: AOI 18, Delineation, first product, version 1
-- `EMSR683_AOI20_DEL_PRODUCT_v2.zip`: AOI 20, Delineation, first product, version 2
-- `EMSR683_AOI21_DEL_PRODUCT_v2.zip`: AOI 21, Delineation, first product, version 2
-- `EMSR683_AOI22_DEL_PRODUCT_v1.zip`: AOI 22, Delineation, first product, version 1
-- `EMSR683_AOI23_DEL_PRODUCT_v1.zip`: AOI 23, Delineation, first product, version 1
-
-Not mirrored (the backend answered an error): `EMSR683_AOI09_DEL_MONIT01_v2.zip`.
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file). Not mirrored (the backend answered an error): `EMSR683_AOI09_DEL_MONIT01_v2.zip`.
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr683/emsr683-observed-event/collection.json).

@@ -32,6 +32,6 @@ Files: `emsr704-built-up.parquet` (GeoParquet), `emsr704-built-up.pmtiles` (tile
 
 From the EMS Rapid Mapping API record of EMSR704 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR704_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr704/emsr704-built-up/collection.json).

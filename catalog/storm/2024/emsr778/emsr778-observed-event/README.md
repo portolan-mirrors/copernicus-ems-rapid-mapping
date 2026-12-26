@@ -31,14 +31,6 @@ Files: `emsr778-observed-event.parquet` (GeoParquet), `emsr778-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR778 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR778_AOI01_FEP_PRODUCT_v1.zip`: AOI 01, First Estimate, first product, version 1
-- `EMSR778_AOI02_FEP_PRODUCT_v2.zip`: AOI 02, First Estimate, first product, version 2
-- `EMSR778_AOI03_FEP_PRODUCT_v1.zip`: AOI 03, First Estimate, first product, version 1
-- `EMSR778_AOI05_FEP_PRODUCT_v2.zip`: AOI 05, First Estimate, first product, version 2
-- `EMSR778_AOI06_FEP_PRODUCT_v1.zip`: AOI 06, First Estimate, first product, version 1
-- `EMSR778_AOI09_DEL_PRODUCT_v1.zip`: AOI 09, Delineation, first product, version 1
-- `EMSR778_AOI10_DEL_PRODUCT_v1.zip`: AOI 10, Delineation, first product, version 1
-- `EMSR778_AOI11_DEL_PRODUCT_v1.zip`: AOI 11, Delineation, first product, version 1
-- `EMSR778_AOI12_DEL_PRODUCT_v1.zip`: AOI 12, Delineation, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/emsr778/emsr778-observed-event/collection.json).

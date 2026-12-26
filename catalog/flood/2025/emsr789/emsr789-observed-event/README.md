@@ -31,21 +31,6 @@ Files: `emsr789-observed-event.parquet` (GeoParquet), `emsr789-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR789 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR789_AOI01_DEL_MONIT01_v1.zip`: AOI 01, Delineation, monitoring 1, version 1
-- `EMSR789_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
-- `EMSR789_AOI01_DEL_MONIT03_v1.zip`: AOI 01, Delineation, monitoring 3, version 1
-- `EMSR789_AOI01_DEL_MONIT04_v1.zip`: AOI 01, Delineation, monitoring 4, version 1
-- `EMSR789_AOI01_DEL_MONIT05_v1.zip`: AOI 01, Delineation, monitoring 5, version 1
-- `EMSR789_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR789_AOI02_DEL_MONIT01_v2.zip`: AOI 02, Delineation, monitoring 1, version 2
-- `EMSR789_AOI02_DEL_MONIT02_v1.zip`: AOI 02, Delineation, monitoring 2, version 1
-- `EMSR789_AOI02_DEL_MONIT03_v1.zip`: AOI 02, Delineation, monitoring 3, version 1
-- `EMSR789_AOI02_DEL_MONIT04_v1.zip`: AOI 02, Delineation, monitoring 4, version 1
-- `EMSR789_AOI02_DEL_MONIT05_v1.zip`: AOI 02, Delineation, monitoring 5, version 1
-- `EMSR789_AOI02_DEL_PRODUCT_v2.zip`: AOI 02, Delineation, first product, version 2
-- `EMSR789_AOI05_DEL_MONIT01_v1.zip`: AOI 05, Delineation, monitoring 1, version 1
-- `EMSR789_AOI05_DEL_PRODUCT_v1.zip`: AOI 05, Delineation, first product, version 1
-- `EMSR789_AOI06_GRA_PRODUCT_v2.zip`: AOI 06, Grading, first product, version 2
-- `EMSR789_AOI11_GRA_PRODUCT_v1.zip`: AOI 11, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr789/emsr789-observed-event/collection.json).

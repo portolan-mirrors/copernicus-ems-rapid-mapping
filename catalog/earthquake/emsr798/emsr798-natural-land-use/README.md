@@ -31,34 +31,6 @@ Files: `emsr798-natural-land-use.parquet` (GeoParquet), `emsr798-natural-land-us
 
 From the EMS Rapid Mapping API record of EMSR798 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR798_AOI29_REF_PRODUCT_v1.zip`: AOI 29, Reference, first product, version 1
-- `EMSR798_AOI30_REF_PRODUCT_v2.zip`: AOI 30, Reference, first product, version 2
-- `EMSR798_AOI31_REF_PRODUCT_v1.zip`: AOI 31, Reference, first product, version 1
-- `EMSR798_AOI32_REF_PRODUCT_v1.zip`: AOI 32, Reference, first product, version 1
-- `EMSR798_AOI33_REF_PRODUCT_v1.zip`: AOI 33, Reference, first product, version 1
-- `EMSR798_AOI34_REF_PRODUCT_v1.zip`: AOI 34, Reference, first product, version 1
-- `EMSR798_AOI35_REF_PRODUCT_v1.zip`: AOI 35, Reference, first product, version 1
-- `EMSR798_AOI36_REF_PRODUCT_v1.zip`: AOI 36, Reference, first product, version 1
-- `EMSR798_AOI37_REF_PRODUCT_v2.zip`: AOI 37, Reference, first product, version 2
-- `EMSR798_AOI38_REF_PRODUCT_v1.zip`: AOI 38, Reference, first product, version 1
-- `EMSR798_AOI39_REF_PRODUCT_v1.zip`: AOI 39, Reference, first product, version 1
-- `EMSR798_AOI40_REF_PRODUCT_v1.zip`: AOI 40, Reference, first product, version 1
-- `EMSR798_AOI41_REF_PRODUCT_v1.zip`: AOI 41, Reference, first product, version 1
-- `EMSR798_AOI42_REF_PRODUCT_v1.zip`: AOI 42, Reference, first product, version 1
-- `EMSR798_AOI43_REF_PRODUCT_v1.zip`: AOI 43, Reference, first product, version 1
-- `EMSR798_AOI44_REF_PRODUCT_v2.zip`: AOI 44, Reference, first product, version 2
-- `EMSR798_AOI45_REF_PRODUCT_v1.zip`: AOI 45, Reference, first product, version 1
-- `EMSR798_AOI46_REF_PRODUCT_v1.zip`: AOI 46, Reference, first product, version 1
-- `EMSR798_AOI47_REF_PRODUCT_v1.zip`: AOI 47, Reference, first product, version 1
-- `EMSR798_AOI48_REF_PRODUCT_v1.zip`: AOI 48, Reference, first product, version 1
-- `EMSR798_AOI49_REF_PRODUCT_v2.zip`: AOI 49, Reference, first product, version 2
-- `EMSR798_AOI50_REF_PRODUCT_v1.zip`: AOI 50, Reference, first product, version 1
-- `EMSR798_AOI51_REF_PRODUCT_v1.zip`: AOI 51, Reference, first product, version 1
-- `EMSR798_AOI52_REF_PRODUCT_v2.zip`: AOI 52, Reference, first product, version 2
-- `EMSR798_AOI53_REF_PRODUCT_v1.zip`: AOI 53, Reference, first product, version 1
-- `EMSR798_AOI54_REF_PRODUCT_v1.zip`: AOI 54, Reference, first product, version 1
-- `EMSR798_AOI55_REF_PRODUCT_v1.zip`: AOI 55, Reference, first product, version 1
-- `EMSR798_AOI56_REF_PRODUCT_v1.zip`: AOI 56, Reference, first product, version 1
-- `EMSR798_AOI57_REF_PRODUCT_v1.zip`: AOI 57, Reference, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr798/emsr798-natural-land-use/collection.json).

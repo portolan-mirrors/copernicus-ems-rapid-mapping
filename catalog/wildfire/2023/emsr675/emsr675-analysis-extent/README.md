@@ -27,16 +27,6 @@ Files: `emsr675-analysis-extent.parquet` (GeoParquet), `emsr675-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR675 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR675_AOI01_DEL_MONIT01_v2.zip`: AOI 01, Delineation, monitoring 1, version 2
-- `EMSR675_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
-- `EMSR675_AOI01_DEL_MONIT03_v1.zip`: AOI 01, Delineation, monitoring 3, version 1
-- `EMSR675_AOI01_DEL_MONIT04_v1.zip`: AOI 01, Delineation, monitoring 4, version 1
-- `EMSR675_AOI01_DEL_MONIT05_v1.zip`: AOI 01, Delineation, monitoring 5, version 1
-- `EMSR675_AOI01_DEL_MONIT06_v1.zip`: AOI 01, Delineation, monitoring 6, version 1
-- `EMSR675_AOI01_DEL_MONIT07_v1.zip`: AOI 01, Delineation, monitoring 7, version 1
-- `EMSR675_AOI01_DEL_MONIT08_v1.zip`: AOI 01, Delineation, monitoring 8, version 1
-- `EMSR675_AOI01_DEL_PRODUCT_v3.zip`: AOI 01, Delineation, first product, version 3
-- `EMSR675_AOI01_FEP_PRODUCT_v1.zip`: AOI 01, First Estimate, first product, version 1
-- `EMSR675_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr675/emsr675-analysis-extent/collection.json).

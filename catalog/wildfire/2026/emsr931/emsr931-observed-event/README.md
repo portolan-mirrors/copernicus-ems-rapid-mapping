@@ -30,8 +30,6 @@ Files: `emsr931-observed-event.parquet` (GeoParquet), `emsr931-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR931 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR931_AOI01_DEL_MONIT01_v1.zip`: AOI 01, Delineation, monitoring 1, version 1
-- `EMSR931_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR931_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr931/emsr931-observed-event/collection.json).

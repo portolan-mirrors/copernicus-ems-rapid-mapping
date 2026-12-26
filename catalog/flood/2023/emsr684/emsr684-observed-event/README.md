@@ -30,10 +30,6 @@ Files: `emsr684-observed-event.parquet` (GeoParquet), `emsr684-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR684 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR684_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR684_AOI05_DEL_PRODUCT_v1.zip`: AOI 05, Delineation, first product, version 1
-- `EMSR684_AOI06_DEL_PRODUCT_v1.zip`: AOI 06, Delineation, first product, version 1
-- `EMSR684_AOI07_DEL_PRODUCT_v1.zip`: AOI 07, Delineation, first product, version 1
-- `EMSR684_AOI08_DEL_PRODUCT_v1.zip`: AOI 08, Delineation, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr684/emsr684-observed-event/collection.json).

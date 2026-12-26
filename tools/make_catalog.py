@@ -713,9 +713,10 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
         f"the method (one request a second, values unchanged except text `area` and `elev` read "
         f"as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README]"
         f"({up(len(crec['path'].split('/')))}README.md#provenance) and in `processing_notes`."
-        + event_note(rec), "", products_md(crec)
+        + event_note(rec), "",
+        "The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file)."
         + ("" if not family_missing(crec["family"], crec.get("missing_packages", [])) else
-           "\n\nNot mirrored (the backend answered an error): "
+           " Not mirrored (the backend answered an error): "
            + ", ".join(f"`{f}`" for f in family_missing(crec["family"],
                                                        crec["missing_packages"])) + "."), "",
         f"Open it in the [data browser]({BROWSER}/{crec['path']}/collection.json).",

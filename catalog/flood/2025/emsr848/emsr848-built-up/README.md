@@ -32,17 +32,6 @@ Files: `emsr848-built-up.parquet` (GeoParquet), `emsr848-built-up.pmtiles` (tile
 
 From the EMS Rapid Mapping API record of EMSR848 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR848_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR848_AOI03_GRA_PRODUCT_v1.zip`: AOI 03, Grading, first product, version 1
-- `EMSR848_AOI05_REF_PRODUCT_v1.zip`: AOI 05, Reference, first product, version 1
-- `EMSR848_AOI06_REF_PRODUCT_v1.zip`: AOI 06, Reference, first product, version 1
-- `EMSR848_AOI08_GRA_PRODUCT_v1.zip`: AOI 08, Grading, first product, version 1
-- `EMSR848_AOI09_GRA_PRODUCT_v1.zip`: AOI 09, Grading, first product, version 1
-- `EMSR848_AOI10_GRA_PRODUCT_v1.zip`: AOI 10, Grading, first product, version 1
-- `EMSR848_AOI11_GRA_PRODUCT_v1.zip`: AOI 11, Grading, first product, version 1
-- `EMSR848_AOI12_GRA_PRODUCT_v1.zip`: AOI 12, Grading, first product, version 1
-- `EMSR848_AOI13_GRA_PRODUCT_v1.zip`: AOI 13, Grading, first product, version 1
-- `EMSR848_AOI14_GRA_PRODUCT_v1.zip`: AOI 14, Grading, first product, version 1
-- `EMSR848_AOI15_GRA_PRODUCT_v1.zip`: AOI 15, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr848/emsr848-built-up/collection.json).

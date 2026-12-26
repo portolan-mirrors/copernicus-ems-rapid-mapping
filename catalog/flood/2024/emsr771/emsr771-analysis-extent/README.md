@@ -27,20 +27,6 @@ Files: `emsr771-analysis-extent.parquet` (GeoParquet), `emsr771-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR771 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR771_AOI01_DEL_MONIT01_v1.zip`: AOI 01, Delineation, monitoring 1, version 1
-- `EMSR771_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
-- `EMSR771_AOI01_DEL_MONIT03_v2.zip`: AOI 01, Delineation, monitoring 3, version 2
-- `EMSR771_AOI01_DEL_PRODUCT_v2.zip`: AOI 01, Delineation, first product, version 2
-- `EMSR771_AOI04_DEL_PRODUCT_v1.zip`: AOI 04, Delineation, first product, version 1
-- `EMSR771_AOI05_DEL_PRODUCT_v2.zip`: AOI 05, Delineation, first product, version 2
-- `EMSR771_AOI06_DEL_MONIT01_v1.zip`: AOI 06, Delineation, monitoring 1, version 1
-- `EMSR771_AOI06_DEL_MONIT02_v1.zip`: AOI 06, Delineation, monitoring 2, version 1
-- `EMSR771_AOI06_DEL_MONIT03_v1.zip`: AOI 06, Delineation, monitoring 3, version 1
-- `EMSR771_AOI06_DEL_PRODUCT_v1.zip`: AOI 06, Delineation, first product, version 1
-- `EMSR771_AOI07_DEL_PRODUCT_v1.zip`: AOI 07, Delineation, first product, version 1
-- `EMSR771_AOI08_DEL_MONIT01_v1.zip`: AOI 08, Delineation, monitoring 1, version 1
-- `EMSR771_AOI08_DEL_MONIT02_v2.zip`: AOI 08, Delineation, monitoring 2, version 2
-- `EMSR771_AOI08_DEL_MONIT03_v1.zip`: AOI 08, Delineation, monitoring 3, version 1
-- `EMSR771_AOI08_DEL_PRODUCT_v1.zip`: AOI 08, Delineation, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr771/emsr771-analysis-extent/collection.json).

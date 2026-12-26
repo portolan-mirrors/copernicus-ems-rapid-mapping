@@ -32,9 +32,6 @@ Files: `emsr703-built-up.parquet` (GeoParquet), `emsr703-built-up.pmtiles` (tile
 
 From the EMS Rapid Mapping API record of EMSR703 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR703_AOI01_GRA_MONIT01_v2.zip`: AOI 01, Grading, monitoring 1, version 2
-- `EMSR703_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
-- `EMSR703_AOI02_GRA_MONIT01_v2.zip`: AOI 02, Grading, monitoring 1, version 2
-- `EMSR703_AOI02_GRA_PRODUCT_v2.zip`: AOI 02, Grading, first product, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2023/emsr703/emsr703-built-up/collection.json).

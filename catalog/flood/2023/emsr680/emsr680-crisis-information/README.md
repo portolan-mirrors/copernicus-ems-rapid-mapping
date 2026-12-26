@@ -31,11 +31,6 @@ Files: `emsr680-crisis-information.parquet` (GeoParquet), `emsr680-crisis-inform
 
 From the EMS Rapid Mapping API record of EMSR680 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR680_AOI07_GRA_PRODUCT_v1.zip`: AOI 07, Grading, first product, version 1
-- `EMSR680_AOI13_GRA_PRODUCT_v1.zip`: AOI 13, Grading, first product, version 1
-- `EMSR680_AOI14_GRA_PRODUCT_v2.zip`: AOI 14, Grading, first product, version 2
-- `EMSR680_AOI15_GRA_PRODUCT_v2.zip`: AOI 15, Grading, first product, version 2
-
-Not mirrored (the backend answered an error): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`.
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file). Not mirrored (the backend answered an error): `EMSR680_AOI08_DEL_PRODUCT_v1.zip`.
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr680/emsr680-crisis-information/collection.json).

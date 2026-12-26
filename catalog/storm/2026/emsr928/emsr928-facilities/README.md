@@ -32,7 +32,6 @@ Files: `emsr928-facilities.parquet` (GeoParquet), `emsr928-facilities.pmtiles` (
 
 From the EMS Rapid Mapping API record of EMSR928 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR928_AOI02_GRA_MONIT01_v1.zip`: AOI 02, Grading, monitoring 1, version 1
-- `EMSR928_AOI03_GRA_MONIT01_v2.zip`: AOI 03, Grading, monitoring 1, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2026/emsr928/emsr928-facilities/collection.json).

@@ -27,18 +27,6 @@ Files: `emsr661-analysis-extent.parquet` (GeoParquet), `emsr661-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR661 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`. The API gives the event time 2003-05-14 06:00 UTC, more than a year before the activation; the temporal extent starts at the activation time instead. The `event_time` column of the combined collections keeps the delivered value.
 
-- `EMSR661_AOI01_DEL_PRODUCT_v2.zip`: AOI 01, Delineation, first product, version 2
-- `EMSR661_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
-- `EMSR661_AOI02_DEL_PRODUCT_v1.zip`: AOI 02, Delineation, first product, version 1
-- `EMSR661_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR661_AOI03_DEL_PRODUCT_v2.zip`: AOI 03, Delineation, first product, version 2
-- `EMSR661_AOI03_GRA_PRODUCT_v1.zip`: AOI 03, Grading, first product, version 1
-- `EMSR661_AOI04_GRA_PRODUCT_v1.zip`: AOI 04, Grading, first product, version 1
-- `EMSR661_AOI05_DEL_PRODUCT_v1.zip`: AOI 05, Delineation, first product, version 1
-- `EMSR661_AOI05_GRA_PRODUCT_v1.zip`: AOI 05, Grading, first product, version 1
-- `EMSR661_AOI06_DEL_PRODUCT_v1.zip`: AOI 06, Delineation, first product, version 1
-- `EMSR661_AOI06_GRA_PRODUCT_v1.zip`: AOI 06, Grading, first product, version 1
-- `EMSR661_AOI07_DEL_PRODUCT_v2.zip`: AOI 07, Delineation, first product, version 2
-- `EMSR661_AOI07_GRA_PRODUCT_v1.zip`: AOI 07, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2023/emsr661/emsr661-analysis-extent/collection.json).

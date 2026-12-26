@@ -31,38 +31,6 @@ Files: `emsr847-observed-event.parquet` (GeoParquet), `emsr847-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR847 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR847_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
-- `EMSR847_AOI13_GRA_MONIT01_v1.zip`: AOI 13, Grading, monitoring 1, version 1
-- `EMSR847_AOI13_GRA_PRODUCT_v1.zip`: AOI 13, Grading, first product, version 1
-- `EMSR847_AOI14_DEL_PRODUCT_v1.zip`: AOI 14, Delineation, first product, version 1
-- `EMSR847_AOI15_DEL_PRODUCT_v2.zip`: AOI 15, Delineation, first product, version 2
-- `EMSR847_AOI16_GRA_MONIT01_v1.zip`: AOI 16, Grading, monitoring 1, version 1
-- `EMSR847_AOI16_GRA_MONIT02_v1.zip`: AOI 16, Grading, monitoring 2, version 1
-- `EMSR847_AOI16_GRA_PRODUCT_v1.zip`: AOI 16, Grading, first product, version 1
-- `EMSR847_AOI17_GRA_MONIT01_v2.zip`: AOI 17, Grading, monitoring 1, version 2
-- `EMSR847_AOI17_GRA_MONIT02_v1.zip`: AOI 17, Grading, monitoring 2, version 1
-- `EMSR847_AOI17_GRA_PRODUCT_v1.zip`: AOI 17, Grading, first product, version 1
-- `EMSR847_AOI18_GRA_MONIT01_v1.zip`: AOI 18, Grading, monitoring 1, version 1
-- `EMSR847_AOI18_GRA_PRODUCT_v1.zip`: AOI 18, Grading, first product, version 1
-- `EMSR847_AOI19_GRA_MONIT01_v1.zip`: AOI 19, Grading, monitoring 1, version 1
-- `EMSR847_AOI19_GRA_PRODUCT_v1.zip`: AOI 19, Grading, first product, version 1
-- `EMSR847_AOI20_GRA_MONIT01_v2.zip`: AOI 20, Grading, monitoring 1, version 2
-- `EMSR847_AOI20_GRA_MONIT02_v1.zip`: AOI 20, Grading, monitoring 2, version 1
-- `EMSR847_AOI20_GRA_PRODUCT_v1.zip`: AOI 20, Grading, first product, version 1
-- `EMSR847_AOI21_GRA_PRODUCT_v1.zip`: AOI 21, Grading, first product, version 1
-- `EMSR847_AOI23_GRA_PRODUCT_v1.zip`: AOI 23, Grading, first product, version 1
-- `EMSR847_AOI24_GRA_MONIT01_v1.zip`: AOI 24, Grading, monitoring 1, version 1
-- `EMSR847_AOI24_GRA_PRODUCT_v1.zip`: AOI 24, Grading, first product, version 1
-- `EMSR847_AOI25_GRA_PRODUCT_v1.zip`: AOI 25, Grading, first product, version 1
-- `EMSR847_AOI26_GRA_MONIT01_v1.zip`: AOI 26, Grading, monitoring 1, version 1
-- `EMSR847_AOI26_GRA_MONIT02_v1.zip`: AOI 26, Grading, monitoring 2, version 1
-- `EMSR847_AOI26_GRA_PRODUCT_v1.zip`: AOI 26, Grading, first product, version 1
-- `EMSR847_AOI27_GRA_MONIT01_v1.zip`: AOI 27, Grading, monitoring 1, version 1
-- `EMSR847_AOI27_GRA_PRODUCT_v2.zip`: AOI 27, Grading, first product, version 2
-- `EMSR847_AOI28_GRA_PRODUCT_v2.zip`: AOI 28, Grading, first product, version 2
-- `EMSR847_AOI29_GRA_MONIT01_v1.zip`: AOI 29, Grading, monitoring 1, version 1
-- `EMSR847_AOI29_GRA_PRODUCT_v1.zip`: AOI 29, Grading, first product, version 1
-- `EMSR847_AOI37_GRA_MONIT01_v1.zip`: AOI 37, Grading, monitoring 1, version 1
-- `EMSR847_AOI37_GRA_PRODUCT_v1.zip`: AOI 37, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2025/emsr847/emsr847-observed-event/collection.json).

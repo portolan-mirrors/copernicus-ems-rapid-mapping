@@ -30,7 +30,6 @@ Files: `emsr908-observed-event.parquet` (GeoParquet), `emsr908-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR908 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR908_AOI01_FEP_PRODUCT_v2.zip`: AOI 01, First Estimate, first product, version 2
-- `EMSR908_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr908/emsr908-observed-event/collection.json).

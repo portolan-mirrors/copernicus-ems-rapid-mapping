@@ -27,17 +27,6 @@ Files: `emsr702-analysis-extent.parquet` (GeoParquet), `emsr702-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR702 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR702_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR702_AOI03_GRA_MONIT01_v3.zip`: AOI 03, Grading, monitoring 1, version 3
-- `EMSR702_AOI04_GRA_PRODUCT_v1.zip`: AOI 04, Grading, first product, version 1
-- `EMSR702_AOI05_GRA_MONIT01_v2.zip`: AOI 05, Grading, monitoring 1, version 2
-- `EMSR702_AOI05_GRA_PRODUCT_v2.zip`: AOI 05, Grading, first product, version 2
-- `EMSR702_AOI08_GRA_PRODUCT_v1.zip`: AOI 08, Grading, first product, version 1
-- `EMSR702_AOI10_GRA_PRODUCT_v2.zip`: AOI 10, Grading, first product, version 2
-- `EMSR702_AOI12_GRA_PRODUCT_v1.zip`: AOI 12, Grading, first product, version 1
-- `EMSR702_AOI13_GRA_MONIT01_v1.zip`: AOI 13, Grading, monitoring 1, version 1
-- `EMSR702_AOI13_GRA_PRODUCT_v2.zip`: AOI 13, Grading, first product, version 2
-- `EMSR702_AOI14_GRA_MONIT01_v1.zip`: AOI 14, Grading, monitoring 1, version 1
-- `EMSR702_AOI14_GRA_PRODUCT_v2.zip`: AOI 14, Grading, first product, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2023/emsr702/emsr702-analysis-extent/collection.json).

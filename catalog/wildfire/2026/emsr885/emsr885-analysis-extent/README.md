@@ -27,6 +27,6 @@ Files: `emsr885-analysis-extent.parquet` (GeoParquet), `emsr885-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR885 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR885_AOI01_GRA_PRODUCT_v3.zip`: AOI 01, Grading, first product, version 3
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr885/emsr885-analysis-extent/collection.json).

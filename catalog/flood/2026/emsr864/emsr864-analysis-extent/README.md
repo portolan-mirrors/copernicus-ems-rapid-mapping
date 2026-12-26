@@ -27,48 +27,6 @@ Files: `emsr864-analysis-extent.parquet` (GeoParquet), `emsr864-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR864 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR864_AOI01_DEL_MONIT01_v2.zip`: AOI 01, Delineation, monitoring 1, version 2
-- `EMSR864_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
-- `EMSR864_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR864_AOI02_DEL_MONIT01_v1.zip`: AOI 02, Delineation, monitoring 1, version 1
-- `EMSR864_AOI02_DEL_MONIT02_v1.zip`: AOI 02, Delineation, monitoring 2, version 1
-- `EMSR864_AOI02_DEL_MONIT03_v1.zip`: AOI 02, Delineation, monitoring 3, version 1
-- `EMSR864_AOI02_DEL_PRODUCT_v1.zip`: AOI 02, Delineation, first product, version 1
-- `EMSR864_AOI03_DEL_MONIT01_v2.zip`: AOI 03, Delineation, monitoring 1, version 2
-- `EMSR864_AOI03_DEL_MONIT02_v1.zip`: AOI 03, Delineation, monitoring 2, version 1
-- `EMSR864_AOI03_DEL_PRODUCT_v1.zip`: AOI 03, Delineation, first product, version 1
-- `EMSR864_AOI04_DEL_MONIT01_v1.zip`: AOI 04, Delineation, monitoring 1, version 1
-- `EMSR864_AOI04_DEL_MONIT02_v1.zip`: AOI 04, Delineation, monitoring 2, version 1
-- `EMSR864_AOI04_DEL_PRODUCT_v1.zip`: AOI 04, Delineation, first product, version 1
-- `EMSR864_AOI05_DEL_MONIT01_v1.zip`: AOI 05, Delineation, monitoring 1, version 1
-- `EMSR864_AOI05_DEL_MONIT02_v1.zip`: AOI 05, Delineation, monitoring 2, version 1
-- `EMSR864_AOI05_DEL_MONIT03_v1.zip`: AOI 05, Delineation, monitoring 3, version 1
-- `EMSR864_AOI05_DEL_MONIT04_v1.zip`: AOI 05, Delineation, monitoring 4, version 1
-- `EMSR864_AOI05_DEL_PRODUCT_v2.zip`: AOI 05, Delineation, first product, version 2
-- `EMSR864_AOI06_DEL_MONIT01_v1.zip`: AOI 06, Delineation, monitoring 1, version 1
-- `EMSR864_AOI06_DEL_MONIT02_v1.zip`: AOI 06, Delineation, monitoring 2, version 1
-- `EMSR864_AOI06_DEL_PRODUCT_v2.zip`: AOI 06, Delineation, first product, version 2
-- `EMSR864_AOI11_DEL_MONIT01_v1.zip`: AOI 11, Delineation, monitoring 1, version 1
-- `EMSR864_AOI11_DEL_PRODUCT_v1.zip`: AOI 11, Delineation, first product, version 1
-- `EMSR864_AOI12_DEL_MONIT01_v1.zip`: AOI 12, Delineation, monitoring 1, version 1
-- `EMSR864_AOI12_DEL_MONIT02_v1.zip`: AOI 12, Delineation, monitoring 2, version 1
-- `EMSR864_AOI12_DEL_PRODUCT_v1.zip`: AOI 12, Delineation, first product, version 1
-- `EMSR864_AOI13_DEL_MONIT01_v1.zip`: AOI 13, Delineation, monitoring 1, version 1
-- `EMSR864_AOI13_DEL_MONIT02_v1.zip`: AOI 13, Delineation, monitoring 2, version 1
-- `EMSR864_AOI13_DEL_PRODUCT_v1.zip`: AOI 13, Delineation, first product, version 1
-- `EMSR864_AOI14_DEL_MONIT01_v1.zip`: AOI 14, Delineation, monitoring 1, version 1
-- `EMSR864_AOI15_DEL_MONIT01_v1.zip`: AOI 15, Delineation, monitoring 1, version 1
-- `EMSR864_AOI15_DEL_PRODUCT_v1.zip`: AOI 15, Delineation, first product, version 1
-- `EMSR864_AOI17_DEL_MONIT01_v2.zip`: AOI 17, Delineation, monitoring 1, version 2
-- `EMSR864_AOI17_DEL_MONIT02_v1.zip`: AOI 17, Delineation, monitoring 2, version 1
-- `EMSR864_AOI17_DEL_PRODUCT_v2.zip`: AOI 17, Delineation, first product, version 2
-- `EMSR864_AOI18_DEL_PRODUCT_v1.zip`: AOI 18, Delineation, first product, version 1
-- `EMSR864_AOI19_GRA_PRODUCT_v1.zip`: AOI 19, Grading, first product, version 1
-- `EMSR864_AOI20_GRA_PRODUCT_v1.zip`: AOI 20, Grading, first product, version 1
-- `EMSR864_AOI21_GRA_PRODUCT_v1.zip`: AOI 21, Grading, first product, version 1
-- `EMSR864_AOI22_GRA_PRODUCT_v1.zip`: AOI 22, Grading, first product, version 1
-- `EMSR864_AOI23_GRA_PRODUCT_v1.zip`: AOI 23, Grading, first product, version 1
-- `EMSR864_AOI24_GRA_PRODUCT_v1.zip`: AOI 24, Grading, first product, version 1
-- `EMSR864_AOI25_GRA_PRODUCT_v1.zip`: AOI 25, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2026/emsr864/emsr864-analysis-extent/collection.json).

@@ -32,11 +32,6 @@ Files: `emsr877-transportation.parquet` (GeoParquet), `emsr877-transportation.pm
 
 From the EMS Rapid Mapping API record of EMSR877 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR877_AOI01_GRA_MONIT01_v2.zip`: AOI 01, Grading, monitoring 1, version 2
-- `EMSR877_AOI01_GRA_MONIT02_v2.zip`: AOI 01, Grading, monitoring 2, version 2
-- `EMSR877_AOI01_GRA_MONIT03_v1.zip`: AOI 01, Grading, monitoring 3, version 1
-- `EMSR877_AOI01_GRA_MONIT04_v1.zip`: AOI 01, Grading, monitoring 4, version 1
-- `EMSR877_AOI01_GRA_MONIT05_v2.zip`: AOI 01, Grading, monitoring 5, version 2
-- `EMSR877_AOI01_GRA_PRODUCT_v2.zip`: AOI 01, Grading, first product, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/other/emsr877/emsr877-transportation/collection.json).

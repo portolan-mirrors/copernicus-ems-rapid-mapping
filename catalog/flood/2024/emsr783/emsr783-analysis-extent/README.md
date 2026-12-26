@@ -27,10 +27,6 @@ Files: `emsr783-analysis-extent.parquet` (GeoParquet), `emsr783-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR783 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR783_AOI01_DEL_MONIT01_v2.zip`: AOI 01, Delineation, monitoring 1, version 2
-- `EMSR783_AOI01_DEL_MONIT02_v2.zip`: AOI 01, Delineation, monitoring 2, version 2
-- `EMSR783_AOI01_DEL_PRODUCT_v3.zip`: AOI 01, Delineation, first product, version 3
-- `EMSR783_AOI03_DEL_PRODUCT_v1.zip`: AOI 03, Delineation, first product, version 1
-- `EMSR783_AOI04_DEL_PRODUCT_v1.zip`: AOI 04, Delineation, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr783/emsr783-analysis-extent/collection.json).

@@ -31,44 +31,6 @@ Files: `emsr848-observed-event.parquet` (GeoParquet), `emsr848-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR848 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR848_AOI01_DEL_MONIT01_v1.zip`: AOI 01, Delineation, monitoring 1, version 1
-- `EMSR848_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
-- `EMSR848_AOI01_DEL_MONIT03_v1.zip`: AOI 01, Delineation, monitoring 3, version 1
-- `EMSR848_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR848_AOI02_DEL_MONIT01_v1.zip`: AOI 02, Delineation, monitoring 1, version 1
-- `EMSR848_AOI02_DEL_MONIT02_v1.zip`: AOI 02, Delineation, monitoring 2, version 1
-- `EMSR848_AOI02_DEL_MONIT03_v1.zip`: AOI 02, Delineation, monitoring 3, version 1
-- `EMSR848_AOI02_DEL_PRODUCT_v1.zip`: AOI 02, Delineation, first product, version 1
-- `EMSR848_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR848_AOI03_DEL_MONIT01_v1.zip`: AOI 03, Delineation, monitoring 1, version 1
-- `EMSR848_AOI03_DEL_MONIT02_v1.zip`: AOI 03, Delineation, monitoring 2, version 1
-- `EMSR848_AOI03_DEL_MONIT03_v1.zip`: AOI 03, Delineation, monitoring 3, version 1
-- `EMSR848_AOI03_DEL_MONIT04_v1.zip`: AOI 03, Delineation, monitoring 4, version 1
-- `EMSR848_AOI03_DEL_PRODUCT_v1.zip`: AOI 03, Delineation, first product, version 1
-- `EMSR848_AOI03_GRA_PRODUCT_v1.zip`: AOI 03, Grading, first product, version 1
-- `EMSR848_AOI04_DEL_MONIT01_v1.zip`: AOI 04, Delineation, monitoring 1, version 1
-- `EMSR848_AOI04_DEL_MONIT02_v1.zip`: AOI 04, Delineation, monitoring 2, version 1
-- `EMSR848_AOI04_DEL_MONIT03_v1.zip`: AOI 04, Delineation, monitoring 3, version 1
-- `EMSR848_AOI04_DEL_PRODUCT_v1.zip`: AOI 04, Delineation, first product, version 1
-- `EMSR848_AOI05_DEL_PRODUCT_v1.zip`: AOI 05, Delineation, first product, version 1
-- `EMSR848_AOI06_DEL_PRODUCT_v1.zip`: AOI 06, Delineation, first product, version 1
-- `EMSR848_AOI07_DEL_PRODUCT_v1.zip`: AOI 07, Delineation, first product, version 1
-- `EMSR848_AOI08_GRA_PRODUCT_v1.zip`: AOI 08, Grading, first product, version 1
-- `EMSR848_AOI09_GRA_PRODUCT_v1.zip`: AOI 09, Grading, first product, version 1
-- `EMSR848_AOI10_GRA_PRODUCT_v1.zip`: AOI 10, Grading, first product, version 1
-- `EMSR848_AOI11_GRA_PRODUCT_v1.zip`: AOI 11, Grading, first product, version 1
-- `EMSR848_AOI12_GRA_PRODUCT_v1.zip`: AOI 12, Grading, first product, version 1
-- `EMSR848_AOI13_GRA_PRODUCT_v1.zip`: AOI 13, Grading, first product, version 1
-- `EMSR848_AOI14_GRA_PRODUCT_v1.zip`: AOI 14, Grading, first product, version 1
-- `EMSR848_AOI15_GRA_PRODUCT_v1.zip`: AOI 15, Grading, first product, version 1
-- `EMSR848_AOI16_DEL_MONIT01_v1.zip`: AOI 16, Delineation, monitoring 1, version 1
-- `EMSR848_AOI16_DEL_PRODUCT_v1.zip`: AOI 16, Delineation, first product, version 1
-- `EMSR848_AOI17_DEL_MONIT01_v1.zip`: AOI 17, Delineation, monitoring 1, version 1
-- `EMSR848_AOI17_DEL_MONIT02_v1.zip`: AOI 17, Delineation, monitoring 2, version 1
-- `EMSR848_AOI17_DEL_PRODUCT_v1.zip`: AOI 17, Delineation, first product, version 1
-- `EMSR848_AOI18_DEL_MONIT01_v1.zip`: AOI 18, Delineation, monitoring 1, version 1
-- `EMSR848_AOI18_DEL_PRODUCT_v1.zip`: AOI 18, Delineation, first product, version 1
-- `EMSR848_AOI19_DEL_MONIT01_v1.zip`: AOI 19, Delineation, monitoring 1, version 1
-- `EMSR848_AOI19_DEL_PRODUCT_v1.zip`: AOI 19, Delineation, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr848/emsr848-observed-event/collection.json).

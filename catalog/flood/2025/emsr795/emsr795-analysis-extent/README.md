@@ -27,8 +27,6 @@ Files: `emsr795-analysis-extent.parquet` (GeoParquet), `emsr795-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR795 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR795_AOI02_DEL_PRODUCT_v2.zip`: AOI 02, Delineation, first product, version 2
-- `EMSR795_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
-- `EMSR795_AOI06_DEL_PRODUCT_v2.zip`: AOI 06, Delineation, first product, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr795/emsr795-analysis-extent/collection.json).

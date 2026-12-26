@@ -31,61 +31,6 @@ Files: `emsr861-observed-event.parquet` (GeoParquet), `emsr861-observed-event.pm
 
 From the EMS Rapid Mapping API record of EMSR861 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR861_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
-- `EMSR861_AOI01_DEL_MONIT03_v1.zip`: AOI 01, Delineation, monitoring 3, version 1
-- `EMSR861_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR861_AOI02_DEL_MONIT02_v1.zip`: AOI 02, Delineation, monitoring 2, version 1
-- `EMSR861_AOI02_DEL_MONIT03_v1.zip`: AOI 02, Delineation, monitoring 3, version 1
-- `EMSR861_AOI02_DEL_MONIT04_v1.zip`: AOI 02, Delineation, monitoring 4, version 1
-- `EMSR861_AOI02_DEL_PRODUCT_v1.zip`: AOI 02, Delineation, first product, version 1
-- `EMSR861_AOI03_DEL_MONIT02_v1.zip`: AOI 03, Delineation, monitoring 2, version 1
-- `EMSR861_AOI03_DEL_PRODUCT_v1.zip`: AOI 03, Delineation, first product, version 1
-- `EMSR861_AOI04_DEL_MONIT02_v1.zip`: AOI 04, Delineation, monitoring 2, version 1
-- `EMSR861_AOI05_DEL_PRODUCT_v1.zip`: AOI 05, Delineation, first product, version 1
-- `EMSR861_AOI07_DEL_MONIT01_v1.zip`: AOI 07, Delineation, monitoring 1, version 1
-- `EMSR861_AOI07_DEL_MONIT02_v1.zip`: AOI 07, Delineation, monitoring 2, version 1
-- `EMSR861_AOI07_DEL_MONIT03_v1.zip`: AOI 07, Delineation, monitoring 3, version 1
-- `EMSR861_AOI07_DEL_PRODUCT_v2.zip`: AOI 07, Delineation, first product, version 2
-- `EMSR861_AOI12_DEL_MONIT02_v2.zip`: AOI 12, Delineation, monitoring 2, version 2
-- `EMSR861_AOI12_DEL_MONIT03_v2.zip`: AOI 12, Delineation, monitoring 3, version 2
-- `EMSR861_AOI12_DEL_MONIT04_v2.zip`: AOI 12, Delineation, monitoring 4, version 2
-- `EMSR861_AOI12_DEL_MONIT05_v2.zip`: AOI 12, Delineation, monitoring 5, version 2
-- `EMSR861_AOI12_DEL_PRODUCT_v1.zip`: AOI 12, Delineation, first product, version 1
-- `EMSR861_AOI12_FEP_PRODUCT_v2.zip`: AOI 12, First Estimate, first product, version 2
-- `EMSR861_AOI13_DEL_MONIT01_v1.zip`: AOI 13, Delineation, monitoring 1, version 1
-- `EMSR861_AOI13_DEL_MONIT02_v2.zip`: AOI 13, Delineation, monitoring 2, version 2
-- `EMSR861_AOI13_DEL_MONIT03_v1.zip`: AOI 13, Delineation, monitoring 3, version 1
-- `EMSR861_AOI13_DEL_MONIT04_v2.zip`: AOI 13, Delineation, monitoring 4, version 2
-- `EMSR861_AOI13_DEL_PRODUCT_v1.zip`: AOI 13, Delineation, first product, version 1
-- `EMSR861_AOI13_FEP_PRODUCT_v1.zip`: AOI 13, First Estimate, first product, version 1
-- `EMSR861_AOI14_DEL_MONIT01_v1.zip`: AOI 14, Delineation, monitoring 1, version 1
-- `EMSR861_AOI14_DEL_MONIT02_v1.zip`: AOI 14, Delineation, monitoring 2, version 1
-- `EMSR861_AOI14_DEL_PRODUCT_v1.zip`: AOI 14, Delineation, first product, version 1
-- `EMSR861_AOI15_DEL_MONIT01_v1.zip`: AOI 15, Delineation, monitoring 1, version 1
-- `EMSR861_AOI15_DEL_MONIT02_v1.zip`: AOI 15, Delineation, monitoring 2, version 1
-- `EMSR861_AOI15_DEL_PRODUCT_v1.zip`: AOI 15, Delineation, first product, version 1
-- `EMSR861_AOI17_DEL_MONIT01_v1.zip`: AOI 17, Delineation, monitoring 1, version 1
-- `EMSR861_AOI17_DEL_PRODUCT_v1.zip`: AOI 17, Delineation, first product, version 1
-- `EMSR861_AOI18_DEL_MONIT01_v2.zip`: AOI 18, Delineation, monitoring 1, version 2
-- `EMSR861_AOI18_DEL_PRODUCT_v1.zip`: AOI 18, Delineation, first product, version 1
-- `EMSR861_AOI19_DEL_PRODUCT_v1.zip`: AOI 19, Delineation, first product, version 1
-- `EMSR861_AOI20_DEL_MONIT01_v1.zip`: AOI 20, Delineation, monitoring 1, version 1
-- `EMSR861_AOI20_DEL_PRODUCT_v1.zip`: AOI 20, Delineation, first product, version 1
-- `EMSR861_AOI22_GRA_PRODUCT_v1.zip`: AOI 22, Grading, first product, version 1
-- `EMSR861_AOI23_GRA_PRODUCT_v1.zip`: AOI 23, Grading, first product, version 1
-- `EMSR861_AOI24_GRA_PRODUCT_v1.zip`: AOI 24, Grading, first product, version 1
-- `EMSR861_AOI25_GRA_PRODUCT_v1.zip`: AOI 25, Grading, first product, version 1
-- `EMSR861_AOI26_DEL_MONIT01_v1.zip`: AOI 26, Delineation, monitoring 1, version 1
-- `EMSR861_AOI26_DEL_MONIT02_v1.zip`: AOI 26, Delineation, monitoring 2, version 1
-- `EMSR861_AOI26_DEL_MONIT03_v1.zip`: AOI 26, Delineation, monitoring 3, version 1
-- `EMSR861_AOI26_DEL_PRODUCT_v2.zip`: AOI 26, Delineation, first product, version 2
-- `EMSR861_AOI27_DEL_MONIT01_v1.zip`: AOI 27, Delineation, monitoring 1, version 1
-- `EMSR861_AOI27_DEL_PRODUCT_v1.zip`: AOI 27, Delineation, first product, version 1
-- `EMSR861_AOI28_DEL_PRODUCT_v1.zip`: AOI 28, Delineation, first product, version 1
-- `EMSR861_AOI29_DEL_PRODUCT_v1.zip`: AOI 29, Delineation, first product, version 1
-- `EMSR861_AOI30_DEL_PRODUCT_v1.zip`: AOI 30, Delineation, first product, version 1
-- `EMSR861_AOI31_DEL_PRODUCT_v3.zip`: AOI 31, Delineation, first product, version 3
-- `EMSR861_AOI32_DEL_PRODUCT_v3.zip`: AOI 32, Delineation, first product, version 3
-- `EMSR861_AOI33_DEL_PRODUCT_v1.zip`: AOI 33, Delineation, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2026/emsr861/emsr861-observed-event/collection.json).

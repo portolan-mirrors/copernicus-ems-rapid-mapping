@@ -27,39 +27,6 @@ Files: `emsr756-analysis-extent.parquet` (GeoParquet), `emsr756-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR756 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR756_AOI01_DEL_MONIT01_v1.zip`: AOI 01, Delineation, monitoring 1, version 1
-- `EMSR756_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
-- `EMSR756_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR756_AOI02_DEL_MONIT01_v1.zip`: AOI 02, Delineation, monitoring 1, version 1
-- `EMSR756_AOI02_DEL_MONIT02_v1.zip`: AOI 02, Delineation, monitoring 2, version 1
-- `EMSR756_AOI02_DEL_PRODUCT_v2.zip`: AOI 02, Delineation, first product, version 2
-- `EMSR756_AOI03_DEL_MONIT01_v1.zip`: AOI 03, Delineation, monitoring 1, version 1
-- `EMSR756_AOI03_DEL_MONIT02_v1.zip`: AOI 03, Delineation, monitoring 2, version 1
-- `EMSR756_AOI03_DEL_PRODUCT_v1.zip`: AOI 03, Delineation, first product, version 1
-- `EMSR756_AOI04_DEL_MONIT01_v1.zip`: AOI 04, Delineation, monitoring 1, version 1
-- `EMSR756_AOI04_DEL_MONIT02_v1.zip`: AOI 04, Delineation, monitoring 2, version 1
-- `EMSR756_AOI04_DEL_PRODUCT_v1.zip`: AOI 04, Delineation, first product, version 1
-- `EMSR756_AOI05_DEL_MONIT01_v1.zip`: AOI 05, Delineation, monitoring 1, version 1
-- `EMSR756_AOI05_DEL_MONIT02_v1.zip`: AOI 05, Delineation, monitoring 2, version 1
-- `EMSR756_AOI05_DEL_PRODUCT_v1.zip`: AOI 05, Delineation, first product, version 1
-- `EMSR756_AOI06_DEL_MONIT01_v1.zip`: AOI 06, Delineation, monitoring 1, version 1
-- `EMSR756_AOI06_DEL_PRODUCT_v1.zip`: AOI 06, Delineation, first product, version 1
-- `EMSR756_AOI07_DEL_MONIT01_v1.zip`: AOI 07, Delineation, monitoring 1, version 1
-- `EMSR756_AOI07_DEL_PRODUCT_v1.zip`: AOI 07, Delineation, first product, version 1
-- `EMSR756_AOI08_DEL_MONIT01_v1.zip`: AOI 08, Delineation, monitoring 1, version 1
-- `EMSR756_AOI08_DEL_PRODUCT_v3.zip`: AOI 08, Delineation, first product, version 3
-- `EMSR756_AOI09_DEL_PRODUCT_v1.zip`: AOI 09, Delineation, first product, version 1
-- `EMSR756_AOI10_DEL_PRODUCT_v1.zip`: AOI 10, Delineation, first product, version 1
-- `EMSR756_AOI11_DEL_PRODUCT_v1.zip`: AOI 11, Delineation, first product, version 1
-- `EMSR756_AOI13_GRA_PRODUCT_v1.zip`: AOI 13, Grading, first product, version 1
-- `EMSR756_AOI14_GRA_PRODUCT_v1.zip`: AOI 14, Grading, first product, version 1
-- `EMSR756_AOI15_GRA_MONIT01_v1.zip`: AOI 15, Grading, monitoring 1, version 1
-- `EMSR756_AOI15_GRA_PRODUCT_v1.zip`: AOI 15, Grading, first product, version 1
-- `EMSR756_AOI16_GRA_PRODUCT_v1.zip`: AOI 16, Grading, first product, version 1
-- `EMSR756_AOI17_GRA_PRODUCT_v1.zip`: AOI 17, Grading, first product, version 1
-- `EMSR756_AOI18_GRA_PRODUCT_v1.zip`: AOI 18, Grading, first product, version 1
-- `EMSR756_AOI19_GRA_MONIT01_v1.zip`: AOI 19, Grading, monitoring 1, version 1
-- `EMSR756_AOI19_GRA_PRODUCT_v1.zip`: AOI 19, Grading, first product, version 1
-- `EMSR756_AOI20_GRA_PRODUCT_v1.zip`: AOI 20, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr756/emsr756-analysis-extent/collection.json).

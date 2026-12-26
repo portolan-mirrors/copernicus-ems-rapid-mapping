@@ -27,42 +27,6 @@ Files: `emsr857-analysis-extent.parquet` (GeoParquet), `emsr857-analysis-extent.
 
 From the EMS Rapid Mapping API record of EMSR857 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR857_AOI01_DEL_MONIT01_v1.zip`: AOI 01, Delineation, monitoring 1, version 1
-- `EMSR857_AOI01_DEL_MONIT02_v2.zip`: AOI 01, Delineation, monitoring 2, version 2
-- `EMSR857_AOI01_DEL_MONIT03_v1.zip`: AOI 01, Delineation, monitoring 3, version 1
-- `EMSR857_AOI01_DEL_MONIT04_v1.zip`: AOI 01, Delineation, monitoring 4, version 1
-- `EMSR857_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
-- `EMSR857_AOI01_FEP_PRODUCT_v1.zip`: AOI 01, First Estimate, first product, version 1
-- `EMSR857_AOI02_DEL_PRODUCT_v1.zip`: AOI 02, Delineation, first product, version 1
-- `EMSR857_AOI02_FEP_PRODUCT_v1.zip`: AOI 02, First Estimate, first product, version 1
-- `EMSR857_AOI03_DEL_PRODUCT_v1.zip`: AOI 03, Delineation, first product, version 1
-- `EMSR857_AOI03_FEP_PRODUCT_v1.zip`: AOI 03, First Estimate, first product, version 1
-- `EMSR857_AOI04_DEL_MONIT01_v1.zip`: AOI 04, Delineation, monitoring 1, version 1
-- `EMSR857_AOI04_DEL_MONIT02_v1.zip`: AOI 04, Delineation, monitoring 2, version 1
-- `EMSR857_AOI04_DEL_PRODUCT_v2.zip`: AOI 04, Delineation, first product, version 2
-- `EMSR857_AOI04_FEP_PRODUCT_v1.zip`: AOI 04, First Estimate, first product, version 1
-- `EMSR857_AOI05_DEL_MONIT01_v1.zip`: AOI 05, Delineation, monitoring 1, version 1
-- `EMSR857_AOI05_DEL_PRODUCT_v1.zip`: AOI 05, Delineation, first product, version 1
-- `EMSR857_AOI05_FEP_PRODUCT_v2.zip`: AOI 05, First Estimate, first product, version 2
-- `EMSR857_AOI06_DEL_MONIT01_v1.zip`: AOI 06, Delineation, monitoring 1, version 1
-- `EMSR857_AOI06_DEL_MONIT03_v2.zip`: AOI 06, Delineation, monitoring 3, version 2
-- `EMSR857_AOI06_DEL_MONIT04_v1.zip`: AOI 06, Delineation, monitoring 4, version 1
-- `EMSR857_AOI06_DEL_PRODUCT_v1.zip`: AOI 06, Delineation, first product, version 1
-- `EMSR857_AOI06_FEP_PRODUCT_v1.zip`: AOI 06, First Estimate, first product, version 1
-- `EMSR857_AOI07_DEL_MONIT01_v2.zip`: AOI 07, Delineation, monitoring 1, version 2
-- `EMSR857_AOI07_DEL_PRODUCT_v2.zip`: AOI 07, Delineation, first product, version 2
-- `EMSR857_AOI07_FEP_PRODUCT_v1.zip`: AOI 07, First Estimate, first product, version 1
-- `EMSR857_AOI08_DEL_PRODUCT_v2.zip`: AOI 08, Delineation, first product, version 2
-- `EMSR857_AOI08_FEP_PRODUCT_v1.zip`: AOI 08, First Estimate, first product, version 1
-- `EMSR857_AOI09_DEL_MONIT01_v1.zip`: AOI 09, Delineation, monitoring 1, version 1
-- `EMSR857_AOI09_DEL_PRODUCT_v1.zip`: AOI 09, Delineation, first product, version 1
-- `EMSR857_AOI09_FEP_PRODUCT_v1.zip`: AOI 09, First Estimate, first product, version 1
-- `EMSR857_AOI10_FEP_PRODUCT_v1.zip`: AOI 10, First Estimate, first product, version 1
-- `EMSR857_AOI11_GRA_MONIT01_v1.zip`: AOI 11, Grading, monitoring 1, version 1
-- `EMSR857_AOI11_GRA_PRODUCT_v1.zip`: AOI 11, Grading, first product, version 1
-- `EMSR857_AOI12_GRA_PRODUCT_v1.zip`: AOI 12, Grading, first product, version 1
-- `EMSR857_AOI13_GRA_MONIT01_v1.zip`: AOI 13, Grading, monitoring 1, version 1
-- `EMSR857_AOI14_GRA_PRODUCT_v1.zip`: AOI 14, Grading, first product, version 1
-- `EMSR857_AOI17_GRA_PRODUCT_v1.zip`: AOI 17, Grading, first product, version 1
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2026/emsr857/emsr857-analysis-extent/collection.json).

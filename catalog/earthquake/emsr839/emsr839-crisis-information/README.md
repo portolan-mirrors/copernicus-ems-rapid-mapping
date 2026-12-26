@@ -31,11 +31,6 @@ Files: `emsr839-crisis-information.parquet` (GeoParquet), `emsr839-crisis-inform
 
 From the EMS Rapid Mapping API record of EMSR839 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../README.md#provenance) and in `processing_notes`.
 
-- `EMSR839_AOI07_GRA_MONIT01_v2.zip`: AOI 07, Grading, monitoring 1, version 2
-- `EMSR839_AOI09_GRA_PRODUCT_v1.zip`: AOI 09, Grading, first product, version 1
-- `EMSR839_AOI10_GRA_MONIT01_v1.zip`: AOI 10, Grading, monitoring 1, version 1
-- `EMSR839_AOI10_GRA_PRODUCT_v1.zip`: AOI 10, Grading, first product, version 1
-- `EMSR839_AOI11_GRA_PRODUCT_v1.zip`: AOI 11, Grading, first product, version 1
-- `EMSR839_AOI12_GRA_PRODUCT_v2.zip`: AOI 12, Grading, first product, version 2
+The product packages of this file are listed in [AGENTS.md](AGENTS.md#products-in-this-file).
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr839/emsr839-crisis-information/collection.json).
