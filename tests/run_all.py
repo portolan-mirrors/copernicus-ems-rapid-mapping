@@ -17,6 +17,7 @@ TESTS = [
     "test_layout.py",
     "test_stage.py",
     "test_combine.py",
+    "test_tile.py",
     "test_publish.py",
     "test_upload_data.py",
     "test_stac_valid.py",
