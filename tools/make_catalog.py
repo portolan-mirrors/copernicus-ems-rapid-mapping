@@ -407,7 +407,9 @@ def collection_description(rec: dict, crec: dict) -> str:
     return (
         f"The {layout.FAMILY_TITLES[fam]} layers ({layers}) of the Copernicus EMS Rapid Mapping "
         f"activation [{rec['code']}]({ems.ACTIVATION_PAGE.format(code=rec['code'])}), "
-        f"{rec['name']} ({rec['category']}, {countries_text(rec)}): {crec['rows']:,} features "
+        f"{rec['name']} ({rec['category']}, {countries_text(rec)}; "
+        + (f"event {event_time(rec)[:10]}, " if event_time(rec) else "")
+        + f"activated {rec['activationTime'][:10]}): {crec['rows']:,} features "
         f"from {len(crec['source_files'])} product package(s), AOI {aois}.{most} Read "
         f"[AGENTS.md](AGENTS.md) for the values and a query.")
 
@@ -746,7 +748,27 @@ def collection_agents(rec: dict, crec: dict) -> str:
         "below with its name.", "",
         values_md(crec), "",
         "## Query", "", *collection_query(crec, url), "",
+        "## Related", "", related_md(rec, crec), "",
         f"Credit: {credit_activation(rec)}.", ""])
+
+
+def related_md(rec: dict, crec: dict) -> str:
+    """Sibling families, the areas of interest to join on, the combined collection."""
+    code = rec["code"].lower()
+    depth = len(crec["path"].split("/"))
+    out = [f"- The other layer families of {rec['code']}: the [activation README](../README.md)."]
+    aoi = f"{code}-analysis-extent"
+    if crec["family"] != "analysis-extent" and (layout.COLLECTIONS / f"{aoi}.json").exists():
+        out.append(f"- `aoi_number` joins this file to the area of interest outlines in "
+                   f"[{aoi}](../{aoi}/README.md) (`source_layer` = 'areaOfInterestA'). Each "
+                   f"product package delivers its own outline, so keep one row per "
+                   f"`aoi_number` there before you join.")
+    for cid, (fam, _keep, _title) in COMBINED.items():
+        if fam == crec["family"]:
+            out.append(f"- Every activation's rows of this family: "
+                       f"[combined/{cid}]({up(depth)}combined/{cid}/README.md), where "
+                       f"`activation` = '{rec['code']}' selects these rows.")
+    return "\n".join(out)
 
 
 def collection_query(crec: dict, url: str) -> list[str]:
