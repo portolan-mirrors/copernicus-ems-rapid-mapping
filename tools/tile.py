@@ -35,7 +35,7 @@ DROP = ["source_file", "product_version"]
 
 # Columns of the `<id>-points` layer of a combined collection: one point per
 # feature, for the world-scale zooms of its styles.
-POINT_COLUMNS = ["activation", "category", "source_layer", "notation", "damage_gra"]
+POINT_COLUMNS = ["activation", "category", "source_layer", "notation", "damage_gra", "value"]
 
 
 def targets(out: Path, only: set[str]) -> list[tuple[str, Path]]:

@@ -419,6 +419,16 @@ def version_assets(old: dict | None, cid: str) -> dict:
 SECOND_COLUMN = {"observed-event": ("value", "depth or displacement class (`value`)")}
 
 
+def style_description(col: str, classes, second=None, what: str = "Polygons, lines and points coloured") -> str:
+    def listing(cl):
+        return "; ".join(f"{v} ({c})" for v, c, _n in cl) or "none"
+    if second:
+        return (f"{what} by `{col}`, or by `{second[0]}` where `{col}` has no class; grey: "
+                f"neither. `{col}` classes: {listing(classes)}. `{second[0]}` classes: "
+                f"{listing(second[1])}.")
+    return f"{what} by `{col}`; grey: no value. Classes: {listing(classes)}."
+
+
 def style_plan(fam: str, profiles: dict, source_layers: dict):
     """(column, title, classes, second) of a collection's default style."""
     col, reading = STYLE_COLUMN[fam]
@@ -451,7 +461,6 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
     spath = cdir / "styles" / "default.json"
     dump(spath, sj)
     sdata = spath.read_bytes()
-    legend = "; ".join(f"{v} ({c})" for v, c, _n in [*classes, *(second[1] if second else [])])
     pm = ddir / f"{cid}.pmtiles" if ddir else None
     header = pmtiles_header(pm) if pm and pm.exists() else {
         k: v for k, v in (old or {}).items() if k.startswith("pmtiles:") and k != "pmtiles:layers"}
@@ -480,8 +489,7 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
         "style-default": {
             "href": "./styles/default.json", "type": "application/vnd.mapbox.style+json",
             "title": reading,
-            "description": f"Polygons, lines and points coloured by `{col}`; grey: no value. "
-                           f"Classes: {legend or 'none'}.",
+            "description": style_description(col, classes, second),
             "roles": ["style", "default"],
             "file:size": len(sdata), "file:checksum": multihash(sdata),
         },
@@ -833,15 +841,20 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None) -> tuple[dict
     for i, (sid, (col, reading)) in enumerate(styles.items()):
         prof = crec["profiles"].get(col, {})
         classes = style_classes(fam, col, prof)
-        sj = style_json(cid, fam, col, reading, classes)
+        second = None
+        if fam in SECOND_COLUMN and col == STYLE_COLUMN[fam][0]:
+            col2, reading2 = SECOND_COLUMN[fam]
+            if any(k != "<null>" for k in crec["profiles"].get(col2, {})):
+                second = (col2, style_classes(fam, col2, crec["profiles"][col2]))
+                reading = f"{reading}, or its {reading2}"
+        sj = style_json(cid, fam, col, reading, classes, second=second)
         spath = cdir / "styles" / f"{sid}.json"
         dump(spath, sj)
         sdata = spath.read_bytes()
         assets[f"style-{sid}"] = {
             "href": f"./styles/{sid}.json", "type": "application/vnd.mapbox.style+json",
             "title": reading,
-            "description": f"Coloured by `{col}`; grey: no value. Classes: "
-                           + "; ".join(f"{v} ({c})" for v, c, _n in classes) + ".",
+            "description": style_description(col, classes, second, what="Coloured"),
             "roles": ["style", "default"] if i == 0 else ["style"],
             "file:size": len(sdata), "file:checksum": multihash(sdata)}
     th = ddir / "thumbnail.png" if ddir else None
