@@ -92,8 +92,9 @@ Report a problem in its [issue tracker](https://github.com/portolan-mirrors/cope
 
 ## Access
 
-The observed flooded areas of the activations that involve one country, in
-one year, one row per AOI and observation (monitoring products map the same
+The observed flooded areas in the delineation (`DEL`) products of the
+activations that involve one country, in one year (AOIs with only a grading
+product are not in the result), one row per AOI and observation (monitoring products map the same
 place again, so do not add them up), without a download (DuckDB).
 `countries` belongs to the activation, so an activation over two countries
 also gives the AOIs in the other one:

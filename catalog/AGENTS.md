@@ -57,12 +57,42 @@ can run. Counts are given as queries, because the daily sync changes them.
   EMSR680) and a Storm activation floods (`5-Flood` rows in EMSR849). Select
   a hazard on `event_type`, with its spellings (`5-Flood`, `5`), in the
   layers that fill it. `event_type` is null in `floodDepthA`, `waterDepthA`,
-  `waterExtentA` and `maximumWaterExtentA`: there `source_layer` says what
-  the row is.
-- **Observed and modelled extents.** Since 2025 some flood delineations also
-  have `modelledEventA` rows with the notation `Flooded area`, beside the
-  observed `observedEventA` rows. Filter or group on `source_layer` so that
-  a total does not add the two.
+  `waterExtentA`, `maximumWaterExtentA` and `groundMovementA`: there
+  `source_layer` says what the row is.
+- **Observed, modelled and maximum extents.** Flood delineations from EMSR720
+  on can have `maximumFloodExtentA` rows (notation `Maximum flood extent`, in
+  some packages the bare code `507`), and from EMSR843 on `modelledEventA`
+  rows with the notation `Flooded area`. Both carry the flood `event_type`
+  beside the observed `observedEventA` rows, and are derived, not observed.
+  A total of observed area must use `source_layer = 'observedEventA'`.
+
+<!-- claim: the hazard of a row can differ from the category of its activation.
+SELECT 'EMSR680 lost its mass movement rows' AS broken
+WHERE NOT EXISTS (SELECT 1 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+                  WHERE activation = 'EMSR680' AND category = 'Flood' AND event_type = '6-Mass Movement')
+UNION ALL
+SELECT 'EMSR849 lost its flood rows'
+WHERE NOT EXISTS (SELECT 1 FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+                  WHERE activation = 'EMSR849' AND category = 'Storm' AND event_type = '5-Flood');
+-->
+
+<!-- claim: event_type is null in the depth, water extent and ground movement layers.
+SELECT source_layer, count(*) AS rows_with_event_type
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+WHERE source_layer IN ('floodDepthA', 'waterDepthA', 'waterExtentA', 'maximumWaterExtentA', 'groundMovementA')
+  AND event_type IS NOT NULL
+GROUP BY ALL;
+-->
+
+<!-- claim: modelled and maximum extents carry the flood event_type and start at EMSR843 and EMSR720.
+SELECT source_layer, min(activation) AS first
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+WHERE source_layer IN ('modelledEventA', 'maximumFloodExtentA')
+GROUP BY ALL
+HAVING (source_layer = 'modelledEventA' AND min(activation) <> 'EMSR843')
+    OR (source_layer = 'maximumFloodExtentA' AND min(activation) <> 'EMSR720')
+    OR count(*) FILTER (WHERE event_type IN ('5-Flood', '5')) = 0;
+-->
 - **Damage is an estimate.** The manual: "damage information provided by the
   Copernicus EMS service should be intended as a proxy and near-real time
   estimation for damage, and not as ground truth data".
@@ -100,8 +130,10 @@ INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
 SELECT 1;
 ```
 
-Observed flooded areas of the activations that involve one country, in
-one year, one row per AOI and observation (a first product,
+Observed flooded areas in the delineation (`DEL`) products of the
+activations that involve one country, in one year (AOIs with only a grading
+or first estimate product are not in the result; drop the `product_type`
+filter and add it to the SELECT for those), one row per AOI and observation (a first product,
 `monitoring_number` 0, or a monitoring product), so that no total adds up
 two observations of one place. `countries` belongs to the activation, so an
 activation over two countries also gives the AOIs in the other one (check
