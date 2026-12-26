@@ -52,7 +52,7 @@ D=../copernicus-ems-rapid-mapping-work/publish   # data: published
 .venv/bin/python tools/make_catalog.py --data-dir $D
 .venv/bin/python tools/thumbnail.py --data-dir $D
 .venv/bin/python tools/make_catalog.py --data-dir $D
-python3 tests/run_all.py
+LINKS_DATA_DIR=$D QUERY_DATA_DIR=$D .venv/bin/python tests/run_all.py   # data hrefs and queries read $D
 ```
 
 Run memory-heavy steps (stage, combine, tile) under
