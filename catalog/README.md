@@ -69,6 +69,11 @@ The credit lines, from the same page:
 - For one activation: "Copernicus Emergency Management Service (©
   activation_year European Union), Activation ID", for example
   "Copernicus Emergency Management Service (© 2024 European Union), EMSR780".
+- For a specific map and/or geospatial dataset: "Copernicus Emergency
+  Management Service (© activation_year European Union), [Activation ID] Name
+  of the Area of Interest (AOI): Product Type", for example "Copernicus
+  Emergency Management Service (© 2025 European Union), [EMSR780] Kaweni
+  (AOI03): Grading Map".
 
 See [Regulation (EU) No 377/2014](https://eur-lex.europa.eu/eli/reg/2014/377/oj)
 and [Delegated Regulation (EU) No 1159/2013](https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj).

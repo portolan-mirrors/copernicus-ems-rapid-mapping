@@ -73,8 +73,6 @@ def get_json(url: str) -> dict:
 # Copernicus EMS On-Demand Mapping Products").
 CREDIT_SERVICE = "Copernicus Emergency Management Service (© European Union, 2012-{year})"
 CREDIT_ACTIVATION = "Copernicus Emergency Management Service (© {year} European Union), {code}"
-CREDIT_PRODUCT = ("Copernicus Emergency Management Service (© {year} European Union), "
-                  "[{code}] {aoi} (AOI{aoi_number:02d}): {product}")
 TERMS_QUOTE = (
     "Under Copernicus and Commission Delegated Regulations [ Regulation (EU) No 377/2014 and "
     "Commission Delegated Regulation (EU) No 1159/2013 ] the information produced by the "
