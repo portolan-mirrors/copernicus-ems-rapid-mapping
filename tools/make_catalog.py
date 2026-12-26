@@ -388,9 +388,12 @@ def collection_description(rec: dict, crec: dict) -> str:
         nulls = 0
     vals = [(v, n) for v, n in prof.get(col, {}).items() if v != "<null>"]
     top, rest = vals[:3], vals[3:]
+    cut = len(prof.get(col, {})) >= 40
+    left = sum(n for _, n in rest)
     more = ("" if not rest else
-            f", and {len(rest)}{'+' if len(prof.get(col, {})) >= 40 else ''} more values "
-            f"({sum(n for _, n in rest):,} rows)")
+            f", and {len(rest)}{'+' if cut else ''} more "
+            f"{'value' if len(rest) == 1 and not cut else 'values'} "
+            f"({left:,} {'row' if left == 1 else 'rows'})")
     most = ("" if not top else f" Rows by `{col}`: "
             + (f"null on {nulls:,}; " if nulls else "")
             + ", ".join(f"{v} ({n:,})" for v, n in top) + more + ".")

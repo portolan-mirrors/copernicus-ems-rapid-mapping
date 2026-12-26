@@ -94,6 +94,19 @@ with tempfile.TemporaryDirectory() as t:
     check(got == ["EMSR1_AOI03_GRA_PRODUCT_v2.zip"],
           f"a delineation package is not missing from built-up ({got})")
 
+# The description names the values it leaves out, in the right number.
+rec = act("EMSR9", "2024-01-01T00:00:00", "2024-01-02T00:00:00", "2024-02-01T00:00:00")
+base = {"family": "built-up", "source_layers": ["builtUpP"], "rows": 10,
+        "source_files": ["EMSR9_AOI01_GRA_PRODUCT_v1.zip"]}
+one = mc.collection_description(rec, {**base, "profiles": {"damage_gra": {
+    "Damaged": 5, "Destroyed": 3, "Possibly damaged": 1, "No visible damage": 1}}})
+two = mc.collection_description(rec, {**base, "profiles": {"damage_gra": {
+    "Damaged": 4, "Destroyed": 2, "Possibly damaged": 2, "No visible damage": 1, "Not Analysed": 1}}})
+check("and 1 more value (1 row)." in one, "one value left out reads in the singular")
+check("and 2 more values (2 rows)." in two, "two values left out read in the plural")
+none = mc.collection_description(rec, {**base, "profiles": {"damage_gra": {"Damaged": 10}}})
+check("more value" not in none, "a complete list has no suffix")
+
 if failures:
     print(f"{len(failures)} failure(s)")
     raise SystemExit(1)
