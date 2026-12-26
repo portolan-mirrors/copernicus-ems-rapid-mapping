@@ -9,7 +9,7 @@
  ],
  "id": "emsr811-observed-event",
  "title": "EMSR811 Wildfire in Latakia, Syria: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria), merged over every AOI and product: 9 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR811. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria): 11,967 features from 9 product package(s), AOI 01 Turkmen Mountain. Rows by `notation`: Burnt area (11,839), Previous burnt area (76), Active Flames (51). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

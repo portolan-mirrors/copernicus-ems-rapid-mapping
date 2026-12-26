@@ -9,7 +9,7 @@
  ],
  "id": "emsr772-observed-event",
  "title": "EMSR772 Flood in Cameroon: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR772](https://mapping.emergency.copernicus.eu/activations/EMSR772/), Flood in Cameroon (Flood, Cameroon), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR772. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR772](https://mapping.emergency.copernicus.eu/activations/EMSR772/), Flood in Cameroon (Flood, Cameroon): 34,884 features from 3 product package(s), AOI 01 Yagoua, 02 Makari, 03 Waza. Rows by `source_layer`: floodDepthA (19,650), observedEventA (15,234). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

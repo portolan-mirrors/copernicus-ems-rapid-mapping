@@ -9,7 +9,7 @@
  ],
  "id": "emsr928-built-up",
  "title": "EMSR928 Storm in Lombardy, Italy: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy), merged over every AOI and product: 7 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR928. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR928](https://mapping.emergency.copernicus.eu/activations/EMSR928/), Storm in Lombardy, Italy (Storm, Italy): 665 features from 7 product package(s), AOI 01 Spino d'Adda, 02 Cremona, 03 Sospiro, 04 Piadena. Rows by `damage_gra`: Damaged (381), Possibly damaged (264), Destroyed (20). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

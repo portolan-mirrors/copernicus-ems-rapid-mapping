@@ -9,7 +9,7 @@
  ],
  "id": "emsr861-crisis-information",
  "title": "EMSR861 Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain: ancillary crisis information",
- "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR861. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR861](https://mapping.emergency.copernicus.eu/activations/EMSR861/), Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain (Flood, Spain, Portugal): 9 features from 1 product package(s), AOI 25 Alcala del Valle. Rows by `obj_desc`: Blocked road / interruption (9). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

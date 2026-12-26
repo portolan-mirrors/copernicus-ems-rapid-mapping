@@ -9,7 +9,7 @@
  ],
  "id": "emsr873-observed-event",
  "title": "EMSR873 Wildfire in Tuscany, Italy: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy), merged over every AOI and product: 2 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR873. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/), Wildfire in Tuscany, Italy (Wildfire, Italy): 910 features from 2 product package(s), AOI 01 Pisa. Rows by `notation`: Burnt area (897), Active Flames (13). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

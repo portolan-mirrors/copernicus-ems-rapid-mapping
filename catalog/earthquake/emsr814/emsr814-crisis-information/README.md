@@ -1,59 +1,39 @@
 # EMSR814 Earthquake in Guatemala: ancillary crisis information
 
-The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR814](https://mapping.emergency.copernicus.eu/activations/EMSR814/), Earthquake in Guatemala (Earthquake, Guatemala), merged over every AOI and product: 4 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR814. Read [AGENTS.md](AGENTS.md) for the columns and a query.
+The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR814](https://mapping.emergency.copernicus.eu/activations/EMSR814/), Earthquake in Guatemala (Earthquake, Guatemala): 52 features from 4 product package(s), AOI 03 Santa maria de Jesus, 12 Palin. Rows by `obj_desc`: Blocked road / interruption (52). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 
-> Under Copernicus and Commission Delegated Regulations [ Regulation (EU) No 377/2014 and Commission Delegated Regulation (EU) No 1159/2013 ] the information produced by the Copernicus Emergency Management Service shall be made available to the public on a full, open and free-of-charge basis. However, under exceptional circumstances, dissemination restrictions may be imposed for security reasons or for the protection of third party rights.
-
-Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/), which also say: "Whenever anyone communicates to the public or distributes Copernicus EMS information and/or data such as maps or geospatial data they are required to inform the recipients about the source of that information and/or data by using the following reference". See [Regulation (EU) No 377/2014](https://eur-lex.europa.eu/eli/reg/2014/377/oj) and [Delegated Regulation (EU) No 1159/2013](https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj).
+Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
 
 ## Credit
 
 Use: Copernicus Emergency Management Service (© 2025 European Union), EMSR814. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2025 European Union), [EMSR814] <AOI name> (AOI<nn>): <Product type>".
 
-## Files
-
-- `emsr814-crisis-information.parquet`: GeoParquet, the data.
-- `emsr814-crisis-information.pmtiles`: vector tiles (layer `emsr814-crisis-information`).
-- `styles/default.json`: the default MapLibre style.
+Files: `emsr814-crisis-information.parquet` (GeoParquet), `emsr814-crisis-information.pmtiles` (tiles, layer `emsr814-crisis-information`), `styles/default.json`.
 
 ## Columns
 
-| Column | Type | Meaning |
-|---|---|---|
-| `activation` | large_string | Activation code (EMSR number) of the product package. Added by this mirror. |
-| `aoi_number` | int64 | Number of the area of interest (AOI) inside the activation. Added by this mirror from the API. |
-| `aoi_name` | large_string | Name of the AOI, as the API gives it. Added by this mirror. |
-| `product_type` | large_string | Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror. |
-| `product` | large_string | Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror. |
-| `monitoring_number` | int64 | Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror. |
-| `product_version` | int64 | Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror. |
-| `source_layer` | large_string | EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror. |
-| `source_file` | large_string | Name of the product package (zip) the row comes from. Added by this mirror. |
-| `obj_type` | large_string | Element type (manual section 4): the type of built-up, facility, transport, land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in image footprint layers `Image Footprint` or a not-analysed reason. |
-| `obj_desc` | large_string | "subtype of crisis or disaster event" (manual 4.3.1), for example `Riverine flood`. |
-| `elem_count` | large_string | Not in the 2020 manual and given no definition by EMS. In ancillary crisis points it holds a number, for example `40` on a temporary camp. |
-| `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
-| `notation` | large_string | "Any complementary information related to the dataset" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`. |
-| `or_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the reference (pre-event) spatial information" (manual 4.2.3). |
-| `dmg_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information" (manual 4.3.1). 997 means not applicable. |
-| `cd_value` | large_string | "Change Detection Value": (0) New, (1) Changed, (2) No longer present, (3) Unchanged, or Not applicable (manual 4.3.2). |
-| `or_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the name (`source_nam`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the pixel size (`sensor_res`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the reference (pre-event) spatial information. |
-| `dmg_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information. |
-| `dmg_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information. |
-| `dmg_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information. |
-| `dmg_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information. |
-| `dmg_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information. |
-| `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
-| `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |
+29 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_type`, `obj_desc`, `elem_count`, `det_method`, `notation`, `or_src_id`, `dmg_src_id`, `cd_value`, `or_src_name`, `or_src_date`, `or_src_time`, `or_src_resolution`, `or_src_phase`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../columns.md); types and meanings for machines: `table:columns`.
+
+| Column | Most rows here |
+|---|---|
+| `source_layer` | `ancillaryCrisisInfoP` (52) |
+| `product_type` | `GRA` (52) |
+| `obj_desc` | `Blocked road / interruption` (52) |
+| `notation` | `Not Applicable` (52) |
+| `det_method` | `Photo-interpretation` (52) |
+| `obj_type` | `Physical Barrier` (52) |
+| `dmg_src_name` | `Pleiades Neo` (47), `Pleiades-1A-1B` (5) |
+| `or_src_name` | `Pleiades Neo` (47), `Pleiades-1A-1B` (5) |
 
 ## Provenance
 
-Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR814`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR814_AOI03_GRA_PRODUCT_v1.zip`, `EMSR814_AOI12_GRA_MONIT01_v1.zip`, `EMSR814_AOI12_GRA_MONIT02_v1.zip`, `EMSR814_AOI12_GRA_PRODUCT_v2.zip`.
+From the EMS Rapid Mapping API record of EMSR814 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../README.md#provenance) and in `processing_notes`.
+
+- `EMSR814_AOI03_GRA_PRODUCT_v1.zip`: AOI 03, Grading, first product, version 1
+- `EMSR814_AOI12_GRA_MONIT01_v1.zip`: AOI 12, Grading, monitoring 1, version 1
+- `EMSR814_AOI12_GRA_MONIT02_v1.zip`: AOI 12, Grading, monitoring 2, version 1
+- `EMSR814_AOI12_GRA_PRODUCT_v2.zip`: AOI 12, Grading, first product, version 2
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr814/emsr814-crisis-information/collection.json).

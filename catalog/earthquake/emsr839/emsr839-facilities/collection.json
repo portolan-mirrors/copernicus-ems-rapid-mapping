@@ -9,7 +9,7 @@
  ],
  "id": "emsr839-facilities",
  "title": "EMSR839 Earthquake in Afghanistan: facilities",
- "description": "The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR839. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The facilities layers (`facilitiesA`, `facilitiesL`, `facilitiesP`) of the Copernicus EMS Rapid Mapping activation [EMSR839](https://mapping.emergency.copernicus.eu/activations/EMSR839/), Earthquake in Afghanistan (Earthquake, Afghanistan): 34 features from 3 product package(s), AOI 02 Babur, 08 Daruntah Dam, 12 Surdan park. Rows by `source_layer`: facilitiesA (22), facilitiesL (8), facilitiesP (4). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

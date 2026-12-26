@@ -9,7 +9,7 @@
  ],
  "id": "emsr727-natural-land-use",
  "title": "EMSR727 Wildfires in Guatemala: natural land use",
- "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala), merged over every AOI and product: 2 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR727. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR727](https://mapping.emergency.copernicus.eu/activations/EMSR727/), Wildfires in Guatemala (Wildfire, Guatemala): 8,777 features from 2 product package(s), AOI 04 El Peru, 08 Jacaltenango. Rows by `damage_gra`: Affected (8,777). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

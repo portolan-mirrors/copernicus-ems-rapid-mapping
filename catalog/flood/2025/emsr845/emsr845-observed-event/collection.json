@@ -9,7 +9,7 @@
  ],
  "id": "emsr845-observed-event",
  "title": "EMSR845 Flood in Mexico: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR845](https://mapping.emergency.copernicus.eu/activations/EMSR845/), Flood in Mexico (Flood, Mexico), merged over every AOI and product: 4 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR845. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`, `modelledEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR845](https://mapping.emergency.copernicus.eu/activations/EMSR845/), Flood in Mexico (Flood, Mexico): 5,632 features from 4 product package(s), AOI 02 Cazones de Herrera, 03 Poza Rica, 05 Nuevo Necaxa, 06 Alamo Tuxpan. Rows by `source_layer`: floodDepthA (3,694), observedEventA (1,068), modelledEventA (870). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

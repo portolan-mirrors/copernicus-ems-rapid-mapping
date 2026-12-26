@@ -9,7 +9,7 @@
  ],
  "id": "emsr663-crisis-information",
  "title": "EMSR663 Flood in Mozambique: ancillary crisis information",
- "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR663. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR663](https://mapping.emergency.copernicus.eu/activations/EMSR663/), Flood in Mozambique (Flood, Mozambique): 1 features from 1 product package(s), AOI 01 Burnett. Rows by `obj_desc`: IDP/Refugee camp (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

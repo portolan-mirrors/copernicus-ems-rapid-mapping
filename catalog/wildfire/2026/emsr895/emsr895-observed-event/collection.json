@@ -9,7 +9,7 @@
  ],
  "id": "emsr895-observed-event",
  "title": "EMSR895 Wildfire in Glenmore, United Kingdom: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventL`, `observedEventP`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR895](https://mapping.emergency.copernicus.eu/activations/EMSR895/), Wildfire in Glenmore, United Kingdom (Wildfire, United Kingdom), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR895. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventL`, `observedEventP`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR895](https://mapping.emergency.copernicus.eu/activations/EMSR895/), Wildfire in Glenmore, United Kingdom (Wildfire, United Kingdom): 15 features from 1 product package(s), AOI 01 Glenmore. Rows by `notation`: Fire Fronts (9), Active Flames (4), Burnt area (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

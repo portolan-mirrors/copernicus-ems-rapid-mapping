@@ -1,61 +1,43 @@
 # EMSR661 Storm in Myanmar: transportation
 
-The transportation layers (`transportationL`, `transportationP`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/), Storm in Myanmar (Storm, Myanmar), merged over every AOI and product: 7 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR661. Read [AGENTS.md](AGENTS.md) for the columns and a query.
+The transportation layers (`transportationL`, `transportationP`, `transportationA`) of the Copernicus EMS Rapid Mapping activation [EMSR661](https://mapping.emergency.copernicus.eu/activations/EMSR661/), Storm in Myanmar (Storm, Myanmar): 1,304 features from 7 product package(s), AOI 01 Sittwe City, 02 Kyaukpyu, 03 Ponnagyun, 04 Maungdaw, 05 Kyauktaw, 06 Mrauk, 07 Myebon. Rows by `damage_gra`: Damaged (675), Possibly damaged (591), Destroyed (38). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 
-> Under Copernicus and Commission Delegated Regulations [ Regulation (EU) No 377/2014 and Commission Delegated Regulation (EU) No 1159/2013 ] the information produced by the Copernicus Emergency Management Service shall be made available to the public on a full, open and free-of-charge basis. However, under exceptional circumstances, dissemination restrictions may be imposed for security reasons or for the protection of third party rights.
-
-Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/), which also say: "Whenever anyone communicates to the public or distributes Copernicus EMS information and/or data such as maps or geospatial data they are required to inform the recipients about the source of that information and/or data by using the following reference". See [Regulation (EU) No 377/2014](https://eur-lex.europa.eu/eli/reg/2014/377/oj) and [Delegated Regulation (EU) No 1159/2013](https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj).
+Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
 
 ## Credit
 
 Use: Copernicus Emergency Management Service (© 2023 European Union), EMSR661. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2023 European Union), [EMSR661] <AOI name> (AOI<nn>): <Product type>".
 
-## Files
-
-- `emsr661-transportation.parquet`: GeoParquet, the data.
-- `emsr661-transportation.pmtiles`: vector tiles (layer `emsr661-transportation`).
-- `styles/default.json`: the default MapLibre style.
+Files: `emsr661-transportation.parquet` (GeoParquet), `emsr661-transportation.pmtiles` (tiles, layer `emsr661-transportation`), `styles/default.json`.
 
 ## Columns
 
-| Column | Type | Meaning |
-|---|---|---|
-| `activation` | large_string | Activation code (EMSR number) of the product package. Added by this mirror. |
-| `aoi_number` | int64 | Number of the area of interest (AOI) inside the activation. Added by this mirror from the API. |
-| `aoi_name` | large_string | Name of the AOI, as the API gives it. Added by this mirror. |
-| `product_type` | large_string | Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror. |
-| `product` | large_string | Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror. |
-| `monitoring_number` | int64 | Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror. |
-| `product_version` | int64 | Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror. |
-| `source_layer` | large_string | EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror. |
-| `source_file` | large_string | Name of the product package (zip) the row comes from. Added by this mirror. |
-| `obj_type` | large_string | Element type (manual section 4): the type of built-up, facility, transport, land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in image footprint layers `Image Footprint` or a not-analysed reason. |
-| `name` | large_string | "name of the element, if any is available or exists" (manual 4.4.1). |
-| `info` | large_string | "Ancillary attribute", the subtype of the element, coded as `<n>-<name>` from the manual's Annex 6 (manual 4.4.1). |
-| `simplified` | large_string | Not in the 2020 manual. The EMS map styles (the SLD files in each package) class features on it for the map legend, with values such as `Local roads` and `Long-distance pipelines or lines`. |
-| `damage_gra` | large_string | "Damage Grading": "(1) destroyed, (2) damaged, (3) possibly damaged, (4) No visible damage, (5) Not Analysed (if no damage assessment was carried out)" (manual 4.4.1). In land-use layers of wildfire activations EMS uses burn severity classes instead (for example `Moderate damage`). |
-| `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
-| `notation` | large_string | "Any complementary information related to the dataset" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`. |
-| `or_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the reference (pre-event) spatial information" (manual 4.2.3). |
-| `dmg_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information" (manual 4.3.1). 997 means not applicable. |
-| `cd_value` | large_string | "Change Detection Value": (0) New, (1) Changed, (2) No longer present, (3) Unchanged, or Not applicable (manual 4.3.2). |
-| `or_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the name (`source_nam`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the pixel size (`sensor_res`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the reference (pre-event) spatial information. |
-| `dmg_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information. |
-| `dmg_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information. |
-| `dmg_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information. |
-| `dmg_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information. |
-| `dmg_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information. |
-| `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
-| `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |
+31 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_type`, `name`, `info`, `simplified`, `damage_gra`, `det_method`, `notation`, `or_src_id`, `dmg_src_id`, `cd_value`, `or_src_name`, `or_src_date`, `or_src_time`, `or_src_resolution`, `or_src_phase`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
+
+| Column | Most rows here |
+|---|---|
+| `source_layer` | `transportationL` (1,285), `transportationP` (18), `transportationA` (1) |
+| `product_type` | `GRA` (1,304) |
+| `notation` | `Not Applicable` (1,304) |
+| `det_method` | `Photo-interpretation` (1,304) |
+| `damage_gra` | `Damaged` (675), `Possibly damaged` (591), `Destroyed` (38) |
+| `obj_type` | `211-Highways, Streets and Roads` (1,266), `214-Bridges, Elevated Highways, Tunnels and Subways` (19), `215-Harbours, waterways, dams and other waterworks` (10), `212-Railways` (9) |
+| `info` | `21122-Local Road` (1,047), `21124-Cart Track` (197), `2141-Bridges and elevated highways` (19), `997-Not Applicable` (18) |
+| `dmg_src_name` | `Pleiades-1A-1B` (1,275), `Pleiades Neo` (29) |
+| `or_src_name` | `Open Street Map` (896), `WorldView-3` (266), `Pleiades-1A-1B` (141), `Not Applicable` (1) |
 
 ## Provenance
 
-Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR661`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR661_AOI01_GRA_PRODUCT_v1.zip`, `EMSR661_AOI02_GRA_PRODUCT_v1.zip`, `EMSR661_AOI03_GRA_PRODUCT_v1.zip`, `EMSR661_AOI04_GRA_PRODUCT_v1.zip`, `EMSR661_AOI05_GRA_PRODUCT_v1.zip`, `EMSR661_AOI06_GRA_PRODUCT_v1.zip`, `EMSR661_AOI07_GRA_PRODUCT_v1.zip`. The API gives the event time 2003-05-14 06:00 UTC, more than a year before the activation; the temporal extent starts at the activation time instead. The `event_time` column of the combined collections keeps the delivered value.
+From the EMS Rapid Mapping API record of EMSR661 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`. The API gives the event time 2003-05-14 06:00 UTC, more than a year before the activation; the temporal extent starts at the activation time instead. The `event_time` column of the combined collections keeps the delivered value.
+
+- `EMSR661_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
+- `EMSR661_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
+- `EMSR661_AOI03_GRA_PRODUCT_v1.zip`: AOI 03, Grading, first product, version 1
+- `EMSR661_AOI04_GRA_PRODUCT_v1.zip`: AOI 04, Grading, first product, version 1
+- `EMSR661_AOI05_GRA_PRODUCT_v1.zip`: AOI 05, Grading, first product, version 1
+- `EMSR661_AOI06_GRA_PRODUCT_v1.zip`: AOI 06, Grading, first product, version 1
+- `EMSR661_AOI07_GRA_PRODUCT_v1.zip`: AOI 07, Grading, first product, version 1
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2023/emsr661/emsr661-transportation/collection.json).

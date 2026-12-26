@@ -9,7 +9,7 @@
  ],
  "id": "emsr799-analysis-extent",
  "title": "EMSR799 Flood in Bolivia: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR799](https://mapping.emergency.copernicus.eu/activations/EMSR799/), Flood in Bolivia (Flood, Bolivia), merged over every AOI and product: 7 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR799. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR799](https://mapping.emergency.copernicus.eu/activations/EMSR799/), Flood in Bolivia (Flood, Bolivia): 64 features from 7 product package(s), AOI 02 Rio Desaguadero, 03 Rio Mamore, 04 Toledo. Rows by `source_layer`: notAnalysedA (44), imageFootprintA (13), areaOfInterestA (7). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

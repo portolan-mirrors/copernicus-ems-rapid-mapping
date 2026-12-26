@@ -9,7 +9,7 @@
  ],
  "id": "emsr798-facilities",
  "title": "EMSR798 Earthquakes in Myanmar: facilities",
- "description": "The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar), merged over every AOI and product: 20 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR798. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The facilities layers (`facilitiesL`, `facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar): 70 features from 20 product package(s), AOI 12 Sinthay River, 17 Pyawbwe, 25 Dekkhina Thiri, 29 Shein Ma Kar, 31 Wetlet, 32 Moksogyon, 33 Shwebo, 36 Letpanhla, 37 KyiTaukPauk, 38 Shaukpinyoe, 42 Yentha, 46 Shwe Twin Kone, 49 Demoso, 50 HoKho, 51 KyatPyin, 53 Moe Bye, 55 Nawnghkio, 56 Ngan Myar Kyi, 57 Tigyaing. Rows by `source_layer`: facilitiesL (45), facilitiesA (25). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

@@ -9,7 +9,7 @@
  ],
  "id": "emsr868-analysis-extent",
  "title": "EMSR868 Flood in Evros River basin, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR868](https://mapping.emergency.copernicus.eu/activations/EMSR868/), Flood in Evros River basin, Greece (Flood, Greece), merged over every AOI and product: 8 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR868. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR868](https://mapping.emergency.copernicus.eu/activations/EMSR868/), Flood in Evros River basin, Greece (Flood, Greece): 24 features from 8 product package(s), AOI 01 Orestiada, 02 Feres. Rows by `source_layer`: imageFootprintA (16), areaOfInterestA (8). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

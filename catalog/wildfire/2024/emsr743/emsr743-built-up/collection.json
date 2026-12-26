@@ -9,7 +9,7 @@
  ],
  "id": "emsr743-built-up",
  "title": "EMSR743 Wildfire in Central Greece, Greece: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR743](https://mapping.emergency.copernicus.eu/activations/EMSR743/), Wildfire in Central Greece, Greece (Wildfire, Greece), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR743. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR743](https://mapping.emergency.copernicus.eu/activations/EMSR743/), Wildfire in Central Greece, Greece (Wildfire, Greece): 55 features from 1 product package(s), AOI 01 Petries. Rows by `damage_gra`: Possibly damaged (55). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

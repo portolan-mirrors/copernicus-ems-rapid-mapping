@@ -9,7 +9,7 @@
  ],
  "id": "emsr744-observed-event",
  "title": "EMSR744 Wildfire in Evia Island, Central Greece, Greece: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR744](https://mapping.emergency.copernicus.eu/activations/EMSR744/), Wildfire in Evia Island, Central Greece, Greece (Wildfire, Greece), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR744. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `previousObservedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR744](https://mapping.emergency.copernicus.eu/activations/EMSR744/), Wildfire in Evia Island, Central Greece, Greece (Wildfire, Greece): 15 features from 1 product package(s), AOI 01 Pissonas. Rows by `notation`: Burnt area (14), Previous burnt area (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

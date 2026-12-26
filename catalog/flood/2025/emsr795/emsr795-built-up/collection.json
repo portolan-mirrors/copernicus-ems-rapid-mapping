@@ -9,7 +9,7 @@
  ],
  "id": "emsr795-built-up",
  "title": "EMSR795 Flood in Italy: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR795. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR795](https://mapping.emergency.copernicus.eu/activations/EMSR795/), Flood in Italy (Flood, Italy): 56 features from 1 product package(s), AOI 02 Sesto Fiorentino. Rows by `damage_gra`: Possibly damaged (46), Damaged (10). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

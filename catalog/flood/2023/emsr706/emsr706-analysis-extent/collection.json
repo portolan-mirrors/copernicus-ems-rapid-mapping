@@ -9,7 +9,7 @@
  ],
  "id": "emsr706-analysis-extent",
  "title": "EMSR706 Flood in northern France: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR706](https://mapping.emergency.copernicus.eu/activations/EMSR706/), Flood in northern France (Flood, France), merged over every AOI and product: 16 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR706. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR706](https://mapping.emergency.copernicus.eu/activations/EMSR706/), Flood in northern France (Flood, France): 152 features from 16 product package(s), AOI 01 Calais, 02 Desvres, 03 Lumbres, 04 Nordausques, 05 Wormhout, 07 Montreuil-sur-Mer. Rows by `source_layer`: imageFootprintA (136), areaOfInterestA (16). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

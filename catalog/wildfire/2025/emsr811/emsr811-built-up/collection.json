@@ -9,7 +9,7 @@
  ],
  "id": "emsr811-built-up",
  "title": "EMSR811 Wildfire in Latakia, Syria: built-up areas and damage",
- "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR811. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The built-up areas and damage layers (`builtUpP`) of the Copernicus EMS Rapid Mapping activation [EMSR811](https://mapping.emergency.copernicus.eu/activations/EMSR811/), Wildfire in Latakia, Syria (Wildfire, Syria): 904 features from 1 product package(s), AOI 01 Turkmen Mountain. Rows by `damage_gra`: Possibly damaged (892), Destroyed (8), Damaged (4). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

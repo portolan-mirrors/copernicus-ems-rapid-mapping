@@ -9,7 +9,7 @@
  ],
  "id": "emsr753-analysis-extent",
  "title": "EMSR753 Flood in Borno, Nigeria: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria), merged over every AOI and product: 2 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR753. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR753](https://mapping.emergency.copernicus.eu/activations/EMSR753/), Flood in Borno, Nigeria (Flood, Nigeria): 86 features from 2 product package(s), AOI 01 Maiduguri. Rows by `source_layer`: imageFootprintA (84), areaOfInterestA (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

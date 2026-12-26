@@ -9,7 +9,7 @@
  ],
  "id": "emsr780-crisis-information",
  "title": "EMSR780 Tropical Cyclone CHIDO in Mayotte, France: ancillary crisis information",
- "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR780. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The ancillary crisis information layers (`ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR780](https://mapping.emergency.copernicus.eu/activations/EMSR780/), Tropical Cyclone CHIDO in Mayotte, France (Storm, France): 28 features from 3 product package(s), AOI 02 Koungou, 03 Kaweni, 04 Mamoudzou. Rows by `obj_desc`: Blocked road / interruption (28). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

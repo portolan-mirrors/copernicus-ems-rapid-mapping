@@ -9,7 +9,7 @@
  ],
  "id": "emsr752-observed-event",
  "title": "EMSR752 Wildfires in Saxony-Anhalt, Germany: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany), merged over every AOI and product: 4 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR752. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR752](https://mapping.emergency.copernicus.eu/activations/EMSR752/), Wildfires in Saxony-Anhalt, Germany (Wildfire, Germany): 17 features from 4 product package(s), AOI 01 Wernigerode, 02 Oranienbaum. Rows by `notation`: Burnt area (10), Active Flames (6), Fire Fronts (1). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

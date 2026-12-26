@@ -9,7 +9,7 @@
  ],
  "id": "emsr721-facilities",
  "title": "EMSR721 Flood in Lombardy, Italy: facilities",
- "description": "The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR721](https://mapping.emergency.copernicus.eu/activations/EMSR721/), Flood in Lombardy, Italy (Flood, Italy), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR721. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The facilities layers (`facilitiesA`) of the Copernicus EMS Rapid Mapping activation [EMSR721](https://mapping.emergency.copernicus.eu/activations/EMSR721/), Flood in Lombardy, Italy (Flood, Italy): 6 features from 1 product package(s), AOI 01 Gorgonzola. Rows by `damage_gra`: Possibly damaged (6). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

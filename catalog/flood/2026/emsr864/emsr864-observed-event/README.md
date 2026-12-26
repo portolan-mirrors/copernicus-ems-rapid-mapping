@@ -1,53 +1,78 @@
 # EMSR864 Flood in Portugal and Spain: observed event (hazard extent)
 
-The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal), merged over every AOI and product: 43 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR864. Read [AGENTS.md](AGENTS.md) for the columns and a query.
+The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR864](https://mapping.emergency.copernicus.eu/activations/EMSR864/), Flood in Portugal and Spain (Flood, Portugal): 150,755 features from 43 product package(s), AOI 01 Ermidas Sado, 02 Rio de Moinhos, 03 Salvaterra de Magos, 04 Leiria, 05 Coimbra, 06 Aveiro, 11 Barcelos, 12 Ponte de Lima, 13 Chaves, 14 Tomar, 15 Mertola, 17 Mira River, 18 Minho river, 19 Marinha Grande North, 20 Marinha Grande South, 21 Leiria West, 22 Leiria East, 23 Cavalinhos, 24 Porto Do Carro, 25 Barreira. Rows by `source_layer`: floodDepthA (84,950), modelledEventA (31,013), maximumFloodExtentA (18,426). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 
-> Under Copernicus and Commission Delegated Regulations [ Regulation (EU) No 377/2014 and Commission Delegated Regulation (EU) No 1159/2013 ] the information produced by the Copernicus Emergency Management Service shall be made available to the public on a full, open and free-of-charge basis. However, under exceptional circumstances, dissemination restrictions may be imposed for security reasons or for the protection of third party rights.
-
-Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/), which also say: "Whenever anyone communicates to the public or distributes Copernicus EMS information and/or data such as maps or geospatial data they are required to inform the recipients about the source of that information and/or data by using the following reference". See [Regulation (EU) No 377/2014](https://eur-lex.europa.eu/eli/reg/2014/377/oj) and [Delegated Regulation (EU) No 1159/2013](https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj).
+Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
 
 ## Credit
 
 Use: Copernicus Emergency Management Service (© 2026 European Union), EMSR864. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2026 European Union), [EMSR864] <AOI name> (AOI<nn>): <Product type>".
 
-## Files
-
-- `emsr864-observed-event.parquet`: GeoParquet, the data.
-- `emsr864-observed-event.pmtiles`: vector tiles (layer `emsr864-observed-event`).
-- `styles/default.json`: the default MapLibre style.
+Files: `emsr864-observed-event.parquet` (GeoParquet), `emsr864-observed-event.pmtiles` (tiles, layer `emsr864-observed-event`), `styles/default.json`.
 
 ## Columns
 
-| Column | Type | Meaning |
-|---|---|---|
-| `activation` | large_string | Activation code (EMSR number) of the product package. Added by this mirror. |
-| `aoi_number` | int64 | Number of the area of interest (AOI) inside the activation. Added by this mirror from the API. |
-| `aoi_name` | large_string | Name of the AOI, as the API gives it. Added by this mirror. |
-| `product_type` | large_string | Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror. |
-| `product` | large_string | Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror. |
-| `monitoring_number` | int64 | Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror. |
-| `product_version` | int64 | Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror. |
-| `source_layer` | large_string | EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror. |
-| `source_file` | large_string | Name of the product package (zip) the row comes from. Added by this mirror. |
-| `obj_desc` | large_string | "subtype of crisis or disaster event" (manual 4.3.1), for example `Riverine flood`. |
-| `value` | large_string | In flood depth layers (`floodDepthA`, and `waterDepthA` in 2023), the water depth class in metres, for example `0.50 - 1.00`. The 2020 manual does not describe these layers; this meaning comes from the layer name and its values. In `groundMovementA` (ground movement products, `GRM`), the line-of-sight displacement class, for example `0 to 0.05`; the package does not state the unit. Null in other layers. |
-| `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
-| `dmg_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information" (manual 4.3.1). 997 means not applicable. |
-| `dmg_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information. |
-| `dmg_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information. |
-| `dmg_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information. |
-| `dmg_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information. |
-| `dmg_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information. |
-| `event_type` | large_string | "type of crisis or disaster event" (manual 4.3.1), coded as `<n>-<name>`, for example `5-Flood`; the list is the manual's adjusted EM-DAT classification (Annex 6). |
-| `notation` | large_string | "Any complementary information related to the dataset" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`. |
-| `area` | double | "Area Affected by the Event", "area expressed in hectare" (manual 4.3.1). A few packages store it as text with a decimal comma; the mirror reads those as numbers. |
-| `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
-| `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |
+23 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_desc`, `value`, `det_method`, `dmg_src_id`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `event_type`, `notation`, `area`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../../columns.md); types and meanings for machines: `table:columns`.
+
+| Column | Most rows here |
+|---|---|
+| `source_layer` | `floodDepthA` (84,950), `modelledEventA` (31,013), `maximumFloodExtentA` (18,426), `observedEventA` (16,366) |
+| `product_type` | `DEL` (149,136), `GRA` (1,619) |
+| `event_type` | `<null>` (84,950), `5-Flood` (63,302), `998-Other` (1,610), `5` (889) |
+| `obj_desc` | `Estimated Flood Depth` (84,950), `Riverine flood` (60,637), `Coastal flood` (2,662), `Other` (1,610) |
+| `notation` | `<null>` (84,950), `Flooded area` (45,764), `Maximum flood extent` (18,100), `Loss of tree cover` (1,610) |
+| `det_method` | `Modelling` (133,500), `Semi-automatic extraction` (14,873), `Photo-interpretation` (1,493), `4` (889) |
+| `dmg_src_name` | `Not Applicable` (131,468), `Sentinel-1` (4,185), `RADARSAT-2` (3,941), `ICEYE` (3,850) |
+| `value` | `<null>` (65,805), `Below 0.50` (40,487), `0.50 to 1.00` (18,267), `1.00 to 2.00` (12,064) |
 
 ## Provenance
 
-Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR864`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR864_AOI01_DEL_MONIT01_v2.zip`, `EMSR864_AOI01_DEL_MONIT02_v1.zip`, `EMSR864_AOI01_DEL_PRODUCT_v1.zip`, `EMSR864_AOI02_DEL_MONIT01_v1.zip`, `EMSR864_AOI02_DEL_MONIT02_v1.zip`, `EMSR864_AOI02_DEL_MONIT03_v1.zip`, `EMSR864_AOI02_DEL_PRODUCT_v1.zip`, `EMSR864_AOI03_DEL_MONIT01_v2.zip`, `EMSR864_AOI03_DEL_MONIT02_v1.zip`, `EMSR864_AOI03_DEL_PRODUCT_v1.zip`, `EMSR864_AOI04_DEL_MONIT01_v1.zip`, `EMSR864_AOI04_DEL_MONIT02_v1.zip`, `EMSR864_AOI04_DEL_PRODUCT_v1.zip`, `EMSR864_AOI05_DEL_MONIT01_v1.zip`, `EMSR864_AOI05_DEL_MONIT02_v1.zip`, `EMSR864_AOI05_DEL_MONIT03_v1.zip`, `EMSR864_AOI05_DEL_MONIT04_v1.zip`, `EMSR864_AOI05_DEL_PRODUCT_v2.zip`, `EMSR864_AOI06_DEL_MONIT01_v1.zip`, `EMSR864_AOI06_DEL_MONIT02_v1.zip`, `EMSR864_AOI06_DEL_PRODUCT_v2.zip`, `EMSR864_AOI11_DEL_MONIT01_v1.zip`, `EMSR864_AOI11_DEL_PRODUCT_v1.zip`, `EMSR864_AOI12_DEL_MONIT01_v1.zip`, `EMSR864_AOI12_DEL_MONIT02_v1.zip`, `EMSR864_AOI12_DEL_PRODUCT_v1.zip`, `EMSR864_AOI13_DEL_MONIT01_v1.zip`, `EMSR864_AOI13_DEL_MONIT02_v1.zip`, `EMSR864_AOI13_DEL_PRODUCT_v1.zip`, `EMSR864_AOI14_DEL_MONIT01_v1.zip`, `EMSR864_AOI15_DEL_MONIT01_v1.zip`, `EMSR864_AOI15_DEL_PRODUCT_v1.zip`, `EMSR864_AOI17_DEL_MONIT01_v2.zip`, `EMSR864_AOI17_DEL_MONIT02_v1.zip`, `EMSR864_AOI17_DEL_PRODUCT_v2.zip`, `EMSR864_AOI18_DEL_PRODUCT_v1.zip`, `EMSR864_AOI19_GRA_PRODUCT_v1.zip`, `EMSR864_AOI20_GRA_PRODUCT_v1.zip`, `EMSR864_AOI21_GRA_PRODUCT_v1.zip`, `EMSR864_AOI22_GRA_PRODUCT_v1.zip`, `EMSR864_AOI23_GRA_PRODUCT_v1.zip`, `EMSR864_AOI24_GRA_PRODUCT_v1.zip`, `EMSR864_AOI25_GRA_PRODUCT_v1.zip`.
+From the EMS Rapid Mapping API record of EMSR864 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../../README.md#provenance) and in `processing_notes`.
+
+- `EMSR864_AOI01_DEL_MONIT01_v2.zip`: AOI 01, Delineation, monitoring 1, version 2
+- `EMSR864_AOI01_DEL_MONIT02_v1.zip`: AOI 01, Delineation, monitoring 2, version 1
+- `EMSR864_AOI01_DEL_PRODUCT_v1.zip`: AOI 01, Delineation, first product, version 1
+- `EMSR864_AOI02_DEL_MONIT01_v1.zip`: AOI 02, Delineation, monitoring 1, version 1
+- `EMSR864_AOI02_DEL_MONIT02_v1.zip`: AOI 02, Delineation, monitoring 2, version 1
+- `EMSR864_AOI02_DEL_MONIT03_v1.zip`: AOI 02, Delineation, monitoring 3, version 1
+- `EMSR864_AOI02_DEL_PRODUCT_v1.zip`: AOI 02, Delineation, first product, version 1
+- `EMSR864_AOI03_DEL_MONIT01_v2.zip`: AOI 03, Delineation, monitoring 1, version 2
+- `EMSR864_AOI03_DEL_MONIT02_v1.zip`: AOI 03, Delineation, monitoring 2, version 1
+- `EMSR864_AOI03_DEL_PRODUCT_v1.zip`: AOI 03, Delineation, first product, version 1
+- `EMSR864_AOI04_DEL_MONIT01_v1.zip`: AOI 04, Delineation, monitoring 1, version 1
+- `EMSR864_AOI04_DEL_MONIT02_v1.zip`: AOI 04, Delineation, monitoring 2, version 1
+- `EMSR864_AOI04_DEL_PRODUCT_v1.zip`: AOI 04, Delineation, first product, version 1
+- `EMSR864_AOI05_DEL_MONIT01_v1.zip`: AOI 05, Delineation, monitoring 1, version 1
+- `EMSR864_AOI05_DEL_MONIT02_v1.zip`: AOI 05, Delineation, monitoring 2, version 1
+- `EMSR864_AOI05_DEL_MONIT03_v1.zip`: AOI 05, Delineation, monitoring 3, version 1
+- `EMSR864_AOI05_DEL_MONIT04_v1.zip`: AOI 05, Delineation, monitoring 4, version 1
+- `EMSR864_AOI05_DEL_PRODUCT_v2.zip`: AOI 05, Delineation, first product, version 2
+- `EMSR864_AOI06_DEL_MONIT01_v1.zip`: AOI 06, Delineation, monitoring 1, version 1
+- `EMSR864_AOI06_DEL_MONIT02_v1.zip`: AOI 06, Delineation, monitoring 2, version 1
+- `EMSR864_AOI06_DEL_PRODUCT_v2.zip`: AOI 06, Delineation, first product, version 2
+- `EMSR864_AOI11_DEL_MONIT01_v1.zip`: AOI 11, Delineation, monitoring 1, version 1
+- `EMSR864_AOI11_DEL_PRODUCT_v1.zip`: AOI 11, Delineation, first product, version 1
+- `EMSR864_AOI12_DEL_MONIT01_v1.zip`: AOI 12, Delineation, monitoring 1, version 1
+- `EMSR864_AOI12_DEL_MONIT02_v1.zip`: AOI 12, Delineation, monitoring 2, version 1
+- `EMSR864_AOI12_DEL_PRODUCT_v1.zip`: AOI 12, Delineation, first product, version 1
+- `EMSR864_AOI13_DEL_MONIT01_v1.zip`: AOI 13, Delineation, monitoring 1, version 1
+- `EMSR864_AOI13_DEL_MONIT02_v1.zip`: AOI 13, Delineation, monitoring 2, version 1
+- `EMSR864_AOI13_DEL_PRODUCT_v1.zip`: AOI 13, Delineation, first product, version 1
+- `EMSR864_AOI14_DEL_MONIT01_v1.zip`: AOI 14, Delineation, monitoring 1, version 1
+- `EMSR864_AOI15_DEL_MONIT01_v1.zip`: AOI 15, Delineation, monitoring 1, version 1
+- `EMSR864_AOI15_DEL_PRODUCT_v1.zip`: AOI 15, Delineation, first product, version 1
+- `EMSR864_AOI17_DEL_MONIT01_v2.zip`: AOI 17, Delineation, monitoring 1, version 2
+- `EMSR864_AOI17_DEL_MONIT02_v1.zip`: AOI 17, Delineation, monitoring 2, version 1
+- `EMSR864_AOI17_DEL_PRODUCT_v2.zip`: AOI 17, Delineation, first product, version 2
+- `EMSR864_AOI18_DEL_PRODUCT_v1.zip`: AOI 18, Delineation, first product, version 1
+- `EMSR864_AOI19_GRA_PRODUCT_v1.zip`: AOI 19, Grading, first product, version 1
+- `EMSR864_AOI20_GRA_PRODUCT_v1.zip`: AOI 20, Grading, first product, version 1
+- `EMSR864_AOI21_GRA_PRODUCT_v1.zip`: AOI 21, Grading, first product, version 1
+- `EMSR864_AOI22_GRA_PRODUCT_v1.zip`: AOI 22, Grading, first product, version 1
+- `EMSR864_AOI23_GRA_PRODUCT_v1.zip`: AOI 23, Grading, first product, version 1
+- `EMSR864_AOI24_GRA_PRODUCT_v1.zip`: AOI 24, Grading, first product, version 1
+- `EMSR864_AOI25_GRA_PRODUCT_v1.zip`: AOI 25, Grading, first product, version 1
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2026/emsr864/emsr864-observed-event/collection.json).

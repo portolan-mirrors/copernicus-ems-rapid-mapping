@@ -9,7 +9,7 @@
  ],
  "id": "emsr715-natural-land-use",
  "title": "EMSR715 Wildfire in Valparaiso region, Chile: natural land use",
- "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR715. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR715](https://mapping.emergency.copernicus.eu/activations/EMSR715/), Wildfire in Valparaiso region, Chile (Wildfire, Chile): 7,865 features from 3 product package(s), AOI 01 Valparaiso, 02 Santa Cruz, 03 Malalcahuello. Rows by `damage_gra`: Affected (7,865). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

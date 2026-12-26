@@ -9,7 +9,7 @@
  ],
  "id": "emsr674-observed-event",
  "title": "EMSR674 Wildfire in Eastern Peloponnese Region, Greece: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR674. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR674](https://mapping.emergency.copernicus.eu/activations/EMSR674/), Wildfire in Eastern Peloponnese Region, Greece (Wildfire, Greece): 20 features from 3 product package(s), AOI 01 Isthmia. Rows by `notation`: Burnt area (17), Active Flames (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

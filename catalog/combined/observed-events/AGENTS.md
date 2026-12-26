@@ -8,44 +8,19 @@ All observed events (flood, fire, landslide and other hazard extents), every pub
 
 ## Columns
 
-| Column | Type | Meaning |
-|---|---|---|
-| `activation` | large_string | Activation code (EMSR number) of the product package. Added by this mirror. |
-| `aoi_number` | int64 | Number of the area of interest (AOI) inside the activation. Added by this mirror from the API. |
-| `aoi_name` | large_string | Name of the AOI, as the API gives it. Added by this mirror. |
-| `product_type` | large_string | Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror. |
-| `product` | large_string | Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror. |
-| `monitoring_number` | int64 | Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror. |
-| `product_version` | int64 | Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror. |
-| `source_layer` | large_string | EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror. |
-| `source_file` | large_string | Name of the product package (zip) the row comes from. Added by this mirror. |
-| `category` | large_string | Hazard category of the activation, from the API (`category`), for example `Flood`. |
-| `subcategory` | large_string | Hazard subcategory of the activation, from the API (`subCategory`). |
-| `countries` | list<element: string> | Countries of the activation, from the API (`countries`), as a list. |
-| `activation_name` | large_string | Name of the activation, from the API (`name`). |
-| `event_time` | timestamp[ns, tz=UTC] | Time of the event, UTC, from the API (`eventTime`). |
-| `activation_time` | timestamp[ns, tz=UTC] | Time of the activation, UTC, from the API (`activationTime`). |
-| `activation_year` | int64 | Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog. |
-| `event_type` | large_string | "type of crisis or disaster event" (manual 4.3.1), coded as `<n>-<name>`, for example `5-Flood`; the list is the manual's adjusted EM-DAT classification (Annex 6). |
-| `obj_desc` | large_string | "subtype of crisis or disaster event" (manual 4.3.1), for example `Riverine flood`. |
-| `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
-| `notation` | large_string | "Any complementary information related to the dataset" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`. |
-| `dmg_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information" (manual 4.3.1). 997 means not applicable. |
-| `area` | double | "Area Affected by the Event", "area expressed in hectare" (manual 4.3.1). A few packages store it as text with a decimal comma; the mirror reads those as numbers. |
-| `dmg_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information. |
-| `dmg_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information. |
-| `dmg_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information. |
-| `dmg_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information. |
-| `dmg_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information. |
-| `value` | large_string | In flood depth layers (`floodDepthA`, and `waterDepthA` in 2023), the water depth class in metres, for example `0.50 - 1.00`. The 2020 manual does not describe these layers; this meaning comes from the layer name and its values. In `groundMovementA` (ground movement products, `GRM`), the line-of-sight displacement class, for example `0 to 0.05`; the package does not state the unit. Null in other layers. |
-| `AREA_M2` | string | No meaning published by EMS; see the manual. |
-| `AREA_HA` | double | No meaning published by EMS; see the manual. |
-| `Shape_Leng` | double | No meaning published by EMS; see the manual. |
-| `Shape_Area` | double | No meaning published by EMS; see the manual. |
-| `aream2` | large_string | No meaning published by EMS; see the manual. |
-| `dmg_src_charter_id` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the damage information. |
-| `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
-| `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |
+36 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `category`, `subcategory`, `countries`, `activation_name`, `event_time`, `activation_time`, `activation_year`, `event_type`, `obj_desc`, `det_method`, `notation`, `dmg_src_id`, `area`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `value`, `AREA_M2`, `AREA_HA`, `Shape_Leng`, `Shape_Area`, `aream2`, `dmg_src_charter_id`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../columns.md); types and meanings for machines: `table:columns`. EMS publishes no meaning for `AREA_M2`, `AREA_HA`, `Shape_Leng`, `Shape_Area`, `aream2`.
+
+| Column | Most rows here |
+|---|---|
+| `source_layer` | `floodDepthA` (1,525,335), `observedEventA` (1,087,136), `waterDepthA` (898,538), `modelledEventA` (292,314) |
+| `product_type` | `DEL` (3,976,384), `GRA` (292,058), `FEP` (20,044), `GRM` (615) |
+| `event_type` | `<null>` (2,598,973), `5-Flood` (1,057,020), `8-Wildfire` (595,598), `998-Other` (15,800) |
+| `obj_desc` | `Estimated Flood Depth` (1,508,603), `Riverine flood` (957,363), `Water Depth` (898,538), `Forest Fire` (575,762) |
+| `notation` | `<null>` (2,424,621), `Flooded area` (738,670), `Burnt area` (561,004), `Maximum flood extent` (261,311) |
+| `det_method` | `Semi-automatic extraction` (2,745,482), `Modelling` (1,399,697), `Photo-interpretation` (91,107), `4` (35,602) |
+| `dmg_src_name` | `Not Applicable` (3,143,934), `Legion` (199,242), `Sentinel-2` (191,072), `SPOT-6-7` (150,613) |
+| `value` | `<null>` (1,864,613), `Below 0.50` (624,151), `0.50 - 1.00` (458,190), `0.15 - 0.50` (403,825) |
+| `category` | `Flood` (3,499,255), `Wildfire` (595,597), `Storm` (192,419), `Earthquake` (1,578) |
 
 ## Query
 

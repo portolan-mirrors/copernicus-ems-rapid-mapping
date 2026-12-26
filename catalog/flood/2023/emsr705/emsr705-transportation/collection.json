@@ -9,7 +9,7 @@
  ],
  "id": "emsr705-transportation",
  "title": "EMSR705 Flood in Tuscany region, Italy: transportation",
- "description": "The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR705](https://mapping.emergency.copernicus.eu/activations/EMSR705/), Flood in Tuscany region, Italy (Flood, Italy), merged over every AOI and product: 2 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR705. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR705](https://mapping.emergency.copernicus.eu/activations/EMSR705/), Flood in Tuscany region, Italy (Flood, Italy): 184 features from 2 product package(s), AOI 04 Quarrata, 06 Montemurlo. Rows by `damage_gra`: Possibly damaged (139), Damaged (37), Destroyed (8). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

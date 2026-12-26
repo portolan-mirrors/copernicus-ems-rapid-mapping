@@ -9,7 +9,7 @@
  ],
  "id": "emsr923-observed-event",
  "title": "EMSR923 Wildfire In Skyros, Greece: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR923](https://mapping.emergency.copernicus.eu/activations/EMSR923/), Wildfire In Skyros, Greece (Wildfire, Greece), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR923. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR923](https://mapping.emergency.copernicus.eu/activations/EMSR923/), Wildfire In Skyros, Greece (Wildfire, Greece): 317 features from 3 product package(s), AOI 01 Atsitsa. Rows by `notation`: Burnt area (294), Active Flames (23). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

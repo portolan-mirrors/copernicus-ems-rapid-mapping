@@ -9,7 +9,7 @@
  ],
  "id": "emsr803-crisis-information",
  "title": "EMSR803 Public event in Austria: ancillary crisis information",
- "description": "The ancillary crisis information layers (`ancillaryCrisisInfoA`, `ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR803](https://mapping.emergency.copernicus.eu/activations/EMSR803/), Public event in Austria (Other, Austria), merged over every AOI and product: 4 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR803. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The ancillary crisis information layers (`ancillaryCrisisInfoA`, `ancillaryCrisisInfoP`) of the Copernicus EMS Rapid Mapping activation [EMSR803](https://mapping.emergency.copernicus.eu/activations/EMSR803/), Public event in Austria (Other, Austria): 1,119 features from 4 product package(s), AOI 01 Pannonia Fields II. Rows by `obj_desc`: Shelter (827), Temporary camp (276), Physical closure (16). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

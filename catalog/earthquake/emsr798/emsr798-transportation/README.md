@@ -1,61 +1,117 @@
 # EMSR798 Earthquakes in Myanmar: transportation
 
-The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar), merged over every AOI and product: 81 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR798. Read [AGENTS.md](AGENTS.md) for the columns and a query.
+The transportation layers (`transportationL`, `transportationP`) of the Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/), Earthquakes in Myanmar (Earthquake, Myanmar): 33,768 features from 81 product package(s), AOI 01 Taungpyon, 02 Kalamataung, 03 Min Kun, 04 Lamaing, 05 Madaya, 06 Sadaung, 07 Kyaukse, 08 Ywar Thit Gyi, 09 Okhnebin, 10 Yae Twin Gaung, 11 Meiktila, 12 Sinthay River, 13 Thazi, 14 Yamethin, 15 Pyinmana, 16 Taungoo, 17 Pyawbwe, 18 Sedawgyi, 19 Pai River, 25 Dekkhina Thiri, 26 Pobba Thiri, 29 Shein Ma Kar, 30 U Dein, 31 Wetlet, 32 Moksogyon, 33 Shwebo, 34 Singu, 35 Minnywar, 36 Letpanhla, 37 KyiTaukPauk, 38 Shaukpinyoe, 39 Doepinkone, 40 Nyaung Woon, 41 Hton Gyi, 42 Yentha, 43 Thaeinn, 44 NatGyiSin, 45 Saing Pyin Gyi, 46 Shwe Twin Kone, 47 Thabeikkyin, 48 BawGaLi, 49 Demoso, 50 HoKho, 51 KyatPyin, 52 Mabein, 53 Moe Bye, 54 Monglon, 55 Nawnghkio, 56 Ngan Myar Kyi, 57 Tigyaing. Rows by `damage_gra`: null on 8,790; No visible damage (21,238), Not Analysed (3,641), Possibly damaged (65). Read [AGENTS.md](AGENTS.md) for the values and a query.
 
 ## License
 
-> Under Copernicus and Commission Delegated Regulations [ Regulation (EU) No 377/2014 and Commission Delegated Regulation (EU) No 1159/2013 ] the information produced by the Copernicus Emergency Management Service shall be made available to the public on a full, open and free-of-charge basis. However, under exceptional circumstances, dissemination restrictions may be imposed for security reasons or for the protection of third party rights.
-
-Source: the Copernicus EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/), which also say: "Whenever anyone communicates to the public or distributes Copernicus EMS information and/or data such as maps or geospatial data they are required to inform the recipients about the source of that information and/or data by using the following reference". See [Regulation (EU) No 377/2014](https://eur-lex.europa.eu/eli/reg/2014/377/oj) and [Delegated Regulation (EU) No 1159/2013](https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj).
+Full, free and open under the Copernicus data policy, with the credit line below. The terms are quoted in the [catalog README](../../../README.md#license), from the EMS [citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/).
 
 ## Credit
 
 Use: Copernicus Emergency Management Service (© 2025 European Union), EMSR798. For one map or dataset EMS asks for the form "Copernicus Emergency Management Service (© 2025 European Union), [EMSR798] <AOI name> (AOI<nn>): <Product type>".
 
-## Files
-
-- `emsr798-transportation.parquet`: GeoParquet, the data.
-- `emsr798-transportation.pmtiles`: vector tiles (layer `emsr798-transportation`).
-- `styles/default.json`: the default MapLibre style.
+Files: `emsr798-transportation.parquet` (GeoParquet), `emsr798-transportation.pmtiles` (tiles, layer `emsr798-transportation`), `styles/default.json`.
 
 ## Columns
 
-| Column | Type | Meaning |
-|---|---|---|
-| `activation` | large_string | Activation code (EMSR number) of the product package. Added by this mirror. |
-| `aoi_number` | int64 | Number of the area of interest (AOI) inside the activation. Added by this mirror from the API. |
-| `aoi_name` | large_string | Name of the AOI, as the API gives it. Added by this mirror. |
-| `product_type` | large_string | Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror. |
-| `product` | large_string | Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror. |
-| `monitoring_number` | int64 | Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror. |
-| `product_version` | int64 | Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror. |
-| `source_layer` | large_string | EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror. |
-| `source_file` | large_string | Name of the product package (zip) the row comes from. Added by this mirror. |
-| `obj_type` | large_string | Element type (manual section 4): the type of built-up, facility, transport, land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in image footprint layers `Image Footprint` or a not-analysed reason. |
-| `name` | string | "name of the element, if any is available or exists" (manual 4.4.1). |
-| `info` | large_string | "Ancillary attribute", the subtype of the element, coded as `<n>-<name>` from the manual's Annex 6 (manual 4.4.1). |
-| `simplified` | large_string | Not in the 2020 manual. The EMS map styles (the SLD files in each package) class features on it for the map legend, with values such as `Local roads` and `Long-distance pipelines or lines`. |
-| `damage_gra` | large_string | "Damage Grading": "(1) destroyed, (2) damaged, (3) possibly damaged, (4) No visible damage, (5) Not Analysed (if no damage assessment was carried out)" (manual 4.4.1). In land-use layers of wildfire activations EMS uses burn severity classes instead (for example `Moderate damage`). |
-| `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
-| `notation` | large_string | "Any complementary information related to the dataset" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`. |
-| `or_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the reference (pre-event) spatial information" (manual 4.2.3). |
-| `dmg_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information" (manual 4.3.1). 997 means not applicable. |
-| `cd_value` | large_string | "Change Detection Value": (0) New, (1) Changed, (2) No longer present, (3) Unchanged, or Not applicable (manual 4.3.2). |
-| `or_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the name (`source_nam`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the pixel size (`sensor_res`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the reference (pre-event) spatial information. |
-| `dmg_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information. |
-| `dmg_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information. |
-| `dmg_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information. |
-| `dmg_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information. |
-| `dmg_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information. |
-| `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
-| `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |
+31 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `obj_type`, `name`, `info`, `simplified`, `damage_gra`, `det_method`, `notation`, `or_src_id`, `dmg_src_id`, `cd_value`, `or_src_name`, `or_src_date`, `or_src_time`, `or_src_resolution`, `or_src_phase`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../../columns.md); types and meanings for machines: `table:columns`.
+
+| Column | Most rows here |
+|---|---|
+| `source_layer` | `transportationL` (33,665), `transportationP` (103) |
+| `product_type` | `GRA` (24,978), `REF` (8,790) |
+| `notation` | `Not Applicable` (33,768) |
+| `det_method` | `Photo-interpretation` (25,740), `Not Applicable` (8,028) |
+| `damage_gra` | `No visible damage` (21,238), `<null>` (8,790), `Not Analysed` (3,641), `Possibly damaged` (65) |
+| `obj_type` | `211-Highways, Streets and Roads` (33,281), `212-Railways` (332), `214-Bridges, Elevated Highways, Tunnels and Subways` (154), `213-Airfield` (1) |
+| `info` | `21122-Local Road` (24,280), `21124-Cart Track` (6,522), `997-Not Applicable` (1,166), `21120-Primary Road` (391) |
+| `dmg_src_name` | `Pleiades-1A-1B` (17,481), `Not Applicable` (8,843), `Pleiades Neo` (2,830), `GeoEye-1` (2,132) |
+| `or_src_name` | `Open Street Map` (18,297), `Pleiades Neo` (10,709), `WorldView-2` (2,297), `Pleiades-1A-1B` (1,563) |
 
 ## Provenance
 
-Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR798`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR798_AOI01_GRA_PRODUCT_v1.zip`, `EMSR798_AOI02_GRA_PRODUCT_v1.zip`, `EMSR798_AOI03_GRA_PRODUCT_v3.zip`, `EMSR798_AOI04_GRA_PRODUCT_v2.zip`, `EMSR798_AOI05_GRA_PRODUCT_v3.zip`, `EMSR798_AOI06_GRA_PRODUCT_v1.zip`, `EMSR798_AOI07_GRA_PRODUCT_v2.zip`, `EMSR798_AOI08_GRA_PRODUCT_v1.zip`, `EMSR798_AOI09_GRA_PRODUCT_v1.zip`, `EMSR798_AOI10_GRA_PRODUCT_v2.zip`, `EMSR798_AOI11_GRA_PRODUCT_v1.zip`, `EMSR798_AOI12_GRA_PRODUCT_v2.zip`, `EMSR798_AOI13_GRA_PRODUCT_v1.zip`, `EMSR798_AOI14_GRA_PRODUCT_v1.zip`, `EMSR798_AOI15_GRA_PRODUCT_v1.zip`, `EMSR798_AOI16_GRA_PRODUCT_v1.zip`, `EMSR798_AOI17_GRA_PRODUCT_v1.zip`, `EMSR798_AOI18_GRA_PRODUCT_v1.zip`, `EMSR798_AOI19_GRA_PRODUCT_v1.zip`, `EMSR798_AOI25_GRA_PRODUCT_v2.zip`, `EMSR798_AOI26_GRA_PRODUCT_v2.zip`, `EMSR798_AOI29_REF_PRODUCT_v1.zip`, `EMSR798_AOI30_REF_PRODUCT_v2.zip`, `EMSR798_AOI31_GRA_MONIT01_v1.zip`, `EMSR798_AOI31_GRA_PRODUCT_v1.zip`, `EMSR798_AOI31_REF_PRODUCT_v1.zip`, `EMSR798_AOI32_GRA_PRODUCT_v1.zip`, `EMSR798_AOI32_REF_PRODUCT_v1.zip`, `EMSR798_AOI33_GRA_PRODUCT_v1.zip`, `EMSR798_AOI33_REF_PRODUCT_v1.zip`, `EMSR798_AOI34_GRA_PRODUCT_v1.zip`, `EMSR798_AOI34_REF_PRODUCT_v1.zip`, `EMSR798_AOI35_GRA_PRODUCT_v1.zip`, `EMSR798_AOI35_REF_PRODUCT_v1.zip`, `EMSR798_AOI36_GRA_PRODUCT_v1.zip`, `EMSR798_AOI36_REF_PRODUCT_v1.zip`, `EMSR798_AOI37_GRA_MONIT01_v1.zip`, `EMSR798_AOI37_GRA_PRODUCT_v1.zip`, `EMSR798_AOI37_REF_PRODUCT_v2.zip`, `EMSR798_AOI38_GRA_PRODUCT_v1.zip`, `EMSR798_AOI38_REF_PRODUCT_v1.zip`, `EMSR798_AOI39_GRA_MONIT01_v1.zip`, `EMSR798_AOI39_GRA_PRODUCT_v2.zip`, `EMSR798_AOI39_REF_PRODUCT_v1.zip`, `EMSR798_AOI40_GRA_MONIT01_v2.zip`, `EMSR798_AOI40_GRA_PRODUCT_v1.zip`, `EMSR798_AOI40_REF_PRODUCT_v1.zip`, `EMSR798_AOI41_REF_PRODUCT_v1.zip`, `EMSR798_AOI42_REF_PRODUCT_v1.zip`, `EMSR798_AOI43_GRA_PRODUCT_v1.zip`, `EMSR798_AOI43_REF_PRODUCT_v1.zip`, `EMSR798_AOI44_GRA_PRODUCT_v3.zip`, `EMSR798_AOI44_REF_PRODUCT_v2.zip`, `EMSR798_AOI45_GRA_MONIT01_v1.zip`, `EMSR798_AOI45_GRA_PRODUCT_v1.zip`, `EMSR798_AOI45_REF_PRODUCT_v1.zip`, `EMSR798_AOI46_GRA_MONIT01_v1.zip`, `EMSR798_AOI46_GRA_PRODUCT_v1.zip`, `EMSR798_AOI46_REF_PRODUCT_v1.zip`, `EMSR798_AOI47_GRA_PRODUCT_v1.zip`, `EMSR798_AOI47_REF_PRODUCT_v1.zip`, `EMSR798_AOI48_REF_PRODUCT_v1.zip`, `EMSR798_AOI49_GRA_PRODUCT_v1.zip`, `EMSR798_AOI49_REF_PRODUCT_v2.zip`, `EMSR798_AOI50_GRA_PRODUCT_v1.zip`, `EMSR798_AOI50_REF_PRODUCT_v1.zip`, `EMSR798_AOI51_GRA_PRODUCT_v1.zip`, `EMSR798_AOI51_REF_PRODUCT_v1.zip`, `EMSR798_AOI52_GRA_PRODUCT_v2.zip`, `EMSR798_AOI52_REF_PRODUCT_v2.zip`, `EMSR798_AOI53_GRA_PRODUCT_v1.zip`, `EMSR798_AOI53_REF_PRODUCT_v1.zip`, `EMSR798_AOI54_GRA_PRODUCT_v1.zip`, `EMSR798_AOI54_REF_PRODUCT_v1.zip`, `EMSR798_AOI55_GRA_PRODUCT_v2.zip`, `EMSR798_AOI55_REF_PRODUCT_v1.zip`, `EMSR798_AOI56_GRA_MONIT01_v1.zip`, `EMSR798_AOI56_GRA_PRODUCT_v1.zip`, `EMSR798_AOI56_REF_PRODUCT_v1.zip`, `EMSR798_AOI57_GRA_PRODUCT_v1.zip`, `EMSR798_AOI57_REF_PRODUCT_v1.zip`.
+From the EMS Rapid Mapping API record of EMSR798 and its product packages; the method (one request a second, values unchanged except text `area` and `elev` read as numbers, Hilbert-ordered GeoParquet, a row-count guard) is in the [catalog README](../../../README.md#provenance) and in `processing_notes`.
+
+- `EMSR798_AOI01_GRA_PRODUCT_v1.zip`: AOI 01, Grading, first product, version 1
+- `EMSR798_AOI02_GRA_PRODUCT_v1.zip`: AOI 02, Grading, first product, version 1
+- `EMSR798_AOI03_GRA_PRODUCT_v3.zip`: AOI 03, Grading, first product, version 3
+- `EMSR798_AOI04_GRA_PRODUCT_v2.zip`: AOI 04, Grading, first product, version 2
+- `EMSR798_AOI05_GRA_PRODUCT_v3.zip`: AOI 05, Grading, first product, version 3
+- `EMSR798_AOI06_GRA_PRODUCT_v1.zip`: AOI 06, Grading, first product, version 1
+- `EMSR798_AOI07_GRA_PRODUCT_v2.zip`: AOI 07, Grading, first product, version 2
+- `EMSR798_AOI08_GRA_PRODUCT_v1.zip`: AOI 08, Grading, first product, version 1
+- `EMSR798_AOI09_GRA_PRODUCT_v1.zip`: AOI 09, Grading, first product, version 1
+- `EMSR798_AOI10_GRA_PRODUCT_v2.zip`: AOI 10, Grading, first product, version 2
+- `EMSR798_AOI11_GRA_PRODUCT_v1.zip`: AOI 11, Grading, first product, version 1
+- `EMSR798_AOI12_GRA_PRODUCT_v2.zip`: AOI 12, Grading, first product, version 2
+- `EMSR798_AOI13_GRA_PRODUCT_v1.zip`: AOI 13, Grading, first product, version 1
+- `EMSR798_AOI14_GRA_PRODUCT_v1.zip`: AOI 14, Grading, first product, version 1
+- `EMSR798_AOI15_GRA_PRODUCT_v1.zip`: AOI 15, Grading, first product, version 1
+- `EMSR798_AOI16_GRA_PRODUCT_v1.zip`: AOI 16, Grading, first product, version 1
+- `EMSR798_AOI17_GRA_PRODUCT_v1.zip`: AOI 17, Grading, first product, version 1
+- `EMSR798_AOI18_GRA_PRODUCT_v1.zip`: AOI 18, Grading, first product, version 1
+- `EMSR798_AOI19_GRA_PRODUCT_v1.zip`: AOI 19, Grading, first product, version 1
+- `EMSR798_AOI25_GRA_PRODUCT_v2.zip`: AOI 25, Grading, first product, version 2
+- `EMSR798_AOI26_GRA_PRODUCT_v2.zip`: AOI 26, Grading, first product, version 2
+- `EMSR798_AOI29_REF_PRODUCT_v1.zip`: AOI 29, Reference, first product, version 1
+- `EMSR798_AOI30_REF_PRODUCT_v2.zip`: AOI 30, Reference, first product, version 2
+- `EMSR798_AOI31_GRA_MONIT01_v1.zip`: AOI 31, Grading, monitoring 1, version 1
+- `EMSR798_AOI31_GRA_PRODUCT_v1.zip`: AOI 31, Grading, first product, version 1
+- `EMSR798_AOI31_REF_PRODUCT_v1.zip`: AOI 31, Reference, first product, version 1
+- `EMSR798_AOI32_GRA_PRODUCT_v1.zip`: AOI 32, Grading, first product, version 1
+- `EMSR798_AOI32_REF_PRODUCT_v1.zip`: AOI 32, Reference, first product, version 1
+- `EMSR798_AOI33_GRA_PRODUCT_v1.zip`: AOI 33, Grading, first product, version 1
+- `EMSR798_AOI33_REF_PRODUCT_v1.zip`: AOI 33, Reference, first product, version 1
+- `EMSR798_AOI34_GRA_PRODUCT_v1.zip`: AOI 34, Grading, first product, version 1
+- `EMSR798_AOI34_REF_PRODUCT_v1.zip`: AOI 34, Reference, first product, version 1
+- `EMSR798_AOI35_GRA_PRODUCT_v1.zip`: AOI 35, Grading, first product, version 1
+- `EMSR798_AOI35_REF_PRODUCT_v1.zip`: AOI 35, Reference, first product, version 1
+- `EMSR798_AOI36_GRA_PRODUCT_v1.zip`: AOI 36, Grading, first product, version 1
+- `EMSR798_AOI36_REF_PRODUCT_v1.zip`: AOI 36, Reference, first product, version 1
+- `EMSR798_AOI37_GRA_MONIT01_v1.zip`: AOI 37, Grading, monitoring 1, version 1
+- `EMSR798_AOI37_GRA_PRODUCT_v1.zip`: AOI 37, Grading, first product, version 1
+- `EMSR798_AOI37_REF_PRODUCT_v2.zip`: AOI 37, Reference, first product, version 2
+- `EMSR798_AOI38_GRA_PRODUCT_v1.zip`: AOI 38, Grading, first product, version 1
+- `EMSR798_AOI38_REF_PRODUCT_v1.zip`: AOI 38, Reference, first product, version 1
+- `EMSR798_AOI39_GRA_MONIT01_v1.zip`: AOI 39, Grading, monitoring 1, version 1
+- `EMSR798_AOI39_GRA_PRODUCT_v2.zip`: AOI 39, Grading, first product, version 2
+- `EMSR798_AOI39_REF_PRODUCT_v1.zip`: AOI 39, Reference, first product, version 1
+- `EMSR798_AOI40_GRA_MONIT01_v2.zip`: AOI 40, Grading, monitoring 1, version 2
+- `EMSR798_AOI40_GRA_PRODUCT_v1.zip`: AOI 40, Grading, first product, version 1
+- `EMSR798_AOI40_REF_PRODUCT_v1.zip`: AOI 40, Reference, first product, version 1
+- `EMSR798_AOI41_REF_PRODUCT_v1.zip`: AOI 41, Reference, first product, version 1
+- `EMSR798_AOI42_REF_PRODUCT_v1.zip`: AOI 42, Reference, first product, version 1
+- `EMSR798_AOI43_GRA_PRODUCT_v1.zip`: AOI 43, Grading, first product, version 1
+- `EMSR798_AOI43_REF_PRODUCT_v1.zip`: AOI 43, Reference, first product, version 1
+- `EMSR798_AOI44_GRA_PRODUCT_v3.zip`: AOI 44, Grading, first product, version 3
+- `EMSR798_AOI44_REF_PRODUCT_v2.zip`: AOI 44, Reference, first product, version 2
+- `EMSR798_AOI45_GRA_MONIT01_v1.zip`: AOI 45, Grading, monitoring 1, version 1
+- `EMSR798_AOI45_GRA_PRODUCT_v1.zip`: AOI 45, Grading, first product, version 1
+- `EMSR798_AOI45_REF_PRODUCT_v1.zip`: AOI 45, Reference, first product, version 1
+- `EMSR798_AOI46_GRA_MONIT01_v1.zip`: AOI 46, Grading, monitoring 1, version 1
+- `EMSR798_AOI46_GRA_PRODUCT_v1.zip`: AOI 46, Grading, first product, version 1
+- `EMSR798_AOI46_REF_PRODUCT_v1.zip`: AOI 46, Reference, first product, version 1
+- `EMSR798_AOI47_GRA_PRODUCT_v1.zip`: AOI 47, Grading, first product, version 1
+- `EMSR798_AOI47_REF_PRODUCT_v1.zip`: AOI 47, Reference, first product, version 1
+- `EMSR798_AOI48_REF_PRODUCT_v1.zip`: AOI 48, Reference, first product, version 1
+- `EMSR798_AOI49_GRA_PRODUCT_v1.zip`: AOI 49, Grading, first product, version 1
+- `EMSR798_AOI49_REF_PRODUCT_v2.zip`: AOI 49, Reference, first product, version 2
+- `EMSR798_AOI50_GRA_PRODUCT_v1.zip`: AOI 50, Grading, first product, version 1
+- `EMSR798_AOI50_REF_PRODUCT_v1.zip`: AOI 50, Reference, first product, version 1
+- `EMSR798_AOI51_GRA_PRODUCT_v1.zip`: AOI 51, Grading, first product, version 1
+- `EMSR798_AOI51_REF_PRODUCT_v1.zip`: AOI 51, Reference, first product, version 1
+- `EMSR798_AOI52_GRA_PRODUCT_v2.zip`: AOI 52, Grading, first product, version 2
+- `EMSR798_AOI52_REF_PRODUCT_v2.zip`: AOI 52, Reference, first product, version 2
+- `EMSR798_AOI53_GRA_PRODUCT_v1.zip`: AOI 53, Grading, first product, version 1
+- `EMSR798_AOI53_REF_PRODUCT_v1.zip`: AOI 53, Reference, first product, version 1
+- `EMSR798_AOI54_GRA_PRODUCT_v1.zip`: AOI 54, Grading, first product, version 1
+- `EMSR798_AOI54_REF_PRODUCT_v1.zip`: AOI 54, Reference, first product, version 1
+- `EMSR798_AOI55_GRA_PRODUCT_v2.zip`: AOI 55, Grading, first product, version 2
+- `EMSR798_AOI55_REF_PRODUCT_v1.zip`: AOI 55, Reference, first product, version 1
+- `EMSR798_AOI56_GRA_MONIT01_v1.zip`: AOI 56, Grading, monitoring 1, version 1
+- `EMSR798_AOI56_GRA_PRODUCT_v1.zip`: AOI 56, Grading, first product, version 1
+- `EMSR798_AOI56_REF_PRODUCT_v1.zip`: AOI 56, Reference, first product, version 1
+- `EMSR798_AOI57_GRA_PRODUCT_v1.zip`: AOI 57, Grading, first product, version 1
+- `EMSR798_AOI57_REF_PRODUCT_v1.zip`: AOI 57, Reference, first product, version 1
 
 Open it in the [data browser](https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr798/emsr798-transportation/collection.json).

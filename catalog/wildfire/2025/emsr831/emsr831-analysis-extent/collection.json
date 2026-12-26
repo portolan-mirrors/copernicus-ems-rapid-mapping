@@ -9,7 +9,7 @@
  ],
  "id": "emsr831-analysis-extent",
  "title": "EMSR831 Wildfire in Beiras e Serra da Estrela, Portugal: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR831](https://mapping.emergency.copernicus.eu/activations/EMSR831/), Wildfire in Beiras e Serra da Estrela, Portugal (Wildfire, Portugal), merged over every AOI and product: 20 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR831. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`notAnalysedA`, `imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR831](https://mapping.emergency.copernicus.eu/activations/EMSR831/), Wildfire in Beiras e Serra da Estrela, Portugal (Wildfire, Portugal): 3,029 features from 20 product package(s), AOI 01 Trancoso, 02 Barroca Grande. Rows by `source_layer`: notAnalysedA (2,970), imageFootprintA (39), areaOfInterestA (20). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

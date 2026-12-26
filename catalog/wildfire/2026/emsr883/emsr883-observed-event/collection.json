@@ -9,7 +9,7 @@
  ],
  "id": "emsr883-observed-event",
  "title": "EMSR883 Wildfire in Greenland: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR883](https://mapping.emergency.copernicus.eu/activations/EMSR883/), Wildfire in Greenland (Wildfire, Greenland, Denmark), merged over every AOI and product: 2 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR883. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR883](https://mapping.emergency.copernicus.eu/activations/EMSR883/), Wildfire in Greenland (Wildfire, Greenland, Denmark): 4 features from 2 product package(s), AOI 01 Sisimiut. Rows by `notation`: Burnt area (2), Active Flames (2). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

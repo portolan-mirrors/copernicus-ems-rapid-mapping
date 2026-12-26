@@ -9,7 +9,7 @@
  ],
  "id": "emsr774-observed-event",
  "title": "EMSR774 Floods in Veracruz, Mexico: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR774](https://mapping.emergency.copernicus.eu/activations/EMSR774/), Floods in Veracruz, Mexico (Flood, Mexico), merged over every AOI and product: 9 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR774. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR774](https://mapping.emergency.copernicus.eu/activations/EMSR774/), Floods in Veracruz, Mexico (Flood, Mexico): 66,504 features from 9 product package(s), AOI 01 Tlacotalpan, 02 Minatitlan. Rows by `source_layer`: floodDepthA (36,544), maximumFloodExtentA (15,535), observedEventA (14,425). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

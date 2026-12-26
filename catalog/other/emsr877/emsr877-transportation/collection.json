@@ -9,7 +9,7 @@
  ],
  "id": "emsr877-transportation",
  "title": "EMSR877 Public Event in Burgenland, Austria: transportation",
- "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR877](https://mapping.emergency.copernicus.eu/activations/EMSR877/), Public Event in Burgenland, Austria (Other, Austria), merged over every AOI and product: 6 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR877. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The transportation layers (`transportationL`) of the Copernicus EMS Rapid Mapping activation [EMSR877](https://mapping.emergency.copernicus.eu/activations/EMSR877/), Public Event in Burgenland, Austria (Other, Austria): 2,313 features from 6 product package(s), AOI 01 Pannonia Fields II. Rows by `damage_gra`: No visible damage (2,004), Not Analysed (309). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

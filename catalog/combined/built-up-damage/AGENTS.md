@@ -8,50 +8,20 @@ All built-up areas and their damage grading, every public activation in one GeoP
 
 ## Columns
 
-| Column | Type | Meaning |
-|---|---|---|
-| `activation` | large_string | Activation code (EMSR number) of the product package. Added by this mirror. |
-| `aoi_number` | int64 | Number of the area of interest (AOI) inside the activation. Added by this mirror from the API. |
-| `aoi_name` | large_string | Name of the AOI, as the API gives it. Added by this mirror. |
-| `product_type` | large_string | Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror. |
-| `product` | large_string | Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror. |
-| `monitoring_number` | int64 | Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror. |
-| `product_version` | int64 | Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror. |
-| `source_layer` | large_string | EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror. |
-| `source_file` | large_string | Name of the product package (zip) the row comes from. Added by this mirror. |
-| `category` | large_string | Hazard category of the activation, from the API (`category`), for example `Flood`. |
-| `subcategory` | large_string | Hazard subcategory of the activation, from the API (`subCategory`). |
-| `countries` | list<element: string> | Countries of the activation, from the API (`countries`), as a list. |
-| `activation_name` | large_string | Name of the activation, from the API (`name`). |
-| `event_time` | timestamp[ns, tz=UTC] | Time of the event, UTC, from the API (`eventTime`). |
-| `activation_time` | timestamp[ns, tz=UTC] | Time of the activation, UTC, from the API (`activationTime`). |
-| `activation_year` | int64 | Year of `activation_time`. For Flood, Wildfire and Storm it is also the year directory of the activation in this catalog. |
-| `obj_type` | large_string | Element type (manual section 4): the type of built-up, facility, transport, land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in image footprint layers `Image Footprint` or a not-analysed reason. |
-| `name` | large_string | "name of the element, if any is available or exists" (manual 4.4.1). |
-| `info` | large_string | "Ancillary attribute", the subtype of the element, coded as `<n>-<name>` from the manual's Annex 6 (manual 4.4.1). |
-| `simplified` | large_string | Not in the 2020 manual. The EMS map styles (the SLD files in each package) class features on it for the map legend, with values such as `Local roads` and `Long-distance pipelines or lines`. |
-| `damage_gra` | large_string | "Damage Grading": "(1) destroyed, (2) damaged, (3) possibly damaged, (4) No visible damage, (5) Not Analysed (if no damage assessment was carried out)" (manual 4.4.1). In land-use layers of wildfire activations EMS uses burn severity classes instead (for example `Moderate damage`). |
-| `det_method` | large_string | "methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling" (manual 4.3.1). |
-| `notation` | large_string | "Any complementary information related to the dataset" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`. |
-| `or_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the reference (pre-event) spatial information" (manual 4.2.3). |
-| `dmg_src_id` | int64 | "foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information" (manual 4.3.1). 997 means not applicable. |
-| `cd_value` | large_string | "Change Detection Value": (0) New, (1) Changed, (2) No longer present, (3) Unchanged, or Not applicable (manual 4.3.2). |
-| `or_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the name (`source_nam`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the pixel size (`sensor_res`) of the data source used to extract the reference (pre-event) spatial information. |
-| `or_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the reference (pre-event) spatial information. |
-| `dmg_src_name` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information. |
-| `dmg_src_date` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information. |
-| `dmg_src_time` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information. |
-| `dmg_src_resolution` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information. |
-| `dmg_src_phase` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information. |
-| `real` | large_string | Building block extent: (1) real extent, (2) representation only (reduced to avoid an overlap with roads), or Not applicable (manual 4.4.1). |
-| `Area_m2` | large_string | No meaning published by EMS; see the manual. |
-| `or_src_charter_id` | large_string | Added by this mirror from the package's `source` table, joined on `or_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the reference (pre-event) spatial information. |
-| `dmg_src_charter_id` | large_string | Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the damage information. |
-| `geometry` | binary | Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered. |
-| `bbox` | struct<xmin: double, ymin: double, xmax: double, ymax: double> | Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror. |
+42 columns: `activation`, `aoi_number`, `aoi_name`, `product_type`, `product`, `monitoring_number`, `product_version`, `source_layer`, `source_file`, `category`, `subcategory`, `countries`, `activation_name`, `event_time`, `activation_time`, `activation_year`, `obj_type`, `name`, `info`, `simplified`, `damage_gra`, `det_method`, `notation`, `or_src_id`, `dmg_src_id`, `cd_value`, `or_src_name`, `or_src_date`, `or_src_time`, `or_src_resolution`, `or_src_phase`, `dmg_src_name`, `dmg_src_date`, `dmg_src_time`, `dmg_src_resolution`, `dmg_src_phase`, `real`, `Area_m2`, `or_src_charter_id`, `dmg_src_charter_id`, `geometry`, `bbox`. Their meanings: the catalog's [column reference](../../columns.md); types and meanings for machines: `table:columns`. EMS publishes no meaning for `Area_m2`.
+
+| Column | Most rows here |
+|---|---|
+| `source_layer` | `builtUpP` (738,312), `builtUpA` (42,050) |
+| `product_type` | `GRA` (445,573), `REF` (334,789) |
+| `notation` | `Building point` (738,310), `Building block` (41,999), `Not Applicable` (41), `Built up area` (7) |
+| `det_method` | `Photo-interpretation` (642,746), `Not Applicable` (119,959), `Semi-automatic extraction` (17,656), `Automatic extraction` (1) |
+| `damage_gra` | `<null>` (334,789), `Possibly damaged` (211,284), `Damaged` (138,794), `Destroyed` (95,495) |
+| `obj_type` | `11-Residential Buildings` (624,186), `995-Unclassified` (112,067), `12-Non-residential Buildings` (44,109) |
+| `info` | `997-Not Applicable` (740,226), `127-Other non-residential buildings` (24,074), `1272-Buildings used as places of worship and for religious activities` (3,757), `1251-Industrial buildings` (2,915) |
+| `dmg_src_name` | `Not Applicable` (334,790), `Pleiades-1A-1B` (138,469), `Legion` (108,900), `GeoEye-1` (69,045) |
+| `or_src_name` | `Open Street Map` (202,224), `Pleiades Neo` (192,874), `ESRI World Imagery` (119,184), `WorldView-2` (92,152) |
+| `category` | `Earthquake` (330,509), `Storm` (262,897), `Flood` (157,660), `Wildfire` (27,694) |
 
 ## Query
 

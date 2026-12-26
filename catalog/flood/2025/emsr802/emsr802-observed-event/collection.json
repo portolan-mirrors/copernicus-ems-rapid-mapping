@@ -9,7 +9,7 @@
  ],
  "id": "emsr802-observed-event",
  "title": "EMSR802 Flood in Romania: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR802](https://mapping.emergency.copernicus.eu/activations/EMSR802/), Flood in Romania (Flood, Romania), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR802. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR802](https://mapping.emergency.copernicus.eu/activations/EMSR802/), Flood in Romania (Flood, Romania): 847 features from 3 product package(s), AOI 01 Ghimbav, 02 Lunca Marcusului, 03 Borosneu Mare. Rows by `source_layer`: floodDepthA (563), observedEventA (284). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

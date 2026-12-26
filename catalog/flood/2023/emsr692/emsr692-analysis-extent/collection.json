@@ -9,7 +9,7 @@
  ],
  "id": "emsr692-analysis-extent",
  "title": "EMSR692 Flood in Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR692](https://mapping.emergency.copernicus.eu/activations/EMSR692/), Flood in Greece (Flood, Greece), merged over every AOI and product: 28 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR692. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR692](https://mapping.emergency.copernicus.eu/activations/EMSR692/), Flood in Greece (Flood, Greece): 1,413 features from 28 product package(s), AOI 01 Magnesia, 02 Palamas, 03 Larissa, 04 Stefanovikio, 05 Karditsa, 06 Keramidi, 07 Kalamaki. Rows by `source_layer`: imageFootprintA (1,385), areaOfInterestA (28). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

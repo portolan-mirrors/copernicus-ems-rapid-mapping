@@ -9,7 +9,7 @@
  ],
  "id": "emsr684-observed-event",
  "title": "EMSR684 Flood in Sweden: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR684](https://mapping.emergency.copernicus.eu/activations/EMSR684/), Flood in Sweden (Flood, Sweden), merged over every AOI and product: 5 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR684. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR684](https://mapping.emergency.copernicus.eu/activations/EMSR684/), Flood in Sweden (Flood, Sweden): 382 features from 5 product package(s), AOI 01 Mora, 05 Marma, 06 Soderfors, 07 Tarnsjo, 08 Sundborn. Rows by `notation`: Flooded area (382). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

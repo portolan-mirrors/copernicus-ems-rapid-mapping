@@ -9,7 +9,7 @@
  ],
  "id": "emsr910-natural-land-use",
  "title": "EMSR910 Wildfire in Achaia, Greece: natural land use",
- "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR910](https://mapping.emergency.copernicus.eu/activations/EMSR910/), Wildfire in Achaia, Greece (Wildfire, Greece), merged over every AOI and product: 1 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR910. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The natural land use layers (`naturalLandUseA`) of the Copernicus EMS Rapid Mapping activation [EMSR910](https://mapping.emergency.copernicus.eu/activations/EMSR910/), Wildfire in Achaia, Greece (Wildfire, Greece): 231 features from 1 product package(s), AOI 01 Kamares. Rows by `damage_gra`: Affected (231). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

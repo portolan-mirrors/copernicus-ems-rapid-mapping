@@ -9,7 +9,7 @@
  ],
  "id": "emsr866-observed-event",
  "title": "EMSR866 Flood in New Aquitaine, France: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR866](https://mapping.emergency.copernicus.eu/activations/EMSR866/), Flood in New Aquitaine, France (Flood, France), merged over every AOI and product: 13 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR866. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`floodDepthA`, `modelledEventA`, `maximumFloodExtentA`, `observedEventA`) of the Copernicus EMS Rapid Mapping activation [EMSR866](https://mapping.emergency.copernicus.eu/activations/EMSR866/), Flood in New Aquitaine, France (Flood, France): 219,993 features from 13 product package(s), AOI 01 Cognac, 02 Libourne, 03 Bergerac, 04 Perigueux, 05 Angouleme, 06 Bordeaux, 07 Fumel. Rows by `source_layer`: floodDepthA (132,506), modelledEventA (44,598), maximumFloodExtentA (24,899). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

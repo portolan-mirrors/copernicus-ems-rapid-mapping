@@ -9,7 +9,7 @@
  ],
  "id": "emsr815-analysis-extent",
  "title": "EMSR815 Wildfire in Peloponnese, Greece: analysis extent (AOI, image footprints, not analysed)",
- "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR815](https://mapping.emergency.copernicus.eu/activations/EMSR815/), Wildfire in Peloponnese, Greece (Wildfire, Greece), merged over every AOI and product: 3 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR815. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The analysis extent (AOI, image footprints, not analysed) layers (`imageFootprintA`, `areaOfInterestA`) of the Copernicus EMS Rapid Mapping activation [EMSR815](https://mapping.emergency.copernicus.eu/activations/EMSR815/), Wildfire in Peloponnese, Greece (Wildfire, Greece): 9 features from 3 product package(s), AOI 01 Kastania. Rows by `source_layer`: imageFootprintA (6), areaOfInterestA (3). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",

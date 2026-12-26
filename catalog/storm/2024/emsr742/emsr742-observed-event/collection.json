@@ -9,7 +9,7 @@
  ],
  "id": "emsr742-observed-event",
  "title": "EMSR742 Storm in Latvia: observed event (hazard extent)",
- "description": "The observed event (hazard extent) layers (`observedEventA`, `maximumFloodExtentA`, `floodDepthA`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia), merged over every AOI and product: 4 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR742. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `maximumFloodExtentA`, `floodDepthA`) of the Copernicus EMS Rapid Mapping activation [EMSR742](https://mapping.emergency.copernicus.eu/activations/EMSR742/), Storm in Latvia (Storm, Latvia): 1,893 features from 4 product package(s), AOI 01 Jelgava, 03 Bauska. Rows by `notation`: null on 503; Maximum flood extent (595), Flooded area (524), Flood trace (271). Read [AGENTS.md](AGENTS.md) for the values and a query.",
  "license": "other",
  "keywords": [
   "Copernicus",
