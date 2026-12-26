@@ -121,15 +121,23 @@ def record_sensitive(skipped: dict, code: str, info: dict) -> None:
 def withdraw(code: str) -> list[str]:
     """Drop a mirrored activation that EMS now restricts from the manifest.
 
-    Returns the catalog paths of its collections: the bucket prefixes that a
-    maintainer must delete by hand (publishing never deletes).
+    Returns the bucket prefixes that a maintainer must delete by hand
+    (publishing never deletes): the activation directory, which holds its
+    metadata and every current or dropped family, and any collection path
+    outside it.
     """
-    paths = []
-    for p in sorted((ems.ROOT / "manifest" / "collections").glob(f"{code.lower()}-*.json")):
-        paths.append(json.loads(p.read_text())["path"])
+    import layout
+    prefixes = []
+    rpath = ems.MANIFEST / f"{code}.json"
+    if rpath.exists():
+        prefixes.append(layout.activation_dir(json.loads(rpath.read_text())).as_posix())
+    for p in sorted(layout.COLLECTIONS.glob(f"{code.lower()}-*.json")):
+        path = json.loads(p.read_text())["path"]
+        if not any(path == d or path.startswith(d + "/") for d in prefixes):
+            prefixes.append(path)
         p.unlink()
-    (ems.MANIFEST / f"{code}.json").unlink(missing_ok=True)
-    return paths
+    rpath.unlink(missing_ok=True)
+    return prefixes
 
 
 def delivered(rec: dict):
@@ -204,9 +212,16 @@ def main() -> int:
                 try:
                     data = ems.get(url, timeout=600)
                 except urllib.error.HTTPError as exc:
+                    if exc.code not in REFUSALS:
+                        # Never build an activation without a package that
+                        # only failed for now: fail, so nothing is published
+                        # and the next run tries again.
+                        SKIPPED.write_text(json.dumps(dict(sorted(skipped.items())), indent=1) + "\n")
+                        raise SystemExit(f"{url}: HTTP {exc.code} after retries; try again later")
                     skipped[url] = {"reason": f"download answered HTTP {exc.code}"}
                     print(f"  skip {url}: HTTP {exc.code}", flush=True)
                     continue
+                skipped.pop(url, None)
                 tmp = dest.with_suffix(".part")
                 tmp.write_bytes(data)
                 tmp.rename(dest)
