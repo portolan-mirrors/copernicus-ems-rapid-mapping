@@ -99,13 +99,15 @@ def frame(w: float, s: float, e: float, n: float, target=1.5, margin=0.06, min_s
 # collection of one or two points, such as a single camp. This gate counts
 # the pixels the data drew on white instead.
 MIN_DRAWN = 12
+# About 1% of the 256-pixel-wide probe: below it a thumbnail looks empty.
+GOOD_DRAWN = 450
 
 
 def drawn_pixels(png: bytes) -> int:
     from io import BytesIO
     from PIL import Image
     im = Image.open(BytesIO(png)).convert("RGB")
-    return sum(1 for px in im.getdata() if px != (255, 255, 255))
+    return sum(1 for px in im.get_flattened_data() if px != (255, 255, 255))
 
 
 def aoi_bbox(code: str | None):
@@ -136,6 +138,20 @@ def clip(port: int, style: dict, bbox: tuple, width: int) -> bytes:
         return r.read()
 
 
+def largest_feature_bbox(parquet: Path):
+    """The bbox of the feature with the largest bbox: the last framing to try,
+    for a few small features spread far apart."""
+    import pyarrow.parquet as pq
+    if not parquet.exists():
+        return None
+    t = pq.read_table(parquet, columns=["bbox"]).column("bbox").to_pylist()
+    boxes = [b for b in t if b and None not in b.values()]
+    if not boxes:
+        return None
+    b = max(boxes, key=lambda b: (b["xmax"] - b["xmin"]) * (b["ymax"] - b["ymin"]))
+    return [b["xmin"], b["ymin"], b["xmax"], b["ymax"]]
+
+
 def render(cpath: Path, data_dir: Path, port: int, size: int) -> str:
     cdir = cpath.parent
     rel = cdir.relative_to(CATALOG)
@@ -159,16 +175,39 @@ def render(cpath: Path, data_dir: Path, port: int, size: int) -> str:
                            "paint": {"raster-opacity": 0.6}}] + layers}
     probe = {**style, "sources": {"data": src}, "layers": [white] + layers}
     blank = {"version": 8, "sources": {}, "layers": [white]}
-    w, s, e, n = aoi_bbox(coll.get("ems:activation")) or coll["extent"]["spatial"]["bbox"][0]
-    bbox = frame(w, max(s, -58.0), e, min(n, 78.0))
-    try:
-        image = clip(port, render_style, bbox, size)
-        p, b = clip(port, probe, bbox, 256), clip(port, blank, bbox, 256)
-    except OSError as exc:
-        return f"{cid}: render failed ({exc})"
-    drawn = drawn_pixels(p)
-    if hashlib.sha256(p).digest() == hashlib.sha256(b).digest() or drawn < MIN_DRAWN:
+    # Frame on the activation's AOIs. When the features draw less than
+    # GOOD_DRAWN pixels there (a few buildings in a large AOI), also try the
+    # collection's own extent and its largest feature, and keep the framing
+    # that draws the most.
+    frames = []
+    aoi = aoi_bbox(coll.get("ems:activation"))
+    if aoi:
+        frames.append(aoi)
+    frames.append(coll["extent"]["spatial"]["bbox"][0])
+    # A combined collection keeps its world framing: it shows where EMS mapped.
+    combined = rel.parts[0] == "combined"
+    biggest = None if combined else largest_feature_bbox(data_dir / rel / f"{cid}.parquet")
+    if biggest:
+        frames.append(biggest)
+    best = None  # (drawn, image)
+    drawn = 0
+    for w, s, e, n in frames:
+        bbox = frame(w, max(s, -58.0), e, min(n, 78.0))
+        try:
+            image = clip(port, render_style, bbox, size)
+            p, b = clip(port, probe, bbox, 256), clip(port, blank, bbox, 256)
+        except OSError as exc:
+            return f"{cid}: render failed ({exc})"
+        drawn = drawn_pixels(p)
+        if hashlib.sha256(p).digest() == hashlib.sha256(b).digest() or drawn < MIN_DRAWN:
+            continue
+        if best is None or drawn > best[0]:
+            best = (drawn, image)
+        if drawn >= GOOD_DRAWN:
+            break  # the first framing that shows enough wins (AOI first)
+    if best is None:
         return f"{cid}: gate1=FAIL drawn={drawn} pixels; the previous thumbnail stays"
+    image = best[1]
     dest = data_dir / rel / "thumbnail.png"
     tmp = dest.with_suffix(".png.tmp")
     tmp.write_bytes(image)
