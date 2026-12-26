@@ -591,7 +591,7 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
         f"- `{cid}.pmtiles`: vector tiles (layer `{cid}`).",
         "- `styles/default.json`: the default MapLibre style.", "",
         "## Columns", "", columns_md(crec), "",
-        "## Provenance", "", processing_notes(crec), "",
+        "## Provenance", "", processing_notes(crec) + event_note(rec), "",
         f"Open it in the [data browser]({BROWSER}/{crec['path']}/collection.json).",
     ]
     return coll, readme(title, coll["description"], extra)
@@ -904,7 +904,11 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
             "description": "Render of the default style at the collection's extent, 3:2.",
             "roles": ["thumbnail"], **file_fields(old, "thumbnail", th)}
     w, s, e, n = crec["bbox"]
-    acts = [json.loads(p.read_text()) for p in layout.MANIFEST.glob("EMSR*.json")]
+    # Only the activations with rows here set the extent and the notes.
+    members = sorted({r["activation"] for p in layout.COLLECTIONS.glob(f"*-{fam}.json")
+                      for r in [json.loads(p.read_text())]
+                      if not keep or set(keep) & set(r["source_layers"])})
+    acts = [json.loads((layout.MANIFEST / f"{c}.json").read_text()) for c in members]
     first = min(event_time(a) or a["activationTime"] for a in acts)
     last = max(a["lastUpdate"] for a in acts)
     built = crec["built"]
@@ -912,7 +916,7 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
             f"([EMS portal]({ems.PORTAL})) in one GeoParquet file: "
             f"{rows_from(fam, keep)[0].lower() + rows_from(fam, keep)[1:]}, with the activation's "
             f"category, countries, name and times on each row. Use it to query across "
-            f"activations, for example every flood delineation in one country and year. The "
+            f"activations, for example {COMBINED_EXAMPLE[fam]}. The "
             f"`activation` column links each row to its activation subcatalog. Credit: "
             f"{ems.CREDIT_SERVICE.format(year=last[:4])}. Read [AGENTS.md](AGENTS.md).")
     links = [
@@ -953,9 +957,13 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
         "processing_notes": ("Built by `tools/combine.py` from the GeoParquet of every activation "
                              "collection of the family (see each collection's processing notes), "
                              "with the activation fields of the API added; the row count must "
-                             "equal the sum of its inputs. Column names that differ only by case "
-                             "between packages (`Shape_Area` and `SHAPE_Area`) are one column. "
-                             "PMTiles by tippecanoe." + missing_note(fam)),
+                             "equal the sum of its inputs."
+                             + (" Column names that differ only by case between packages "
+                                "(`Shape_Area` and `SHAPE_Area`) are one column."
+                                if len({c["name"].lower() for c in crec["columns"]})
+                                == len(crec["columns"]) else "")
+                             + " PMTiles by tippecanoe." + missing_note(fam)
+                             + combined_event_note(acts)),
         **header,
         "pmtiles:layers": [cid, f"{cid}-points"],
         "geoparquet:geometry_type": crec["geometry_types"],
@@ -967,6 +975,24 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
     extra = ["## Columns", "", columns_md(crec), "", "## Provenance", "", coll["processing_notes"],
              "", "Query recipes: [AGENTS.md](AGENTS.md)."]
     return coll, readme(title, desc, extra)
+
+
+COMBINED_EXAMPLE = {
+    "observed-event": "every flood delineation in one country and year",
+    "built-up": "the buildings graded destroyed in one country and year",
+    "analysis-extent": "the areas mapped in one country and year",
+}
+
+
+def combined_event_note(acts: list[dict]) -> str:
+    """The activations whose eventTime the extent does not use, as a sentence."""
+    odd = [a for a in acts if a.get("eventTime") and event_time(a) is None]
+    if not odd:
+        return ""
+    return (" The API gives an event time more than a year before the activation for "
+            + ", ".join(f"{a['code']} ({a['eventTime'][:10]})" for a in odd)
+            + "; the temporal extent uses the activation time for them, and their `event_time` "
+              "values are kept as delivered.")
 
 
 def rows_from(fam: str, keep: tuple[str, ...] | None) -> str:
