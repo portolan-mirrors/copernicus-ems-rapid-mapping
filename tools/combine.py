@@ -82,7 +82,9 @@ def main() -> int:
             g.insert(2, "subcategory", a.get("subCategory"))
             g.insert(3, "countries", [list(a["countries"])] * len(g))
             g.insert(4, "activation_name", a["name"])
-            g.insert(5, "event_time", pd.Timestamp(a["eventTime"], tz="UTC") if a.get("eventTime") else pd.NaT)
+            g.insert(5, "event_time", pd.Series(
+                pd.Timestamp(a["eventTime"], tz="UTC") if a.get("eventTime") else pd.NaT,
+                index=g.index, dtype="datetime64[ns, UTC]"))
             g.insert(6, "activation_time", pd.Timestamp(a["activationTime"], tz="UTC"))
             g.insert(7, "activation_year", int(a["activationTime"][:4]))
             expect += len(g)

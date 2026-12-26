@@ -1,0 +1,262 @@
+{
+ "ancillaryCrisisInfo": {
+  "obj_desc": {
+   "IDP/Refugee camp": {
+    "colour": "#267300",
+    "slds": 1
+   },
+   "Temporary camp": {
+    "colour": "#cbbcd7",
+    "slds": 1
+   }
+  }
+ },
+ "builtUp": {
+  "damage_gra": {
+   "Damaged": {
+    "colour": "#e69800",
+    "slds": 47
+   },
+   "Destroyed": {
+    "colour": "#ff0000",
+    "slds": 26
+   },
+   "Possibly damaged": {
+    "colour": "#ffff00",
+    "slds": 54
+   }
+  },
+  "obj_type": {
+   "11-Residential Buildings": {
+    "colour": "#ffff00",
+    "slds": 25
+   },
+   "12-Non-residential Buildings": {
+    "colour": "#ffff00",
+    "slds": 19
+   },
+   "995-Unclassified": {
+    "colour": "#e69800",
+    "slds": 10
+   }
+  }
+ },
+ "facilities": {
+  "damage_gra": {
+   "Damaged": {
+    "colour": "#e69800",
+    "slds": 9
+   },
+   "Destroyed": {
+    "colour": "#ff0000",
+    "slds": 2
+   },
+   "No visible damage": {
+    "colour": "#98e600",
+    "slds": 2
+   },
+   "Not Analysed": {
+    "colour": "#cccccc",
+    "slds": 2
+   },
+   "Possibly damaged": {
+    "colour": "#ffff00",
+    "slds": 14
+   }
+  },
+  "simplified": {
+   "Local pipelines or lines": {
+    "colour": "#cd6666",
+    "slds": 4
+   },
+   "Long-distance pipelines or lines": {
+    "colour": "#000000",
+    "slds": 5
+   }
+  }
+ },
+ "imageFootprint": {
+  "obj_type": {
+   "Image Footprint": {
+    "colour": "#000000",
+    "slds": 76
+   },
+   "Not Analysed": {
+    "colour": "#000000",
+    "slds": 7
+   },
+   "Not Analysed - No data": {
+    "colour": "#000000",
+    "slds": 7
+   }
+  }
+ },
+ "naturalLandUse": {
+  "damage_gra": {
+   "Affected": {
+    "colour": "#80ff00",
+    "slds": 11
+   },
+   "High damage": {
+    "colour": "#b50014",
+    "slds": 2
+   },
+   "Moderate damage": {
+    "colour": "#ff7a7a",
+    "slds": 2
+   },
+   "Negligible to slight damage": {
+    "colour": "#ffdcdc",
+    "slds": 2
+   },
+   "Very high damage": {
+    "colour": "#730000",
+    "slds": 1
+   }
+  },
+  "info": {
+   "31": {
+    "colour": "#80ff00",
+    "slds": 1
+   },
+   "31-Forests": {
+    "colour": "#80ff00",
+    "slds": 1
+   },
+   "311": {
+    "colour": "#80ff00",
+    "slds": 1
+   },
+   "311-Broad-leaved forest": {
+    "colour": "#80ff00",
+    "slds": 1
+   },
+   "312": {
+    "colour": "#80ff00",
+    "slds": 1
+   },
+   "312-Coniferous forest": {
+    "colour": "#80ff00",
+    "slds": 1
+   },
+   "313": {
+    "colour": "#80ff00",
+    "slds": 1
+   },
+   "313-Mixed forest": {
+    "colour": "#80ff00",
+    "slds": 1
+   }
+  }
+ },
+ "observedEvent": {
+  "notation": {
+   "Burnt area": {
+    "colour": "#ffaa00",
+    "slds": 26
+   },
+   "Fire Fronts": {
+    "colour": "#ff3500",
+    "slds": 4
+   },
+   "Flood trace": {
+    "colour": "#00dca9",
+    "slds": 17
+   },
+   "Flooded area": {
+    "colour": "#00c5ff",
+    "slds": 51
+   },
+   "Previous flooded area": {
+    "colour": "#bee8ff",
+    "slds": 6
+   }
+  },
+  "obj_desc": {
+   "Landslide": {
+    "colour": "#ffaa00",
+    "slds": 7
+   }
+  }
+ },
+ "physiography": {
+  "obj_type": {
+   "CA010-Elevation Contour": {
+    "colour": "#dda840",
+    "slds": 1
+   }
+  }
+ },
+ "previousObservedEvent": {
+  "notation": {
+   "Previous flooded area": {
+    "colour": "#bee8ff",
+    "slds": 5
+   }
+  }
+ },
+ "transportation": {
+  "damage_gra": {
+   "Damaged": {
+    "colour": "#e69800",
+    "slds": 62
+   },
+   "Destroyed": {
+    "colour": "#ff0000",
+    "slds": 45
+   },
+   "Possibly damaged": {
+    "colour": "#ffff00",
+    "slds": 102
+   }
+  },
+  "obj_type": {
+   "215-Harbours, waterways, dams and other waterworks": {
+    "colour": "#7ab6f5",
+    "slds": 1
+   }
+  },
+  "simplified": {
+   "Airfield": {
+    "colour": "#e69800",
+    "slds": 1
+   },
+   "Berthing Structure": {
+    "colour": "#ff0000",
+    "slds": 1
+   },
+   "Bridges and elevated highways": {
+    "colour": "#e1e1e1",
+    "slds": 3
+   },
+   "Highways": {
+    "colour": "#ffff00",
+    "slds": 22
+   },
+   "Local roads": {
+    "colour": "#ffff00",
+    "slds": 22
+   },
+   "Main roads": {
+    "colour": "#ffff00",
+    "slds": 22
+   },
+   "Railways": {
+    "colour": "#ffff00",
+    "slds": 6
+   },
+   "Subways": {
+    "colour": "#e1e1e1",
+    "slds": 3
+   },
+   "Tracks": {
+    "colour": "#ffff00",
+    "slds": 22
+   },
+   "Tramway": {
+    "colour": "#ffff00",
+    "slds": 6
+   }
+  }
+ }
+}

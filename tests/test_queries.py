@@ -8,7 +8,9 @@ catalog grader reads); it fails on an error or on any row.
 
 The queries read the published URLs. Set QUERY_DATA_DIR to a local build
 (for example ../copernicus-ems-rapid-mapping-work/publish) to run them against local files
-before publishing; the public base URL is then rewritten to that directory.
+before publishing: each public URL whose file exists under that directory is
+rewritten to the local file, and the others stay public (the sync job's
+directory holds only what it rebuilt).
 
 Marker before a fence, on its own line:
     <!-- query: no-rows -->   the query may return no rows
@@ -21,7 +23,9 @@ template, so by default only a fixed sample of SAMPLE of them runs, plus
 every other Markdown file. QUERY_ALL=1 runs them all.
 
 Skips (exit 0) when duckdb is not installed, so the light CI job still runs
-the structural gates; the scheduled docs-check workflow installs it.
+the structural gates. The sync job installs duckdb and runs these queries
+against the files it is about to upload; run them by hand after a full
+build.
 
     python3 tests/test_queries.py
 """
@@ -75,6 +79,21 @@ def claims():
                 yield md.relative_to(ROOT), m.group(1)[hit.start():].strip()
 
 
+URL = re.compile(re.escape(PUBLIC) + r"([^'\"\s]+)")
+
+
+def localise(sql: str, local: str | None) -> str:
+    """Point each public URL at the local file when that file exists."""
+    if not local:
+        return sql
+    base = Path(local).resolve()
+
+    def sub(m):
+        f = base / m.group(1)
+        return str(f) if f.exists() else m.group(0)
+    return URL.sub(sub, sql)
+
+
 def main() -> int:
     local = os.environ.get("QUERY_DATA_DIR")
     con = duckdb.connect()
@@ -84,8 +103,7 @@ def main() -> int:
     n = 0
     for path, sql, before in blocks():
         n += 1
-        if local:
-            sql = sql.replace(PUBLIC, str(Path(local).resolve()) + "/")
+        sql = localise(sql, local)
         try:
             # DuckDB parses the block itself, so a ';' inside a string or a
             # comment is fine; the result is that of the last statement.
@@ -114,8 +132,7 @@ def main() -> int:
         print(f"ok    {path}: {len(rows)} row(s), first {rows[0] if rows else None}")
     for path, sql in claims():
         n += 1
-        if local:
-            sql = sql.replace(PUBLIC, str(Path(local).resolve()) + "/")
+        sql = localise(sql, local)
         try:
             rows = None
             for stmt in con.extract_statements(sql):

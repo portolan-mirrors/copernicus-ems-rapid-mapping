@@ -15,6 +15,7 @@ HERE = Path(__file__).resolve().parent
 TESTS = [
     "test_links.py",
     "test_layout.py",
+    "test_stage.py",
     "test_publish.py",
     "test_upload_data.py",
     "test_stac_valid.py",

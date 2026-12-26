@@ -12,8 +12,13 @@ stops there.
    --only makes the named ones due).
 2. For each due activation, read its detail (one request) and write the new
    record. If the set of delivered packages (download path and version id)
-   is unchanged, only its metadata changes. Otherwise download the new
-   packages to DIR/zips/<code>/.
+   and the fields the combined rows and the path use (ROW_FIELDS) are
+   unchanged, only its metadata changes. Otherwise download the new packages
+   to DIR/zips/<code>/. An activation the backend refuses, or the API marks
+   `sensitive`, is recorded in manifest/skipped.json with its `lastUpdate`
+   and tried again only when that moves. A mirrored activation that becomes
+   sensitive is withdrawn: its records leave the manifest, its rows leave the
+   combined files, and the run prints the bucket objects to delete.
 3. Rebuild the activations whose packages changed: tools/stage.py,
    tools/tile.py, and the combined collections incrementally (the current
    combined GeoParquet is read from the bucket, the rows of the rebuilt
@@ -63,6 +68,22 @@ def packages(rec: dict) -> set[tuple[str, str]]:
             for _a, p in layout.delivered(rec)}
 
 
+# Activation fields that the combined rows or the layout path use: a change
+# in one of them rebuilds the activation even when its packages are the same.
+ROW_FIELDS = ("category", "subCategory", "countries", "name", "eventTime", "activationTime")
+
+
+def row_fields(rec: dict) -> tuple:
+    return tuple(json.dumps(rec.get(k), sort_keys=True) for k in ROW_FIELDS)
+
+
+def withdraw(code: str) -> None:
+    """Drop a mirrored activation that EMS now restricts from the manifest."""
+    (ems.MANIFEST / f"{code}.json").unlink(missing_ok=True)
+    for p in layout.COLLECTIONS.glob(f"{code.lower()}-*.json"):
+        p.unlink()
+
+
 def run(*args: str) -> None:
     print("+", " ".join(args), flush=True)
     subprocess.run(args, check=True, cwd=ROOT)
@@ -90,8 +111,13 @@ def download(url: str, dest: Path) -> bool:
     return True
 
 
-def archive(cid_path: str, cid: str, stage: Path) -> dict | None:
-    """Stage the served GeoParquet of one collection as an archived version."""
+def archive(cid_path: str, cid: str, stage: Path, new_path: str) -> dict | None:
+    """Stage the served GeoParquet of one collection as an archived version.
+
+    cid_path is where the bucket serves it now; new_path is where the
+    rebuilt collection lives (they differ when EMS moved the activation to
+    another category or year).
+    """
     cpath = CATALOG / cid_path / "collection.json"
     if not cpath.exists():
         return None  # a new collection: nothing to archive
@@ -102,7 +128,7 @@ def archive(cid_path: str, cid: str, stage: Path) -> dict | None:
     label, i = base, 2
     while label in taken:
         label, i = f"{base}-{i}", i + 1
-    dest = stage / cid_path / "versions" / f"{label}.parquet"
+    dest = stage / new_path / "versions" / f"{label}.parquet"
     if not download(f"{ems.PUBLIC_BASE}/{cid_path}/{cid}.parquet", dest):
         raise SystemExit(f"{cid}: the bucket does not serve {cid}.parquet")
     got = sha_multihash(dest)
@@ -127,6 +153,7 @@ def main() -> int:
     stage_archive = work / "stage-archive"
 
     infos = fetch.list_activations()
+    skipped = json.loads(fetch.SKIPPED.read_text()) if fetch.SKIPPED.exists() else {}
     due = []
     for info in sorted(infos, key=lambda i: int(i["code"][4:])):
         code = info["code"]
@@ -134,7 +161,13 @@ def main() -> int:
             continue
         path = ems.MANIFEST / f"{code}.json"
         old = json.loads(path.read_text()) if path.exists() else None
-        if old is None or old.get("lastUpdate") != info["lastUpdate"] or (args.force and only):
+        if args.force and only:
+            due.append((info, old))
+        elif old is not None and old.get("lastUpdate") == info["lastUpdate"]:
+            continue
+        elif fetch.skip_seen(skipped, code, info):
+            continue  # refused or restricted at this same lastUpdate
+        else:
             due.append((info, old))
     print(f"{len(infos)} public activations, {len(due)} due: "
           + ", ".join(i["code"] for i, _o in due), flush=True)
@@ -150,53 +183,64 @@ def main() -> int:
         emit("false")
         return 0
 
-    rebuild, meta_only = [], []
-    skipped = json.loads(fetch.SKIPPED.read_text()) if fetch.SKIPPED.exists() else {}
+    rebuild, meta_only, withdrawn = [], [], []
     for info, old in due:
         code = info["code"]
         try:
             detail = ems.get_json(ems.DETAIL_URL.format(code=code))["results"][0]
         except urllib.error.HTTPError as exc:
+            # A refusal keeps what is mirrored; the activation is tried again
+            # when its lastUpdate moves.
             print(f"{code}: detail answered HTTP {exc.code}; skipped", flush=True)
-            skipped[code] = f"detail request answered HTTP {exc.code}"
+            skipped[code] = {"reason": f"detail request answered HTTP {exc.code}",
+                             "lastUpdate": info["lastUpdate"]}
             continue
         rec = fetch.slim(detail, info)
         if rec["sensitive"]:
             print(f"{code}: marked sensitive; skipped", flush=True)
-            skipped[code] = "the API marks the activation sensitive"
+            skipped[code] = {"reason": "the API marks the activation sensitive",
+                             "lastUpdate": info["lastUpdate"]}
+            if old is not None:
+                withdraw(code)
+                withdrawn.append(code)
             continue
+        skipped.pop(code, None)
         (ems.MANIFEST / f"{code}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
-        if old is None or packages(rec) != packages(old) or args.force:
-            if packages(rec) or old is not None:
-                rebuild.append(code)
-            else:
-                meta_only.append(code)  # a new activation with no product yet
+        if old is None:
+            (rebuild if packages(rec) else meta_only).append(code)
+        elif packages(rec) != packages(old) or args.force or row_fields(rec) != row_fields(old):
+            rebuild.append(code)
         else:
             meta_only.append(code)
     fetch.SKIPPED.write_text(json.dumps(dict(sorted(skipped.items())), indent=1) + "\n")
-    print(f"rebuild: {rebuild}; metadata only: {meta_only}", flush=True)
-    if not rebuild:
+    print(f"rebuild: {rebuild}; metadata only: {meta_only}; withdrawn: {withdrawn}", flush=True)
+    if not rebuild and not withdrawn:
+        if not meta_only:
+            emit("false")
+            return 0
         run(PY, "-I", "tools/make_catalog.py")
         emit("metadata", meta_only)
         return 0
 
     codes = ",".join(rebuild)
-    run(PY, "-I", "tools/fetch.py", "--work", str(work), "--only", codes)
+    if rebuild:
+        run(PY, "-I", "tools/fetch.py", "--work", str(work), "--only", codes)
     before = {json.loads(p.read_text())["collection"]: json.loads(p.read_text())
               for p in layout.COLLECTIONS.glob("*.json")
               if json.loads(p.read_text())["activation"] in rebuild}
-    run(PY, "-I", "tools/stage.py", "--work", str(work), "--out", str(publish),
-        "--only", codes, "--jobs", "2")
+    if rebuild:
+        run(PY, "-I", "tools/stage.py", "--work", str(work), "--out", str(publish),
+            "--only", codes, "--jobs", "2")
     after = [json.loads(p.read_text()) for p in layout.COLLECTIONS.glob("*.json")
              if json.loads(p.read_text())["activation"] in rebuild]
     # Archive what the bucket serves for every collection that is replaced,
     # before any new file is staged for upload.
     archives = []
-    kept = {r["collection"] for r in after}
+    kept = {r["collection"]: r["path"] for r in after}
     for cid, rec in before.items():
         if cid not in kept:
             continue  # a dropped family keeps its last files in the bucket
-        a = archive(rec["path"], cid, stage_archive)
+        a = archive(rec["path"], cid, stage_archive, kept[cid])
         if a:
             archives.append(a)
     (work / "archives.json").write_text(json.dumps(archives, indent=1) + "\n")
@@ -208,7 +252,8 @@ def main() -> int:
         dest = publish / "combined" / cid / f"{cid}.parquet"
         if not dest.exists() and not download(f"{ems.PUBLIC_BASE}/combined/{cid}/{cid}.parquet", dest):
             raise SystemExit(f"combined/{cid}: not served; run a full build")
-    run(PY, "-I", "tools/combine.py", "--out", str(publish), "--incremental", codes)
+    run(PY, "-I", "tools/combine.py", "--out", str(publish), "--incremental",
+        ",".join([*rebuild, *withdrawn]))
     run(PY, "-I", "tools/tile.py", "--out", str(publish), "--only", ",".join(COMBINED), "--jobs", "1")
     # Metadata first (the thumbnails read the styles), then thumbnails, then
     # metadata again with the new images' sizes and checksums.
@@ -216,13 +261,19 @@ def main() -> int:
         "--archives", str(work / "archives.json"))
     try:
         urllib.request.urlopen(f"http://localhost:{args.chiitiler_port}/health", timeout=10)
-        subprocess.run([PY, "-I", "tools/thumbnail.py", "--data-dir", str(publish),
-                        "--port", str(args.chiitiler_port), "--only", ",".join([*ids, *COMBINED])],
-                       cwd=ROOT)  # a failed render keeps the previous image
     except OSError:
         print("no chiitiler server: the previous thumbnails stay", flush=True)
+    # A failed render keeps the previous image; --fallback gives a new
+    # collection with no image a plain render, so the gates still pass.
+    subprocess.run([PY, "-I", "tools/thumbnail.py", "--data-dir", str(publish),
+                    "--port", str(args.chiitiler_port), "--fallback",
+                    "--only", ",".join([*ids, *COMBINED])], cwd=ROOT)
     run(PY, "-I", "tools/make_catalog.py", "--data-dir", str(publish),
         "--archives", str(work / "archives.json"))
+    for code in withdrawn:
+        print(f"WITHDRAWN {code}: EMS now marks it sensitive. Its collections left the catalog "
+              f"and the combined files; delete its objects under {ems.PUBLIC_BASE}/ by hand "
+              f"(publishing never deletes).", flush=True)
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print(f"synced {len(rebuild)} activations at {stamp}", flush=True)
     emit("true", [*rebuild, *meta_only])

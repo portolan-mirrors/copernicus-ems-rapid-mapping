@@ -151,24 +151,92 @@ def read_package(zpath: Path, aoi: dict, prod: dict, code: str):
     return out, counts
 
 
+# Integer id columns. pyogrio reads an integer column that holds a null as
+# float64, so these are cast back to a nullable integer when every value is
+# integral.
+INT_COLUMNS = {"or_src_id", "dmg_src_id", "aoi_number", "monitoring_number", "product_version"}
+
+
+def _kind(series) -> str | None:
+    """'int', 'float', 'bool', 'datetime', 'text', or None for an all-null column."""
+    import pandas as pd
+    from pandas.api import types as pt
+    if series.isna().all():
+        return None
+    if pt.is_bool_dtype(series):
+        return "bool"
+    if pt.is_integer_dtype(series):
+        return "int"
+    if pt.is_float_dtype(series):
+        return "float"
+    if pt.is_datetime64_any_dtype(series):
+        return "datetime"
+    if isinstance(series.dtype, pd.DatetimeTZDtype):
+        return "datetime"
+    return "text"
+
+
+def _text(v) -> str | None:
+    import pandas as pd
+    if v is None or (not isinstance(v, (list, tuple)) and pd.isna(v)):
+        return None
+    if isinstance(v, float) and v.is_integer():
+        return str(int(v))
+    return str(v)
+
+
+def _integral(series) -> bool:
+    vals = series.dropna()
+    return bool(((vals % 1) == 0).all()) if len(vals) else True
+
+
 def merge(frames):
-    """One GeoDataFrame from frames whose column types may differ."""
+    """One GeoDataFrame from frames whose column types may differ.
+
+    Numbers stay numbers: int and float merge to a nullable integer when every
+    value is integral, else to float64. Datetimes merge in UTC. Only a column
+    that mixes text with another kind becomes text, with integral floats
+    written without `.0`.
+    """
     import geopandas as gpd
     import pandas as pd
 
-    cols: dict[str, set] = {}
+    kinds: dict[str, set] = {}
     for f in frames:
         for c in f.columns:
             if c != "geometry":
-                cols.setdefault(c, set()).add(str(f[c].dtype))
+                k = _kind(f[c])
+                kinds.setdefault(c, set())
+                if k:
+                    kinds[c].add(k)
+    target: dict[str, str] = {}
+    for c, ks in kinds.items():
+        if not ks:
+            continue
+        if ks <= {"int", "float", "bool"} and ks != {"bool"}:
+            vals = pd.concat([f[c] for f in frames if c in f.columns])
+            target[c] = "Int64" if _integral(pd.to_numeric(vals, errors="coerce")) else "float64"
+        elif ks == {"datetime"}:
+            target[c] = "datetime"
+        elif len(ks) > 1 or "text" in ks:
+            target[c] = "text" if len(ks) > 1 else ""
     fixed = []
     for f in frames:
         f = f.copy()
-        for c, types in cols.items():
-            if c in f.columns and len(types) > 1:
-                f[c] = f[c].map(lambda v: None if pd.isna(v) else str(v)).astype("string")
+        for c, t in target.items():
+            if c not in f.columns:
+                continue
+            if t in ("Int64", "float64"):
+                f[c] = pd.to_numeric(f[c], errors="coerce").astype(t)
+            elif t == "datetime":
+                f[c] = pd.to_datetime(f[c], utc=True)
+            elif t == "text":
+                f[c] = f[c].map(_text).astype("string")
         fixed.append(f)
     df = pd.concat(fixed, ignore_index=True, sort=False)
+    for c in INT_COLUMNS & set(df.columns):
+        if df[c].dtype.kind == "f" and _integral(df[c]):
+            df[c] = df[c].astype("Int64")
     order = [c for c in layout.ADDED if c in df.columns]
     order += [c for c in df.columns if c not in order and c != "geometry"] + ["geometry"]
     return gpd.GeoDataFrame(df[order], geometry="geometry", crs="EPSG:4326")

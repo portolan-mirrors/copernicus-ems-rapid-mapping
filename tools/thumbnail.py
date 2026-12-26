@@ -8,7 +8,8 @@ Light Gray canvas, and runs the skill's Gate 1: a probe with no basemap must
 differ from a blank render and draw at least MIN_DRAWN pixels. A render that fails
 keeps the previous image and is reported; the script then exits 1. Gate 2,
 looking at the images, stays a person's or an agent's job (contact sheets:
-tools/contact_sheet.py).
+tools/contact_sheet.py). With --fallback, a new collection left with no
+thumbnail at all gets a plain render of its GeoParquet (fallback()).
 
 The thumbnails live in the bucket with the data, not in git: there are more
 than a thousand of them.
@@ -175,6 +176,56 @@ def render(cpath: Path, data_dir: Path, port: int, size: int) -> str:
     return ""
 
 
+def has_thumbnail(cpath: Path, data_dir: Path) -> bool:
+    """A thumbnail in the data dir, or one the bucket already serves."""
+    if (data_dir / cpath.parent.relative_to(CATALOG) / "thumbnail.png").exists():
+        return True
+    return "thumbnail" in json.loads(cpath.read_text()).get("assets", {})
+
+
+def fallback(cpath: Path, data_dir: Path, size: int) -> str:
+    """A plain 3:2 render of the GeoParquet without basemap or server.
+
+    Only for a new collection whose chiitiler render failed or could not run:
+    every collection then has a thumbnail, and a later run with a server
+    replaces it (the sync renders every rebuilt collection again).
+    """
+    import geopandas as gpd
+    from PIL import Image, ImageDraw
+    cdir = cpath.parent
+    rel = cdir.relative_to(CATALOG)
+    coll = json.loads(cpath.read_text())
+    cid = coll["id"]
+    g = gpd.read_parquet(data_dir / rel / f"{cid}.parquet", columns=["geometry"])
+    w, s, e, n = aoi_bbox(coll.get("ems:activation")) or coll["extent"]["spatial"]["bbox"][0]
+    x0, y0, x1, y1 = frame(w, max(s, -58.0), e, min(n, 78.0))
+    X0, X1, Y0, Y1 = mx(x0), mx(x1), my(y0), my(y1)
+    W, H = size, round(size / 1.5)
+    im = Image.new("RGB", (W, H), (244, 244, 244))
+    d = ImageDraw.Draw(im)
+
+    def px(lon, lat):
+        return ((mx(lon) - X0) / (X1 - X0) * W, (Y1 - my(lat)) / (Y1 - Y0) * H)
+
+    colour = (214, 39, 40)
+    for geom in g.geometry.dropna():
+        parts = getattr(geom, "geoms", [geom])
+        for part in parts:
+            if part.geom_type == "Polygon":
+                d.polygon([px(*c[:2]) for c in part.exterior.coords], fill=(236, 140, 140),
+                          outline=(120, 20, 20))
+            elif part.geom_type == "LineString":
+                d.line([px(*c[:2]) for c in part.coords], fill=colour, width=2)
+            elif part.geom_type == "Point":
+                x, y = px(part.x, part.y)
+                d.ellipse([x - 3, y - 3, x + 3, y + 3], fill=colour, outline=(60, 60, 60))
+    dest = data_dir / rel / "thumbnail.png"
+    tmp = dest.with_suffix(".png.tmp")
+    im.save(tmp, format="PNG")
+    os.replace(tmp, dest)
+    return f"{cid}: fallback thumbnail written (no basemap)"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", type=Path, required=True)
@@ -182,14 +233,11 @@ def main() -> int:
     ap.add_argument("--size", type=int, default=900)
     ap.add_argument("--only", default="", help="comma-separated collection ids")
     ap.add_argument("--missing", action="store_true", help="only collections with no thumbnail")
+    ap.add_argument("--fallback", action="store_true",
+                    help="write a plain render for a collection left with no thumbnail at all")
     ap.add_argument("--jobs", type=int, default=6)
     a = ap.parse_args()
     only = {i for i in a.only.split(",") if i}
-    try:
-        urllib.request.urlopen(f"http://localhost:{a.port}/health", timeout=10).read()
-    except OSError as exc:
-        print(f"no chiitiler on port {a.port} ({exc})")
-        return 1
     todo = []
     for cpath in sorted(CATALOG.rglob("collection.json")):
         cid = cpath.parent.name
@@ -197,13 +245,28 @@ def main() -> int:
             continue
         if a.missing and (a.data_dir / cpath.parent.relative_to(CATALOG) / "thumbnail.png").exists():
             continue
+        if not (a.data_dir / cpath.parent.relative_to(CATALOG) / f"{cid}.pmtiles").exists():
+            continue  # not rebuilt here: the bucket keeps its thumbnail
         todo.append(cpath)
-    with ThreadPoolExecutor(a.jobs) as pool:
-        errs = [e for e in pool.map(lambda c: render(c, a.data_dir, a.port, a.size), todo) if e]
-    for e in errs:
-        print(e)
-    print(f"{len(todo) - len(errs)} of {len(todo)} thumbnails rendered")
-    return 1 if errs else 0
+    try:
+        urllib.request.urlopen(f"http://localhost:{a.port}/health", timeout=10).read()
+        server = True
+    except OSError as exc:
+        print(f"no chiitiler on port {a.port} ({exc})")
+        server = False
+    errs = []
+    if server:
+        with ThreadPoolExecutor(a.jobs) as pool:
+            errs = [e for e in pool.map(lambda c: render(c, a.data_dir, a.port, a.size), todo) if e]
+        for e in errs:
+            print(e)
+        print(f"{len(todo) - len(errs)} of {len(todo)} thumbnails rendered")
+    if a.fallback:
+        for cpath in todo:
+            if not has_thumbnail(cpath, a.data_dir):
+                print(fallback(cpath, a.data_dir, a.size))
+        return 0
+    return 1 if errs or not server else 0
 
 
 if __name__ == "__main__":

@@ -17,7 +17,9 @@ with backoff. Prints a JSON summary on the last line: the codes that changed.
 Skipped, by design: an activation the API marks `sensitive`, a product with
 no download path, and any request the backend answers with 401 or 403 (a
 login wall or a dissemination restriction). They are listed in
-manifest/skipped.json.
+manifest/skipped.json with the reason and, for an activation, the
+`lastUpdate` seen; a skipped activation is tried again only when its
+`lastUpdate` moves.
 """
 from __future__ import annotations
 
@@ -89,6 +91,12 @@ def slim(detail: dict, info: dict) -> dict:
     }
 
 
+def skip_seen(skipped: dict, code: str, info: dict) -> bool:
+    """True when the activation was skipped at this same `lastUpdate`."""
+    entry = skipped.get(code)
+    return isinstance(entry, dict) and entry.get("lastUpdate") == info["lastUpdate"]
+
+
 def delivered(rec: dict):
     """(aoi, product) for each product with a downloadable package."""
     for a in rec["aois"]:
@@ -127,6 +135,8 @@ def main() -> int:
         old = json.loads(path.read_text()) if path.exists() else None
         if old and old.get("lastUpdate") == info["lastUpdate"]:
             continue
+        if skip_seen(skipped, code, info):
+            continue
         changed.append(code)
         print(f"{code}: {'new' if old is None else 'updated ' + info['lastUpdate']}", flush=True)
         if args.dry_run:
@@ -134,11 +144,13 @@ def main() -> int:
         try:
             detail = ems.get_json(ems.DETAIL_URL.format(code=code))["results"][0]
         except urllib.error.HTTPError as exc:
-            skipped[code] = f"detail request answered HTTP {exc.code}"
+            skipped[code] = {"reason": f"detail request answered HTTP {exc.code}",
+                             "lastUpdate": info["lastUpdate"]}
             continue
         rec = slim(detail, info)
         if rec["sensitive"]:
-            skipped[code] = "the API marks the activation sensitive"
+            skipped[code] = {"reason": "the API marks the activation sensitive",
+                             "lastUpdate": info["lastUpdate"]}
             continue
         path.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
 
@@ -156,7 +168,7 @@ def main() -> int:
                 try:
                     data = ems.get(url, timeout=600)
                 except urllib.error.HTTPError as exc:
-                    skipped[url] = f"download answered HTTP {exc.code}"
+                    skipped[url] = {"reason": f"download answered HTTP {exc.code}"}
                     print(f"  skip {url}: HTTP {exc.code}", flush=True)
                     continue
                 tmp = dest.with_suffix(".part")

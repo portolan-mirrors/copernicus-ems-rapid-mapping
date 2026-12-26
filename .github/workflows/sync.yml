@@ -94,7 +94,9 @@ jobs:
         id: probe
         env:
           ONLY: ${{ inputs.only }}
+        shell: bash
         run: |
+          set -o pipefail
           python3 tools/sync.py --work "$RUNNER_TEMP/work" --only "$ONLY" --dry-run | tee probe.log
           if grep -q ' 0 due' probe.log && [ "${{ inputs.force }}" != "true" ]; then
             echo "due=false" >> "$GITHUB_OUTPUT"
@@ -140,6 +142,9 @@ jobs:
         if: steps.sync.outputs.changed == 'true' || steps.sync.outputs.changed == 'metadata'
         env:
           CI_LIGHT: "1"
+          # The documented queries read the rebuilt files where this run
+          # made them, and the bucket for the rest.
+          QUERY_DATA_DIR: ${{ runner.temp }}/work/publish
         run: python3 tests/run_all.py
 
       # Saved before any upload, so a run that fails part-way still leaves
@@ -205,6 +210,16 @@ jobs:
           ref: ${{ needs.sync.outputs.sha }}
           fetch-depth: 0
 
+      # The commit must be an exact copy of the synced trees, deletions
+      # included: clear them first (the artifact holds every file of both,
+      # and neither tree has a tracked dotfile).
+      - name: Clear the generated trees
+        run: |
+          if git ls-files catalog manifest | grep -q '/\.'; then
+            echo "a tracked dotfile under catalog/ or manifest/ would be lost"; exit 1
+          fi
+          rm -rf catalog manifest
+
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: synced-metadata
@@ -213,7 +228,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog manifest
+          git add -A catalog manifest
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "chore(sync): record the EMS activations as of $(date -u +%F)"
           # main may have moved during the run. A conflict means someone
