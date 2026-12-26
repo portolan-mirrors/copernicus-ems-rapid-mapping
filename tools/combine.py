@@ -121,16 +121,16 @@ def fold_case(frames: list, current: list[str] = ()) -> list:
             canon.setdefault(n.lower(), n)
     out = []
     for f in frames:
-        f = f.copy()
-        for n in list(f.columns):
-            c = canon[n.lower()]
-            if n == c:
-                continue
-            if c in f.columns:
-                f[c] = f[c].where(f[c].notna(), f[n])
-                f = f.drop(columns=[n])
-            else:
-                f = f.rename(columns={n: c})
+        odd = [n for n in f.columns if canon[n.lower()] != n]
+        if odd:  # only these few frames are copied
+            f = f.copy()
+            for n in odd:
+                c = canon[n.lower()]
+                if c in f.columns:
+                    f[c] = f[c].where(f[c].notna(), f[n])
+                    f = f.drop(columns=[n])
+                else:
+                    f = f.rename(columns={n: c})
         out.append(f)
     return out
 
