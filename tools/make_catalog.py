@@ -198,6 +198,15 @@ def md_escape(text: str) -> str:
     return (text or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
+def md_value(v: str) -> str:
+    """A delivered value as a code span, whitespace kept; a leading or
+    trailing space is marked, because a code span hides it."""
+    body = v.replace("|", "\\|").replace("\n", "\\n")
+    mark = " (with a trailing space)" if v != v.rstrip() else ""
+    mark += " (with a leading space)" if v != v.lstrip() else ""
+    return f"`{body}`{mark}"
+
+
 # ------------------------------------------------------------------ styles
 
 _palette: dict | None = None
@@ -368,8 +377,14 @@ def collection_description(rec: dict, crec: dict) -> str:
     names = {a["number"]: a["name"] for a in rec.get("aois", [])}
     aois = ", ".join(f"{n:02d} {names[n]}" if n in names else f"{n:02d}" for n in nums)
     col = STYLE_COLUMN.get(fam, ("source_layer",))[0]
-    top = [(v, n) for v, n in crec.get("profiles", {}).get(col, {}).items() if v != "<null>"][:3]
-    most = ("" if not top else f" Most rows by `{col}`: "
+    prof = crec.get("profiles", {})
+    nulls = prof.get(col, {}).get("<null>", 0)
+    if nulls * 2 > crec["rows"] or not any(v != "<null>" for v in prof.get(col, {})):
+        col = "source_layer"  # the style column is empty on most rows
+        nulls = 0
+    top = [(v, n) for v, n in prof.get(col, {}).items() if v != "<null>"][:3]
+    most = ("" if not top else f" Rows by `{col}`: "
+            + (f"null on {nulls:,}; " if nulls else "")
             + ", ".join(f"{v} ({n:,})" for v, n in top) + ".")
     return (
         f"The {layout.FAMILY_TITLES[fam]} layers ({layers}) of the Copernicus EMS Rapid Mapping "
@@ -427,18 +442,20 @@ def columns_meta(crec: dict) -> list[dict]:
 
 
 def columns_md(crec: dict) -> str:
-    """The columns of a collection: every name and type in one list, then the
-    most common values of its profiled columns. Each name links its meaning
-    in the catalog's column reference (one home for each meaning;
-    `table:columns` repeats it for machines)."""
+    """The columns of a collection: the names in one list with one link to
+    the catalog's column reference (one home for each meaning;
+    `table:columns` repeats it for machines), the columns with no published
+    meaning, then the most common values of its profiled columns."""
     prof = crec.get("profiles", {})
     ref = up(len(crec["path"].split("/"))) + COLUMNS_DOC.name
     names = ", ".join(f"`{c['name']}`" for c in crec["columns"])
     rows = [f"{len(crec['columns'])} columns: {names}. Their meanings: the catalog's [column "
-            f"reference]({ref}); types and meanings for machines: `table:columns`.", "",
+            f"reference]({ref}); types and meanings for machines: `table:columns`."
+            + ("" if not (bare := [c["name"] for c in crec["columns"] if not schema.describe(c["name"])])
+               else " EMS publishes no meaning for " + ", ".join(f"`{n}`" for n in bare) + "."), "",
             "| Column | Most rows here |", "|---|---|"]
     for col, vals in prof.items():
-        top = ", ".join(f"`{md_escape(v)}` ({n:,})" for v, n in list(vals.items())[:4])
+        top = ", ".join(f"{md_value(v)} ({n:,})" for v, n in list(vals.items())[:4])
         if top:
             rows.append(f"| `{col}` | {top} |")
     return "\n".join(rows)
@@ -468,7 +485,7 @@ def values_md(crec: dict) -> str:
             continue
         more = " (the 40 most common)" if len(prof) >= 40 else ""
         out += [f"`{col}`{more}:", "", "| Value | Rows |", "|---|---|"]
-        out += [f"| `{md_escape(v)}` | {n:,} |" for v, n in prof.items()]
+        out += [f"| {md_value(v)} | {n:,} |" for v, n in prof.items()]
         out.append("")
     return "\n".join(out).rstrip()
 
@@ -721,8 +738,9 @@ def collection_query(crec: dict, url: str) -> list[str]:
                 f"FROM read_parquet('{url}')", "GROUP BY ALL ORDER BY ALL;", "```"]
     value = next(v for v in prof[col] if v != "<null>")
     lit = value.replace("'", "''")
-    return [f"Rows with `{col}` = `{value}`, by AOI and observation (DuckDB):", "", "```sql",
-            "SELECT aoi_number, aoi_name, product, count(*) AS n",
+    return [f"Rows with `{col}` = `{value}`, by layer, AOI and observation (DuckDB):", "",
+            "```sql",
+            "SELECT source_layer, aoi_number, aoi_name, product, count(*) AS n",
             f"FROM read_parquet('{url}')", f"WHERE \"{col}\" = '{lit}'",
             "GROUP BY ALL ORDER BY ALL;", "```"]
 
@@ -1069,7 +1087,9 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
         "table:columns": columns_meta(crec),
         "assets": assets, "links": links,
     }
-    extra = ["## Columns", "", columns_md(crec), "", "## Provenance", "", coll["processing_notes"],
+    extra = ["## Credit", "", f"Use: {ems.CREDIT_SERVICE.format(year=last[:4])}; for the rows of one "
+             "activation, its credit line (in its subcatalog README).", "",
+             "## Columns", "", columns_md(crec), "", "## Provenance", "", coll["processing_notes"],
              "", "Query recipes: [AGENTS.md](AGENTS.md)."]
     return coll, readme(title, desc, extra, up(len(crec["path"].split("/"))))
 
