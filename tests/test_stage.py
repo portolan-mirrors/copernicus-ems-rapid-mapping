@@ -132,6 +132,16 @@ try:
 except RuntimeError:
     check(True, "non-numeric area text fails")
 
+# hilbert_sort keeps rows with a null or empty geometry, last.
+from shapely.geometry import Polygon  # noqa: E402
+
+from stage import hilbert_sort  # noqa: E402
+
+h = gpd.GeoDataFrame({"k": [1, 2, 3, 4]},
+                     geometry=[Point(5, 5), None, Polygon(), Point(0, 0)], crs="EPSG:4326")
+hs = hilbert_sort(h)
+check(len(hs) == 4 and hs["k"].tolist()[2:] == [2, 3], "null and empty geometries are kept, last")
+
 if failures:
     raise SystemExit(1)
 print("stage tests passed")

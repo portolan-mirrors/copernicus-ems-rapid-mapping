@@ -338,7 +338,7 @@ def stage_activation(code: str, work: Path, out: Path) -> list[dict]:
         g = merge(frames)
         if len(g) != layer_counts[fam]:
             raise RuntimeError(f"{code} {fam}: {len(g)} rows, source layers hold {layer_counts[fam]}")
-        g = g.iloc[g.hilbert_distance().argsort(kind="stable")].reset_index(drop=True)
+        g = hilbert_sort(g)
         cid = layout.collection_id(code, fam)
         rel = layout.collection_dir(rec, fam)
         dest = out / rel / f"{cid}.parquet"
@@ -371,6 +371,17 @@ def run(code: str, work: Path, out: Path):
         return code, stage_activation(code, work, out), None
     except Exception:  # reported per activation, the others continue
         return code, [], traceback.format_exc()
+
+
+def hilbert_sort(g):
+    """Rows in Hilbert order; rows with a null or empty geometry (kept, as
+    delivered) go last, in their original order."""
+    import numpy as np
+    ok = ~g.geometry.isna() & ~g.geometry.is_empty
+    key = np.full(len(g), np.iinfo(np.int64).max, dtype=np.int64)
+    if ok.any():
+        key[ok.to_numpy()] = g[ok].hilbert_distance(total_bounds=g[ok].total_bounds).to_numpy()
+    return g.iloc[np.argsort(key, kind="stable")].reset_index(drop=True)
 
 
 def replace_records(code: str, records: list[dict], out: Path,
