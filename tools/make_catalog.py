@@ -199,11 +199,15 @@ def md_escape(text: str) -> str:
 
 
 def md_value(v: str) -> str:
-    """A delivered value as a code span, whitespace kept; a leading or
-    trailing space is marked, because a code span hides it."""
+    """A delivered value as a code span, whitespace kept; leading or trailing
+    whitespace is named (a no-break space is U+00A0), because a code span
+    hides it."""
     body = v.replace("|", "\\|").replace("\n", "\\n")
-    mark = " (with a trailing space)" if v != v.rstrip() else ""
-    mark += " (with a leading space)" if v != v.lstrip() else ""
+
+    def name(ch: str) -> str:
+        return "a space" if ch == " " else f"U+{ord(ch):04X}"
+    mark = f" (ends with {name(v[-1])})" if v and v != v.rstrip() else ""
+    mark += f" (starts with {name(v[0])})" if v and v != v.lstrip() else ""
     return f"`{body}`{mark}"
 
 
