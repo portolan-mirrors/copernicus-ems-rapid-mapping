@@ -1,37 +1,132 @@
-# AGENTS.md — Example Catalog
+# Copernicus EMS Rapid Mapping products: agent guide
 
-Guidance for AI agents and automated clients working with this catalog.
+Every claim here is quoted from EMS (the API, its OpenAPI document, the
+citation guidelines or the 2020 product manual) or sits beside a query you
+can run. Counts are given as queries, because the daily sync changes them.
 
-**One rule survives every edit to this file.** Every claim here is either quoted
-from a source or measured from the data. If you cannot point at where a fact
-came from, it does not belong in this file. An agent acting on an invented join
-key or an invented column name produces a confident wrong answer, and nothing
-downstream catches it.
+## What the catalog holds
 
-## What this catalog holds
+- The vector layers of every delivered product of every public EMS Rapid
+  Mapping activation from EMSR656 on. Earlier activations need a login at the
+  EMS API and are not mirrored.
+- One subcatalog per activation, at `<category>/[<year>/]<code>/`, for
+  example `flood/2024/emsr773/`. Flood, Wildfire and Storm have the year
+  level (the year of `activationTime`).
+- In each activation, one collection per layer family, `<code>-<family>`,
+  each one GeoParquet file and one PMTiles file:
 
-TODO(setup): the collections, and what each one covers. Name the public root
-URL so a client that arrived here by another route can orient itself.
+| Family | EMS layers (`source_layer`) | What a row is |
+|---|---|---|
+| `observed-event` | `observedEventA/L/P`, `previousObservedEventA`, `floodDepthA`, `modelledEventA`, `maximumFloodExtentA`; in 2023 flood delineations also `waterDepthA`, `waterExtentA`, `maximumWaterExtentA` (the 2023 names of the depth and extent layers); `groundMovementA` (line-of-sight displacement of a ground movement product) | The hazard itself: a flooded area, a flood trace, a flood depth class, a burnt area, a fire front, a landslide |
+| `built-up` | `builtUpA/P` | A building or building block, with its damage grading |
+| `transportation` | `transportationL/P/A` | A road, railway, bridge, airfield, with its damage grading |
+| `facilities` | `facilitiesA/L/P` | A civil engineering work (pipeline, dam, power plant), with its damage grading |
+| `natural-land-use` | `naturalLandUseA` | A land-use polygon, with its damage or burn severity |
+| `crisis-information` | `ancillaryCrisisInfoP/A` | A camp or other crisis element |
+| `hydrography` | `hydrographyA/L` | A river, lake or other water body of the reference map |
+| `physiography` | `physiographyL` | A contour line (`elev`, metres) |
+| `analysis-extent` | `areaOfInterestA`, `imageFootprintA`, `notAnalysedA` | The AOI of the map set, the footprints of the imagery, the areas not analysed (clouds, no data) |
 
-## How to read it
+- The [combined collections](combined/AGENTS.md) hold the `observed-event`
+  and `built-up` families and the AOIs of every activation in one file each.
+  Use them to query across activations.
 
-TODO(setup): one worked query per format you publish, each one run against the
-published files before it was written down.
+## Read this first
 
-## Join keys
+- **Monitoring products repeat a place.** An AOI can have a first product
+  (`monitoring_number` 0) and monitoring products (1, 2, ...) that map the
+  same area at later dates. Do not add up areas across them. Notations such
+  as `Previous flooded area` also repeat an earlier extent.
+- **Product types.** `product_type` is the API's type: "FEP = First Estimate,
+  DEL = Delineation, GRA = Grading, REF = Reference" (OpenAPI document). A
+  few activations also have `GRM` products, which the OpenAPI document does
+  not list; their packages hold a ground movement layer (`groundMovementA`).
+- **Coded values keep their codes.** `event_type`, `obj_type` and `info`
+  hold values such as `5-Flood` or `11-Residential Buildings`, as EMS
+  writes them. Match on the whole string.
+- **Damage is an estimate.** The manual: "damage information provided by the
+  Copernicus EMS service should be intended as a proxy and near-real time
+  estimation for damage, and not as ground truth data".
+- **`area` is in hectares**, "area expressed in hectare" (manual 4.3.1),
+  computed by EMS. A few packages store it as text with a decimal comma
+  (`3159,401432`); the mirror reads those as the same number.
+- **Flood depth.** `value` holds the depth class in metres (`0.50 - 1.00`)
+  in `floodDepthA` and `waterDepthA` rows, which overlap the flood extent
+  rows of the same product: filter on `source_layer` before you sum areas.
+- **Some rows have no geometry.** A few packages since 2025 hold features
+  with a null geometry. They are kept, as delivered, at the end of each
+  file, and are not in the tiles. Add `WHERE geometry IS NOT NULL` before a
+  spatial function.
+- **CRS.** Every geometry is EPSG:4326 as EMS delivered it, not repaired.
+  The manual says "Spatial data are projected in WGS84/ UTM Zone"; the
+  packages in fact hold EPSG:4326.
+- **Sources.** `or_src_*` and `dmg_src_*` columns name the imagery or data
+  each row was mapped from (joined from the package's source table on
+  `or_src_id` and `dmg_src_id`; 997 means not applicable).
+- **Countries** in the combined collections are a list: use
+  `list_contains(countries, 'Spain')`.
+- **Credit every use**: "Copernicus Emergency Management Service (©
+  European Union, 2012-present_year)", or per activation "Copernicus
+  Emergency Management Service (© activation_year European Union),
+  Activation ID" ([citation guidelines](https://mapping.emergency.copernicus.eu/about/citation-guidelines/)).
 
-TODO(setup): the columns that join collections to each other, and their types.
-State which side is unique. If no two collections join, say that instead.
+## Recipes (DuckDB)
 
-## Quirks that produce silently wrong answers
+Load the extensions once:
 
-TODO(setup): the traps. A projection that is not WGS84, so lengths come out in
-feet. A column whose name differs from the one the source documentation uses. A
-category field with inconsistent casing. A geometry column that GDAL names
-`geometry_bbox` where the query you copied says `bbox`. These are the entries
-that earn this file, so write them as you find them.
+```sql
+INSTALL spatial; LOAD spatial; INSTALL httpfs; LOAD httpfs;
+SELECT 1;
+```
 
-## Structure
+Flood delineations for one country and year, by activation:
 
-Assets and structural links resolve relative to the object that carries them.
-Catalogs here carry no `self` link, so a client tracks its own location.
+```sql
+SELECT activation, activation_name, count(*) AS features,
+       round(sum(area)) AS hectares
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/observed-events/observed-events.parquet')
+WHERE category = 'Flood'
+  AND list_contains(countries, 'Spain')
+  AND activation_year = 2024
+  AND product_type = 'DEL'
+  AND notation = 'Flooded area'
+GROUP BY ALL
+ORDER BY activation;
+```
+
+Activations per category and year:
+
+```sql
+SELECT category, activation_year, count(DISTINCT activation) AS activations
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/areas-of-interest/areas-of-interest.parquet')
+GROUP BY ALL
+ORDER BY category, activation_year;
+```
+
+Graded buildings by damage class in one activation, first products only:
+
+```sql
+SELECT damage_gra, count(*) AS buildings
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/built-up-damage/built-up-damage.parquet')
+WHERE activation = 'EMSR773' AND monitoring_number = 0
+GROUP BY ALL
+ORDER BY buildings DESC;
+```
+
+The AOIs that cover a point (here Valencia), with a bbox filter first:
+
+```sql
+SELECT activation, activation_name, aoi_number, aoi_name
+FROM read_parquet('https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/areas-of-interest/areas-of-interest.parquet')
+WHERE bbox.xmin <= -0.38 AND bbox.xmax >= -0.38 AND bbox.ymin <= 39.47 AND bbox.ymax >= 39.47
+  AND ST_Contains(geometry, ST_Point(-0.38, 39.47))
+ORDER BY activation;
+```
+
+## Find one activation's files
+
+A combined row's `activation` (for example `EMSR773`) names its subcatalog.
+The path is in the root catalog's `child` links, then the category and year
+catalogs. The per-activation file of a family is
+`<category>/[<year>/]<code>/<code>-<family>/<code>-<family>.parquet` with the
+code in lower case.
