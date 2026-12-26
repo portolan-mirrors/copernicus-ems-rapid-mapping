@@ -17,9 +17,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
+import importlib.util  # noqa: E402
+
 try:
+    if importlib.util.find_spec("pyogrio") is None:  # the FlatGeobuf writer
+        raise ImportError("pyogrio")
     import geopandas as gpd
-    import pyogrio  # noqa: F401
     from shapely.geometry import LineString
 except ImportError:
     print("skip  geopandas or pyogrio is not installed")
