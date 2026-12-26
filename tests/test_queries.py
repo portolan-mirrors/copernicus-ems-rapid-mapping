@@ -23,9 +23,10 @@ template, so by default only a fixed sample of SAMPLE of them runs, plus
 every other Markdown file. QUERY_ALL=1 runs them all.
 
 Skips (exit 0) when duckdb is not installed, so the light CI job still runs
-the structural gates. The sync job installs duckdb and runs these queries
-against the files it is about to upload; run them by hand after a full
-build.
+the structural gates; QUERY_REQUIRE_DUCKDB=1 makes a missing duckdb a
+failure. The sync job installs duckdb and runs these queries against the
+files it is about to upload, and the weekly docs-check workflow runs them
+against the published data.
 
     python3 tests/test_queries.py
 """
@@ -44,6 +45,8 @@ CLAIM_SQL = re.compile(r"\b(SELECT|WITH)\b", re.I)
 try:
     import duckdb
 except ImportError:
+    if os.environ.get("QUERY_REQUIRE_DUCKDB"):
+        raise SystemExit("FAIL  duckdb is not installed and QUERY_REQUIRE_DUCKDB is set")
     print("skip  duckdb is not installed")
     raise SystemExit(0)
 

@@ -90,6 +90,11 @@ agent in the loop:
    the portolan-mirrors org OIDC role (no stored secret), and a separate job
    commits `catalog/` and `manifest/` to `main`.
 
+Every Monday `.github/workflows/docs-check.yml` runs the documented queries
+and claim checks (`tests/test_queries.py`) against the published data, so a
+published file that drifts from the docs fails a run even in a week with
+no change.
+
 A failed run opens (or comments on) one "Sync failed" issue. Run the
 workflow by hand with `only` and `force` to rebuild given activations, or
 with `dry_run` to see what is due.
