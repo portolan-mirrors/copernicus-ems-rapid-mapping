@@ -28,10 +28,11 @@ COLLECTIONS = ems.ROOT / "manifest" / "collections"
 FAMILIES = {
     # Flood delineations of 2023 name the depth and extent layers waterDepth,
     # waterExtent and maximumWaterExtent; later ones floodDepth,
-    # observedEvent and maximumFloodExtent.
+    # observedEvent and maximumFloodExtent. groundMovement is the
+    # line-of-sight displacement of a ground movement (GRM) product.
     "observed-event": ("observedEvent", "previousObservedEvent", "maximumFloodExtent",
                        "floodDepth", "modelledEvent", "waterDepth", "waterExtent",
-                       "maximumWaterExtent"),
+                       "maximumWaterExtent", "groundMovement"),
     "built-up": ("builtUp",),
     "transportation": ("transportation",),
     "facilities": ("facilities",),

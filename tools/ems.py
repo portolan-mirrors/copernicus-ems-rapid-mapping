@@ -96,6 +96,8 @@ PRODUCT_TYPES = {
     "DEL": "Delineation",
     "GRA": "Grading",
     "REF": "Reference",
+    # Not in the OpenAPI document's list; its packages hold groundMovementA.
+    "GRM": "Ground movement",
 }
 
 # Hazard categories as the API names them, and the directory each gets.

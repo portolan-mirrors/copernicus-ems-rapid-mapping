@@ -1,13 +1,25 @@
 {
  "ancillaryCrisisInfo": {
   "obj_desc": {
+   "Blocked road / interruption": {
+    "colour": "#ffaa00",
+    "slds": 1
+   },
    "IDP/Refugee camp": {
     "colour": "#267300",
     "slds": 1
    },
+   "Physical closure": {
+    "colour": "#a87000",
+    "slds": 16
+   },
+   "Shelter": {
+    "colour": "#a83800",
+    "slds": 16
+   },
    "Temporary camp": {
     "colour": "#cbbcd7",
-    "slds": 1
+    "slds": 30
    }
   }
  },
@@ -15,29 +27,75 @@
   "damage_gra": {
    "Damaged": {
     "colour": "#e69800",
-    "slds": 47
+    "slds": 458
    },
    "Destroyed": {
     "colour": "#ff0000",
-    "slds": 26
+    "slds": 343
+   },
+   "No visible damage": {
+    "colour": "#98e600",
+    "slds": 14
+   },
+   "Not Analysed": {
+    "colour": "#e1e1e1",
+    "slds": 18
    },
    "Possibly damaged": {
     "colour": "#ffff00",
-    "slds": 54
+    "slds": 570
    }
   },
   "obj_type": {
    "11-Residential Buildings": {
     "colour": "#ffff00",
-    "slds": 25
+    "slds": 58
    },
    "12-Non-residential Buildings": {
     "colour": "#ffff00",
-    "slds": 19
+    "slds": 45
    },
    "995-Unclassified": {
-    "colour": "#e69800",
-    "slds": 10
+    "colour": "#ffff00",
+    "slds": 21
+   }
+  },
+  "simplified": {
+   "Fire station": {
+    "colour": "#e60000",
+    "slds": 2
+   },
+   "Historic or protected monuments": {
+    "colour": "#000000",
+    "slds": 8
+   },
+   "Hospital or institutional care buildings": {
+    "colour": "#a80084",
+    "slds": 4
+   },
+   "Military": {
+    "colour": "#737300",
+    "slds": 2
+   },
+   "Non residential": {
+    "colour": "#ff5500",
+    "slds": 44
+   },
+   "Reservoirs, silos and warehouses": {
+    "colour": "#bed2ff",
+    "slds": 1
+   },
+   "Residential": {
+    "colour": "#a80000",
+    "slds": 43
+   },
+   "School, university and research buildings": {
+    "colour": "#a87000",
+    "slds": 8
+   },
+   "Unclassified": {
+    "colour": "#e1e1e1",
+    "slds": 3
    }
   }
  },
@@ -45,11 +103,11 @@
   "damage_gra": {
    "Damaged": {
     "colour": "#e69800",
-    "slds": 9
+    "slds": 86
    },
    "Destroyed": {
     "colour": "#ff0000",
-    "slds": 2
+    "slds": 40
    },
    "No visible damage": {
     "colour": "#98e600",
@@ -61,17 +119,141 @@
    },
    "Possibly damaged": {
     "colour": "#ffff00",
-    "slds": 14
+    "slds": 150
    }
   },
   "simplified": {
+   "Acqueduct": {
+    "colour": "#00a884",
+    "slds": 1
+   },
+   "Civil engineering works": {
+    "colour": "#c500ff",
+    "slds": 7
+   },
+   "Dam": {
+    "colour": "#ffff00",
+    "slds": 13
+   },
+   "Industrial plant": {
+    "colour": "#aa66cd",
+    "slds": 1
+   },
    "Local pipelines or lines": {
     "colour": "#cd6666",
-    "slds": 4
+    "slds": 30
    },
    "Long-distance pipelines or lines": {
     "colour": "#000000",
+    "slds": 80
+   },
+   "Mining or extraction site": {
+    "colour": "#000000",
+    "slds": 7
+   },
+   "Power plant": {
+    "colour": "#e600a9",
     "slds": 5
+   },
+   "Sport and recreation constructions": {
+    "colour": "#aaff00",
+    "slds": 15
+   },
+   "Water or Aquatic infrastructure": {
+    "colour": "#ffd37f",
+    "slds": 5
+   }
+  }
+ },
+ "floodDepth": {
+  "value": {
+   "0.50 - 1.00": {
+    "colour": "#50bab0",
+    "slds": 248
+   },
+   "0.50 to 1.00": {
+    "colour": "#50bab0",
+    "slds": 235
+   },
+   "1.00 - 2.00": {
+    "colour": "#3c98ab",
+    "slds": 242
+   },
+   "1.00 to 2.00": {
+    "colour": "#3c98ab",
+    "slds": 226
+   },
+   "2.00 - 4.00": {
+    "colour": "#296999",
+    "slds": 225
+   },
+   "2.00 to 4.00": {
+    "colour": "#296999",
+    "slds": 207
+   },
+   "4.00 - 6.00": {
+    "colour": "#1a3b87",
+    "slds": 181
+   },
+   "Above 4.00": {
+    "colour": "#1a3b87",
+    "slds": 152
+   },
+   "Below 0.50": {
+    "colour": "#66ccaa",
+    "slds": 495
+   }
+  }
+ },
+ "groundMovement": {
+  "value": {
+   "-0.05 to 0": {
+    "colour": "#fede8e",
+    "slds": 1
+   },
+   "-0.1 to -0.05": {
+    "colour": "#fca65d",
+    "slds": 1
+   },
+   "-0.2 to -0.1": {
+    "colour": "#ee603d",
+    "slds": 1
+   },
+   "-0.5 to -0.2": {
+    "colour": "#c82227",
+    "slds": 1
+   },
+   "0 to 0.05": {
+    "colour": "#def2f7",
+    "slds": 1
+   },
+   "0.05 to 0.1": {
+    "colour": "#a4d3e6",
+    "slds": 1
+   },
+   "0.1 to 0.2": {
+    "colour": "#6aa1cb",
+    "slds": 1
+   },
+   "0.2 to 0.5": {
+    "colour": "#4062ab",
+    "slds": 1
+   },
+   "Above 0.5": {
+    "colour": "#313695",
+    "slds": 1
+   }
+  }
+ },
+ "hydrography": {
+  "simplified": {
+   "Lake, River": {
+    "colour": "#000f32",
+    "slds": 38
+   },
+   "Watercourse": {
+    "colour": "#000f32",
+    "slds": 42
    }
   }
  },
@@ -79,15 +261,43 @@
   "obj_type": {
    "Image Footprint": {
     "colour": "#000000",
-    "slds": 76
+    "slds": 2063
    },
    "Not Analysed": {
     "colour": "#000000",
-    "slds": 7
+    "slds": 672
    },
    "Not Analysed - No data": {
     "colour": "#000000",
-    "slds": 7
+    "slds": 672
+   }
+  }
+ },
+ "maximumFloodExtent": {
+  "notation": {
+   "Flooded area": {
+    "colour": "#00c5ff",
+    "slds": 1
+   },
+   "Maximum flood extent": {
+    "colour": "#bee8ff",
+    "slds": 270
+   }
+  }
+ },
+ "maximumWaterExtent": {
+  "obj_desc": {
+   "Maximum Water Extent": {
+    "colour": "#bee8ff",
+    "slds": 109
+   }
+  }
+ },
+ "modelledEvent": {
+  "notation": {
+   "Flooded area": {
+    "colour": "#00c5ff",
+    "slds": 238
    }
   }
  },
@@ -95,7 +305,7 @@
   "damage_gra": {
    "Affected": {
     "colour": "#80ff00",
-    "slds": 11
+    "slds": 130
    },
    "High damage": {
     "colour": "#b50014",
@@ -115,13 +325,33 @@
    }
   },
   "info": {
+   "222-Fruit trees and berry plantations": {
+    "colour": "#f2a64d",
+    "slds": 1
+   },
+   "223-Olive groves": {
+    "colour": "#e6a600",
+    "slds": 1
+   },
+   "24-Heterogeneous agricultural areas": {
+    "colour": "#ffe6a6",
+    "slds": 43
+   },
+   "242-Complex cultivation patterns": {
+    "colour": "#ffe64d",
+    "slds": 1
+   },
+   "243-Land principally occupied by agriculture, with significant areas of natural vegetation": {
+    "colour": "#e6cc4d",
+    "slds": 1
+   },
    "31": {
     "colour": "#80ff00",
     "slds": 1
    },
    "31-Forests": {
     "colour": "#80ff00",
-    "slds": 1
+    "slds": 45
    },
    "311": {
     "colour": "#80ff00",
@@ -129,15 +359,15 @@
    },
    "311-Broad-leaved forest": {
     "colour": "#80ff00",
-    "slds": 1
+    "slds": 26
    },
    "312": {
     "colour": "#80ff00",
     "slds": 1
    },
    "312-Coniferous forest": {
-    "colour": "#80ff00",
-    "slds": 1
+    "colour": "#00a600",
+    "slds": 7
    },
    "313": {
     "colour": "#80ff00",
@@ -146,6 +376,54 @@
    "313-Mixed forest": {
     "colour": "#80ff00",
     "slds": 1
+   },
+   "32-Shrub and/or herbaceous vegetation association": {
+    "colour": "#ccf24d",
+    "slds": 35
+   },
+   "321-Natural grassland": {
+    "colour": "#ccf24d",
+    "slds": 4
+   },
+   "323-Sclerophyllous vegetation": {
+    "colour": "#a6e64d",
+    "slds": 2
+   },
+   "324-Transitional woodland shrub": {
+    "colour": "#a6f200",
+    "slds": 1
+   },
+   "33-Open spaces with little or no vegetation": {
+    "colour": "#e6e6e6",
+    "slds": 4
+   },
+   "333-Sparsely vegetated areas": {
+    "colour": "#ccffcc",
+    "slds": 15
+   },
+   "41-Inland wetlands": {
+    "colour": "#f56325",
+    "slds": 2
+   },
+   "411-Inland marshes": {
+    "colour": "#a6a6ff",
+    "slds": 30
+   },
+   "998-Other": {
+    "colour": "#828282",
+    "slds": 43
+   }
+  }
+ },
+ "notAnalysed": {
+  "obj_type": {
+   "Not Analysed": {
+    "colour": "#000000",
+    "slds": 453
+   },
+   "Not Analysed - No data": {
+    "colour": "#000000",
+    "slds": 453
    }
   }
  },
@@ -153,29 +431,61 @@
   "notation": {
    "Burnt area": {
     "colour": "#ffaa00",
-    "slds": 26
+    "slds": 802
+   },
+   "Deposit": {
+    "colour": "#cccccc",
+    "slds": 1
    },
    "Fire Fronts": {
     "colour": "#ff3500",
-    "slds": 4
+    "slds": 281
    },
    "Flood trace": {
     "colour": "#00dca9",
-    "slds": 17
+    "slds": 269
    },
    "Flooded area": {
     "colour": "#00c5ff",
-    "slds": 51
+    "slds": 930
+   },
+   "Loss of tree cover": {
+    "colour": "#ff0000",
+    "slds": 31
+   },
+   "Oil Spill": {
+    "colour": "#00dca9",
+    "slds": 4
    },
    "Previous flooded area": {
     "colour": "#bee8ff",
     "slds": 6
+   },
+   "Traffic jam": {
+    "colour": "#000000",
+    "slds": 1
+   },
+   "Withdrawn water": {
+    "colour": "#00a9e6",
+    "slds": 1
    }
   },
   "obj_desc": {
+   "Debris, Rockfall": {
+    "colour": "#e6e600",
+    "slds": 11
+   },
    "Landslide": {
     "colour": "#ffaa00",
-    "slds": 7
+    "slds": 111
+   },
+   "Mudflow": {
+    "colour": "#f5ca7a",
+    "slds": 20
+   },
+   "Pyroclastic flow": {
+    "colour": "#c500ff",
+    "slds": 2
    }
   }
  },
@@ -183,15 +493,19 @@
   "obj_type": {
    "CA010-Elevation Contour": {
     "colour": "#dda840",
-    "slds": 1
+    "slds": 47
    }
   }
  },
  "previousObservedEvent": {
   "notation": {
+   "Previous burnt area": {
+    "colour": "#895a44",
+    "slds": 79
+   },
    "Previous flooded area": {
     "colour": "#bee8ff",
-    "slds": 5
+    "slds": 10
    }
   }
  },
@@ -199,63 +513,127 @@
   "damage_gra": {
    "Damaged": {
     "colour": "#e69800",
-    "slds": 62
+    "slds": 288
    },
    "Destroyed": {
     "colour": "#ff0000",
-    "slds": 45
+    "slds": 190
+   },
+   "No visible damage": {
+    "colour": "#b2b2b2",
+    "slds": 779
+   },
+   "Not Analysed": {
+    "colour": "#b2b2b2",
+    "slds": 779
    },
    "Possibly damaged": {
     "colour": "#ffff00",
-    "slds": 102
+    "slds": 437
    }
   },
   "obj_type": {
+   "213-Airfield": {
+    "colour": "#ffff00",
+    "slds": 7
+   },
    "215-Harbours, waterways, dams and other waterworks": {
     "colour": "#7ab6f5",
-    "slds": 1
+    "slds": 2
    }
   },
   "simplified": {
    "Airfield": {
-    "colour": "#e69800",
-    "slds": 1
+    "colour": "#e1e1e1",
+    "slds": 60
    },
    "Berthing Structure": {
     "colour": "#ff0000",
-    "slds": 1
+    "slds": 6
    },
    "Bridges and elevated highways": {
     "colour": "#e1e1e1",
-    "slds": 3
+    "slds": 60
+   },
+   "Causeway": {
+    "colour": "#e1e1e1",
+    "slds": 2
+   },
+   "Harbour": {
+    "colour": "#002673",
+    "slds": 1
+   },
+   "Highway": {
+    "colour": "#ffff00",
+    "slds": 283
    },
    "Highways": {
     "colour": "#ffff00",
     "slds": 22
    },
    "Local roads": {
-    "colour": "#ffff00",
-    "slds": 22
+    "colour": "#b2b2b2",
+    "slds": 437
    },
    "Main roads": {
-    "colour": "#ffff00",
-    "slds": 22
+    "colour": "#ffffff",
+    "slds": 375
    },
    "Railways": {
-    "colour": "#ffff00",
-    "slds": 6
+    "colour": "#000000",
+    "slds": 158
    },
    "Subways": {
     "colour": "#e1e1e1",
-    "slds": 3
+    "slds": 47
    },
    "Tracks": {
-    "colour": "#ffff00",
-    "slds": 22
+    "colour": "#b2b2b2",
+    "slds": 441
    },
    "Tramway": {
     "colour": "#ffff00",
-    "slds": 6
+    "slds": 46
+   },
+   "Water or Aquatic infrastructure": {
+    "colour": "#73b2ff",
+    "slds": 2
+   }
+  }
+ },
+ "waterDepth": {
+  "value": {
+   "0.15 - 0.50": {
+    "colour": "#66ccaa",
+    "slds": 140
+   },
+   "0.50 - 1.00": {
+    "colour": "#50bab0",
+    "slds": 139
+   },
+   "1.00 - 2.00": {
+    "colour": "#3c98ab",
+    "slds": 139
+   },
+   "2.00 - 4.00": {
+    "colour": "#296999",
+    "slds": 124
+   },
+   "4.00 - 6.00": {
+    "colour": "#1a3b87",
+    "slds": 76
+   },
+   "above 6.00": {
+    "colour": "#0c1078",
+    "slds": 2
+   }
+  }
+ },
+ "waterExtent": {
+  "obj_desc": {
+   "Water Extent": {
+    "colour": "#4695e3",
+    "slds": 145
    }
   }
  }

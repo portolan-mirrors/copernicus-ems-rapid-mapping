@@ -70,7 +70,9 @@ COLUMNS = {
     "map_type": "\"type of product requested\" (reference, first estimate, delineation, grading, and their monitoring products; manual 4.2.2).",
     "value": ("In flood depth layers (`floodDepthA`, and `waterDepthA` in 2023), the water depth "
               "class in metres, for example `0.50 - 1.00`. The 2020 manual does not describe these "
-              "layers; this meaning comes from the layer name and its values. Null in other layers."),
+              "layers; this meaning comes from the layer name and its values. In `groundMovementA` "
+              "(ground movement products, `GRM`), the line-of-sight displacement class, for "
+              "example `0 to 0.05`; the package does not state the unit. Null in other layers."),
     "elev": ("\"elevation in meters\" (manual 4.5.2). Some packages (EMSR751) store it as text; "
              "the mirror reads those as numbers."),
     "simplified": ("Not in the 2020 manual. The EMS map styles (the SLD files in each package) "
