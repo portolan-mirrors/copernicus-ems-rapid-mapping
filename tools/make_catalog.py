@@ -261,12 +261,14 @@ def match_expr(column: str, classes, fallback):
 
 
 def style_json(cid: str, family: str, column: str, title: str, classes, depth: int = 1,
-               second: tuple[str, list] | None = None) -> dict:
+               second: tuple[str, list] | None = None,
+               layers: set[str] | None = None) -> dict:
     """A MapLibre style; depth 1 is a style in <collection>/styles/.
 
     `second` (column, classes) colours the features that the first column
     leaves unmatched, for example the depth class (`value`) of flood depth
-    rows, which have no `notation`.
+    rows, which have no `notation`. `layers`, the `source_layer` values of
+    the file, limits the analysis-extent opacity and width matches to them.
     """
     fallback = match_expr(second[0], second[1], NO_DATA) if second else NO_DATA
     colour = match_expr(column, classes, fallback)
@@ -278,9 +280,14 @@ def style_json(cid: str, family: str, column: str, title: str, classes, depth: i
     extent = family == "analysis-extent"
     combined = depth == 1 and cid in COMBINED
     if extent:
-        opacity = ["match", ["get", "source_layer"], "areaOfInterestA", 0.0,
-                   "imageFootprintA", 0.04, 0.45]
-        width = ["match", ["get", "source_layer"], "areaOfInterestA", 2.5, 0.8]
+        # match only the layers this file has, so no legend label is absent
+        present = layers
+        stops = [(v, o) for v, o in (("areaOfInterestA", 0.0), ("imageFootprintA", 0.04))
+                 if present is None or v in present]
+        opacity = (["match", ["get", "source_layer"], *[x for st in stops for x in st], 0.45]
+                   if stops else 0.45)
+        width = (["match", ["get", "source_layer"], "areaOfInterestA", 2.5, 0.8]
+                 if present is None or "areaOfInterestA" in present else 0.8)
         outline = colour
     else:
         opacity = 0.7
@@ -599,7 +606,8 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
     ddir = data_dir / crec["path"] if data_dir else None
     title = collection_title(rec, fam)
     col, reading, classes, second = style_plan(fam, crec["profiles"], crec["source_layers"])
-    sj = style_json(cid, fam, col, reading, classes, second=second)
+    sj = style_json(cid, fam, col, reading, classes, second=second,
+                    layers=set(crec["profiles"].get("source_layer", {})) - {"<null>"} or None)
     spath = cdir / "styles" / "default.json"
     dump(spath, sj)
     sdata = spath.read_bytes()
@@ -1028,7 +1036,8 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None,
             if any(k != "<null>" for k in crec["profiles"].get(col2, {})):
                 second = (col2, style_classes(fam, col2, crec["profiles"][col2]))
                 reading = f"{reading}, or its {reading2}"
-        sj = style_json(cid, fam, col, reading, classes, second=second)
+        sj = style_json(cid, fam, col, reading, classes, second=second,
+                        layers=set(crec["profiles"].get("source_layer", {})) - {"<null>"} or None)
         spath = cdir / "styles" / f"{sid}.json"
         dump(spath, sj)
         sdata = spath.read_bytes()
