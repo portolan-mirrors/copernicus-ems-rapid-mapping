@@ -328,7 +328,7 @@ def collection_description(rec: dict, crec: dict) -> str:
         f"product: {len(crec['source_files'])} product package(s). The `aoi_number`, `product`, "
         f"`monitoring_number` and `source_layer` columns name the origin of each row; a "
         f"monitoring product maps the same area again at a later date. Values are copied "
-        f"unchanged. Credit: {credit_activation(rec)}. Read [AGENTS.md](AGENTS.md) for the "
+        f"unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: {credit_activation(rec)}. Read [AGENTS.md](AGENTS.md) for the "
         f"columns and a query.")
 
 
@@ -338,7 +338,8 @@ def processing_notes(crec: dict) -> str:
         f"by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) "
         f"was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each "
         f"package (the shapefiles in packages from before late 2023), keeps the geometry and "
-        f"values unchanged (no repair, EPSG:4326 as delivered), adds the origin columns, joins the "
+        f"values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as "
+        f"text, some with a decimal comma, are read as numbers), adds the origin columns, joins the "
         f"package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered "
         f"GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source "
         f"layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary "
@@ -495,7 +496,7 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
             {"name": "Portolan Mirrors",
              "description": "Converts the product packages to GeoParquet and PMTiles, writes the "
                             "documentation and styles, and hosts the mirror on Source Cooperative. "
-                            "Values are copied unchanged.",
+                            "Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers.",
              "roles": ["processor", "host"], "url": ems.REPO, "email": ems.CONTACT},
         ],
         "attribution": credit_activation(rec),
@@ -860,7 +861,7 @@ def build_combined(crec: dict, ctitle: str, data_dir: Path | None) -> tuple[dict
             {"name": "Portolan Mirrors",
              "description": "Converts the product packages to GeoParquet and PMTiles, merges them "
                             "across activations, writes the documentation and styles, and hosts "
-                            "the mirror on Source Cooperative. Values are copied unchanged.",
+                            "the mirror on Source Cooperative. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers.",
              "roles": ["processor", "host"], "url": ems.REPO, "email": ems.CONTACT},
         ],
         "attribution": ems.CREDIT_SERVICE.format(year=last[:4]),

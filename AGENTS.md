@@ -90,7 +90,8 @@ provided." and are out of scope: this mirror does not log in.
   collection-level `data` asset with no items (PORTO-CORE-017). There is
   therefore no `items.parquet`; `tests/test_layout.py` requires one the moment
   a collection gains items.
-- Values and geometry are copied unchanged. `stage.py` fails on a CRS other
+- Values and geometry are copied unchanged, except that `area` and `elev`
+  delivered as text are read as numbers. `stage.py` fails on a CRS other
   than EPSG:4326 and on a row count that does not add up.
 
 ### Conformance allow-list

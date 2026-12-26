@@ -9,7 +9,9 @@ delivered product zip (DIR/zips/<code>/), and merges the layers of one family
 OUT/<path>/<collection>.parquet, where <path> is the collection's directory
 under catalog/ (see layout.py).
 
-Rows are copied unchanged, geometry is not repaired, and the CRS is kept
+Rows are copied unchanged (except that `area` and `elev` delivered as text,
+some with a decimal comma, are read as numbers: decimal_comma()), geometry
+is not repaired, and the CRS is kept
 (every package is EPSG:4326, which old shapefiles write as
 GCS_WGS_1984; stage.py fails on another CRS).
 Columns added to every row name its origin: see ADDED in layout.py. For each
