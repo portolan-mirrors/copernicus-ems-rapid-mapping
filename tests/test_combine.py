@@ -76,6 +76,15 @@ with tempfile.TemporaryDirectory() as tmp:
     check(n == 4 and pq.read_table(dest)["activation"].to_pylist() == ["EMSR2"] * 4,
           "an activation with no new rows is only removed")
 
+    # The guard: a wrong expected count leaves the current file in place.
+    before = dest.read_bytes()
+    try:
+        stream_incremental(dest, {"EMSR2"}, [new], expect_new=99)
+        check(False, "a row count that does not add up stops the rewrite")
+    except SystemExit:
+        check(dest.read_bytes() == before and not dest.with_suffix(".parquet.tmp").exists(),
+              "a row count that does not add up stops the rewrite and keeps the current file")
+
 if failures:
     raise SystemExit(1)
 print("combine tests passed")

@@ -56,7 +56,7 @@ def targets(out: Path, only: set[str]) -> list[tuple[str, Path]]:
     return found
 
 
-def chunks(src: Path, batch_rows: int = 200_000):
+def chunks(src: Path, batch_rows: int = 20_000):
     """The drawable rows of SRC as GeoDataFrames of at most BATCH_ROWS rows.
 
     Streams the GeoParquet one batch at a time, so a file of several GB
@@ -69,9 +69,12 @@ def chunks(src: Path, batch_rows: int = 200_000):
     import pyarrow.parquet as pq
     import shapely
 
-    f = pq.ParquetFile(src)
+    import pyarrow as pa
+
+    f = pq.ParquetFile(src, pre_buffer=False)
     cols = [n for n in f.schema_arrow.names if n not in DROP and n != "bbox"]
-    for batch in f.iter_batches(batch_size=batch_rows, columns=cols):
+    for batch in f.iter_batches(batch_size=batch_rows, columns=cols, use_threads=False):
+        pa.default_memory_pool().release_unused()
         df = batch.to_pandas()
         geom = shapely.from_wkb(df.pop("geometry"))
         g = gpd.GeoDataFrame(df, geometry=geom, crs="EPSG:4326")
