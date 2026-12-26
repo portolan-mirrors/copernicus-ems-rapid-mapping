@@ -1,0 +1,343 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "wildfire-2026",
+ "title": "Wildfire activations, 2026",
+ "description": "Copernicus EMS Rapid Mapping activations of category Wildfire activated in 2026, one subcatalog per activation.",
+ "updated": "2026-12-26T02:08:20Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2026"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr859/catalog.json",
+   "type": "application/json",
+   "title": "EMSR859 Wildfires in the Biobio and Nuble Regions, Chile"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr873/catalog.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr874/catalog.json",
+   "type": "application/json",
+   "title": "EMSR874 Wildfire in Rhineland-Palatinate, Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr875/catalog.json",
+   "type": "application/json",
+   "title": "EMSR875 Wildfire in Bavaria, Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr878/catalog.json",
+   "type": "application/json",
+   "title": "EMSR878 Wildfire in Mazovia, Poland"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr881/catalog.json",
+   "type": "application/json",
+   "title": "EMSR881 Forest fire in Huelva, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr883/catalog.json",
+   "type": "application/json",
+   "title": "EMSR883 Wildfire in Greenland"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr885/catalog.json",
+   "type": "application/json",
+   "title": "EMSR885 Wildfire in Aragon, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr886/catalog.json",
+   "type": "application/json",
+   "title": "EMSR886 Wildfire in Rhineland-Palatinate, Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr887/catalog.json",
+   "type": "application/json",
+   "title": "EMSR887 Wildfire in Congosto, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr888/catalog.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr889/catalog.json",
+   "type": "application/json",
+   "title": "EMSR889 Wildfire in Pyrenees Regional Park, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr890/catalog.json",
+   "type": "application/json",
+   "title": "EMSR890 Wildfire in Diois, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr892/catalog.json",
+   "type": "application/json",
+   "title": "EMSR892 Wildfire in Andalusia, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr893/catalog.json",
+   "type": "application/json",
+   "title": "EMSR893 Wildfire in Island of Korcula, Croatia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr894/catalog.json",
+   "type": "application/json",
+   "title": "EMSR894 Wildfire in Fontainebleau, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr895/catalog.json",
+   "type": "application/json",
+   "title": "EMSR895 Wildfire in Glenmore, United Kingdom"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr896/catalog.json",
+   "type": "application/json",
+   "title": "EMSR896 Wildfire in Aragon, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr897/catalog.json",
+   "type": "application/json",
+   "title": "EMSR897 Wildfire in Tintwistle, United Kingdom"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr898/catalog.json",
+   "type": "application/json",
+   "title": "EMSR898 Wildfire in La Mierla, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr899/catalog.json",
+   "type": "application/json",
+   "title": "EMSR899 Wildfire in Saumos, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr900/catalog.json",
+   "type": "application/json",
+   "title": "EMSR900 Wildfire in Central Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr901/catalog.json",
+   "type": "application/json",
+   "title": "EMSR901 Wildfire in Primstal, Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr902/catalog.json",
+   "type": "application/json",
+   "title": "EMSR902 Wildfire in Biscarrosse, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr903/catalog.json",
+   "type": "application/json",
+   "title": "EMSR903 Wildfire in Le Kef and Beja Governorates, Tunisia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr904/catalog.json",
+   "type": "application/json",
+   "title": "EMSR904 Wildfire in Aviemore, United Kingdom"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr905/catalog.json",
+   "type": "application/json",
+   "title": "EMSR905 Wildfires in Plana Baixa, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr906/catalog.json",
+   "type": "application/json",
+   "title": "EMSR906 Wildfires in Province of Leon, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr907/catalog.json",
+   "type": "application/json",
+   "title": "EMSR907 Wildfires in Crete Island, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr908/catalog.json",
+   "type": "application/json",
+   "title": "EMSR908 Wildfires in Castilla y Leon, Spain and Norte, Portugal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr909/catalog.json",
+   "type": "application/json",
+   "title": "EMSR909 Wildfires in Viotia, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr910/catalog.json",
+   "type": "application/json",
+   "title": "EMSR910 Wildfire in Achaia, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr913/catalog.json",
+   "type": "application/json",
+   "title": "EMSR913 Wildfire in Huelva, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr914/catalog.json",
+   "type": "application/json",
+   "title": "EMSR914 Wildfire in Serbia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr915/catalog.json",
+   "type": "application/json",
+   "title": "EMSR915 Wildfire in Mallakaster municipality, Albania"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr917/catalog.json",
+   "type": "application/json",
+   "title": "EMSR917 Wildfire in Lura National Park, Albania"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr918/catalog.json",
+   "type": "application/json",
+   "title": "EMSR918 Wildfire in Central Macedonia, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr920/catalog.json",
+   "type": "application/json",
+   "title": "EMSR920 Wildfire in Huertgen Forest, Germany and Belgium"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr921/catalog.json",
+   "type": "application/json",
+   "title": "EMSR921 Wildfire in Aragon, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr922/catalog.json",
+   "type": "application/json",
+   "title": "EMSR922 Wildfire in Montenegro and Bosnia and Herzegovina"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr923/catalog.json",
+   "type": "application/json",
+   "title": "EMSR923 Wildfire In Skyros, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr924/catalog.json",
+   "type": "application/json",
+   "title": "EMSR924 Wildfire in Friuli, Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr925/catalog.json",
+   "type": "application/json",
+   "title": "EMSR925 Wildfire in Segorbe, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr929/catalog.json",
+   "type": "application/json",
+   "title": "EMSR929 Wildfire in Trapezitsa Mountain, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr931/catalog.json",
+   "type": "application/json",
+   "title": "EMSR931 Wildfire in Island of Brac, Croatia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr932/catalog.json",
+   "type": "application/json",
+   "title": "EMSR932 Wildfire in Huelva Province, Spain"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/catalog.json",
+   "type": "text/html",
+   "title": "Wildfire activations, 2026 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

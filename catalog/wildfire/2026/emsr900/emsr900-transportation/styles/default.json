@@ -1,0 +1,163 @@
+{
+ "version": 8,
+ "name": "Damage grading (`damage_gra`)",
+ "metadata": {
+  "portolan:collection": "emsr900-transportation",
+  "description": "Damage grading (`damage_gra`). Colours from the EMS map SLDs where EMS gives one (tools/palette.json)."
+ },
+ "sources": {
+  "emsr900-transportation": {
+   "type": "vector",
+   "url": "pmtiles://../emsr900-transportation.pmtiles",
+   "attribution": "Copernicus Emergency Management Service (© European Union)"
+  }
+ },
+ "layers": [
+  {
+   "id": "emsr900-transportation-fill",
+   "type": "fill",
+   "source": "emsr900-transportation",
+   "source-layer": "emsr900-transportation",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "fill-color": [
+     "match",
+     [
+      "get",
+      "damage_gra"
+     ],
+     "No visible damage",
+     "#b2b2b2",
+     "#9e9e9e"
+    ],
+    "fill-opacity": 0.7
+   }
+  },
+  {
+   "id": "emsr900-transportation-outline",
+   "type": "line",
+   "source": "emsr900-transportation",
+   "source-layer": "emsr900-transportation",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "damage_gra"
+     ],
+     "No visible damage",
+     "#b2b2b2",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     4,
+     1.6,
+     10,
+     0.8,
+     15,
+     0.4
+    ]
+   }
+  },
+  {
+   "id": "emsr900-transportation-line",
+   "type": "line",
+   "source": "emsr900-transportation",
+   "source-layer": "emsr900-transportation",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "LineString"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "damage_gra"
+     ],
+     "No visible damage",
+     "#b2b2b2",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     6,
+     1.5,
+     14,
+     3.5
+    ]
+   }
+  },
+  {
+   "id": "emsr900-transportation-point",
+   "type": "circle",
+   "source": "emsr900-transportation",
+   "source-layer": "emsr900-transportation",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Point"
+   ],
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "damage_gra"
+     ],
+     "No visible damage",
+     "#b2b2b2",
+     "#9e9e9e"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     2,
+     2.5,
+     10,
+     4,
+     16,
+     7
+    ],
+    "circle-stroke-color": "rgba(40,40,40,0.7)",
+    "circle-stroke-width": 0.6
+   }
+  }
+ ]
+}

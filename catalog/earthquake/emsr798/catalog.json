@@ -1,0 +1,139 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr798",
+ "title": "EMSR798 Earthquakes in Myanmar",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR798](https://mapping.emergency.copernicus.eu/activations/EMSR798/): Earthquakes in Myanmar. Category Earthquake (Ground shaking), Myanmar. Event 2025-03-28 08:00 UTC, activated 2025-03-28 09:42 UTC by EC Services|DG ECHO.\n\nEMS: \"On the 28 March 2025 at 06.20 UTC ,  a strong earthquake of 7.7 M at a depth of 10 km occurred on in Sagaing Region, central Myanmar. The epicentre was located about 16 km north-north-west of Sagaing city, and 19 km north-west of Mandalay city. An aftershock of 6.4 M at a depth of 18 km occurred in the same area at 06.32 UTC. Almost 3 million people were exposed to severe shaking. Copernicus EMS Rapid Mapping was requested to provide Initial rough estimation, event extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR798.",
+ "updated": "2026-12-26T02:04:23Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Earthquake activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr798/catalog.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR798/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR798 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-crisis-information/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: ancillary crisis information"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-hydrography/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: hydrography"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-physiography/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: physiography"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/emsr798/catalog.json",
+   "type": "text/html",
+   "title": "EMSR798 Earthquakes in Myanmar in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

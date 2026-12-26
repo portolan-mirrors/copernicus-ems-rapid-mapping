@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr730",
+ "title": "EMSR730 Wildfire in Latas, Greece",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR730](https://mapping.emergency.copernicus.eu/activations/EMSR730/): Wildfire in Latas, Greece. Category Wildfire (Forest fire), Greece. Event 2024-06-21 10:46 UTC, activated 2024-06-22 08:59 UTC by Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response.\n\nEMS: \"On the afternoon of the 21 June 2024, two wildfires a few kilometres apart started in Achaia and Ilia Regional Units. The first fire started close to the village of Mastradonis, 30 Km southwest of Patras. The other started a few hours later near the village of Apidoula, 10 Km Southeast of the first fire. Both fires expanded rapidly due to strong winds and threatened many settlements which were evacuated. Many 112 cell-broadcasting alert messages were sent for this purpose. 63 vehicles with 112 firefighters, 42 ground forces 5 helicopters and 14 airplanes were used for fire suppression, assisted by municipality vehicles/machinery and volunteer organisations. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, fire extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR730.",
+ "updated": "2026-12-26T01:04:43Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2024"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/emsr730/catalog.json",
+   "type": "application/json",
+   "title": "EMSR730 Wildfire in Latas, Greece"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR730/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR730 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr730-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR730 Wildfire in Latas, Greece: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr730-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR730 Wildfire in Latas, Greece: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr730-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR730 Wildfire in Latas, Greece: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr730-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR730 Wildfire in Latas, Greece: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr730-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR730 Wildfire in Latas, Greece: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/emsr730/catalog.json",
+   "type": "text/html",
+   "title": "EMSR730 Wildfire in Latas, Greece in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

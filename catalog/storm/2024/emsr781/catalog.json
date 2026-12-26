@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr781",
+ "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR781](https://mapping.emergency.copernicus.eu/activations/EMSR781/): Tropical Cyclone CHIDO in Mozambique. Category Storm (Extra-tropical storm), Mozambique. Event 2024-12-15 02:00 UTC, activated 2024-12-15 08:49 UTC by EC Services|DG-ECHO, DG DEFIS, DG DEVCO, DG HOME, DG JRC.\n\nEMS: \"On the 15 December 2024 at 6:15 CAT Tropical Cyclone CHIDO has made landfall in Mozambique. The event brought hurricane-force winds and torrential floods to several districts in the provinces of Cabo Delgado, Nampula and Niassa. Copernicus EMS Rapid Mapping is requested to provide event extent and damage assessment emergency mapping\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR781.",
+ "updated": "2026-12-26T01:04:49Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Storm activations, 2024"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/emsr781/catalog.json",
+   "type": "application/json",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR781/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR781 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr781-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr781-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr781-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr781-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr781-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/emsr781/catalog.json",
+   "type": "text/html",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

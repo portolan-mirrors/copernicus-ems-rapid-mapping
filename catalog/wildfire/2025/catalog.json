@@ -1,0 +1,265 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "wildfire-2025",
+ "title": "Wildfire activations, 2025",
+ "description": "Copernicus EMS Rapid Mapping activations of category Wildfire activated in 2025, one subcatalog per activation.",
+ "updated": "2026-12-26T02:09:32Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2025"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr784/catalog.json",
+   "type": "application/json",
+   "title": "EMSR784 Wildfire in New Caledonia, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr785/catalog.json",
+   "type": "application/json",
+   "title": "EMSR785 Wildfire in Amsterdam Island, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr801/catalog.json",
+   "type": "application/json",
+   "title": "EMSR801 Wildfire in Poland"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr806/catalog.json",
+   "type": "application/json",
+   "title": "EMSR806 Wildfires on Chios Island Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr807/catalog.json",
+   "type": "application/json",
+   "title": "EMSR807 Wildfire in Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr809/catalog.json",
+   "type": "application/json",
+   "title": "EMSR809 Wildfire in Crete, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr810/catalog.json",
+   "type": "application/json",
+   "title": "EMSR810 Wildfire in Saxony, Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr811/catalog.json",
+   "type": "application/json",
+   "title": "EMSR811 Wildfire in Latakia, Syria"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr812/catalog.json",
+   "type": "application/json",
+   "title": "EMSR812 Wildfire in Pauls, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr815/catalog.json",
+   "type": "application/json",
+   "title": "EMSR815 Wildfire in Peloponnese, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr816/catalog.json",
+   "type": "application/json",
+   "title": "EMSR816 Wildfire in Albania"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr817/catalog.json",
+   "type": "application/json",
+   "title": "EMSR817 Wildfires in Castilla y Leon Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr818/catalog.json",
+   "type": "application/json",
+   "title": "EMSR818 Wildfire in Kythira Island, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr819/catalog.json",
+   "type": "application/json",
+   "title": "EMSR819 Wildfire in Evia Island, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr820/catalog.json",
+   "type": "application/json",
+   "title": "EMSR820 Wildfire in East Attica, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr821/catalog.json",
+   "type": "application/json",
+   "title": "EMSR821 Wildfire in Peloponnese, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr822/catalog.json",
+   "type": "application/json",
+   "title": "EMSR822 Wildfire in Bulgaria and Republic of Serbia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr823/catalog.json",
+   "type": "application/json",
+   "title": "EMSR823 Wildfire in Crete Island, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr824/catalog.json",
+   "type": "application/json",
+   "title": "EMSR824 Wildfire in Portugal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr825/catalog.json",
+   "type": "application/json",
+   "title": "EMSR825 Wildfire in Central Macedonia, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr826/catalog.json",
+   "type": "application/json",
+   "title": "EMSR826 Wildfire in Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr828/catalog.json",
+   "type": "application/json",
+   "title": "EMSR828 Wildfire in Attica, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr829/catalog.json",
+   "type": "application/json",
+   "title": "EMSR829 Wildfire in Western Greece, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr830/catalog.json",
+   "type": "application/json",
+   "title": "EMSR830 Wildfire in Campania, Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr831/catalog.json",
+   "type": "application/json",
+   "title": "EMSR831 Wildfire in Beiras e Serra da Estrela, Portugal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr832/catalog.json",
+   "type": "application/json",
+   "title": "EMSR832 Wildfires in Zakynthos island, Greece."
+  },
+  {
+   "rel": "child",
+   "href": "./emsr833/catalog.json",
+   "type": "application/json",
+   "title": "EMSR833 Wildfires in Western Greece region, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr834/catalog.json",
+   "type": "application/json",
+   "title": "EMSR834 Wildfire in Chios, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr835/catalog.json",
+   "type": "application/json",
+   "title": "EMSR835 Wildfire in Ipeiros, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr836/catalog.json",
+   "type": "application/json",
+   "title": "EMSR836 Wildfires in Montenegro"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr837/catalog.json",
+   "type": "application/json",
+   "title": "EMSR837 Wildfires in West Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr842/catalog.json",
+   "type": "application/json",
+   "title": "EMSR842 Wildfire in Spain and Portugal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr852/catalog.json",
+   "type": "application/json",
+   "title": "EMSR852 Wildfire in New Caledonia"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/catalog.json",
+   "type": "text/html",
+   "title": "Wildfire activations, 2025 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

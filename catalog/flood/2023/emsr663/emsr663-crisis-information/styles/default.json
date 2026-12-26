@@ -1,0 +1,163 @@
+{
+ "version": 8,
+ "name": "Crisis information type (`obj_desc`)",
+ "metadata": {
+  "portolan:collection": "emsr663-crisis-information",
+  "description": "Crisis information type (`obj_desc`). Colours from the EMS map SLDs where EMS gives one (tools/palette.json)."
+ },
+ "sources": {
+  "emsr663-crisis-information": {
+   "type": "vector",
+   "url": "pmtiles://../emsr663-crisis-information.pmtiles",
+   "attribution": "Copernicus Emergency Management Service (© European Union)"
+  }
+ },
+ "layers": [
+  {
+   "id": "emsr663-crisis-information-fill",
+   "type": "fill",
+   "source": "emsr663-crisis-information",
+   "source-layer": "emsr663-crisis-information",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "fill-color": [
+     "match",
+     [
+      "get",
+      "obj_desc"
+     ],
+     "IDP/Refugee camp",
+     "#267300",
+     "#9e9e9e"
+    ],
+    "fill-opacity": 0.7
+   }
+  },
+  {
+   "id": "emsr663-crisis-information-outline",
+   "type": "line",
+   "source": "emsr663-crisis-information",
+   "source-layer": "emsr663-crisis-information",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "obj_desc"
+     ],
+     "IDP/Refugee camp",
+     "#267300",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     4,
+     1.6,
+     10,
+     0.8,
+     15,
+     0.4
+    ]
+   }
+  },
+  {
+   "id": "emsr663-crisis-information-line",
+   "type": "line",
+   "source": "emsr663-crisis-information",
+   "source-layer": "emsr663-crisis-information",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "LineString"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "obj_desc"
+     ],
+     "IDP/Refugee camp",
+     "#267300",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     6,
+     1.5,
+     14,
+     3.5
+    ]
+   }
+  },
+  {
+   "id": "emsr663-crisis-information-point",
+   "type": "circle",
+   "source": "emsr663-crisis-information",
+   "source-layer": "emsr663-crisis-information",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Point"
+   ],
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "obj_desc"
+     ],
+     "IDP/Refugee camp",
+     "#267300",
+     "#9e9e9e"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     2,
+     2.5,
+     10,
+     4,
+     16,
+     7
+    ],
+    "circle-stroke-color": "rgba(40,40,40,0.7)",
+    "circle-stroke-width": 0.6
+   }
+  }
+ ]
+}

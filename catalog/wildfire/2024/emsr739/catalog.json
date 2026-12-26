@@ -1,0 +1,109 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr739",
+ "title": "EMSR739 Wildfires in Slovenia",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR739](https://mapping.emergency.copernicus.eu/activations/EMSR739/): Wildfires in Slovenia. Category Wildfire (Forest fire), Slovenia. Event 2024-07-18 06:00 UTC, activated 2024-07-18 14:17 UTC by Autorised User.\n\nEMS: \"On 18 July 2024 at 06:00, a wildfire is reported to have affected the South-West of Slovenia, in an uninhabited Karst region. The event is ongoing and is under control. Over 200 firemen, 2 air tractors, 1 firefighting helicopter and 1 police helicopter for monitoring the situation are involved. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, wildfire extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR739.",
+ "updated": "2026-12-26T01:04:43Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2024"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/emsr739/catalog.json",
+   "type": "application/json",
+   "title": "EMSR739 Wildfires in Slovenia"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR739/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR739 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr739-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR739 Wildfires in Slovenia: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr739-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR739 Wildfires in Slovenia: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr739-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR739 Wildfires in Slovenia: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr739-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR739 Wildfires in Slovenia: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/emsr739/catalog.json",
+   "type": "text/html",
+   "title": "EMSR739 Wildfires in Slovenia in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

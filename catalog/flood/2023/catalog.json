@@ -1,0 +1,187 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "flood-2023",
+ "title": "Flood activations, 2023",
+ "description": "Copernicus EMS Rapid Mapping activations of category Flood activated in 2023, one subcatalog per activation.",
+ "updated": "2026-12-26T02:04:14Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2023"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr657/catalog.json",
+   "type": "application/json",
+   "title": "EMSR657 Flood in Daugava River valley, Latvia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr659/catalog.json",
+   "type": "application/json",
+   "title": "EMSR659 Flood in Emilia-Romagna, Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr662/catalog.json",
+   "type": "application/json",
+   "title": "EMSR662 Flood in Uganda"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr663/catalog.json",
+   "type": "application/json",
+   "title": "EMSR663 Flood in Mozambique"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr664/catalog.json",
+   "type": "application/json",
+   "title": "EMSR664 Flood in Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr665/catalog.json",
+   "type": "application/json",
+   "title": "EMSR665 Flood in Bosnia and Herzegovina"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr668/catalog.json",
+   "type": "application/json",
+   "title": "EMSR668 Flood in Norway"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr680/catalog.json",
+   "type": "application/json",
+   "title": "EMSR680 Flood in Slovenia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr683/catalog.json",
+   "type": "application/json",
+   "title": "EMSR683 Flood in Norway"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr684/catalog.json",
+   "type": "application/json",
+   "title": "EMSR684 Flood in Sweden"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr692/catalog.json",
+   "type": "application/json",
+   "title": "EMSR692 Flood in Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr694/catalog.json",
+   "type": "application/json",
+   "title": "EMSR694 Flood in Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr696/catalog.json",
+   "type": "application/json",
+   "title": "EMSR696 Flood in Libya"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr697/catalog.json",
+   "type": "application/json",
+   "title": "EMSR697 Flood in Thessaly and Sterea Ellada regions, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr698/catalog.json",
+   "type": "application/json",
+   "title": "EMSR698 Flood in Scotland, United Kingdom"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr705/catalog.json",
+   "type": "application/json",
+   "title": "EMSR705 Flood in Tuscany region, Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr706/catalog.json",
+   "type": "application/json",
+   "title": "EMSR706 Flood in northern France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr708/catalog.json",
+   "type": "application/json",
+   "title": "EMSR708 Flood in Belgium"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr711/catalog.json",
+   "type": "application/json",
+   "title": "EMSR711 Flood in southwestern France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr712/catalog.json",
+   "type": "application/json",
+   "title": "EMSR712 Flood in Lower Saxony region, Germany"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/catalog.json",
+   "type": "text/html",
+   "title": "Flood activations, 2023 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

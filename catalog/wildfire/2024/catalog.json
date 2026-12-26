@@ -1,0 +1,229 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "wildfire-2024",
+ "title": "Wildfire activations, 2024",
+ "description": "Copernicus EMS Rapid Mapping activations of category Wildfire activated in 2024, one subcatalog per activation.",
+ "updated": "2026-12-26T01:38:28Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2024"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr715/catalog.json",
+   "type": "application/json",
+   "title": "EMSR715 Wildfire in Valparaiso region, Chile"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr717/catalog.json",
+   "type": "application/json",
+   "title": "EMSR717 Wildfires in Mexico"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr719/catalog.json",
+   "type": "application/json",
+   "title": "EMSR719 Wildfire in Tàrbena, Alicante, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr726/catalog.json",
+   "type": "application/json",
+   "title": "EMSR726 Forest Fires in Toledo District, Belize"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr727/catalog.json",
+   "type": "application/json",
+   "title": "EMSR727 Wildfires in Guatemala"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr729/catalog.json",
+   "type": "application/json",
+   "title": "EMSR729 Wildfire in Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr730/catalog.json",
+   "type": "application/json",
+   "title": "EMSR730 Wildfire in Latas, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr731/catalog.json",
+   "type": "application/json",
+   "title": "EMSR731 Wildfire in Alpochori, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr733/catalog.json",
+   "type": "application/json",
+   "title": "EMSR733 Wildfire in Attica, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr735/catalog.json",
+   "type": "application/json",
+   "title": "EMSR735 Wildfire in Kos, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr736/catalog.json",
+   "type": "application/json",
+   "title": "EMSR736 Wildfire in Gjirokastra and Vlora, Albania"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr737/catalog.json",
+   "type": "application/json",
+   "title": "EMSR737 Wildfire in Korinthia, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr738/catalog.json",
+   "type": "application/json",
+   "title": "EMSR738 Wildfire in Bulgaria"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr739/catalog.json",
+   "type": "application/json",
+   "title": "EMSR739 Wildfires in Slovenia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr740/catalog.json",
+   "type": "application/json",
+   "title": "EMSR740 Wildfire in the Slavyanka Mountain, Bulgaria and Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr743/catalog.json",
+   "type": "application/json",
+   "title": "EMSR743 Wildfire in Central Greece, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr744/catalog.json",
+   "type": "application/json",
+   "title": "EMSR744 Wildfire in Evia Island, Central Greece, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr745/catalog.json",
+   "type": "application/json",
+   "title": "EMSR745 Wildfire in Crete, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr746/catalog.json",
+   "type": "application/json",
+   "title": "EMSR746 Wildfire in Attica region, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr747/catalog.json",
+   "type": "application/json",
+   "title": "EMSR747 Wildfire in Central Macedonia region, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr748/catalog.json",
+   "type": "application/json",
+   "title": "EMSR748 Wildfire in Central Madeira, Portugal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr749/catalog.json",
+   "type": "application/json",
+   "title": "EMSR749 Wildfire in Kavala, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr752/catalog.json",
+   "type": "application/json",
+   "title": "EMSR752 Wildfires in Saxony-Anhalt, Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr760/catalog.json",
+   "type": "application/json",
+   "title": "EMSR760 Wildfire in Portugal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr765/catalog.json",
+   "type": "application/json",
+   "title": "EMSR765 Wildfire in Bolivia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr767/catalog.json",
+   "type": "application/json",
+   "title": "EMSR767 Wildfire in Corinthia, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr769/catalog.json",
+   "type": "application/json",
+   "title": "EMSR769 Wildfire in Geraki, Greece"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/catalog.json",
+   "type": "text/html",
+   "title": "Wildfire activations, 2024 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

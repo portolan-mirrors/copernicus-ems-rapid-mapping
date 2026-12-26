@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr671",
+ "title": "EMSR671 Wildfire in La Palma, Spain",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR671](https://mapping.emergency.copernicus.eu/activations/EMSR671/): Wildfire in La Palma, Spain. Category Wildfire (Forest fire), Spain. Event 2023-07-15 01:00 UTC, activated 2023-07-15 16:41 UTC by Spain|Centro de Coordinacion Operativa (CECOP) de la Direccion General de Proteccion Civil y Emergencias.\n\nEMS: \"On the 15 July 2023 at 01:00 UTC, a wildfire is reported to have affected wildland, urban boundaries and La Caldera Taburiente National Park in the East of La Palma, Spain.\r\nMore than 500 people have been evacuated. Weather conditions may lead to a dangerous wildfire behaviour in the coming days and hours. Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation, fire extent monitoring and damage assessment emergency mapping\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR671.",
+ "updated": "2026-12-26T01:04:40Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr671/catalog.json",
+   "type": "application/json",
+   "title": "EMSR671 Wildfire in La Palma, Spain"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR671/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR671 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr671-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR671 Wildfire in La Palma, Spain: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr671-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR671 Wildfire in La Palma, Spain: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr671-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR671 Wildfire in La Palma, Spain: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr671-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR671 Wildfire in La Palma, Spain: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr671-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR671 Wildfire in La Palma, Spain: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr671/catalog.json",
+   "type": "text/html",
+   "title": "EMSR671 Wildfire in La Palma, Spain in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

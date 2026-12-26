@@ -1,0 +1,121 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr796",
+ "title": "EMSR796 Flood In Ecuador",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR796](https://mapping.emergency.copernicus.eu/activations/EMSR796/): Flood In Ecuador. Category Flood (Coastal flood), Ecuador. Event 2025-02-26 13:58 UTC, activated 2025-03-18 16:28 UTC by EC Services|DG ECHO.\n\nEMS: \"On the 26 February 2025 at 16 :00 UTC, heavy rainfall affected western and coastal Ecuador causing floods and triggering landslides. The event is on-going, causing significant damage. Copernicus EMS Rapid Mapping is requested to provide damage assesment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR796.",
+ "updated": "2026-12-26T01:04:52Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2025"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr796/catalog.json",
+   "type": "application/json",
+   "title": "EMSR796 Flood In Ecuador"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR796/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR796 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr796-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR796 Flood In Ecuador: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr796-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR796 Flood In Ecuador: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr796-crisis-information/collection.json",
+   "type": "application/json",
+   "title": "EMSR796 Flood In Ecuador: ancillary crisis information"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr796-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR796 Flood In Ecuador: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr796-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR796 Flood In Ecuador: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr796-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR796 Flood In Ecuador: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr796/catalog.json",
+   "type": "text/html",
+   "title": "EMSR796 Flood In Ecuador in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr802",
+ "title": "EMSR802 Flood in Romania",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR802](https://mapping.emergency.copernicus.eu/activations/EMSR802/): Flood in Romania. Category Flood (Riverine flood), Romania. Event 2025-05-26 10:00 UTC, activated 2025-05-28 17:20 UTC by Romania|General Inspectorate for Emergency Situations.\n\nEMS: \"On 26 May 2025 at about 10:00 UTC, a major flood is reported to have affected Covasna and Brasov counties in Romania.  The flood has spread, forcing Romanian Authorities to intervene evacuating affected population. Copernicus EMS Rapid Mapping was requested to provide initial rough estimation, flood extent, and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR802.",
+ "updated": "2026-12-26T02:04:14Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2025"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr802/catalog.json",
+   "type": "application/json",
+   "title": "EMSR802 Flood in Romania"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR802/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR802 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr802-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR802 Flood in Romania: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr802-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR802 Flood in Romania: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr802/catalog.json",
+   "type": "text/html",
+   "title": "EMSR802 Flood in Romania in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

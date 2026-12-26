@@ -1,0 +1,335 @@
+{
+ "type": "Collection",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+  "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+ ],
+ "id": "emsr830-observed-event",
+ "title": "EMSR830 Wildfire in Campania, Italy: observed event (hazard extent)",
+ "description": "The observed event (hazard extent) layers (`previousObservedEventA`, `observedEventA`, `observedEventP`, `observedEventL`) of the Copernicus EMS Rapid Mapping activation [EMSR830](https://mapping.emergency.copernicus.eu/activations/EMSR830/), Wildfire in Campania, Italy (Wildfire, Italy), merged over every AOI and product: 5 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR830. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "license": "other",
+ "keywords": [
+  "Copernicus",
+  "Copernicus EMS",
+  "rapid mapping",
+  "emergency mapping",
+  "wildfire",
+  "Italy",
+  "EMSR830"
+ ],
+ "providers": [
+  {
+   "name": "European Commission, Copernicus Emergency Management Service (Joint Research Centre)",
+   "description": "Produces the Rapid Mapping products on request of authorised users and publishes them on the EMS portal.",
+   "roles": [
+    "producer",
+    "licensor"
+   ],
+   "url": "https://mapping.emergency.copernicus.eu/activations/"
+  },
+  {
+   "name": "Portolan Mirrors",
+   "description": "Converts the product packages to GeoParquet and PMTiles, writes the documentation and styles, and hosts the mirror on Source Cooperative. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers.",
+   "roles": [
+    "processor",
+    "host"
+   ],
+   "url": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "email": "nissim@radiant.earth"
+  }
+ ],
+ "attribution": "Copernicus Emergency Management Service (© 2025 European Union), EMSR830",
+ "extent": {
+  "spatial": {
+   "bbox": [
+    [
+     14.426722,
+     40.78138,
+     14.527784,
+     40.83275
+    ]
+   ]
+  },
+  "temporal": {
+   "interval": [
+    [
+     "2025-08-09T07:00:00Z",
+     "2025-08-20T23:08:46Z"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-26T02:07:35Z",
+ "ems:source_updated": "2025-08-20T23:08:46Z",
+ "ems:activation": "EMSR830",
+ "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR830`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR830_AOI01_DEL_MONIT01_v1.zip`, `EMSR830_AOI01_DEL_MONIT02_v1.zip`, `EMSR830_AOI01_DEL_PRODUCT_v2.zip`, `EMSR830_AOI01_FEP_PRODUCT_v1.zip`, `EMSR830_AOI01_GRA_PRODUCT_v1.zip`.",
+ "pmtiles:min_zoom": 0,
+ "pmtiles:max_zoom": 14,
+ "pmtiles:tile_type": "mvt",
+ "pmtiles:center": [
+  14.468994,
+  40.805493,
+  14
+ ],
+ "pmtiles:layers": [
+  "emsr830-observed-event"
+ ],
+ "geoparquet:geometry_type": [
+  "LineString",
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "table:row_count": 1327,
+ "table:primary_geometry": "geometry",
+ "table:columns": [
+  {
+   "name": "activation",
+   "type": "large_string",
+   "description": "Activation code (EMSR number) of the product package. Added by this mirror."
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64",
+   "description": "Number of the area of interest (AOI) inside the activation. Added by this mirror from the API."
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string",
+   "description": "Name of the AOI, as the API gives it. Added by this mirror."
+  },
+  {
+   "name": "product_type",
+   "type": "large_string",
+   "description": "Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror."
+  },
+  {
+   "name": "product",
+   "type": "large_string",
+   "description": "Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror."
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64",
+   "description": "Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror."
+  },
+  {
+   "name": "product_version",
+   "type": "int64",
+   "description": "Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror."
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string",
+   "description": "EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror."
+  },
+  {
+   "name": "source_file",
+   "type": "large_string",
+   "description": "Name of the product package (zip) the row comes from. Added by this mirror."
+  },
+  {
+   "name": "event_type",
+   "type": "large_string",
+   "description": "\"type of crisis or disaster event\" (manual 4.3.1), coded as `<n>-<name>`, for example `5-Flood`; the list is the manual's adjusted EM-DAT classification (Annex 6)."
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string",
+   "description": "\"subtype of crisis or disaster event\" (manual 4.3.1), for example `Riverine flood`."
+  },
+  {
+   "name": "det_method",
+   "type": "large_string",
+   "description": "\"methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling\" (manual 4.3.1)."
+  },
+  {
+   "name": "notation",
+   "type": "large_string",
+   "description": "\"Any complementary information related to the dataset\" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`."
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64",
+   "description": "\"foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information\" (manual 4.3.1). 997 means not applicable."
+  },
+  {
+   "name": "area",
+   "type": "double",
+   "description": "\"Area Affected by the Event\", \"area expressed in hectare\" (manual 4.3.1). A few packages store it as text with a decimal comma; the mirror reads those as numbers."
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "geometry",
+   "type": "binary",
+   "description": "Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered."
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+   "description": "Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror."
+  }
+ ],
+ "assets": {
+  "data": {
+   "href": "./emsr830-observed-event.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "EMSR830 observed event (hazard extent), GeoParquet",
+   "description": "Every row and column of the EMS layers, merged, plus the origin and source columns. Hilbert-ordered, with a bbox covering column. See `table:columns`.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 3750746,
+   "file:checksum": "1220b5296e1f2031a9b0f77786077e559a9ae7d035b6a8f98433683494ef58c0d046",
+   "table:primary_geometry": "geometry",
+   "table:row_count": 1327
+  },
+  "pmtiles": {
+   "href": "./emsr830-observed-event.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "EMSR830 observed event (hazard extent), PMTiles (layer: emsr830-observed-event)",
+   "description": "Vector tiles for the default style, every feature that has a geometry from zoom 14 (lower zooms may drop the densest features). All columns except `source_file` and `product_version`.",
+   "roles": [
+    "visual"
+   ],
+   "file:size": 784566,
+   "file:checksum": "1220a1d805c023ad416866b1903717679a749cbb888268333004b20b9c46c987c70e",
+   "pmtiles:layers": [
+    "emsr830-observed-event"
+   ]
+  },
+  "style-default": {
+   "href": "./styles/default.json",
+   "type": "application/vnd.mapbox.style+json",
+   "title": "What each observed-event feature shows (`notation`)",
+   "description": "Polygons, lines and points coloured by `notation`; grey: no value. Classes: Previous burnt area (#895a44); Burnt area (#ffaa00); Active Flames (#2ca02c); Fire Fronts (#ff3500).",
+   "roles": [
+    "style",
+    "default"
+   ],
+   "file:size": 3109,
+   "file:checksum": "12209d6299065fbc0451e100c882fd2250f7469863512a8a2a6015593b97d1b76c25"
+  },
+  "thumbnail": {
+   "href": "./thumbnail.png",
+   "type": "image/png",
+   "title": "EMSR830 observed event (hazard extent): default style over a light basemap",
+   "description": "Render of the default style at the collection's extent, 3:2.",
+   "roles": [
+    "thumbnail"
+   ],
+   "file:size": 502480,
+   "file:checksum": "1220ad992a598e6be2143b1c9b4fddc71e46f730219f6aea978f6c96c0371e5d2121"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "EMSR830 Wildfire in Campania, Italy"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/emsr830/emsr830-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR830 Wildfire in Campania, Italy: observed event (hazard extent)"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Collection README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Collection agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR830/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR830 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "pmtiles",
+   "href": "./emsr830-observed-event.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "EMSR830 observed event (hazard extent), PMTiles",
+   "pmtiles:layers": [
+    "emsr830-observed-event"
+   ]
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/emsr830/emsr830-observed-event/collection.json",
+   "type": "text/html",
+   "title": "EMSR830 Wildfire in Campania, Italy: observed event (hazard extent) in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

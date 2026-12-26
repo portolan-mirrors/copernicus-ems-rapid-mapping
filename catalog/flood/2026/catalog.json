@@ -1,0 +1,175 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "flood-2026",
+ "title": "Flood activations, 2026",
+ "description": "Copernicus EMS Rapid Mapping activations of category Flood activated in 2026, one subcatalog per activation.",
+ "updated": "2026-12-26T02:07:51Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2026/catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2026"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr854/catalog.json",
+   "type": "application/json",
+   "title": "EMSR854 Flood in Bosnia and Herzegovina"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr855/catalog.json",
+   "type": "application/json",
+   "title": "EMSR855 Flood in  Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr856/catalog.json",
+   "type": "application/json",
+   "title": "EMSR856 Flood in  Albania and Montenegro"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr857/catalog.json",
+   "type": "application/json",
+   "title": "EMSR857 Flood in  Mozambique and South Africa"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr858/catalog.json",
+   "type": "application/json",
+   "title": "EMSR858 Flood in  Southern Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr861/catalog.json",
+   "type": "application/json",
+   "title": "EMSR861 Storm Kristin and Flooding in Central Portugal, Galicia and Andalusia, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr864/catalog.json",
+   "type": "application/json",
+   "title": "EMSR864 Flood in Portugal and Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr865/catalog.json",
+   "type": "application/json",
+   "title": "EMSR865 Flood in Cordoba, Colombia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr866/catalog.json",
+   "type": "application/json",
+   "title": "EMSR866 Flood in New Aquitaine, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr868/catalog.json",
+   "type": "application/json",
+   "title": "EMSR868 Flood in Evros River basin, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr870/catalog.json",
+   "type": "application/json",
+   "title": "EMSR870 Flood in Ecuador"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr871/catalog.json",
+   "type": "application/json",
+   "title": "EMSR871 Flood in Abruzzo, Molise and Basilicata regions, Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr927/catalog.json",
+   "type": "application/json",
+   "title": "EMSR927 Flood in Nepal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr933/catalog.json",
+   "type": "application/json",
+   "title": "EMSR933 Flood in Crete, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr935/catalog.json",
+   "type": "application/json",
+   "title": "EMSR935 Flood in Alicante-Valencia Regions, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr936/catalog.json",
+   "type": "application/json",
+   "title": "EMSR936 Flood in Ecuador"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr939/catalog.json",
+   "type": "application/json",
+   "title": "EMSR939 Flood in Manabi, Ecuador"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr940/catalog.json",
+   "type": "application/json",
+   "title": "EMSR940 Flood in Maldives"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2026/catalog.json",
+   "type": "text/html",
+   "title": "Flood activations, 2026 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

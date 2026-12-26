@@ -1,0 +1,103 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "storm-2024",
+ "title": "Storm activations, 2024",
+ "description": "Copernicus EMS Rapid Mapping activations of category Storm activated in 2024, one subcatalog per activation.",
+ "updated": "2026-12-26T01:04:49Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Storm activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/catalog.json",
+   "type": "application/json",
+   "title": "Storm activations, 2024"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr734/catalog.json",
+   "type": "application/json",
+   "title": "EMSR734 Tropical Cyclone BERYL-24, Caribbean and Central America."
+  },
+  {
+   "rel": "child",
+   "href": "./emsr742/catalog.json",
+   "type": "application/json",
+   "title": "EMSR742 Storm in Latvia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr777/catalog.json",
+   "type": "application/json",
+   "title": "EMSR777 Tropical Storm Sara in Belize"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr778/catalog.json",
+   "type": "application/json",
+   "title": "EMSR778 Tropical Storm Sara in Honduras"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr780/catalog.json",
+   "type": "application/json",
+   "title": "EMSR780 Tropical Cyclone CHIDO in Mayotte, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr781/catalog.json",
+   "type": "application/json",
+   "title": "EMSR781 Tropical Cyclone CHIDO in Mozambique"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2024/catalog.json",
+   "type": "text/html",
+   "title": "Storm activations, 2024 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

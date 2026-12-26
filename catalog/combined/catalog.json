@@ -1,0 +1,85 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "combined",
+ "title": "Combined collections",
+ "description": "Every activation in one file per layer family, with the activation's category, countries, name and times on each row: query across activations here. Read [AGENTS.md](AGENTS.md).",
+ "updated": "2026-12-26T02:10:31Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/catalog.json",
+   "type": "application/json",
+   "title": "Combined collections"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./observed-events/collection.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping: all observed events (flood, fire, landslide and other hazard extents)"
+  },
+  {
+   "rel": "child",
+   "href": "./built-up-damage/collection.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping: all built-up areas and their damage grading"
+  },
+  {
+   "rel": "child",
+   "href": "./areas-of-interest/collection.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping: all areas of interest (the extent of each map set)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/catalog.json",
+   "type": "text/html",
+   "title": "Combined collections in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

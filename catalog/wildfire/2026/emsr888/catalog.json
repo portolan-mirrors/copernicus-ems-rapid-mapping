@@ -1,0 +1,121 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr888",
+ "title": "EMSR888 Wildfires in Les Gavarres, Spain",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR888](https://mapping.emergency.copernicus.eu/activations/EMSR888/): Wildfires in Les Gavarres, Spain. Category Wildfire (Forest fire), Spain. Event 2026-07-03 07:16 UTC, activated 2026-07-03 16:38 UTC by Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias.\n\nEMS: \"A wildfire that broke out in the municipality of La Bisbal d'Empordà spreaded southward. Seven municipalities were placed on alert via the ES-Alert system, affecting a total of 12,000 residents. Copernicus EMS Rapid Mapping wass requested to provide initial rough estimation, wildfire extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR888.",
+ "updated": "2026-12-26T02:04:34Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2026"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr888/catalog.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR888/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR888 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr888-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr888-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr888-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr888-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr888-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr888-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr888/catalog.json",
+   "type": "text/html",
+   "title": "EMSR888 Wildfires in Les Gavarres, Spain in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

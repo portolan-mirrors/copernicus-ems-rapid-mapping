@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr783",
+ "title": "EMSR783 Flood in Scotland, United Kingdom",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR783](https://mapping.emergency.copernicus.eu/activations/EMSR783/): Flood in Scotland, United Kingdom. Category Flood (Coastal flood), United Kingdom. Event 2024-12-30 18:18 UTC, activated 2024-12-30 22:07 UTC by United Kingdom|COBR Unit, Cabinet Office.\n\nEMS: \"On 30 December 2024, severe flooding is reported in North West Scotland (Western Cairngorms). Peak flooding is expected in the afternoon of 31 December , with probable danger to life. Copernicus EMS Rapid Mapping is requested to provide flood extent emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR783.",
+ "updated": "2026-12-26T01:04:49Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2024"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr783/catalog.json",
+   "type": "application/json",
+   "title": "EMSR783 Flood in Scotland, United Kingdom"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR783/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR783 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr783-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR783 Flood in Scotland, United Kingdom: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr783-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR783 Flood in Scotland, United Kingdom: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr783/catalog.json",
+   "type": "text/html",
+   "title": "EMSR783 Flood in Scotland, United Kingdom in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr703",
+ "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR703](https://mapping.emergency.copernicus.eu/activations/EMSR703/): Tropical cyclone OTIS-23 in Acapulco, Mexico. Category Storm (Extra-tropical storm), Mexico. Event 2023-10-25 06:25 UTC, activated 2023-10-26 23:20 UTC by EC Services|DG ECHO.\n\nEMS: \"On 25 October around 6.25 UTC, TC OTIS (Cat. 5 Hurricane) made landfall over the area of the coastal City of Acapulco (central Guerrero State, southern Mexico) with maximum sustained winds of 270 km/h OTIS-23.OTIS-23 caused floods and landslides that resulted in evacuations and severe damage. As of 26 October, 34,522 evacuated families in 631 temporary shelters across the affected area according to WHO PAHO and national authorities. Copernicus EMS Rapid Mapping is requested to provide damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR703.",
+ "updated": "2026-12-26T01:04:41Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Storm activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2023/emsr703/catalog.json",
+   "type": "application/json",
+   "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR703/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR703 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr703-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr703-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr703-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr703-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr703-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2023/emsr703/catalog.json",
+   "type": "text/html",
+   "title": "EMSR703 Tropical cyclone OTIS-23 in Acapulco, Mexico in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "earthquake",
+ "title": "Earthquake activations",
+ "description": "Copernicus EMS Rapid Mapping activations of category Earthquake, one subcatalog per activation.",
+ "updated": "2026-12-26T02:10:31Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/catalog.json",
+   "type": "application/json",
+   "title": "Earthquake activations"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr695/catalog.json",
+   "type": "application/json",
+   "title": "EMSR695 Earthquake in Marrakesh-Safi Region, Morocco"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr782/catalog.json",
+   "type": "application/json",
+   "title": "EMSR782 Earthquake in Vanuatu"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr798/catalog.json",
+   "type": "application/json",
+   "title": "EMSR798 Earthquakes in Myanmar"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr814/catalog.json",
+   "type": "application/json",
+   "title": "EMSR814 Earthquake in Guatemala"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr839/catalog.json",
+   "type": "application/json",
+   "title": "EMSR839 Earthquake in Afghanistan"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr882/catalog.json",
+   "type": "application/json",
+   "title": "EMSR882 Earthquake in the southern Philippines"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr884/catalog.json",
+   "type": "application/json",
+   "title": "EMSR884 Earthquake in Venezuela"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr916/catalog.json",
+   "type": "application/json",
+   "title": "EMSR916 Earthquake in Colombia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr934/catalog.json",
+   "type": "application/json",
+   "title": "EMSR934 Earthquake in Los Santos, Panama"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/earthquake/catalog.json",
+   "type": "text/html",
+   "title": "Earthquake activations in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

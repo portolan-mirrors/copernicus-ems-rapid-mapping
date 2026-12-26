@@ -1,0 +1,227 @@
+{
+ "version": 8,
+ "name": "Depth or displacement class (`value`)",
+ "metadata": {
+  "portolan:collection": "emsr884-observed-event",
+  "description": "Depth or displacement class (`value`). Colours from the EMS map SLDs where EMS gives one (tools/palette.json)."
+ },
+ "sources": {
+  "emsr884-observed-event": {
+   "type": "vector",
+   "url": "pmtiles://../emsr884-observed-event.pmtiles",
+   "attribution": "Copernicus Emergency Management Service (© European Union)"
+  }
+ },
+ "layers": [
+  {
+   "id": "emsr884-observed-event-fill",
+   "type": "fill",
+   "source": "emsr884-observed-event",
+   "source-layer": "emsr884-observed-event",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "fill-color": [
+     "match",
+     [
+      "get",
+      "value"
+     ],
+     "0.05 to 0.1",
+     "#a4d3e6",
+     "0.1 to 0.2",
+     "#6aa1cb",
+     "0 to 0.05",
+     "#def2f7",
+     "-0.05 to 0",
+     "#fede8e",
+     "0.2 to 0.5",
+     "#4062ab",
+     "-0.1 to -0.05",
+     "#fca65d",
+     "-0.2 to -0.1",
+     "#ee603d",
+     "-0.5 to -0.2",
+     "#c82227",
+     "Above 0.5",
+     "#313695",
+     "#9e9e9e"
+    ],
+    "fill-opacity": 0.7
+   }
+  },
+  {
+   "id": "emsr884-observed-event-outline",
+   "type": "line",
+   "source": "emsr884-observed-event",
+   "source-layer": "emsr884-observed-event",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "value"
+     ],
+     "0.05 to 0.1",
+     "#a4d3e6",
+     "0.1 to 0.2",
+     "#6aa1cb",
+     "0 to 0.05",
+     "#def2f7",
+     "-0.05 to 0",
+     "#fede8e",
+     "0.2 to 0.5",
+     "#4062ab",
+     "-0.1 to -0.05",
+     "#fca65d",
+     "-0.2 to -0.1",
+     "#ee603d",
+     "-0.5 to -0.2",
+     "#c82227",
+     "Above 0.5",
+     "#313695",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     4,
+     1.6,
+     10,
+     0.8,
+     15,
+     0.4
+    ]
+   }
+  },
+  {
+   "id": "emsr884-observed-event-line",
+   "type": "line",
+   "source": "emsr884-observed-event",
+   "source-layer": "emsr884-observed-event",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "LineString"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "value"
+     ],
+     "0.05 to 0.1",
+     "#a4d3e6",
+     "0.1 to 0.2",
+     "#6aa1cb",
+     "0 to 0.05",
+     "#def2f7",
+     "-0.05 to 0",
+     "#fede8e",
+     "0.2 to 0.5",
+     "#4062ab",
+     "-0.1 to -0.05",
+     "#fca65d",
+     "-0.2 to -0.1",
+     "#ee603d",
+     "-0.5 to -0.2",
+     "#c82227",
+     "Above 0.5",
+     "#313695",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     6,
+     1.5,
+     14,
+     3.5
+    ]
+   }
+  },
+  {
+   "id": "emsr884-observed-event-point",
+   "type": "circle",
+   "source": "emsr884-observed-event",
+   "source-layer": "emsr884-observed-event",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Point"
+   ],
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "value"
+     ],
+     "0.05 to 0.1",
+     "#a4d3e6",
+     "0.1 to 0.2",
+     "#6aa1cb",
+     "0 to 0.05",
+     "#def2f7",
+     "-0.05 to 0",
+     "#fede8e",
+     "0.2 to 0.5",
+     "#4062ab",
+     "-0.1 to -0.05",
+     "#fca65d",
+     "-0.2 to -0.1",
+     "#ee603d",
+     "-0.5 to -0.2",
+     "#c82227",
+     "Above 0.5",
+     "#313695",
+     "#9e9e9e"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     2,
+     2.5,
+     10,
+     4,
+     16,
+     7
+    ],
+    "circle-stroke-color": "rgba(40,40,40,0.7)",
+    "circle-stroke-width": 0.6
+   }
+  }
+ ]
+}

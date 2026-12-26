@@ -1,0 +1,91 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "wildfire",
+ "title": "Wildfire activations",
+ "description": "Copernicus EMS Rapid Mapping activations of category Wildfire, grouped by year of activation.",
+ "updated": "2026-12-26T02:09:32Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./2023/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2023"
+  },
+  {
+   "rel": "child",
+   "href": "./2024/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2024"
+  },
+  {
+   "rel": "child",
+   "href": "./2025/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2025"
+  },
+  {
+   "rel": "child",
+   "href": "./2026/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2026"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/catalog.json",
+   "type": "text/html",
+   "title": "Wildfire activations in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

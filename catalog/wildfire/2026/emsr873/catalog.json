@@ -1,0 +1,121 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr873",
+ "title": "EMSR873 Wildfire in Tuscany, Italy",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR873](https://mapping.emergency.copernicus.eu/activations/EMSR873/): Wildfire in Tuscany, Italy. Category Wildfire (Forest fire), Italy. Event 2026-04-28 22:00 UTC, activated 2026-05-01 07:59 UTC by Italy|Presidency of the Council of Ministers - Italian Department of Civil Protection.\n\nEMS: \"Since the 28th of April 2026, a large wildfire, driven by strong winds, affected a wooded area surrounded by urban settlements on the border between the provinces of Pisa and Lucca. Numerous aircrafts and teams were deployed, with evacuations and assistance provided to over 2,000 people. Copernicus EMS Rapid Mapping was requested to provide wildfire extent emergency mapping and damage assessment.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR873.",
+ "updated": "2026-12-26T02:04:31Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2026"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr873/catalog.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR873/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR873 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr873-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr873-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr873-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr873-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr873-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr873-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR873 Wildfire in Tuscany, Italy: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr873/catalog.json",
+   "type": "text/html",
+   "title": "EMSR873 Wildfire in Tuscany, Italy in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

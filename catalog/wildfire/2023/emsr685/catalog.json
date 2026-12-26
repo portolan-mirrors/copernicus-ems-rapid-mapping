@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr685",
+ "title": "EMSR685 Fire in Tenerife, Spain",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR685](https://mapping.emergency.copernicus.eu/activations/EMSR685/): Fire in Tenerife, Spain. Category Wildfire (Forest fire), Spain. Event 2023-08-15 22:35 UTC, activated 2023-08-16 12:54 UTC by Spain|Centro de Coordinacion Operativa (CECOP) de la Direccion General de Proteccion Civil y Emergencias.\n\nEMS: \"On the evening of the 15 August 2023, a forest fire started on the island of Tenerife (Canary Islands). The event is on-going and has already affected the municipalities of Arafo and Candelaria with the risk of spreading to other municipalities. Copernicus EMS Rapid Mapping is requested to provide fire extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR685.",
+ "updated": "2026-12-26T01:04:40Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr685/catalog.json",
+   "type": "application/json",
+   "title": "EMSR685 Fire in Tenerife, Spain"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR685/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR685 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr685-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR685 Fire in Tenerife, Spain: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr685-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR685 Fire in Tenerife, Spain: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr685-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR685 Fire in Tenerife, Spain: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr685-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR685 Fire in Tenerife, Spain: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr685-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR685 Fire in Tenerife, Spain: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr685/catalog.json",
+   "type": "text/html",
+   "title": "EMSR685 Fire in Tenerife, Spain in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

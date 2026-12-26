@@ -1,0 +1,341 @@
+{
+ "type": "Collection",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+  "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+ ],
+ "id": "emsr847-observed-event",
+ "title": "EMSR847 Tropical Cyclone Melissa in the Caribbean: observed event (hazard extent)",
+ "description": "The observed event (hazard extent) layers (`observedEventA`, `floodDepthA`, `modelledEventA`, `observedEventP`) of the Copernicus EMS Rapid Mapping activation [EMSR847](https://mapping.emergency.copernicus.eu/activations/EMSR847/), Tropical Cyclone Melissa in the Caribbean (Storm, Haiti, Cuba, Jamaica), merged over every AOI and product: 33 product package(s). The `aoi_number`, `product`, `monitoring_number` and `source_layer` columns name the origin of each row; a monitoring product maps the same area again at a later date. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR847. Read [AGENTS.md](AGENTS.md) for the columns and a query.",
+ "license": "other",
+ "keywords": [
+  "Copernicus",
+  "Copernicus EMS",
+  "rapid mapping",
+  "emergency mapping",
+  "storm",
+  "Haiti",
+  "Cuba",
+  "Jamaica",
+  "EMSR847"
+ ],
+ "providers": [
+  {
+   "name": "European Commission, Copernicus Emergency Management Service (Joint Research Centre)",
+   "description": "Produces the Rapid Mapping products on request of authorised users and publishes them on the EMS portal.",
+   "roles": [
+    "producer",
+    "licensor"
+   ],
+   "url": "https://mapping.emergency.copernicus.eu/activations/"
+  },
+  {
+   "name": "Portolan Mirrors",
+   "description": "Converts the product packages to GeoParquet and PMTiles, writes the documentation and styles, and hosts the mirror on Source Cooperative. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers.",
+   "roles": [
+    "processor",
+    "host"
+   ],
+   "url": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "email": "nissim@radiant.earth"
+  }
+ ],
+ "attribution": "Copernicus Emergency Management Service (© 2025 European Union), EMSR847",
+ "extent": {
+  "spatial": {
+   "bbox": [
+    [
+     -78.33682,
+     17.858125,
+     -75.077543,
+     20.905874
+    ]
+   ]
+  },
+  "temporal": {
+   "interval": [
+    [
+     "2025-10-26T12:00:00Z",
+     "2025-12-02T17:39:03Z"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-26T02:07:46Z",
+ "ems:source_updated": "2025-12-02T17:39:03Z",
+ "ems:activation": "EMSR847",
+ "processing_notes": "Read from the EMS Rapid Mapping API (`https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR847`) by `tools/fetch.py`, at most one request a second. Each delivered product package (zip) was downloaded from its `downloadPath`. `tools/stage.py` reads the GeoPackage of each package (the shapefiles in packages from before late 2023), keeps the geometry and values unchanged (no repair, EPSG:4326 as delivered; `area` and `elev` delivered as text, some with a decimal comma, are read as numbers), adds the origin columns, joins the package's source table on `or_src_id` and `dmg_src_id`, and writes Hilbert-ordered GeoParquet 1.1 with a bbox column. The row count must equal the sum of the source layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary spreadsheet in the packages are not mirrored. Source packages: `EMSR847_AOI01_GRA_PRODUCT_v1.zip`, `EMSR847_AOI13_GRA_MONIT01_v1.zip`, `EMSR847_AOI13_GRA_PRODUCT_v1.zip`, `EMSR847_AOI14_DEL_PRODUCT_v1.zip`, `EMSR847_AOI15_DEL_PRODUCT_v2.zip`, `EMSR847_AOI16_GRA_MONIT01_v1.zip`, `EMSR847_AOI16_GRA_MONIT02_v1.zip`, `EMSR847_AOI16_GRA_PRODUCT_v1.zip`, `EMSR847_AOI17_GRA_MONIT01_v2.zip`, `EMSR847_AOI17_GRA_MONIT02_v1.zip`, `EMSR847_AOI17_GRA_PRODUCT_v1.zip`, `EMSR847_AOI18_GRA_MONIT01_v1.zip`, `EMSR847_AOI18_GRA_PRODUCT_v1.zip`, `EMSR847_AOI19_GRA_MONIT01_v1.zip`, `EMSR847_AOI19_GRA_PRODUCT_v1.zip`, `EMSR847_AOI20_GRA_MONIT01_v2.zip`, `EMSR847_AOI20_GRA_MONIT02_v1.zip`, `EMSR847_AOI20_GRA_PRODUCT_v1.zip`, `EMSR847_AOI21_GRA_PRODUCT_v1.zip`, `EMSR847_AOI23_GRA_PRODUCT_v1.zip`, `EMSR847_AOI24_GRA_MONIT01_v1.zip`, `EMSR847_AOI24_GRA_PRODUCT_v1.zip`, `EMSR847_AOI25_GRA_PRODUCT_v1.zip`, `EMSR847_AOI26_GRA_MONIT01_v1.zip`, `EMSR847_AOI26_GRA_MONIT02_v1.zip`, `EMSR847_AOI26_GRA_PRODUCT_v1.zip`, `EMSR847_AOI27_GRA_MONIT01_v1.zip`, `EMSR847_AOI27_GRA_PRODUCT_v2.zip`, `EMSR847_AOI28_GRA_PRODUCT_v2.zip`, `EMSR847_AOI29_GRA_MONIT01_v1.zip`, `EMSR847_AOI29_GRA_PRODUCT_v1.zip`, `EMSR847_AOI37_GRA_MONIT01_v1.zip`, `EMSR847_AOI37_GRA_PRODUCT_v1.zip`.",
+ "pmtiles:min_zoom": 0,
+ "pmtiles:max_zoom": 14,
+ "pmtiles:tile_type": "mvt",
+ "pmtiles:center": [
+  -78.189697,
+  18.239786,
+  14
+ ],
+ "pmtiles:layers": [
+  "emsr847-observed-event"
+ ],
+ "geoparquet:geometry_type": [
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "table:row_count": 33898,
+ "table:primary_geometry": "geometry",
+ "table:columns": [
+  {
+   "name": "activation",
+   "type": "large_string",
+   "description": "Activation code (EMSR number) of the product package. Added by this mirror."
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64",
+   "description": "Number of the area of interest (AOI) inside the activation. Added by this mirror from the API."
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string",
+   "description": "Name of the AOI, as the API gives it. Added by this mirror."
+  },
+  {
+   "name": "product_type",
+   "type": "large_string",
+   "description": "Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror."
+  },
+  {
+   "name": "product",
+   "type": "large_string",
+   "description": "Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror."
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64",
+   "description": "Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror."
+  },
+  {
+   "name": "product_version",
+   "type": "int64",
+   "description": "Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror."
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string",
+   "description": "EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror."
+  },
+  {
+   "name": "source_file",
+   "type": "large_string",
+   "description": "Name of the product package (zip) the row comes from. Added by this mirror."
+  },
+  {
+   "name": "event_type",
+   "type": "large_string",
+   "description": "\"type of crisis or disaster event\" (manual 4.3.1), coded as `<n>-<name>`, for example `5-Flood`; the list is the manual's adjusted EM-DAT classification (Annex 6)."
+  },
+  {
+   "name": "obj_desc",
+   "type": "large_string",
+   "description": "\"subtype of crisis or disaster event\" (manual 4.3.1), for example `Riverine flood`."
+  },
+  {
+   "name": "det_method",
+   "type": "large_string",
+   "description": "\"methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling\" (manual 4.3.1)."
+  },
+  {
+   "name": "notation",
+   "type": "large_string",
+   "description": "\"Any complementary information related to the dataset\" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`."
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64",
+   "description": "\"foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information\" (manual 4.3.1). 997 means not applicable."
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "area",
+   "type": "double",
+   "description": "\"Area Affected by the Event\", \"area expressed in hectare\" (manual 4.3.1). A few packages store it as text with a decimal comma; the mirror reads those as numbers."
+  },
+  {
+   "name": "value",
+   "type": "large_string",
+   "description": "In flood depth layers (`floodDepthA`, and `waterDepthA` in 2023), the water depth class in metres, for example `0.50 - 1.00`. The 2020 manual does not describe these layers; this meaning comes from the layer name and its values. In `groundMovementA` (ground movement products, `GRM`), the line-of-sight displacement class, for example `0 to 0.05`; the package does not state the unit. Null in other layers."
+  },
+  {
+   "name": "geometry",
+   "type": "binary",
+   "description": "Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered."
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+   "description": "Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror."
+  }
+ ],
+ "assets": {
+  "data": {
+   "href": "./emsr847-observed-event.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "EMSR847 observed event (hazard extent), GeoParquet",
+   "description": "Every row and column of the EMS layers, merged, plus the origin and source columns. Hilbert-ordered, with a bbox covering column. See `table:columns`.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 138652215,
+   "file:checksum": "1220dade88bd83871e6fc9335270e7343de144c931856df605fc1d29c8f8972025c6",
+   "table:primary_geometry": "geometry",
+   "table:row_count": 33898
+  },
+  "pmtiles": {
+   "href": "./emsr847-observed-event.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "EMSR847 observed event (hazard extent), PMTiles (layer: emsr847-observed-event)",
+   "description": "Vector tiles for the default style, every feature that has a geometry from zoom 14 (lower zooms may drop the densest features). All columns except `source_file` and `product_version`.",
+   "roles": [
+    "visual"
+   ],
+   "file:size": 12501824,
+   "file:checksum": "1220022e4b6a8594be2ce38938a81c3c833554c1d08780d72b2b095f46c90aec0eba",
+   "pmtiles:layers": [
+    "emsr847-observed-event"
+   ]
+  },
+  "style-default": {
+   "href": "./styles/default.json",
+   "type": "application/vnd.mapbox.style+json",
+   "title": "What each observed-event feature shows (`notation`), or its depth or displacement class (`value`)",
+   "description": "Polygons, lines and points coloured by `notation`, or by `value` where `notation` has no class; grey: neither. `notation` classes: Flooded area (#00c5ff); Flood trace (#00dca9); Not Applicable (#d62728). `value` classes: Below 0.50 (#66ccaa); 0.50 to 1.00 (#50bab0); 1.00 to 2.00 (#3c98ab); 2.00 to 4.00 (#296999); Above 4.00 (#1a3b87).",
+   "roles": [
+    "style",
+    "default"
+   ],
+   "file:size": 4105,
+   "file:checksum": "122009f81375d281fb5aee0b2114512831479388ea38af897a3dabd47df4db4dda3b"
+  },
+  "thumbnail": {
+   "href": "./thumbnail.png",
+   "type": "image/png",
+   "title": "EMSR847 observed event (hazard extent): default style over a light basemap",
+   "description": "Render of the default style at the collection's extent, 3:2.",
+   "roles": [
+    "thumbnail"
+   ],
+   "file:size": 121038,
+   "file:checksum": "12207b6607e7280187b3935540a292a933a7d40734e5acb230a523df28b638cd9161"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "EMSR847 Tropical Cyclone Melissa in the Caribbean"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2025/emsr847/emsr847-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR847 Tropical Cyclone Melissa in the Caribbean: observed event (hazard extent)"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Collection README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Collection agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR847/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR847 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "pmtiles",
+   "href": "./emsr847-observed-event.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "EMSR847 observed event (hazard extent), PMTiles",
+   "pmtiles:layers": [
+    "emsr847-observed-event"
+   ]
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2025/emsr847/emsr847-observed-event/collection.json",
+   "type": "text/html",
+   "title": "EMSR847 Tropical Cyclone Melissa in the Caribbean: observed event (hazard extent) in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr704",
+ "title": "EMSR704 Wildfire in Valencia region, Spain",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR704](https://mapping.emergency.copernicus.eu/activations/EMSR704/): Wildfire in Valencia region, Spain. Category Wildfire (Forest fire), Spain. Event 2023-11-02 13:30 UTC, activated 2023-11-02 19:36 UTC by Spain|Centro de Coordinacion Operativa (CECOP) de la Direccion General de Proteccion Civil y Emergencias.\n\nEMS: \"On the 2 November 2023 at 13:30, a wildfire is reported to have affected Valencia region, in Spain. The event is on-going and spreading due to the strong wind that is expected to continue for the next few hours. Copernicus EMS Rapid Mapping is requested to provide fire extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR704.",
+ "updated": "2026-12-26T01:04:41Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr704/catalog.json",
+   "type": "application/json",
+   "title": "EMSR704 Wildfire in Valencia region, Spain"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR704/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR704 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr704-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR704 Wildfire in Valencia region, Spain: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr704-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR704 Wildfire in Valencia region, Spain: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr704-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR704 Wildfire in Valencia region, Spain: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr704-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR704 Wildfire in Valencia region, Spain: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr704-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR704 Wildfire in Valencia region, Spain: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr704/catalog.json",
+   "type": "text/html",
+   "title": "EMSR704 Wildfire in Valencia region, Spain in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

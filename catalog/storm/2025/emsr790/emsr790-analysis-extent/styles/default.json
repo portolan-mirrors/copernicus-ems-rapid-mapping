@@ -1,0 +1,177 @@
+{
+ "version": 8,
+ "name": "Analysis extent layer (`source_layer`)",
+ "metadata": {
+  "portolan:collection": "emsr790-analysis-extent",
+  "description": "Analysis extent layer (`source_layer`). Colours from the EMS map SLDs where EMS gives one (tools/palette.json)."
+ },
+ "sources": {
+  "emsr790-analysis-extent": {
+   "type": "vector",
+   "url": "pmtiles://../emsr790-analysis-extent.pmtiles",
+   "attribution": "Copernicus Emergency Management Service (© European Union)"
+  }
+ },
+ "layers": [
+  {
+   "id": "emsr790-analysis-extent-fill",
+   "type": "fill",
+   "source": "emsr790-analysis-extent",
+   "source-layer": "emsr790-analysis-extent",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "fill-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "imageFootprintA",
+     "#2b8cbe",
+     "areaOfInterestA",
+     "#000000",
+     "#9e9e9e"
+    ],
+    "fill-opacity": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "areaOfInterestA",
+     0.0,
+     "imageFootprintA",
+     0.04,
+     0.45
+    ]
+   }
+  },
+  {
+   "id": "emsr790-analysis-extent-outline",
+   "type": "line",
+   "source": "emsr790-analysis-extent",
+   "source-layer": "emsr790-analysis-extent",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "imageFootprintA",
+     "#2b8cbe",
+     "areaOfInterestA",
+     "#000000",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "areaOfInterestA",
+     2.5,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "emsr790-analysis-extent-line",
+   "type": "line",
+   "source": "emsr790-analysis-extent",
+   "source-layer": "emsr790-analysis-extent",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "LineString"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "imageFootprintA",
+     "#2b8cbe",
+     "areaOfInterestA",
+     "#000000",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     6,
+     1.5,
+     14,
+     3.5
+    ]
+   }
+  },
+  {
+   "id": "emsr790-analysis-extent-point",
+   "type": "circle",
+   "source": "emsr790-analysis-extent",
+   "source-layer": "emsr790-analysis-extent",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Point"
+   ],
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "imageFootprintA",
+     "#2b8cbe",
+     "areaOfInterestA",
+     "#000000",
+     "#9e9e9e"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     2,
+     2.5,
+     10,
+     4,
+     16,
+     7
+    ],
+    "circle-stroke-color": "rgba(40,40,40,0.7)",
+    "circle-stroke-width": 0.6
+   }
+  }
+ ]
+}

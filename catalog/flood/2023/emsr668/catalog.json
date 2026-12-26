@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr668",
+ "title": "EMSR668 Flood in Norway",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR668](https://mapping.emergency.copernicus.eu/activations/EMSR668/): Flood in Norway. Category Flood (Coastal flood), Norway. Event 2023-05-22 17:00 UTC, activated 2023-05-22 15:53 UTC by Norway|Directorate for Civil Protection and Emergency Planning (DSB).\n\nEMS: \"On the 22 May 2023, there is an ongoing spring flood in several parts of Norway due to snow melt from winter with an high amount of snowfall. Some rivers in southeast of Norway and some places in northern Norway (Finnmark) have high discharge and rain is forecasted in in some places. Some rivers will probably peak very soon, today or tomorrow, while other rivers probably will peak in 2 to 3 days, depending on temperature and rainfall.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR668.",
+ "updated": "2026-12-26T01:04:40Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr668/catalog.json",
+   "type": "application/json",
+   "title": "EMSR668 Flood in Norway"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR668/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR668 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr668-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR668 Flood in Norway: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr668-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR668 Flood in Norway: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr668/catalog.json",
+   "type": "text/html",
+   "title": "EMSR668 Flood in Norway in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

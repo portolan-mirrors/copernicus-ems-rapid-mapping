@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr828",
+ "title": "EMSR828 Wildfire in Attica, Greece",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR828](https://mapping.emergency.copernicus.eu/activations/EMSR828/): Wildfire in Attica, Greece. Category Wildfire (Forest fire), Greece. Event 2025-08-08 11:04 UTC, activated 2025-08-08 14:23 UTC by Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection.\n\nEMS: \"On the 08 August 2025 at 11:04 UTC, a wildfire was reported to have affected the area of Keratea settlement, southeast of Athens, in the Attica Region, Greece, rapidly spreading towards the settlements of Sinterina, Drosia, Dimolaki, Maliasteka, and Charvalo. The event is on-going and spreading, with damage reported to affect buildings, infrastructure, and vegetation, and with residents evacuated from several settlements due to the threat posed by the fire. Copernicus EMS Rapid Mapping was requested to provide emergency mapping of the fire extent.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR828.",
+ "updated": "2026-12-26T02:04:15Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2025"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/emsr828/catalog.json",
+   "type": "application/json",
+   "title": "EMSR828 Wildfire in Attica, Greece"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR828/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR828 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr828-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR828 Wildfire in Attica, Greece: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr828-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR828 Wildfire in Attica, Greece: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2025/emsr828/catalog.json",
+   "type": "text/html",
+   "title": "EMSR828 Wildfire in Attica, Greece in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "storm-2025",
+ "title": "Storm activations, 2025",
+ "description": "Copernicus EMS Rapid Mapping activations of category Storm activated in 2025, one subcatalog per activation.",
+ "updated": "2026-12-26T02:07:46Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Storm activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2025/catalog.json",
+   "type": "application/json",
+   "title": "Storm activations, 2025"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr790/catalog.json",
+   "type": "application/json",
+   "title": "EMSR790 Storm in La Reunion, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr793/catalog.json",
+   "type": "application/json",
+   "title": "EMSR793 Tropical Cyclone JUDE in Mozambique"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr805/catalog.json",
+   "type": "application/json",
+   "title": "EMSR805 Tropical Cyclone ERICK-25 in Mexico"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr808/catalog.json",
+   "type": "application/json",
+   "title": "EMSR808 Storm in Gironde Coast, France"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr847/catalog.json",
+   "type": "application/json",
+   "title": "EMSR847 Tropical Cyclone Melissa in the Caribbean"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr849/catalog.json",
+   "type": "application/json",
+   "title": "EMSR849 Storm Claudia in Ireland"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/storm/2025/catalog.json",
+   "type": "text/html",
+   "title": "Storm activations, 2025 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

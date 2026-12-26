@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr687",
+ "title": "EMSR687 Wildfire in Sterea Ellada Region, Greece",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR687](https://mapping.emergency.copernicus.eu/activations/EMSR687/): Wildfire in Sterea Ellada Region, Greece. Category Wildfire (Forest fire), Greece. Event 2023-08-21 05:59 UTC, activated 2023-08-22 08:52 UTC by Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response.\n\nEMS: \"On 21 August 2023 at 05:59 UTC two wildfires started in a forest area near Prodromos village (Sterea Ellada Region) and in the afternoon (15:10 UTC) in a forest area near Kyriaki village. The event is ongoing. Residents of the villages Prodromos, Paralia Sarandi, Karioti, Tarsos, Panagia Kalamiotissa and Agios Athnasios were ordered to evacuate. According to the Hellenic Fire Service 66 firefighters are currently operating in the area, assisted by 10 ground force groups, 43 vehicles, 7 water-bombing aircrafts and 7 helicopters. Personnel and means of municipalities, Region and groups of volunteers are assisting. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation and wildfire extent emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR687.",
+ "updated": "2026-12-26T01:04:40Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr687/catalog.json",
+   "type": "application/json",
+   "title": "EMSR687 Wildfire in Sterea Ellada Region, Greece"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR687/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR687 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr687-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR687 Wildfire in Sterea Ellada Region, Greece: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr687-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR687 Wildfire in Sterea Ellada Region, Greece: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr687/catalog.json",
+   "type": "text/html",
+   "title": "EMSR687 Wildfire in Sterea Ellada Region, Greece in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

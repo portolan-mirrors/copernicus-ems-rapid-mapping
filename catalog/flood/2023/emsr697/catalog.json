@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr697",
+ "title": "EMSR697 Flood in Thessaly and Sterea Ellada regions, Greece",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR697](https://mapping.emergency.copernicus.eu/activations/EMSR697/): Flood in Thessaly and Sterea Ellada regions, Greece. Category Flood (Coastal flood), Greece. Event 2023-09-27 17:00 UTC, activated 2023-09-26 10:32 UTC by Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response.\n\nEMS: \"Following the early warning sent by the European Flood Alert System (EFAS) on 26 September regarding possible flood events in Thessaly and Sterea Ellada Regions,  the Greek authorities requested an activation for these areas. Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation and flood extent of the possible events for the emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR697.",
+ "updated": "2026-12-26T01:33:46Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr697/catalog.json",
+   "type": "application/json",
+   "title": "EMSR697 Flood in Thessaly and Sterea Ellada regions, Greece"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR697/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR697 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr697-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR697 Flood in Thessaly and Sterea Ellada regions, Greece: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr697-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR697 Flood in Thessaly and Sterea Ellada regions, Greece: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr697/catalog.json",
+   "type": "text/html",
+   "title": "EMSR697 Flood in Thessaly and Sterea Ellada regions, Greece in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

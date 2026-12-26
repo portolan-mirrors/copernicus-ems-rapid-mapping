@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr844",
+ "title": "EMSR844 Flood in Viet Nam",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR844](https://mapping.emergency.copernicus.eu/activations/EMSR844/): Flood in Viet Nam. Category Flood (Riverine flood), Viet Nam. Event 2025-10-08 03:00 UTC, activated 2025-10-11 03:40 UTC by EC Services|DG ECHO.\n\nEMS: \"On 8 October 2025 at 3 a.m., a flood was reported to have affected Viet Nam (Cau River, Thuong River, Ca Lo River and Day River areas).\r\nThe event was ongoing and increasing; it affected 222,856 houses, train connections, telecommunications and crops, and fifteen fatalities were recorded.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2025 European Union), EMSR844.",
+ "updated": "2026-12-26T02:04:17Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2025"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr844/catalog.json",
+   "type": "application/json",
+   "title": "EMSR844 Flood in Viet Nam"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR844/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR844 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr844-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR844 Flood in Viet Nam: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr844-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR844 Flood in Viet Nam: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2025/emsr844/catalog.json",
+   "type": "text/html",
+   "title": "EMSR844 Flood in Viet Nam in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "other",
+ "title": "Other activations",
+ "description": "Copernicus EMS Rapid Mapping activations of category Other, one subcatalog per activation.",
+ "updated": "2026-12-26T02:04:32Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/other/catalog.json",
+   "type": "application/json",
+   "title": "Other activations"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr741/catalog.json",
+   "type": "application/json",
+   "title": "EMSR741 Oil Spill in Manila Bay, Philippines"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr791/catalog.json",
+   "type": "application/json",
+   "title": "EMSR791 Snowfall impact in Guria, Georgia"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr803/catalog.json",
+   "type": "application/json",
+   "title": "EMSR803 Public event in Austria"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr827/catalog.json",
+   "type": "application/json",
+   "title": "EMSR827 Public Event in Bavaria, Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr862/catalog.json",
+   "type": "application/json",
+   "title": "EMSR862 Olympic Winter Games in Italy"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr877/catalog.json",
+   "type": "application/json",
+   "title": "EMSR877 Public Event in Burgenland, Austria"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/other/catalog.json",
+   "type": "text/html",
+   "title": "Other activations in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

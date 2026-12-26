@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr767",
+ "title": "EMSR767 Wildfire in Corinthia, Greece",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR767](https://mapping.emergency.copernicus.eu/activations/EMSR767/): Wildfire in Corinthia, Greece. Category Wildfire (Forest fire), Greece. Event 2024-09-29 08:00 UTC, activated 2024-09-29 16:22 UTC by Greece|Disaster Planning and Management Directorate - General secretariat for Civil protection - Ministry of Climate Change and Civil Protection.\n\nEMS: \"On the morning of 29 September 2024 at 08:00 UTC, a serious wildfire started in the Northern Peloponnese, at Corinthia near Rozena village, Greece. The event is on-going and spreading. A large number of firefighters (223), volunteers, fire engines (63), water tankers (4), construction machinery (2), airplanes (7) and helicopters (10) were mobilized to suppress the fire. The residents of Pyrgos and Ellinico villages had to be evacuated, and a 112 cell-broadcasting message was sent for this purpose. Copernicus EMS Rapid Mapping is requested to provide wildfire initial rough estimation, wildfire extent and monitoring emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR767.",
+ "updated": "2026-12-26T01:04:46Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2024"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/emsr767/catalog.json",
+   "type": "application/json",
+   "title": "EMSR767 Wildfire in Corinthia, Greece"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR767/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR767 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr767-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR767 Wildfire in Corinthia, Greece: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr767-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR767 Wildfire in Corinthia, Greece: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2024/emsr767/catalog.json",
+   "type": "text/html",
+   "title": "EMSR767 Wildfire in Corinthia, Greece in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

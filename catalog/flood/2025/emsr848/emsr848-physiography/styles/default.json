@@ -1,0 +1,163 @@
+{
+ "version": 8,
+ "name": "Layer (`source_layer`)",
+ "metadata": {
+  "portolan:collection": "emsr848-physiography",
+  "description": "Layer (`source_layer`). Colours from the EMS map SLDs where EMS gives one (tools/palette.json)."
+ },
+ "sources": {
+  "emsr848-physiography": {
+   "type": "vector",
+   "url": "pmtiles://../emsr848-physiography.pmtiles",
+   "attribution": "Copernicus Emergency Management Service (© European Union)"
+  }
+ },
+ "layers": [
+  {
+   "id": "emsr848-physiography-fill",
+   "type": "fill",
+   "source": "emsr848-physiography",
+   "source-layer": "emsr848-physiography",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "fill-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "physiographyL",
+     "#1f77b4",
+     "#9e9e9e"
+    ],
+    "fill-opacity": 0.7
+   }
+  },
+  {
+   "id": "emsr848-physiography-outline",
+   "type": "line",
+   "source": "emsr848-physiography",
+   "source-layer": "emsr848-physiography",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "physiographyL",
+     "#1f77b4",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     4,
+     1.6,
+     10,
+     0.8,
+     15,
+     0.4
+    ]
+   }
+  },
+  {
+   "id": "emsr848-physiography-line",
+   "type": "line",
+   "source": "emsr848-physiography",
+   "source-layer": "emsr848-physiography",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "LineString"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "physiographyL",
+     "#1f77b4",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     6,
+     1.5,
+     14,
+     3.5
+    ]
+   }
+  },
+  {
+   "id": "emsr848-physiography-point",
+   "type": "circle",
+   "source": "emsr848-physiography",
+   "source-layer": "emsr848-physiography",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Point"
+   ],
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "physiographyL",
+     "#1f77b4",
+     "#9e9e9e"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     2,
+     2.5,
+     10,
+     4,
+     16,
+     7
+    ],
+    "circle-stroke-color": "rgba(40,40,40,0.7)",
+    "circle-stroke-width": 0.6
+   }
+  }
+ ]
+}

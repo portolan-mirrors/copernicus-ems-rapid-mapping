@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr886",
+ "title": "EMSR886 Wildfire in Rhineland-Palatinate, Germany",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR886](https://mapping.emergency.copernicus.eu/activations/EMSR886/): Wildfire in Rhineland-Palatinate, Germany. Category Wildfire (Forest fire), Germany. Event 2026-06-27 15:00 UTC, activated 2026-06-27 15:51 UTC by Germany|Bundesamt fur Bevolkerungsschutz und Katastrophenhilfe (BBK) - Gemeinsames Melde - und Lagezentrum von Bund und Landern (GMLZ).\n\nEMS: \"On 27/06/2026, a forest fire broke out near Bad Kreuznach in the Rhineland-Palatinate Land, in a wooded area formerly used for military purposes. Therefore considering that the area is contaminated with ammunition, the fire was expected to spread and quickly expand from 3,000 m² initially to 10,000 m². Copernicus EMS Rapid Mapping was requested to provide wildfire extent emergency mapping and damage assessment.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR886.",
+ "updated": "2026-12-26T02:04:33Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2026"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr886/catalog.json",
+   "type": "application/json",
+   "title": "EMSR886 Wildfire in Rhineland-Palatinate, Germany"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR886/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR886 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr886-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR886 Wildfire in Rhineland-Palatinate, Germany: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr886-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR886 Wildfire in Rhineland-Palatinate, Germany: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr886/catalog.json",
+   "type": "text/html",
+   "title": "EMSR886 Wildfire in Rhineland-Palatinate, Germany in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

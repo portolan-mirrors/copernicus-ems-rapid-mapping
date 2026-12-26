@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr692",
+ "title": "EMSR692 Flood in Greece",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR692](https://mapping.emergency.copernicus.eu/activations/EMSR692/): Flood in Greece. Category Flood (Coastal flood), Greece. Event 2023-09-05 10:30 UTC, activated 2023-09-05 12:10 UTC by Greece|General secretariat for Civil protection - Directorate for Emergency Planning and Response.\n\nEMS: \"On 05 September 2023 at 10:30 due to extreme rainfall in the Thessaly Region, extended floods occurred in the Magnesia Regional Unit, mostly around the city of Volos and coastal areas of the Pelion mountain peninsula. Extreme rainfall is ongoing and according to the forecast of the National Meteorological Service, the rainfall will continue until tomorrow afternoon. One person is missing, one died and many cars drifted away due to the flooding. Local Fire Service received multiple calls for help to pump water from flooded buildings and rescue people trapped by the rising waters. Copernicus EMS Rapid Mapping is requested to provide an initial rough estimation, flood extent, and monitoring of the event for the emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR692.",
+ "updated": "2026-12-26T01:39:32Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr692/catalog.json",
+   "type": "application/json",
+   "title": "EMSR692 Flood in Greece"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR692/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR692 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr692-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR692 Flood in Greece: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr692-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR692 Flood in Greece: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr692/catalog.json",
+   "type": "text/html",
+   "title": "EMSR692 Flood in Greece in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

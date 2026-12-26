@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr921",
+ "title": "EMSR921 Wildfire in Aragon, Spain",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR921](https://mapping.emergency.copernicus.eu/activations/EMSR921/): Wildfire in Aragon, Spain. Category Wildfire (Land fire: brush, bush, pasture), Spain. Event 2026-08-10 10:08 UTC, activated 2026-08-15 08:52 UTC by Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias.\n\nEMS: \"On 10 August at approximately 10:00 UTC, a wildfire spread across the area. It affected the transition zone between natural, agricultural, and cultural heritage areas, with an estimated burned area of nearly 13,000 hectares. Preventive evacuations were ordered for 18 localities across the municipalities of Las Peñas de Riglos, Bailo, Jaca, Santa Cilia de Jaca, Santa Cruz de la Serós, and Caldearenas. The fire spread along the entire perimeter, remaining out of control. Copernicus EMS Rapid Mapping was requested to provide burnt area delineation and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR921.",
+ "updated": "2026-12-26T02:04:48Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2026"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr921/catalog.json",
+   "type": "application/json",
+   "title": "EMSR921 Wildfire in Aragon, Spain"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR921/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR921 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr921-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR921 Wildfire in Aragon, Spain: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr921-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR921 Wildfire in Aragon, Spain: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr921-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR921 Wildfire in Aragon, Spain: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr921-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR921 Wildfire in Aragon, Spain: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr921-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR921 Wildfire in Aragon, Spain: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr921/catalog.json",
+   "type": "text/html",
+   "title": "EMSR921 Wildfire in Aragon, Spain in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

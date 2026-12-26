@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr657",
+ "title": "EMSR657 Flood in Daugava River valley, Latvia",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR657](https://mapping.emergency.copernicus.eu/activations/EMSR657/): Flood in Daugava River valley, Latvia. Category Flood (Coastal flood), Latvia. Event 2023-03-30 00:00 UTC, activated 2023-03-31 11:49 UTC by Latvia|Latvian State Fire and Rescue Service.\n\nEMS: \"As of 30 March 2023 a flood due to melted snow and ice, as well as precipitation has been observed in the Daugava river valley, Latvia.\r\nIt is forecasted that in the upcoming days due to the precipitation water level in the Daugava river and its tributaries will keep rising flooding larger areas. The evacuation of the area in proximity to the to the river is foreseen.\r\nCopernicus EMS Rapid Mapping is requested to provide the flood extent with daily update until the end of the event and a final damage assessment.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR657.",
+ "updated": "2026-12-26T01:04:40Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr657/catalog.json",
+   "type": "application/json",
+   "title": "EMSR657 Flood in Daugava River valley, Latvia"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR657/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR657 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr657-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR657 Flood in Daugava River valley, Latvia: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr657-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR657 Flood in Daugava River valley, Latvia: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2023/emsr657/catalog.json",
+   "type": "text/html",
+   "title": "EMSR657 Flood in Daugava River valley, Latvia in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

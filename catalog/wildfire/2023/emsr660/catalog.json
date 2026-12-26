@@ -1,0 +1,97 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr660",
+ "title": "EMSR660 Forest fire in Ulricehamn region, Sweden",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR660](https://mapping.emergency.copernicus.eu/activations/EMSR660/): Forest fire in Ulricehamn region, Sweden. Category Wildfire (Forest fire), Sweden. Event 2023-05-10 16:30 UTC, activated 2023-05-10 21:35 UTC by Sweden|Swedish Civil Contingencies Agency (MSB).\n\nEMS: \"On the 10 may 2023 A forest fire started in Nitta, west of Ulricehamn, Sweden.\r\nThe event is on-going and has already burned a considerable area.\r\nThe authority for public safety and preparedness has sent about 30 firefighters and two scooping aircraft to the scene.\r\nFire containment is difficult because of strong winds and severe dry conditions of vegetation and soil.\r\nCopernicus EMS Rapid Mapping is requested to provide initial rough estimation, fire extent emergency mapping and daily monitoring.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2023 European Union), EMSR660.",
+ "updated": "2026-12-26T01:04:39Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2023"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr660/catalog.json",
+   "type": "application/json",
+   "title": "EMSR660 Forest fire in Ulricehamn region, Sweden"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR660/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR660 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr660-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR660 Forest fire in Ulricehamn region, Sweden: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr660-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR660 Forest fire in Ulricehamn region, Sweden: observed event (hazard extent)"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/emsr660/catalog.json",
+   "type": "text/html",
+   "title": "EMSR660 Forest fire in Ulricehamn region, Sweden in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

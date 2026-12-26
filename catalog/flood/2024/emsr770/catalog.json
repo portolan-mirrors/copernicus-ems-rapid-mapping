@@ -1,0 +1,115 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr770",
+ "title": "EMSR770 Flood in Bosnia and Herzegovina",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR770](https://mapping.emergency.copernicus.eu/activations/EMSR770/): Flood in Bosnia and Herzegovina. Category Flood (Coastal flood), Bosnia and Herzegovina. Event 2024-10-04 00:00 UTC, activated 2024-10-04 15:59 UTC by Bosnia and Herzegovina|Protection and Rescue Sector - Operational and Communication Center BiH - 112.\n\nEMS: \"On the 4 October 2024, a flood is reported to have affected the municipalities of Jablanica and Konjic in Bosnia and Herzegovina. The event is on-going with interruptions to the road network and communication network. Due to large floods and landslides, a large population is at risk. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation, flood extent and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2024 European Union), EMSR770.",
+ "updated": "2026-12-26T01:04:47Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Flood activations, 2024"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr770/catalog.json",
+   "type": "application/json",
+   "title": "EMSR770 Flood in Bosnia and Herzegovina"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR770/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR770 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr770-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR770 Flood in Bosnia and Herzegovina: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr770-built-up/collection.json",
+   "type": "application/json",
+   "title": "EMSR770 Flood in Bosnia and Herzegovina: built-up areas and damage"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr770-facilities/collection.json",
+   "type": "application/json",
+   "title": "EMSR770 Flood in Bosnia and Herzegovina: facilities"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr770-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR770 Flood in Bosnia and Herzegovina: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr770-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR770 Flood in Bosnia and Herzegovina: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/flood/2024/emsr770/catalog.json",
+   "type": "text/html",
+   "title": "EMSR770 Flood in Bosnia and Herzegovina in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

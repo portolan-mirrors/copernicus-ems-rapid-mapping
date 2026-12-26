@@ -1,0 +1,434 @@
+{
+ "type": "Collection",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+  "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+  "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+  "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json"
+ ],
+ "id": "built-up-damage",
+ "title": "Copernicus EMS Rapid Mapping: all built-up areas and their damage grading",
+ "description": "All built-up areas and their damage grading of the public Copernicus EMS Rapid Mapping activations ([EMS portal](https://mapping.emergency.copernicus.eu/activations/)) in one GeoParquet file: the rows of every activation collection of the built-up areas and damage family, with the activation's category, countries, name and times on each row. Use it to query across activations, for example every flood delineation in one country and year. The `activation` column links each row to its activation subcatalog. Credit: Copernicus Emergency Management Service (© European Union, 2012-2026). Read [AGENTS.md](AGENTS.md).",
+ "license": "other",
+ "keywords": [
+  "Copernicus",
+  "Copernicus EMS",
+  "rapid mapping",
+  "emergency mapping",
+  "disasters",
+  "global"
+ ],
+ "providers": [
+  {
+   "name": "European Commission, Copernicus Emergency Management Service (Joint Research Centre)",
+   "description": "Produces the Rapid Mapping products on request of authorised users and publishes them on the EMS portal.",
+   "roles": [
+    "producer",
+    "licensor"
+   ],
+   "url": "https://mapping.emergency.copernicus.eu/activations/"
+  },
+  {
+   "name": "Portolan Mirrors",
+   "description": "Converts the product packages to GeoParquet and PMTiles, merges them across activations, writes the documentation and styles, and hosts the mirror on Source Cooperative. Values are copied unchanged, except that `area` and `elev` delivered as text are read as numbers.",
+   "roles": [
+    "processor",
+    "host"
+   ],
+   "url": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "email": "nissim@radiant.earth"
+  }
+ ],
+ "attribution": "Copernicus Emergency Management Service (© European Union, 2012-2026)",
+ "extent": {
+  "spatial": {
+   "bbox": [
+    [
+     -100.109517,
+     -38.021014,
+     168.839161,
+     56.962465
+    ]
+   ]
+  },
+  "temporal": {
+   "interval": [
+    [
+     "2023-03-24T12:39:00Z",
+     "2026-12-25T20:10:17Z"
+    ]
+   ]
+  }
+ },
+ "updated": "2026-12-26T02:10:31Z",
+ "ems:source_updated": "2026-12-25T20:10:17Z",
+ "processing_notes": "Built by `tools/combine.py` from the GeoParquet of every activation collection of the family (see each collection's processing notes), with the activation fields of the API added; the row count must equal the sum of its inputs. PMTiles by tippecanoe.",
+ "pmtiles:min_zoom": 0,
+ "pmtiles:max_zoom": 10,
+ "pmtiles:tile_type": "mvt",
+ "pmtiles:center": [
+  107.402344,
+  16.467621,
+  10
+ ],
+ "pmtiles:layers": [
+  "built-up-damage",
+  "built-up-damage-points"
+ ],
+ "geoparquet:geometry_type": [
+  "MultiPolygon",
+  "Point",
+  "Polygon"
+ ],
+ "table:row_count": 780362,
+ "table:primary_geometry": "geometry",
+ "table:columns": [
+  {
+   "name": "activation",
+   "type": "large_string",
+   "description": "Activation code (EMSR number) of the product package. Added by this mirror."
+  },
+  {
+   "name": "aoi_number",
+   "type": "int64",
+   "description": "Number of the area of interest (AOI) inside the activation. Added by this mirror from the API."
+  },
+  {
+   "name": "aoi_name",
+   "type": "large_string",
+   "description": "Name of the AOI, as the API gives it. Added by this mirror."
+  },
+  {
+   "name": "product_type",
+   "type": "large_string",
+   "description": "Product type, from the API: FEP = First Estimate, DEL = Delineation, GRA = Grading, REF = Reference (quoted from the API description). A few activations also have GRM, ground movement, which the API description does not list; that meaning comes from its packages (`groundMovementA` layers). Added by this mirror."
+  },
+  {
+   "name": "product",
+   "type": "large_string",
+   "description": "Product of the package, from its file name: `DEL_PRODUCT`, `GRA_PRODUCT`, `FEP_PRODUCT` for the first product, `DEL_MONIT01`, `GRA_MONIT02`, ... for monitoring products. Added by this mirror."
+  },
+  {
+   "name": "monitoring_number",
+   "type": "int64",
+   "description": "Monitoring number of the product, 0 for the first product (API `monitoringNumber`). Added by this mirror."
+  },
+  {
+   "name": "product_version",
+   "type": "int64",
+   "description": "Version number of the product package (API `version.number`); the API serves the latest version only. Added by this mirror."
+  },
+  {
+   "name": "source_layer",
+   "type": "large_string",
+   "description": "EMS layer the row comes from, without the package prefix and version (for example `observedEventA`; the last letter is A = area, L = line, P = point). Added by this mirror."
+  },
+  {
+   "name": "source_file",
+   "type": "large_string",
+   "description": "Name of the product package (zip) the row comes from. Added by this mirror."
+  },
+  {
+   "name": "category",
+   "type": "large_string",
+   "description": "Hazard category of the activation, from the API (`category`), for example `Flood`."
+  },
+  {
+   "name": "subcategory",
+   "type": "large_string",
+   "description": "Hazard subcategory of the activation, from the API (`subCategory`)."
+  },
+  {
+   "name": "countries",
+   "type": "list<element: string>",
+   "description": "Countries of the activation, from the API (`countries`), as a list."
+  },
+  {
+   "name": "activation_name",
+   "type": "large_string",
+   "description": "Name of the activation, from the API (`name`)."
+  },
+  {
+   "name": "event_time",
+   "type": "timestamp[ns, tz=UTC]",
+   "description": "Time of the event, UTC, from the API (`eventTime`)."
+  },
+  {
+   "name": "activation_time",
+   "type": "timestamp[ns, tz=UTC]",
+   "description": "Time of the activation, UTC, from the API (`activationTime`)."
+  },
+  {
+   "name": "activation_year",
+   "type": "int64",
+   "description": "Year of `activation_time`; the year directory of the activation in this catalog."
+  },
+  {
+   "name": "obj_type",
+   "type": "large_string",
+   "description": "Element type (manual section 4): the type of built-up, facility, transport, land-use or crisis element, coded as `<n>-<name>` from the manual's Annex 6; in image footprint layers `Image Footprint` or a not-analysed reason."
+  },
+  {
+   "name": "name",
+   "type": "large_string",
+   "description": "\"name of the element, if any is available or exists\" (manual 4.4.1)."
+  },
+  {
+   "name": "info",
+   "type": "large_string",
+   "description": "\"Ancillary attribute\", the subtype of the element, coded as `<n>-<name>` from the manual's Annex 6 (manual 4.4.1)."
+  },
+  {
+   "name": "simplified",
+   "type": "large_string",
+   "description": "Not in the 2020 manual. The EMS map styles (the SLD files in each package) class features on it for the map legend, with values such as `Local roads` and `Long-distance pipelines or lines`."
+  },
+  {
+   "name": "damage_gra",
+   "type": "large_string",
+   "description": "\"Damage Grading\": \"(1) destroyed, (2) damaged, (3) possibly damaged, (4) No visible damage, (5) Not Analysed (if no damage assessment was carried out)\" (manual 4.4.1). In land-use layers of wildfire activations EMS uses burn severity classes instead (for example `Moderate damage`)."
+  },
+  {
+   "name": "det_method",
+   "type": "large_string",
+   "description": "\"methodology used to extract or derive the spatial information as defined by the categories: (1) photo-interpretation, (2) semi-automatic extraction, (3) automatic extraction, (4) modelling\" (manual 4.3.1)."
+  },
+  {
+   "name": "notation",
+   "type": "large_string",
+   "description": "\"Any complementary information related to the dataset\" (alias Comment, manual 4.3.1). In observed-event layers it names what the feature shows, for example `Flooded area`, `Flood trace`, `Burnt area`."
+  },
+  {
+   "name": "or_src_id",
+   "type": "int64",
+   "description": "\"foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the reference (pre-event) spatial information\" (manual 4.2.3)."
+  },
+  {
+   "name": "dmg_src_id",
+   "type": "int64",
+   "description": "\"foreign key (FK) whose values uniquely relate to the values of the primary key (src_id) of the SOURCE table. It indicates the data source used to extract the damage information\" (manual 4.3.1). 997 means not applicable."
+  },
+  {
+   "name": "cd_value",
+   "type": "large_string",
+   "description": "\"Change Detection Value\": (0) New, (1) Changed, (2) No longer present, (3) Unchanged, or Not applicable (manual 4.3.2)."
+  },
+  {
+   "name": "or_src_name",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `or_src_id`: the name (`source_nam`) of the data source used to extract the reference (pre-event) spatial information."
+  },
+  {
+   "name": "or_src_date",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `or_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the reference (pre-event) spatial information."
+  },
+  {
+   "name": "or_src_time",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `or_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the reference (pre-event) spatial information."
+  },
+  {
+   "name": "or_src_resolution",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `or_src_id`: the pixel size (`sensor_res`) of the data source used to extract the reference (pre-event) spatial information."
+  },
+  {
+   "name": "or_src_phase",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `or_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the reference (pre-event) spatial information."
+  },
+  {
+   "name": "dmg_src_name",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the name (`source_nam`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_date",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the date, dd/mm/yyyy (`src_date`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_time",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the acquisition time, UTC (`source_tm`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_resolution",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the pixel size (`sensor_res`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "dmg_src_phase",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the event phase, Pre-event or Post-event (`eventphase`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "real",
+   "type": "large_string",
+   "description": "Building block extent: (1) real extent, (2) representation only (reduced to avoid an overlap with roads), or Not applicable (manual 4.4.1)."
+  },
+  {
+   "name": "Area_m2",
+   "type": "large_string"
+  },
+  {
+   "name": "or_src_charter_id",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `or_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the reference (pre-event) spatial information."
+  },
+  {
+   "name": "dmg_src_charter_id",
+   "type": "large_string",
+   "description": "Added by this mirror from the package's `source` table, joined on `dmg_src_id`: the International Charter activation id (`charter_id`) of the data source used to extract the damage information."
+  },
+  {
+   "name": "geometry",
+   "type": "binary",
+   "description": "Feature geometry, EPSG:4326 (WGS 84 longitude and latitude), as delivered."
+  },
+  {
+   "name": "bbox",
+   "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+   "description": "Bounding box of the geometry (GeoParquet 1.1 covering column), added by this mirror."
+  }
+ ],
+ "assets": {
+  "data": {
+   "href": "./built-up-damage.parquet",
+   "type": "application/vnd.apache.parquet",
+   "title": "All built-up areas and their damage grading, GeoParquet",
+   "description": "The rows of every activation's collection of this family, plus the activation columns (`category`, `countries`, `activation_name`, `event_time`, `activation_time`, `activation_year`). Hilbert-ordered at the last full build; the rows of activations updated since then follow, Hilbert-ordered among themselves. With a bbox covering column.",
+   "roles": [
+    "data"
+   ],
+   "file:size": 55188301,
+   "file:checksum": "122028da879acec080a77fa9eb0161379dcbe3f2d906ed573eb4080ec69c2cb3fecc",
+   "table:primary_geometry": "geometry",
+   "table:row_count": 780362
+  },
+  "pmtiles": {
+   "href": "./built-up-damage.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "All built-up areas and their damage grading, PMTiles (layer: built-up-damage)",
+   "description": "Vector tiles for the styles, zoom 0 to 10; where tiles are dense, features are dropped to keep them small. The per-activation collections have every feature that has a geometry to zoom 14. All columns except `source_file` and `product_version`.",
+   "roles": [
+    "visual"
+   ],
+   "file:size": 22548297,
+   "file:checksum": "12207f29689134acdb945024c477bedb19ac8fe78edf041bd8b00c411c6be92c84f4",
+   "pmtiles:layers": [
+    "built-up-damage",
+    "built-up-damage-points"
+   ]
+  },
+  "style-damage": {
+   "href": "./styles/damage.json",
+   "type": "application/vnd.mapbox.style+json",
+   "title": "Damage grading (`damage_gra`)",
+   "description": "Coloured by `damage_gra`; grey: no value. Classes: Possibly damaged (#ffff00); Damaged (#e69800); Destroyed (#ff0000).",
+   "roles": [
+    "style",
+    "default"
+   ],
+   "file:size": 3461,
+   "file:checksum": "1220256915da03b1a3d729a758093197ad9cccdfff512b7c144be020f8e4a2721ffa"
+  },
+  "thumbnail": {
+   "href": "./thumbnail.png",
+   "type": "image/png",
+   "title": "All built-up areas and their damage grading: default style over a light basemap",
+   "description": "Render of the default style at the collection's extent, 3:2.",
+   "roles": [
+    "thumbnail"
+   ],
+   "file:size": 223608,
+   "file:checksum": "122042c54674ad4f28e376c81c69c4d12c6462f712f7a4253c665ef1d68a4d51af8a"
+  }
+ },
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Combined collections"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/built-up-damage/collection.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping: all built-up areas and their damage grading"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Collection README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Collection agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping activations (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "pmtiles",
+   "href": "./built-up-damage.pmtiles",
+   "type": "application/vnd.pmtiles",
+   "title": "All built-up areas and their damage grading, PMTiles",
+   "pmtiles:layers": [
+    "built-up-damage",
+    "built-up-damage-points"
+   ]
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/combined/built-up-damage/collection.json",
+   "type": "text/html",
+   "title": "Copernicus EMS Rapid Mapping: all built-up areas and their damage grading in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

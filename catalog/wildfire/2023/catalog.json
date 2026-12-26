@@ -1,0 +1,205 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "wildfire-2023",
+ "title": "Wildfire activations, 2023",
+ "description": "Copernicus EMS Rapid Mapping activations of category Wildfire activated in 2023, one subcatalog per activation.",
+ "updated": "2026-12-26T01:33:46Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2023"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr656/catalog.json",
+   "type": "application/json",
+   "title": "EMSR656 Fire in Castellon and Teruel provinces, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr660/catalog.json",
+   "type": "application/json",
+   "title": "EMSR660 Forest fire in Ulricehamn region, Sweden"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr667/catalog.json",
+   "type": "application/json",
+   "title": "EMSR667 Wildfire in Caceres, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr669/catalog.json",
+   "type": "application/json",
+   "title": "EMSR669 Wildfire in Germany"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr671/catalog.json",
+   "type": "application/json",
+   "title": "EMSR671 Wildfire in La Palma, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr672/catalog.json",
+   "type": "application/json",
+   "title": "EMSR672 Wildfire in Attica, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr673/catalog.json",
+   "type": "application/json",
+   "title": "EMSR673 Wildfire in western Attica, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr674/catalog.json",
+   "type": "application/json",
+   "title": "EMSR674 Wildfire in Eastern Peloponnese Region, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr675/catalog.json",
+   "type": "application/json",
+   "title": "EMSR675 Wildfire on Rhodes island, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr676/catalog.json",
+   "type": "application/json",
+   "title": "EMSR676 Wildfire in Aigio, Peloponnese, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr677/catalog.json",
+   "type": "application/json",
+   "title": "EMSR677 Wildfire in Corfu, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr678/catalog.json",
+   "type": "application/json",
+   "title": "EMSR678 Wildfire in Euboea Prefecture, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr679/catalog.json",
+   "type": "application/json",
+   "title": "EMSR679 Wildfire in Thessaly region, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr681/catalog.json",
+   "type": "application/json",
+   "title": "EMSR681 Wildfire in Portugal"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr682/catalog.json",
+   "type": "application/json",
+   "title": "EMSR682 Wildfire in Portbou, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr685/catalog.json",
+   "type": "application/json",
+   "title": "EMSR685 Fire in Tenerife, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr686/catalog.json",
+   "type": "application/json",
+   "title": "EMSR686 Wildfire in East Macedonia, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr687/catalog.json",
+   "type": "application/json",
+   "title": "EMSR687 Wildfire in Sterea Ellada Region, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr688/catalog.json",
+   "type": "application/json",
+   "title": "EMSR688 Wildfire in Euboea Island, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr689/catalog.json",
+   "type": "application/json",
+   "title": "EMSR689 Wildfire in Rodopi, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr690/catalog.json",
+   "type": "application/json",
+   "title": "EMSR690 Wildfire in North Attica, Greece"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr704/catalog.json",
+   "type": "application/json",
+   "title": "EMSR704 Wildfire in Valencia region, Spain"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr709/catalog.json",
+   "type": "application/json",
+   "title": "EMSR709 Wildfires in Bolivia"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2023/catalog.json",
+   "type": "text/html",
+   "title": "Wildfire activations, 2023 in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "type": "Catalog",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+ ],
+ "id": "emsr906",
+ "title": "EMSR906 Wildfires in Province of Leon, Spain",
+ "description": "Copernicus EMS Rapid Mapping activation [EMSR906](https://mapping.emergency.copernicus.eu/activations/EMSR906/): Wildfires in Province of Leon, Spain. Category Wildfire (Forest fire), Spain. Event 2026-07-22 03:00 UTC, activated 2026-07-27 13:28 UTC by Spain|Ministry of Interior - Centro Nacional de Emergencias (CENEM) de la Direccion General de Proteccion Civil y Emergencias.\n\nEMS: \"In the early hours of 22 July, at around 5 am local time, a wildfire broke out in the town of Castropodame, and at around 7 am a second fire broke out in the town of Murias de Ponjos, both in the Province of León. The two fires were still burning at the time, each burning more than 500 hectares. Several roads and towns were affected by the flames and smoke. Copernicus EMS Rapid Mapping was requested to provide wildfire extent mapping and damage assessment emergency mapping.\"\n\nThe vector layers of every delivered product, one collection per layer family. Credit: Copernicus Emergency Management Service (© 2026 European Union), EMSR906.",
+ "updated": "2026-12-26T02:04:38Z",
+ "links": [
+  {
+   "rel": "root",
+   "href": "../../../catalog.json",
+   "type": "application/json",
+   "title": "Copernicus EMS Rapid Mapping products (Portolan mirror)"
+  },
+  {
+   "rel": "parent",
+   "href": "../catalog.json",
+   "type": "application/json",
+   "title": "Wildfire activations, 2026"
+  },
+  {
+   "rel": "self",
+   "href": "https://data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr906/catalog.json",
+   "type": "application/json",
+   "title": "EMSR906 Wildfires in Province of Leon, Spain"
+  },
+  {
+   "rel": "describedby",
+   "href": "./README.md",
+   "type": "text/markdown",
+   "title": "Catalog README"
+  },
+  {
+   "rel": "agents",
+   "href": "./AGENTS.md",
+   "type": "text/markdown",
+   "title": "Catalog agent guide"
+  },
+  {
+   "rel": "via",
+   "href": "https://mapping.emergency.copernicus.eu/activations/EMSR906/",
+   "type": "text/html",
+   "title": "EMS Rapid Mapping page of EMSR906 (original source)"
+  },
+  {
+   "rel": "license",
+   "href": "https://mapping.emergency.copernicus.eu/about/citation-guidelines/",
+   "type": "text/html",
+   "title": "Copernicus EMS citation guidelines: full, open and free-of-charge access, and the credit line to use"
+  },
+  {
+   "rel": "license",
+   "href": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj",
+   "type": "text/html",
+   "title": "Commission Delegated Regulation (EU) No 1159/2013 (Copernicus data and information policy)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr906-analysis-extent/collection.json",
+   "type": "application/json",
+   "title": "EMSR906 Wildfires in Province of Leon, Spain: analysis extent (AOI, image footprints, not analysed)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr906-natural-land-use/collection.json",
+   "type": "application/json",
+   "title": "EMSR906 Wildfires in Province of Leon, Spain: natural land use"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr906-observed-event/collection.json",
+   "type": "application/json",
+   "title": "EMSR906 Wildfires in Province of Leon, Spain: observed event (hazard extent)"
+  },
+  {
+   "rel": "child",
+   "href": "./emsr906-transportation/collection.json",
+   "type": "application/json",
+   "title": "EMSR906 Wildfires in Province of Leon, Spain: transportation"
+  },
+  {
+   "rel": "alternate",
+   "href": "https://browser.portolan-sdi.org/#/external/data.source.coop/portolan-mirrors/copernicus-ems-rapid-mapping/wildfire/2026/emsr906/catalog.json",
+   "type": "text/html",
+   "title": "EMSR906 Wildfires in Province of Leon, Spain in the Portolan data browser"
+  },
+  {
+   "rel": "vcs",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Source repository"
+  },
+  {
+   "rel": "issues",
+   "href": "https://github.com/portolan-mirrors/copernicus-ems-rapid-mapping/issues",
+   "type": "text/html",
+   "title": "Issue tracker"
+  },
+  {
+   "rel": "about",
+   "href": "https://source.coop/portolan-mirrors/copernicus-ems-rapid-mapping",
+   "type": "text/html",
+   "title": "Hosting page on Source Cooperative"
+  }
+ ]
+}

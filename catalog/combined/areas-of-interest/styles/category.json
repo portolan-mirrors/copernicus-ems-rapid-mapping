@@ -1,0 +1,277 @@
+{
+ "version": 8,
+ "name": "Hazard category of the activation (`category`)",
+ "metadata": {
+  "portolan:collection": "areas-of-interest",
+  "description": "Hazard category of the activation (`category`). Colours from the EMS map SLDs where EMS gives one (tools/palette.json)."
+ },
+ "sources": {
+  "areas-of-interest": {
+   "type": "vector",
+   "url": "pmtiles://../areas-of-interest.pmtiles",
+   "attribution": "Copernicus Emergency Management Service (© European Union)"
+  }
+ },
+ "layers": [
+  {
+   "id": "areas-of-interest-fill",
+   "type": "fill",
+   "source": "areas-of-interest",
+   "source-layer": "areas-of-interest",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "fill-color": [
+     "match",
+     [
+      "get",
+      "category"
+     ],
+     "Flood",
+     "#00c5ff",
+     "Wildfire",
+     "#ff3500",
+     "Storm",
+     "#7b3294",
+     "Earthquake",
+     "#8c510a",
+     "Other",
+     "#878787",
+     "Mass movement",
+     "#ffaa00",
+     "Volcanic activity",
+     "#b2182b",
+     "Industrial accident",
+     "#4d4d4d",
+     "#9e9e9e"
+    ],
+    "fill-opacity": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "areaOfInterestA",
+     0.0,
+     "imageFootprintA",
+     0.04,
+     0.45
+    ]
+   },
+   "minzoom": 7
+  },
+  {
+   "id": "areas-of-interest-outline",
+   "type": "line",
+   "source": "areas-of-interest",
+   "source-layer": "areas-of-interest",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Polygon"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "category"
+     ],
+     "Flood",
+     "#00c5ff",
+     "Wildfire",
+     "#ff3500",
+     "Storm",
+     "#7b3294",
+     "Earthquake",
+     "#8c510a",
+     "Other",
+     "#878787",
+     "Mass movement",
+     "#ffaa00",
+     "Volcanic activity",
+     "#b2182b",
+     "Industrial accident",
+     "#4d4d4d",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "match",
+     [
+      "get",
+      "source_layer"
+     ],
+     "areaOfInterestA",
+     2.5,
+     0.8
+    ]
+   },
+   "minzoom": 7
+  },
+  {
+   "id": "areas-of-interest-line",
+   "type": "line",
+   "source": "areas-of-interest",
+   "source-layer": "areas-of-interest",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "LineString"
+   ],
+   "paint": {
+    "line-color": [
+     "match",
+     [
+      "get",
+      "category"
+     ],
+     "Flood",
+     "#00c5ff",
+     "Wildfire",
+     "#ff3500",
+     "Storm",
+     "#7b3294",
+     "Earthquake",
+     "#8c510a",
+     "Other",
+     "#878787",
+     "Mass movement",
+     "#ffaa00",
+     "Volcanic activity",
+     "#b2182b",
+     "Industrial accident",
+     "#4d4d4d",
+     "#9e9e9e"
+    ],
+    "line-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     6,
+     1.5,
+     14,
+     3.5
+    ]
+   },
+   "minzoom": 7
+  },
+  {
+   "id": "areas-of-interest-point",
+   "type": "circle",
+   "source": "areas-of-interest",
+   "source-layer": "areas-of-interest",
+   "filter": [
+    "==",
+    [
+     "geometry-type"
+    ],
+    "Point"
+   ],
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "category"
+     ],
+     "Flood",
+     "#00c5ff",
+     "Wildfire",
+     "#ff3500",
+     "Storm",
+     "#7b3294",
+     "Earthquake",
+     "#8c510a",
+     "Other",
+     "#878787",
+     "Mass movement",
+     "#ffaa00",
+     "Volcanic activity",
+     "#b2182b",
+     "Industrial accident",
+     "#4d4d4d",
+     "#9e9e9e"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     2,
+     2.5,
+     10,
+     4,
+     16,
+     7
+    ],
+    "circle-stroke-color": "rgba(40,40,40,0.7)",
+    "circle-stroke-width": 0.6
+   },
+   "minzoom": 7
+  },
+  {
+   "id": "areas-of-interest-points",
+   "type": "circle",
+   "source": "areas-of-interest",
+   "source-layer": "areas-of-interest-points",
+   "maxzoom": 7,
+   "paint": {
+    "circle-color": [
+     "match",
+     [
+      "get",
+      "category"
+     ],
+     "Flood",
+     "#00c5ff",
+     "Wildfire",
+     "#ff3500",
+     "Storm",
+     "#7b3294",
+     "Earthquake",
+     "#8c510a",
+     "Other",
+     "#878787",
+     "Mass movement",
+     "#ffaa00",
+     "Volcanic activity",
+     "#b2182b",
+     "Industrial accident",
+     "#4d4d4d",
+     "#9e9e9e"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     0,
+     2,
+     7,
+     4
+    ],
+    "circle-stroke-color": "rgba(40,40,40,0.6)",
+    "circle-stroke-width": 0.4
+   }
+  }
+ ]
+}
