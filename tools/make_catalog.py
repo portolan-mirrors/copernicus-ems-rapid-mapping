@@ -24,6 +24,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import re
 import shutil
 import struct
 import sys
@@ -386,10 +387,27 @@ def processing_notes(crec: dict) -> str:
         f"layers. PMTiles by tippecanoe (`tools/tile.py`). Map PDFs, imagery COGs and the summary "
         f"spreadsheet in the packages are not mirrored. Source packages: "
         + ", ".join(f"`{f}`" for f in crec["source_files"]) + "."
-        + ("" if not crec.get("missing_packages") else
-           " The backend answered an error for these packages of the activation, so their rows "
-           "are missing here (see `manifest/skipped.json`): "
-           + ", ".join(f"`{f}`" for f in crec["missing_packages"]) + "."))
+        + ("" if not family_missing(crec["family"], crec.get("missing_packages", [])) else
+           " The backend answered an error for these packages of the activation, of a product "
+           "type that holds this family elsewhere, so any rows of them are missing here (see "
+           "`manifest/skipped.json`): "
+           + ", ".join(f"`{f}`" for f in family_missing(crec["family"],
+                                                       crec["missing_packages"])) + "."))
+
+
+_PRODUCT = re.compile(r"_AOI\d+_([A-Z]+)_")
+_family_types: dict[str, set[str]] = {}
+
+
+def family_missing(fam: str, missing: list[str]) -> list[str]:
+    """The MISSING packages whose product type (DEL, GRA, ...) delivers FAM in
+    some other package: a delineation package holds no built-up layer."""
+    if fam not in _family_types:
+        _family_types[fam] = {m.group(1) for p in layout.COLLECTIONS.glob(f"*-{fam}.json")
+                              for f in json.loads(p.read_text())["source_files"]
+                              for m in [_PRODUCT.search(f)] if m}
+    return [f for f in missing
+            if (m := _PRODUCT.search(f)) is None or m.group(1) in _family_types[fam]]
 
 
 def columns_meta(crec: dict) -> list[dict]:
@@ -1030,12 +1048,13 @@ def rows_from(fam: str, keep: tuple[str, ...] | None) -> str:
 
 def missing_note(fam: str) -> str:
     """The packages of the family the backend refused, as a sentence; else empty."""
-    missing = sorted({m for p in layout.COLLECTIONS.glob(f"*-{fam}.json")
-                      for m in json.loads(p.read_text()).get("missing_packages", [])})
+    missing = family_missing(fam, sorted({m for p in layout.COLLECTIONS.glob(f"*-{fam}.json")
+                                          for m in json.loads(p.read_text()).get("missing_packages", [])}))
     if not missing:
         return ""
-    return (" The backend answered an error for these packages, so their rows are missing "
-            "(see `manifest/skipped.json`): " + ", ".join(f"`{m}`" for m in missing) + ".")
+    return (" The backend answered an error for these packages, of a product type that holds "
+            "this family elsewhere, so any rows of them are missing (see `manifest/skipped.json`): "
+            + ", ".join(f"`{m}`" for m in missing) + ".")
 
 
 WITHOUT_PRODUCTS = CATALOG / "without-vector-products.md"

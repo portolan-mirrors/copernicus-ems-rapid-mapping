@@ -36,7 +36,8 @@ def act(code, event, activation, last):
 def coll(code, layers, columns):
     return {"collection": f"{code.lower()}-analysis-extent", "activation": code,
             "family": "analysis-extent", "source_layers": layers,
-            "columns": [{"name": c, "type": "double"} for c in columns]}
+            "columns": [{"name": c, "type": "double"} for c in columns],
+            "source_files": [f"{code}_AOI01_DEL_PRODUCT_v1.zip"]}
 
 
 with tempfile.TemporaryDirectory() as t:
@@ -80,6 +81,18 @@ with tempfile.TemporaryDirectory() as t:
     doc, _ = mc.build_combined(crec, "All areas of interest", data, ("areaOfInterestA",))
     check("`AREA_KM2` and `Area_km2`" in doc["processing_notes"],
           "the case note names the folded spellings")
+
+# A missing package counts for a family only when its product type delivers it.
+with tempfile.TemporaryDirectory() as t:
+    t = Path(t)
+    layout.COLLECTIONS = t
+    mc._family_types.clear()
+    (t / "emsr1-built-up.json").write_text(json.dumps(
+        {"source_files": ["EMSR1_AOI01_GRA_PRODUCT_v1.zip"]}))
+    got = mc.family_missing("built-up", ["EMSR1_AOI02_DEL_PRODUCT_v1.zip",
+                                         "EMSR1_AOI03_GRA_PRODUCT_v2.zip"])
+    check(got == ["EMSR1_AOI03_GRA_PRODUCT_v2.zip"],
+          f"a delineation package is not missing from built-up ({got})")
 
 if failures:
     print(f"{len(failures)} failure(s)")
