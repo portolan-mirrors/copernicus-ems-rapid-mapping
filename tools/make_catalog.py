@@ -363,15 +363,20 @@ def collection_title(rec: dict, family: str) -> str:
 def collection_description(rec: dict, crec: dict) -> str:
     fam = crec["family"]
     layers = ", ".join(f"`{k}`" for k in crec["source_layers"])
+    nums = sorted({int(m.group(1)) for f in crec["source_files"]
+                   for m in [re.search(r"_AOI(\d+)_", f)] if m})
+    names = {a["number"]: a["name"] for a in rec.get("aois", [])}
+    aois = ", ".join(f"{n:02d} {names[n]}" if n in names else f"{n:02d}" for n in nums)
+    col = STYLE_COLUMN.get(fam, ("source_layer",))[0]
+    top = [(v, n) for v, n in crec.get("profiles", {}).get(col, {}).items() if v != "<null>"][:3]
+    most = ("" if not top else f" Most rows by `{col}`: "
+            + ", ".join(f"{v} ({n:,})" for v, n in top) + ".")
     return (
         f"The {layout.FAMILY_TITLES[fam]} layers ({layers}) of the Copernicus EMS Rapid Mapping "
         f"activation [{rec['code']}]({ems.ACTIVATION_PAGE.format(code=rec['code'])}), "
-        f"{rec['name']} ({rec['category']}, {countries_text(rec)}), merged over every AOI and "
-        f"product: {len(crec['source_files'])} product package(s). The `aoi_number`, `product`, "
-        f"`monitoring_number` and `source_layer` columns name the origin of each row; a "
-        f"monitoring product maps the same area again at a later date. Values are copied "
-        f"unchanged, except that `area` and `elev` delivered as text are read as numbers. Credit: {credit_activation(rec)}. Read [AGENTS.md](AGENTS.md) for the "
-        f"columns and a query.")
+        f"{rec['name']} ({rec['category']}, {countries_text(rec)}): {crec['rows']:,} features "
+        f"from {len(crec['source_files'])} product package(s), AOI {aois}.{most} Read "
+        f"[AGENTS.md](AGENTS.md) for the values and a query.")
 
 
 def processing_notes(crec: dict) -> str:
@@ -428,10 +433,9 @@ def columns_md(crec: dict) -> str:
     `table:columns` repeats it for machines)."""
     prof = crec.get("profiles", {})
     ref = up(len(crec["path"].split("/"))) + COLUMNS_DOC.name
-    names = ", ".join((f"[`{c['name']}`]({ref}#{anchor(c['name'])})" if "description" in c
-                       else f"`{c['name']}`") + f" ({c['type'].split('<')[0]})"
-                      for c in columns_meta(crec))
-    rows = [f"{len(crec['columns'])} columns (each links its meaning): {names}.", "",
+    names = ", ".join(f"`{c['name']}`" for c in crec["columns"])
+    rows = [f"{len(crec['columns'])} columns: {names}. Their meanings: the catalog's [column "
+            f"reference]({ref}); types and meanings for machines: `table:columns`.", "",
             "| Column | Most rows here |", "|---|---|"]
     for col, vals in prof.items():
         top = ", ".join(f"`{md_escape(v)}` ({n:,})" for v, n in list(vals.items())[:4])
@@ -441,11 +445,6 @@ def columns_md(crec: dict) -> str:
 
 
 COLUMNS_DOC = CATALOG / "columns.md"
-
-
-def anchor(name: str) -> str:
-    """The GitHub-style anchor of a `## \\`name\\`` heading."""
-    return re.sub(r"[^a-z0-9_\- ]", "", name.lower()).replace(" ", "-")
 
 
 def columns_doc(names: list[str]) -> str:
@@ -668,10 +667,8 @@ def build_collection(rec: dict, crec: dict, data_dir: Path | None, depth: int) -
     extra = [
         "## Credit", "", f"Use: {credit_activation(rec)}. For one map or dataset EMS asks for the "
         f"form \"{ems.CREDIT_PRODUCT.format(year=year(rec), code=rec['code'], aoi='<AOI name>', aoi_number=1, product='<Product type>').replace('AOI01', 'AOI<nn>')}\".", "",
-        "## Files", "",
-        f"- `{cid}.parquet`: GeoParquet, the data.",
-        f"- `{cid}.pmtiles`: vector tiles (layer `{cid}`).",
-        "- `styles/default.json`: the default MapLibre style.", "",
+        f"Files: `{cid}.parquet` (GeoParquet), `{cid}.pmtiles` (tiles, layer `{cid}`), "
+        "`styles/default.json`.", "",
         "## Columns", "", columns_md(crec), "",
         "## Provenance", "",
         f"From the EMS Rapid Mapping API record of {rec['code']} and its product packages; "
