@@ -147,6 +147,9 @@ from stage import profile  # noqa: E402
 pr = profile(pd.DataFrame({"c": ["b", "a", None, "a", "b", "c"]}), "c")
 check(list(pr.items()) == [("a", 2), ("b", 2), ("<null>", 1), ("c", 1)],
       f"a profile puts most rows first and breaks ties by value ({pr})")
+rows_ = ["b", "a", None, "a", "b", "c"]
+cut = [profile(pd.DataFrame({"c": r}), "c", limit=1) for r in (rows_, rows_[::-1])]
+check(cut == [{"a": 2}, {"a": 2}], f"the limit cuts after the tie-break, in any row order ({cut})")
 
 if failures:
     raise SystemExit(1)
