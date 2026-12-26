@@ -107,6 +107,22 @@ check("and 2 more values (2 rows)." in two, "two values left out read in the plu
 none = mc.collection_description(rec, {**base, "profiles": {"damage_gra": {"Damaged": 10}}})
 check("more value" not in none, "a complete list has no suffix")
 
+# The analysis-extent opacity and width match only the layers a file has.
+def matched(expr):
+    return expr[2:-1:2] if isinstance(expr, list) and expr[0] == "match" else []
+
+
+for layers, want in (({"areaOfInterestA", "imageFootprintA"}, ["areaOfInterestA", "imageFootprintA"]),
+                     ({"imageFootprintA"}, ["imageFootprintA"]),
+                     ({"notAnalysedA"}, [])):
+    sj = mc.style_json("x", "analysis-extent", "source_layer", "t",
+                       [(v, "#000000", 1) for v in sorted(layers)], layers=layers)
+    paint = next(lyr for lyr in sj["layers"] if lyr["type"] == "fill")["paint"]
+    width = next(lyr for lyr in sj["layers"] if lyr["id"] == "x-outline")["paint"]["line-width"]
+    check(matched(paint["fill-opacity"]) == want, f"opacity matches {want} for {sorted(layers)}")
+    check(matched(width) == (["areaOfInterestA"] if "areaOfInterestA" in layers else [])
+          and (isinstance(width, list) or width == 0.8), f"width for {sorted(layers)}")
+
 if failures:
     print(f"{len(failures)} failure(s)")
     raise SystemExit(1)
