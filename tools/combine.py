@@ -19,6 +19,12 @@ record are then computed with DuckDB over the written file.
 
 Guard: the combined row count equals the sum of the rows taken from the
 inputs.
+
+Column names that differ only by case (`Shape_Area` in one package,
+`SHAPE_Area` in another) become one column, spelled as in the current
+combined file, else as first met in activation order (fold_case()). DuckDB
+matches names without regard to case, so two such columns could not both be
+queried.
 """
 from __future__ import annotations
 
@@ -77,6 +83,11 @@ def main() -> int:
             expect += len(g)
             members.append(r["collection"])
         dest.parent.mkdir(parents=True, exist_ok=True)
+        current = []
+        if inc and dest.exists():
+            import pyarrow.parquet as pq
+            current = pq.read_schema(dest).names
+        frames = fold_case(frames, current)
         if inc:
             rows = stream_incremental(dest, inc, frames, expect)
         else:
@@ -93,6 +104,35 @@ def main() -> int:
         (RECORDS / f"{cid}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
         print(f"{cid}: {rec['rows']} rows from {rec['activations']} activations", flush=True)
     return 0
+
+
+def fold_case(frames: list, current: list[str] = ()) -> list:
+    """FRAMES with the column names that differ only by case made one.
+
+    The spelling is that of CURRENT (the columns of the combined file) when
+    it has one, else the first met. A frame that holds two spellings keeps
+    the first non-null value of each row.
+    """
+    canon: dict[str, str] = {}
+    for n in current:
+        canon.setdefault(n.lower(), n)
+    for f in frames:
+        for n in f.columns:
+            canon.setdefault(n.lower(), n)
+    out = []
+    for f in frames:
+        f = f.copy()
+        for n in list(f.columns):
+            c = canon[n.lower()]
+            if n == c:
+                continue
+            if c in f.columns:
+                f[c] = f[c].where(f[c].notna(), f[n])
+                f = f.drop(columns=[n])
+            else:
+                f = f.rename(columns={n: c})
+        out.append(f)
+    return out
 
 
 def with_activation(g, a: dict):

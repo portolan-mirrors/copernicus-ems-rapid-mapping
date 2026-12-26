@@ -30,7 +30,7 @@ except ImportError:
     print("skip  geopandas or duckdb is not installed")
     raise SystemExit(0)
 
-from combine import stats, stream_incremental, write  # noqa: E402
+from combine import fold_case, stats, stream_incremental, write  # noqa: E402
 
 failures = []
 
@@ -84,6 +84,18 @@ with tempfile.TemporaryDirectory() as tmp:
     except SystemExit:
         check(dest.read_bytes() == before and not dest.with_suffix(".parquet.tmp").exists(),
               "a row count that does not add up stops the rewrite and keeps the current file")
+
+# Names that differ only by case become one column.
+a = pd.DataFrame({"activation": ["E1"], "Shape_Area": [1.0]})
+b = pd.DataFrame({"activation": ["E2"], "SHAPE_Area": [2.0]})
+both = pd.DataFrame({"activation": ["E3"], "SHAPE_Area": [None], "shape_area": [3.0]})
+fa, fb, fc = fold_case([a, b, both])
+check(list(fb.columns) == ["activation", "Shape_Area"] and fb["Shape_Area"].tolist() == [2.0],
+      "a second spelling takes the first spelling met")
+check(list(fc.columns) == ["activation", "Shape_Area"] and fc["Shape_Area"].tolist() == [3.0],
+      "a frame with two spellings keeps one column with the non-null value")
+(fd,) = fold_case([a], current=["activation", "SHAPE_Area"])
+check(list(fd.columns) == ["activation", "SHAPE_Area"], "the spelling of the current file wins")
 
 if failures:
     raise SystemExit(1)
