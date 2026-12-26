@@ -2,8 +2,9 @@
 """Render <data-dir>/<path>/thumbnail.png for each collection with chiitiler.
 
 Adapted from portolan-mirrors/ncei-hazards (itself from the
-portolan-thumbnails skill). It frames the collection bbox to 3:2 in Web
-Mercator, draws the default style over the local PMTiles on the Esri World
+portolan-thumbnails skill). It frames the activation's AOIs to 3:2 in Web
+Mercator (render(): a sparse collection falls back to its own extent
+or its largest feature, and a combined collection to its world extent), draws the default style over the local PMTiles on the Esri World
 Light Gray canvas, and runs the skill's Gate 1: a probe with no basemap must
 differ from a blank render and draw at least MIN_DRAWN pixels. A render that fails
 keeps the previous image and is reported; the script then exits 1. Gate 2,
@@ -113,9 +114,10 @@ def drawn_pixels(png: bytes) -> int:
 def aoi_bbox(code: str | None):
     """The bbox of an activation's AOIs, from its manifest record.
 
-    Image footprints reach far past the mapped area, so every collection of
-    an activation is framed on its AOIs and the thumbnails of one activation
-    share a frame.
+    Image footprints reach far past the mapped area, so the AOIs are the
+    first framing tried: the collections of an activation that draw enough
+    there share one frame. A sparse collection can use its extent or its
+    largest feature instead (render()).
     """
     if not code:
         return None
@@ -141,15 +143,33 @@ def clip(port: int, style: dict, bbox: tuple, width: int) -> bytes:
 def largest_feature_bbox(parquet: Path):
     """The bbox of the feature with the largest bbox: the last framing to try,
     for a few small features spread far apart."""
+    import pyarrow.compute as pc
     import pyarrow.parquet as pq
     if not parquet.exists():
         return None
-    t = pq.read_table(parquet, columns=["bbox"]).column("bbox").to_pylist()
-    boxes = [b for b in t if b and None not in b.values()]
-    if not boxes:
+    col = pq.read_table(parquet, columns=["bbox"]).column("bbox").combine_chunks()
+    f = {k: col.field(k) for k in ("xmin", "ymin", "xmax", "ymax")}
+    area = pc.multiply(pc.subtract(f["xmax"], f["xmin"]), pc.subtract(f["ymax"], f["ymin"]))
+    area = pc.if_else(pc.is_valid(col), area, None)
+    if area.null_count == len(area):
         return None
-    b = max(boxes, key=lambda b: (b["xmax"] - b["xmin"]) * (b["ymax"] - b["ymin"]))
-    return [b["xmin"], b["ymin"], b["xmax"], b["ymax"]]
+    i = pc.index(area, pc.max(area)).as_py()
+    return [f[k][i].as_py() for k in ("xmin", "ymin", "xmax", "ymax")]
+
+
+def framings(coll: dict, combined: bool, parquet: Path):
+    """The framings to try, in order: the activation's AOIs, the collection
+    extent, then (not for a combined collection, which keeps its world
+    framing) the largest feature. Lazy: the largest feature is read only
+    when the first two do not draw enough."""
+    aoi = aoi_bbox(coll.get("ems:activation"))
+    if aoi:
+        yield aoi
+    yield coll["extent"]["spatial"]["bbox"][0]
+    if not combined:
+        biggest = largest_feature_bbox(parquet)
+        if biggest:
+            yield biggest
 
 
 def render(cpath: Path, data_dir: Path, port: int, size: int) -> str:
@@ -179,24 +199,18 @@ def render(cpath: Path, data_dir: Path, port: int, size: int) -> str:
     # GOOD_DRAWN pixels there (a few buildings in a large AOI), also try the
     # collection's own extent and its largest feature, and keep the framing
     # that draws the most.
-    frames = []
-    aoi = aoi_bbox(coll.get("ems:activation"))
-    if aoi:
-        frames.append(aoi)
-    frames.append(coll["extent"]["spatial"]["bbox"][0])
     # A combined collection keeps its world framing: it shows where EMS mapped.
     combined = rel.parts[0] == "combined"
-    biggest = None if combined else largest_feature_bbox(data_dir / rel / f"{cid}.parquet")
-    if biggest:
-        frames.append(biggest)
     best = None  # (drawn, image)
     drawn = 0
-    for w, s, e, n in frames:
+    for w, s, e, n in framings(coll, combined, data_dir / rel / f"{cid}.parquet"):
         bbox = frame(w, max(s, -58.0), e, min(n, 78.0))
         try:
             image = clip(port, render_style, bbox, size)
             p, b = clip(port, probe, bbox, 256), clip(port, blank, bbox, 256)
         except OSError as exc:
+            if best is not None:
+                break  # keep the image that already passed the gate
             return f"{cid}: render failed ({exc})"
         drawn = drawn_pixels(p)
         if hashlib.sha256(p).digest() == hashlib.sha256(b).digest() or drawn < MIN_DRAWN:
