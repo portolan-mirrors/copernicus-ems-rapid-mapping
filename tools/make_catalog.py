@@ -763,11 +763,20 @@ def related_md(rec: dict, crec: dict) -> str:
                    f"[{aoi}](../{aoi}/README.md) (`source_layer` = 'areaOfInterestA'). Each "
                    f"product package delivers its own outline, so keep one row per "
                    f"`aoi_number` there before you join.")
-    for cid, (fam, _keep, _title) in COMBINED.items():
-        if fam == crec["family"]:
-            out.append(f"- Every activation's rows of this family: "
-                       f"[combined/{cid}]({up(depth)}combined/{cid}/README.md), where "
+    for cid, (fam, keep, _title) in COMBINED.items():
+        if fam != crec["family"]:
+            continue
+        link = f"[combined/{cid}]({up(depth)}combined/{cid}/README.md)"
+        if keep is None:
+            out.append(f"- Every activation's rows of this family: {link}, where "
                        f"`activation` = '{rec['code']}' selects these rows.")
+        else:
+            names = ", ".join(f"`{k}`" for k in keep)
+            others = [k for k in crec["source_layers"] if k not in keep]
+            out.append(f"- Every activation's {names} rows: {link}, where `activation` = "
+                       f"'{rec['code']}' selects this activation's."
+                       + (" The other layers of this file (" + ", ".join(f"`{k}`" for k in others)
+                          + ") are not in it." if others else ""))
     return "\n".join(out)
 
 

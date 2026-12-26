@@ -123,6 +123,15 @@ for layers, want in (({"areaOfInterestA", "imageFootprintA"}, ["areaOfInterestA"
     check(matched(width) == (["areaOfInterestA"] if "areaOfInterestA" in layers else [])
           and (isinstance(width, list) or width == 0.8), f"width for {sorted(layers)}")
 
+# The Related section names the layer filter of a combined collection.
+ext = mc.related_md({"code": "EMSR9"}, {"family": "analysis-extent", "path": "flood/2024/emsr9/x",
+                                         "source_layers": ["areaOfInterestA", "imageFootprintA"]})
+check("`areaOfInterestA` rows" in ext and "(`imageFootprintA`) are not in it" in ext,
+      "the AOI line names the combined layer filter")
+obs = mc.related_md({"code": "EMSR9"}, {"family": "observed-event", "path": "flood/2024/emsr9/x",
+                                         "source_layers": ["observedEventA"]})
+check("selects these rows" in obs and "not in it" not in obs, "unfiltered families hold every row")
+
 if failures:
     print(f"{len(failures)} failure(s)")
     raise SystemExit(1)
